@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rb-015-01",
+    "year": 1951,
+    "clues": [
+      {
+        "event": "event-yankees-catcher-yogi-berra-wins-american-league-mvp-hon",
+        "topic": "sports",
+        "text": "Yankees catcher Yogi Berra wins American League MVP honors.",
+        "url": "https://www.history.com/a-year-in-history/1951",
+        "note": "HISTORY’s November 8 entry dates the MVP vote to 1951."
+      },
+      {
+        "event": "nobel-leon-jouhaux-peace-1951",
+        "topic": "world",
+        "text": "Léon Jouhaux wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1951-11-05 names Léon Jouhaux among its laureates."
+      },
+      {
+        "event": "disney-alice-in-wonderland",
+        "topic": "film",
+        "text": "Disney releases Alice in Wonderland.",
+        "url": "https://d23.com/list-of-disney-films/",
+        "note": "Disney’s film archive puts the release of Alice in Wonderland in 1951."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-02",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "mlb-reds-yankees",
+        "topic": "sports",
+        "text": "The Reds sweep the Yankees in the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1976 series record lists a 4-0 win for the Reds."
+      },
+      {
+        "event": "emmy-police-story",
+        "topic": "tv",
+        "text": "Police Story takes the top drama series prize at the Emmys.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1976/outstanding-drama-series",
+        "note": "The Television Academy lists Police Story as the 1976 winner in the drama series category."
+      },
+      {
+        "event": "event-concorde-begins-commercial-passenger-service-from-londo",
+        "topic": "tech",
+        "text": "Concorde begins commercial passenger service from London and Paris.",
+        "url": "https://www.history.com/a-year-in-history/1976",
+        "note": "HISTORY’s January 21 entry dates the inaugural departures to 1976."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-03",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "super-bowl-oakland-minnesota-32",
+        "topic": "sports",
+        "text": "Oakland beats Minnesota 32–14 in the Super Bowl.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 32–14 title game at Rose Bowl (Pasadena, Calif.) to Jan. 9, 1977."
+      },
+      {
+        "event": "oscar-actress-network",
+        "topic": "film",
+        "text": "Network earns Faye Dunaway the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1977",
+        "note": "The Academy names Network in its Best Actress winning entry for the 1977 ceremony."
+      },
+      {
+        "event": "singles-elvis-presley-way-down",
+        "topic": "music",
+        "text": "“Way Down” takes Elvis Presley to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Elvis Presley at the top of the singles chart on 03 September 1977."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-04",
+    "year": 1959,
+    "clues": [
+      {
+        "event": "singles-buddy-holly-it-doesnt-matter-anymore",
+        "topic": "music",
+        "text": "“It Doesn’t Matter Anymore” by Buddy Holly climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Buddy Holly at the top of the singles chart on 24 April 1959."
+      },
+      {
+        "event": "event-the-sound-of-music-opens-on-broadway",
+        "topic": "art",
+        "text": "The Sound of Music opens on Broadway.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "HISTORY’s November 16 entry dates the stage premiere to 1959."
+      },
+      {
+        "event": "oscar-pic-gigi",
+        "topic": "film",
+        "text": "Gigi wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1959",
+        "note": "The Academy names Gigi in its Best Picture winning entry for the 1959 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-05",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "heritage-588",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Danube Delta.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Danube Delta in 1991 under site number 588."
+      },
+      {
+        "event": "singles-chesney-hawkes-the-one-and-only",
+        "topic": "music",
+        "text": "“The One and Only” by Chesney Hawkes tops the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Chesney Hawkes at the top of the singles chart on 30 March 1991."
+      },
+      {
+        "event": "theatrical-the-silence-of-the-lambs",
+        "topic": "film",
+        "text": "The Silence of the Lambs makes its North American theatrical debut in February.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Feb 14, 1991 as the domestic release date for The Silence of the Lambs."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-06",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "emmy-lost",
+        "topic": "tv",
+        "text": "Lost wins the Emmy for Outstanding Drama Series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2005/outstanding-drama-series",
+        "note": "The Television Academy lists Lost as the 2005 winner in the drama series category."
+      },
+      {
+        "event": "event-lenovo-buys-ibms-personal-computer-business",
+        "topic": "business",
+        "text": "Lenovo buys IBM’s personal computer business.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2005 timeline, the museum dates the PC division sale."
+      },
+      {
+        "event": "singles-james-blunt-youre-beautiful",
+        "topic": "music",
+        "text": "“You’re Beautiful” by James Blunt tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists James Blunt at the top of the singles chart on 23 July 2005."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-07",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "albums-katie-melua-call-off-the-search",
+        "topic": "music",
+        "text": "“Call Off the Search” takes Katie Melua to the top of Britain’s albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Katie Melua at the top of the albums chart on 31 January 2004."
+      },
+      {
+        "event": "event-google-offers-its-shares-to-the-public",
+        "topic": "business",
+        "text": "Google offers its shares to the public.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 2004 timeline, Google floats its stock."
+      },
+      {
+        "event": "theatrical-the-incredibles",
+        "topic": "film",
+        "text": "The Incredibles joins the November lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
+        "note": "The Numbers gives Nov 5, 2004 as the domestic release date for The Incredibles."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-08",
+    "year": 1962,
+    "clues": [
+      {
+        "event": "nobel-james-watson-physiology-or-medicine-1962",
+        "topic": "science",
+        "text": "James Watson shares the Nobel Prize in Physiology or Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physiology or Medicine record dated 1962-10-18 names James Watson among its laureates."
+      },
+      {
+        "event": "oscar-pic-west-side-story",
+        "topic": "film",
+        "text": "West Side Story takes the Oscar for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1962",
+        "note": "The Academy names West Side Story in its Best Picture winning entry for the 1962 ceremony."
+      },
+      {
+        "event": "singles-the-shadows-wonderful-land",
+        "topic": "music",
+        "text": "March sees “Wonderful Land” by The Shadows reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Shadows at the top of the singles chart on 22 March 1962."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-09",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "nobel-nihon-hidankyo-peace-2024",
+        "topic": "world",
+        "text": "Nihon Hidankyo wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2024-10-11 names Nihon Hidankyo among its laureates."
+      },
+      {
+        "event": "singles-noah-kahan-stick-season",
+        "topic": "music",
+        "text": "“Stick Season” takes Noah Kahan to the top of Britain’s singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Noah Kahan at the top of the singles chart on 11 January 2024."
+      },
+      {
+        "event": "theatrical-moana-2",
+        "topic": "film",
+        "text": "Moana 2 joins the November lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
+        "note": "The Numbers gives Nov 27, 2024 as the domestic release date for Moana 2."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-10",
+    "year": 1967,
+    "clues": [
+      {
+        "event": "nobel-miguel-angel-asturias-literature-1967",
+        "topic": "books",
+        "text": "Miguel Angel Asturias wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1967-10-19 names Miguel Angel Asturias among its laureates."
+      },
+      {
+        "event": "nba2-philadelphia-76ers-san-francisco-warriors",
+        "topic": "sports",
+        "text": "The San Francisco Warriors fall to the Philadelphia 76ers in a six-game NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Philadelphia 76ers in the season ending in 1967."
+      },
+      {
+        "event": "albums-the-monkees-the-monkees",
+        "topic": "music",
+        "text": "“The Monkees” takes The Monkees to the top of Britain’s albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Monkees at the top of the albums chart on 04 February 1967."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-11",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "event-the-mosaic-browser-opens-up-the-web-to-new-users",
+        "topic": "internet",
+        "text": "The Mosaic browser opens up the web to new users.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1993 timeline, the browser debuts with institutional backing."
+      },
+      {
+        "event": "event-adobe-releases-the-pdf-format-to-keep-documents-looking",
+        "topic": "tech",
+        "text": "Adobe releases the PDF format to keep documents looking consistent.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1993 timeline, Adobe introduces the document format."
+      },
+      {
+        "event": "theatrical-the-firm",
+        "topic": "film",
+        "text": "The thriller The Firm opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives Jun 30, 1993 as the domestic release date for The Firm."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-12",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "nba2-cleveland-cavaliers-golden-state-warriors",
+        "topic": "sports",
+        "text": "The Cleveland Cavaliers beat the Golden State Warriors in seven games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Cleveland Cavaliers in the season ending in 2016."
+      },
+      {
+        "event": "singles-clean-bandit-rockabye",
+        "topic": "music",
+        "text": "“Rockabye” takes Clean Bandit to the top of Britain’s singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Clean Bandit at the top of the singles chart on 17 November 2016."
+      },
+      {
+        "event": "theatrical-rogue-one-a-star-wars-story",
+        "topic": "film",
+        "text": "Rogue One: A Star Wars Story opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Dec 16, 2016 as the domestic release date for Rogue One: A Star Wars Story."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-13",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "nobel-oscar-arias-sanchez-peace-1987",
+        "topic": "world",
+        "text": "Oscar Arias Sánchez wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1987-10-13 names Oscar Arias Sánchez among its laureates."
+      },
+      {
+        "event": "albums-whitney-houston-whitney",
+        "topic": "music",
+        "text": "“Whitney” by Whitney Houston reaches No. 1 on the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Whitney Houston at the top of the albums chart on 13 June 1987."
+      },
+      {
+        "event": "theatrical-the-untouchables",
+        "topic": "film",
+        "text": "The Untouchables opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Jun 3, 1987 as the domestic release date for The Untouchables."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-14",
+    "year": 1950,
+    "clues": [
+      {
+        "event": "event-earl-lloyd-breaks-the-nbas-color-barrier",
+        "topic": "sports",
+        "text": "Earl Lloyd breaks the NBA’s color barrier.",
+        "url": "https://www.history.com/a-year-in-history/1950",
+        "note": "HISTORY’s October 31 entry dates his debut in the league to 1950."
+      },
+      {
+        "event": "oscar-actress-the-heiress",
+        "topic": "film",
+        "text": "The Heiress earns Olivia de Havilland the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1950",
+        "note": "The Academy names The Heiress in its Best Actress winning entry for the 1950 ceremony."
+      },
+      {
+        "event": "event-isaac-asimov-publishes-his-robot-stories-in-i-robot",
+        "topic": "books",
+        "text": "Isaac Asimov publishes his robot stories in I, Robot.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1950 timeline, the collection appears in print."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-15",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "heritage-278",
+        "topic": "heritage",
+        "text": "UNESCO adds Babylon in Iraq to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Babylon in 2019 under site number 278."
+      },
+      {
+        "event": "singles-tones-and-i-dance-monkey",
+        "topic": "music",
+        "text": "October sees “Dance Monkey” by Tones and I reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tones and I at the top of the singles chart on 10 October 2019."
+      },
+      {
+        "event": "theatrical-toy-story-4",
+        "topic": "film",
+        "text": "Toy Story 4 arrives at the North American box office in June.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives Jun 21, 2019 as the domestic release date for Toy Story 4."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-16",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "singles-chappell-roan-pink-pony-club",
+        "topic": "music",
+        "text": "“Pink Pony Club” by Chappell Roan reaches No. 1 on the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Chappell Roan at the top of the singles chart on 13 March 2025."
+      },
+      {
+        "event": "mlb-dodgers-blue-jays",
+        "topic": "sports",
+        "text": "The Blue Jays fall to the Dodgers in a seven-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2025 series record lists a 4-3 win for the Dodgers."
+      },
+      {
+        "event": "theatrical-a-minecraft-movie",
+        "topic": "film",
+        "text": "A Minecraft Movie makes its North American theatrical debut in April.",
+        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
+        "note": "The Numbers gives Apr 4, 2025 as the domestic release date for A Minecraft Movie."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-17",
+    "year": 1953,
+    "clues": [
+      {
+        "event": "event-winston-churchill-receives-a-knighthood",
+        "topic": "world",
+        "text": "Winston Churchill receives a knighthood.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "HISTORY’s April 24 entry dates the British honor to 1953."
+      },
+      {
+        "event": "event-jonas-salk-reports-successful-tests-of-a-polio-vaccine",
+        "topic": "science",
+        "text": "Jonas Salk reports successful tests of a polio vaccine on national radio.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "HISTORY’s March 26 entry dates the radio announcement to 1953."
+      },
+      {
+        "event": "oscar-pic-the-greatest-show-on-earth",
+        "topic": "film",
+        "text": "The Greatest Show on Earth wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1953",
+        "note": "The Academy names The Greatest Show on Earth in its Best Picture winning entry for the 1953 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-18",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "nobel-heinrich-boll-literature-1972",
+        "topic": "books",
+        "text": "Heinrich Böll wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1972-10-19 names Heinrich Böll among its laureates."
+      },
+      {
+        "event": "nba2-los-angeles-lakers-new-york-knicks",
+        "topic": "sports",
+        "text": "The Los Angeles Lakers seal the NBA title in Game 5 against the New York Knicks.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Los Angeles Lakers in the season ending in 1972."
+      },
+      {
+        "event": "singles-donny-osmond-puppy-love",
+        "topic": "music",
+        "text": "“Puppy Love” takes Donny Osmond to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Donny Osmond at the top of the singles chart on 08 July 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-19",
+    "year": 1963,
+    "clues": [
+      {
+        "event": "event-general-hospital-and-the-doctors-debut-on-the-same-day",
+        "topic": "tv",
+        "text": "General Hospital and The Doctors debut on the same day.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s April 1 entry dates the soap premieres to 1963."
+      },
+      {
+        "event": "event-washington-and-moscow-establish-a-direct-hotline",
+        "topic": "tech",
+        "text": "Washington and Moscow establish a direct hotline.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s August 30 entry dates the communications link to 1963."
+      },
+      {
+        "event": "event-president-kennedy-declares-his-solidarity-with-berliner",
+        "topic": "world",
+        "text": "President Kennedy declares his solidarity with Berliners in a speech in Berlin.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s June 26 entry dates the Berlin address to 1963."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-20",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "albums-dua-lipa-future-nostalgia",
+        "topic": "music",
+        "text": "“Future Nostalgia” by Dua Lipa tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Dua Lipa at the top of the albums chart on 16 April 2020."
+      },
+      {
+        "event": "nobel-the-world-food-programme-peace-2020",
+        "topic": "world",
+        "text": "The World Food Programme wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2020-10-09 names World Food Programme among its laureates."
+      },
+      {
+        "event": "theatrical-dolittle",
+        "topic": "film",
+        "text": "Dolittle hits the big screen in North America in January.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Jan 17, 2020 as the domestic release date for Dolittle."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-21",
+    "year": 1960,
+    "clues": [
+      {
+        "event": "singles-johnny-preston-running-bear",
+        "topic": "music",
+        "text": "“Running Bear” by Johnny Preston reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Johnny Preston at the top of the singles chart on 17 March 1960."
+      },
+      {
+        "event": "event-four-black-students-launch-a-sit-in-at-a-greensboro-lun",
+        "topic": "world",
+        "text": "Four Black students launch a sit-in at a Greensboro lunch counter.",
+        "url": "https://www.history.com/a-year-in-history/1960",
+        "note": "HISTORY’s February 1 entry dates the students’ protest to 1960."
+      },
+      {
+        "event": "summer-games-rome",
+        "topic": "sports",
+        "text": "Rome welcomes athletes for the Summer Olympics.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Rome with 1960."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-22",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "wwomen-billie-jean-king-evert",
+        "topic": "sports",
+        "text": "Chris Evert loses the women’s singles final to Billie Jean King at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1973 results list Billie Jean King as singles champion and Evert as runner-up."
+      },
+      {
+        "event": "emmy-the-waltons",
+        "topic": "tv",
+        "text": "The Emmy for Outstanding Drama Series goes to The Waltons.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1973/outstanding-drama-series",
+        "note": "The Television Academy lists The Waltons as the 1973 winner in the drama series category."
+      },
+      {
+        "event": "albums-david-bowie-pin-ups",
+        "topic": "music",
+        "text": "“Pin-Ups” takes David Bowie to the top of Britain’s albums chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists David Bowie at the top of the albums chart on 03 November 1973."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-23",
+    "year": 1958,
+    "clues": [
+      {
+        "event": "event-william-higinbotham-develops-tennis-for-two-for-visitor",
+        "topic": "games",
+        "text": "William Higinbotham develops Tennis for Two for visitors to Brookhaven.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1958 timeline, the lab demonstration features electronic tennis."
+      },
+      {
+        "event": "singles-connie-francis-whos-sorry-now",
+        "topic": "music",
+        "text": "“Who’s Sorry Now” by Connie Francis reaches No. 1 on the UK singles chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Connie Francis at the top of the singles chart on 16 May 1958."
+      },
+      {
+        "event": "event-nikita-khrushchev-takes-office-as-soviet-premier",
+        "topic": "world",
+        "text": "Nikita Khrushchev takes office as Soviet premier.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "HISTORY’s March 27 entry dates the change of premier to 1958."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-24",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "heritage-666",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Lumbini, the birthplace of the Buddha as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Lumbini, the Birthplace of the Lord Buddha in 1997 under site number 666."
+      },
+      {
+        "event": "singles-no-doubt-dont-speak",
+        "topic": "music",
+        "text": "“Don’t Speak” by No Doubt climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists No Doubt at the top of the singles chart on 22 February 1997."
+      },
+      {
+        "event": "theatrical-air-force-one",
+        "topic": "film",
+        "text": "Air Force One makes its North American theatrical debut in July.",
+        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 1997 as the domestic release date for Air Force One."
+      }
+    ]
+  },
+  {
+    "id": "rb-015-25",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "mlb-astros-dodgers",
+        "topic": "sports",
+        "text": "The Astros win baseball’s World Series 4-3 against the Dodgers.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2017 series record lists a 4-3 win for the Astros."
+      },
+      {
+        "event": "singles-sam-smith-too-good-at-goodbyes",
+        "topic": "music",
+        "text": "“Too Good at Goodbyes” by Sam Smith reaches No. 1 on the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sam Smith at the top of the singles chart on 21 September 2017."
+      },
+      {
+        "event": "theatrical-guardians-of-the-galaxy-vol-2",
+        "topic": "film",
+        "text": "Guardians of the Galaxy Vol 2 hits the big screen in North America in May.",
+        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
+        "note": "The Numbers gives May 5, 2017 as the domestic release date for Guardians of the Galaxy Vol 2."
+      }
+    ]
+  }
+]
