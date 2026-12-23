@@ -1,0 +1,677 @@
+[
+  {
+    "year": 1985,
+    "id": "rb-004-01",
+    "clues": [
+      {
+        "event": "ozone-hole",
+        "topic": "science",
+        "text": "British scientists report a hole in the ozone layer over Antarctica.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "The May 16 entry records the Nature announcement."
+      },
+      {
+        "event": "new-coke",
+        "topic": "business",
+        "text": "Coca-Cola changes its formula and launches New Coke.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "The Apr 23 entry records the product debut."
+      },
+      {
+        "event": "live-aid",
+        "topic": "music",
+        "text": "Live Aid concerts raise millions for famine relief in Africa.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "The Jul 13 entry records the benefit concert."
+      }
+    ]
+  },
+  {
+    "year": 1986,
+    "id": "rb-004-02",
+    "clues": [
+      {
+        "event": "webb-dunk",
+        "topic": "sports",
+        "text": "Spud Webb wins the NBA dunk contest at just five feet seven.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "The Feb 08 entry records the contest victory."
+      },
+      {
+        "event": "capone-vault",
+        "topic": "tv",
+        "text": "Geraldo Rivera opens Al Capone’s vault on TV and comes up empty.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "The Apr 21 entry records the televised opening."
+      },
+      {
+        "event": "chernobyl",
+        "topic": "world",
+        "text": "A reactor test triggers the Chernobyl nuclear disaster.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "The Apr 26 entry records the accident during testing."
+      }
+    ]
+  },
+  {
+    "year": 1987,
+    "id": "rb-004-03",
+    "clues": [
+      {
+        "event": "fatal-attraction",
+        "topic": "film",
+        "text": "Fatal Attraction opens in US cinemas.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "The Sep 18 entry records the US debut."
+      },
+      {
+        "event": "aids-quilt",
+        "topic": "life",
+        "text": "The AIDS Memorial Quilt goes on display for the first time on the National Mall.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "The Oct 11 entry records the Washington display."
+      },
+      {
+        "event": "reagan-wall",
+        "topic": "world",
+        "text": "Ronald Reagan challenges Mikhail Gorbachev to tear down the Berlin Wall.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "The Jun 12 entry records the speech."
+      }
+    ]
+  },
+  {
+    "year": 1988,
+    "id": "rb-004-04",
+    "clues": [
+      {
+        "event": "gretzky-trade",
+        "topic": "sports",
+        "text": "Edmonton trades Wayne Gretzky to the Los Angeles Kings.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "The Aug 09 entry records the Oilers’ trade."
+      },
+      {
+        "event": "basquiat",
+        "topic": "art",
+        "text": "Artist Jean-Michel Basquiat dies at 27.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "The Aug 12 entry records the artist’s death."
+      },
+      {
+        "event": "die-hard",
+        "topic": "film",
+        "text": "Bruce Willis takes the lead as Die Hard hits theaters.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "The Jul 20 entry records the film’s release."
+      }
+    ]
+  },
+  {
+    "year": 1989,
+    "id": "rb-004-05",
+    "clues": [
+      {
+        "event": "cops",
+        "topic": "tv",
+        "text": "The documentary-style police show Cops makes its TV debut.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "The Mar 11 entry records the series premiere."
+      },
+      {
+        "event": "batman-burton",
+        "topic": "film",
+        "text": "Tim Burton brings Batman to the big screen.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "The Jun 23 entry records the film’s release."
+      },
+      {
+        "event": "valdez",
+        "topic": "world",
+        "text": "The Exxon Valdez runs aground and spills oil off Alaska.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "The Mar 24 entry records the grounding in Prince William Sound."
+      }
+    ]
+  },
+  {
+    "year": 1990,
+    "id": "rb-004-06",
+    "clues": [
+      {
+        "event": "twin-peaks",
+        "topic": "tv",
+        "text": "ABC debuts David Lynch’s mystery series Twin Peaks.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "The Apr 08 entry records the network premiere."
+      },
+      {
+        "event": "pale-blue-dot",
+        "topic": "science",
+        "text": "Voyager 1 snaps the Pale Blue Dot photo of Earth.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "The Feb 14 entry records the Valentine’s Day photograph."
+      },
+      {
+        "event": "mandela-freedom",
+        "topic": "world",
+        "text": "Nelson Mandela walks out of prison in South Africa.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "The Feb 11 entry records his release from custody."
+      }
+    ]
+  },
+  {
+    "year": 1991,
+    "id": "rb-004-07",
+    "clues": [
+      {
+        "event": "paris-burning",
+        "topic": "film",
+        "text": "The documentary Paris Is Burning debuts in New York City.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "The Mar 13 entry records the New York opening."
+      },
+      {
+        "event": "perfect-storm",
+        "topic": "world",
+        "text": "The Perfect Storm pounds New England and Canada with huge waves.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "The Oct 30 entry records the storm’s intensification."
+      },
+      {
+        "event": "mercury",
+        "topic": "music",
+        "text": "Queen frontman Freddie Mercury dies of complications from AIDS.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "The Nov 24 entry records the singer’s death."
+      }
+    ]
+  },
+  {
+    "year": 1992,
+    "id": "rb-004-08",
+    "clues": [
+      {
+        "event": "oconnor-snl",
+        "topic": "tv",
+        "text": "Sinéad O’Connor tears up a photo of Pope John Paul II on Saturday Night Live.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "The Oct 03 entry records the televised protest."
+      },
+      {
+        "event": "jemison",
+        "topic": "science",
+        "text": "Mae Jemison becomes the first Black woman in space.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "The Sep 12 entry records her flight."
+      },
+      {
+        "event": "barcelona",
+        "topic": "sports",
+        "text": "Barcelona opens the Summer Olympics.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "The Jul 25 entry records the opening ceremony."
+      }
+    ]
+  },
+  {
+    "year": 1993,
+    "id": "rb-004-09",
+    "clues": [
+      {
+        "event": "beavis",
+        "topic": "tv",
+        "text": "MTV introduces the series Beavis and Butt-Head.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "The Mar 08 entry records the series premiere."
+      },
+      {
+        "event": "ochoa",
+        "topic": "science",
+        "text": "Ellen Ochoa becomes the first Hispanic woman in space.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "The Apr 08 entry records her shuttle launch."
+      },
+      {
+        "event": "ginsburg",
+        "topic": "world",
+        "text": "Ruth Bader Ginsburg takes her oath as a US Supreme Court justice.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "The Aug 10 entry records her swearing-in."
+      }
+    ]
+  },
+  {
+    "year": 1994,
+    "id": "rb-004-10",
+    "clues": [
+      {
+        "event": "scream-recovery",
+        "topic": "art",
+        "text": "Norway recovers Edvard Munch’s stolen painting The Scream.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "The May 07 entry records the recovery after theft."
+      },
+      {
+        "event": "channel-tunnel",
+        "topic": "tech",
+        "text": "Queen Elizabeth II and François Mitterrand open the Channel Tunnel.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "The May 06 entry records the joint ceremony."
+      },
+      {
+        "event": "gump",
+        "topic": "film",
+        "text": "Tom Hanks stars in Forrest Gump as it hits theaters.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "The Jul 06 entry records the movie opening."
+      }
+    ]
+  },
+  {
+    "year": 1995,
+    "id": "rb-004-11",
+    "clues": [
+      {
+        "event": "ripken-streak",
+        "topic": "sports",
+        "text": "Cal Ripken Jr. plays his 2,131st straight game to break Lou Gehrig’s record.",
+        "url": "https://www.history.com/a-year-in-history/1995",
+        "note": "The Sep 06 entry records the Orioles milestone."
+      },
+      {
+        "event": "dreams-father",
+        "topic": "books",
+        "text": "Barack Obama publishes Dreams from My Father.",
+        "url": "https://www.history.com/a-year-in-history/1995",
+        "note": "The Jul 18 entry records the book release."
+      },
+      {
+        "event": "oklahoma",
+        "topic": "world",
+        "text": "A truck bomb explodes outside the federal building in Oklahoma City.",
+        "url": "https://www.history.com/a-year-in-history/1995",
+        "note": "The Apr 19 entry records the explosion."
+      }
+    ]
+  },
+  {
+    "year": 1996,
+    "id": "rb-004-12",
+    "clues": [
+      {
+        "event": "thrones",
+        "topic": "books",
+        "text": "George R. R. Martin publishes the fantasy novel A Game of Thrones.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "The Aug 01 entry records the book debut."
+      },
+      {
+        "event": "macarena",
+        "topic": "music",
+        "text": "Macarena reaches the top of the US pop charts.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "The Aug 03 entry records the start of its run at number one."
+      },
+      {
+        "event": "dolly",
+        "topic": "science",
+        "text": "Dolly the sheep becomes the first mammal cloned from an adult cell.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "The Jul 05 entry records her birth in Scotland."
+      }
+    ]
+  },
+  {
+    "year": 1997,
+    "id": "rb-004-13",
+    "clues": [
+      {
+        "event": "buffy",
+        "topic": "tv",
+        "text": "The WB premieres Buffy the Vampire Slayer.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "The Mar 10 entry records the network debut."
+      },
+      {
+        "event": "woods-masters",
+        "topic": "sports",
+        "text": "Tiger Woods wins his first Masters at age 21.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "The Apr 13 entry records his first victory at the tournament."
+      },
+      {
+        "event": "hong-kong",
+        "topic": "world",
+        "text": "Hong Kong returns to Chinese rule.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "The Jul 01 entry records the midnight handover."
+      }
+    ]
+  },
+  {
+    "year": 1998,
+    "id": "rb-004-14",
+    "clues": [
+      {
+        "event": "nagano-hockey",
+        "topic": "sports",
+        "text": "Team USA wins the inaugural Olympic women’s ice hockey tournament in Nagano.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "The Feb 17 entry records the gold medal game."
+      },
+      {
+        "event": "satc",
+        "topic": "tv",
+        "text": "HBO airs the pilot of Sex and the City.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "The Jun 06 entry records the pilot broadcast."
+      },
+      {
+        "event": "sinatra",
+        "topic": "music",
+        "text": "Frank Sinatra dies in Los Angeles at 82.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "The May 14 entry records the singer’s death."
+      }
+    ]
+  },
+  {
+    "year": 1999,
+    "id": "rb-004-15",
+    "clues": [
+      {
+        "event": "blackberry",
+        "topic": "tech",
+        "text": "The first BlackBerry pager goes on sale.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "The Jan 19 entry records the device launch."
+      },
+      {
+        "event": "clinton-acquittal",
+        "topic": "world",
+        "text": "Bill Clinton wins acquittal on both articles of impeachment.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "The Feb 12 entry records the verdict."
+      },
+      {
+        "event": "matrix",
+        "topic": "film",
+        "text": "The Matrix makes its theatrical debut.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "The Mar 31 entry records the film’s release."
+      }
+    ]
+  },
+  {
+    "year": 2000,
+    "id": "rb-004-16",
+    "clues": [
+      {
+        "event": "sims",
+        "topic": "games",
+        "text": "The Sims arrives on computers in North America.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Feb 04 entry records the regional game launch."
+      },
+      {
+        "event": "survivor",
+        "topic": "tv",
+        "text": "Richard Hatch wins the first US season of Survivor.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Aug 23 entry records the televised finale."
+      },
+      {
+        "event": "gore-concession",
+        "topic": "world",
+        "text": "Al Gore concedes the US presidential race to George W. Bush.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Dec 13 entry records the concession."
+      }
+    ]
+  },
+  {
+    "year": 2001,
+    "id": "rb-004-17",
+    "clues": [
+      {
+        "event": "earnhardt",
+        "topic": "sports",
+        "text": "Dale Earnhardt Sr. dies in a crash on the last lap of the Daytona 500.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "The Feb 18 entry records the fatal race."
+      },
+      {
+        "event": "xbox",
+        "topic": "games",
+        "text": "Microsoft launches its original Xbox console.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "The Nov 15 entry records the hardware release."
+      },
+      {
+        "event": "potter-film",
+        "topic": "film",
+        "text": "Harry Potter and the Sorcerer’s Stone opens in US theaters.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "The Nov 16 entry records the American opening."
+      }
+    ]
+  },
+  {
+    "year": 2002,
+    "id": "rb-004-18",
+    "clues": [
+      {
+        "event": "patriots-title",
+        "topic": "sports",
+        "text": "The New England Patriots capture their first Super Bowl title.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "The Feb 03 entry records the team’s first championship."
+      },
+      {
+        "event": "axis-evil",
+        "topic": "world",
+        "text": "George W. Bush calls Iraq, Iran and North Korea an “axis of evil.”",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "The Jan 29 entry records the presidential address."
+      },
+      {
+        "event": "berry",
+        "topic": "film",
+        "text": "Halle Berry becomes the first Black woman to win the Best Actress Oscar.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "The Mar 24 entry records the award ceremony."
+      }
+    ]
+  },
+  {
+    "year": 2003,
+    "id": "rb-004-19",
+    "clues": [
+      {
+        "event": "hope-day",
+        "topic": "life",
+        "text": "Dozens of US states mark Bob Hope Day on the comedian’s 100th birthday.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The May 29 entry records the state celebrations."
+      },
+      {
+        "event": "columbia",
+        "topic": "science",
+        "text": "Space shuttle Columbia breaks apart on its return to Earth.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The Feb 01 entry records the loss of the shuttle."
+      },
+      {
+        "event": "iraq-invasion",
+        "topic": "world",
+        "text": "A US-led coalition launches the invasion of Iraq.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The Mar 19 entry records the start of combat operations."
+      }
+    ]
+  },
+  {
+    "year": 2004,
+    "id": "rb-004-20",
+    "clues": [
+      {
+        "event": "mickelson",
+        "topic": "sports",
+        "text": "Phil Mickelson earns his first major title at the Masters.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The Apr 11 entry records the golfer’s win."
+      },
+      {
+        "event": "spirit",
+        "topic": "science",
+        "text": "NASA’s Spirit rover lands on Mars.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The Jan 03 entry records the rover touchdown."
+      },
+      {
+        "event": "friends-finale",
+        "topic": "tv",
+        "text": "NBC broadcasts the series finale of Friends.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The May 06 entry records the final episode."
+      }
+    ]
+  },
+  {
+    "year": 2005,
+    "id": "rb-004-21",
+    "clues": [
+      {
+        "event": "gates",
+        "topic": "art",
+        "text": "Christo and Jeanne-Claude unveil The Gates in Central Park.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The Feb 12 entry records the New York opening."
+      },
+      {
+        "event": "patrick-indy",
+        "topic": "sports",
+        "text": "Danica Patrick becomes the first woman to lead the Indianapolis 500.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The May 29 entry records the race milestone."
+      },
+      {
+        "event": "pope-death",
+        "topic": "world",
+        "text": "Pope John Paul II dies.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The Apr 02 entry records the pontiff’s death."
+      }
+    ]
+  },
+  {
+    "year": 2006,
+    "id": "rb-004-22",
+    "clues": [
+      {
+        "event": "davis-turin",
+        "topic": "sports",
+        "text": "Shani Davis takes Olympic gold in the 1,000-meter speed skating race in Turin.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Feb 18 entry records the individual victory."
+      },
+      {
+        "event": "twitter",
+        "topic": "internet",
+        "text": "Odeo launches the messaging service that becomes Twitter.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Jul 15 entry records the service launch."
+      },
+      {
+        "event": "pluto",
+        "topic": "science",
+        "text": "Astronomers vote in Prague to strip Pluto of its planet status.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Aug 24 entry records the classification vote."
+      }
+    ]
+  },
+  {
+    "year": 2007,
+    "id": "rb-004-23",
+    "clues": [
+      {
+        "event": "eagle",
+        "topic": "science",
+        "text": "The US takes the bald eagle off its threatened species list.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The Jun 28 entry records the federal delisting."
+      },
+      {
+        "event": "sopranos",
+        "topic": "tv",
+        "text": "HBO airs the final episode of The Sopranos.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The Jun 10 entry records the series finale."
+      },
+      {
+        "event": "pelosi",
+        "topic": "world",
+        "text": "Nancy Pelosi becomes the first woman to serve as US House speaker.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The Jan 04 entry records the transfer of the gavel."
+      }
+    ]
+  },
+  {
+    "year": 2008,
+    "id": "rb-004-24",
+    "clues": [
+      {
+        "event": "collider",
+        "topic": "science",
+        "text": "Scientists at CERN switch on the Large Hadron Collider.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "The Sep 10 entry records the accelerator startup."
+      },
+      {
+        "event": "ledger",
+        "topic": "film",
+        "text": "Actor Heath Ledger dies in New York at 28.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "The Jan 22 entry records his death in Manhattan."
+      },
+      {
+        "event": "lehman",
+        "topic": "business",
+        "text": "Wall Street giant Lehman Brothers files for bankruptcy.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "The Sep 15 entry records the firm’s collapse."
+      }
+    ]
+  },
+  {
+    "year": 2009,
+    "id": "rb-004-25",
+    "clues": [
+      {
+        "event": "sotomayor",
+        "topic": "world",
+        "text": "Sonia Sotomayor joins the US Supreme Court.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Aug 08 entry records her oath of office."
+      },
+      {
+        "event": "hudson",
+        "topic": "tech",
+        "text": "Captain Sully Sullenberger lands a passenger plane on the Hudson River.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Jan 15 entry records the emergency landing."
+      },
+      {
+        "event": "jackson",
+        "topic": "music",
+        "text": "Michael Jackson dies at age 50.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Jun 25 entry records the singer’s death."
+      }
+    ]
+  }
+]
