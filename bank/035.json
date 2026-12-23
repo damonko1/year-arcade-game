@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-035-01",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "f1-michael-schumacher-1994",
+        "topic": "sports",
+        "text": "Michael Schumacher wins the Formula One drivers’ title with 92 points.",
+        "url": "https://www.formula1.com/en/results/1994/drivers",
+        "note": "Formula 1 ranks Michael Schumacher first with 92 points in the 1994 drivers’ table."
+      },
+      {
+        "event": "singles-pato-banton-baby-come-back",
+        "topic": "music",
+        "text": "“Baby Come Back” takes Pato Banton to the top of Britain’s singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pato Banton at the top of the singles chart on 29 October 1994."
+      },
+      {
+        "event": "event-the-sitcom-friends-premieres",
+        "topic": "tv",
+        "text": "The sitcom Friends premieres.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on September 22, 1994, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-02",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-arcade-fire-everything-now",
+        "topic": "music",
+        "text": "“Everything Now” takes Arcade Fire to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Arcade Fire at the top of the albums chart on 10 August 2017."
+      },
+      {
+        "event": "theatrical-jumanji-welcome-to-the-jungle",
+        "topic": "film",
+        "text": "Jumanji: Welcome to the Jungle arrives in North American cinemas in December.",
+        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
+        "note": "The Numbers gives Dec 20, 2017 as the domestic release date for Jumanji: Welcome to the Jungle."
+      },
+      {
+        "event": "steam-hollow-knight",
+        "topic": "games",
+        "text": "Hollow Knight launches on Steam in February.",
+        "url": "https://store.steampowered.com/app/367520/",
+        "note": "The Steam store lists Feb 24, 2017 as the release date for Hollow Knight on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-03",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "albums-mogwai-as-the-love-continues",
+        "topic": "music",
+        "text": "“As the Love Continues” by Mogwai hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Mogwai at the top of the albums chart on 04 March 2021."
+      },
+      {
+        "event": "nobel-physics-2021",
+        "topic": "science",
+        "text": "The Physics Nobel recognizes climate models that predict global warming.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2021-10-05 prize citation for Physics credits climate models that predict global warming."
+      },
+      {
+        "event": "theatrical-ghostbusters-afterlife",
+        "topic": "film",
+        "text": "November brings Ghostbusters: Afterlife to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives Nov 19, 2021 as the domestic release date for Ghostbusters: Afterlife."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-04",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "albums-joss-stone-mind-body-and-soul",
+        "topic": "music",
+        "text": "“Mind Body and Soul” by Joss Stone tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Joss Stone at the top of the albums chart on 09 October 2004."
+      },
+      {
+        "event": "event-the-privately-built-spaceshipone-reaches-space-for-the",
+        "topic": "exploration",
+        "text": "The privately built SpaceShipOne reaches space for the first time.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY places this event on June 21, 2004, in its calendar for that year."
+      },
+      {
+        "event": "event-oprah-winfrey-gives-away-nearly-300-cars-on-her-show",
+        "topic": "tv",
+        "text": "Oprah Winfrey gives away nearly 300 cars on her show.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY places this event on September 13, 2004, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-05",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "nobel-eugenio-montale-literature-1975",
+        "topic": "books",
+        "text": "Eugenio Montale wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1975-10-23 names Eugenio Montale among its laureates."
+      },
+      {
+        "event": "singles-pilot-january",
+        "topic": "music",
+        "text": "“January” takes Pilot to the top of Britain’s singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pilot at the top of the singles chart on 01 February 1975."
+      },
+      {
+        "event": "wwomen-billie-jean-king-cawley",
+        "topic": "sports",
+        "text": "Billie Jean King defeats Evonne Goolagong Cawley in the Wimbledon women’s final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1975 results list Billie Jean King as singles champion and Cawley as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-06",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "albums-paul-heaton-jacqui-abbott-n-k-pop",
+        "topic": "music",
+        "text": "October sees “N.K-Pop” by Paul Heaton & Jacqui Abbott reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Paul Heaton & Jacqui Abbott at the top of the albums chart on 20 October 2022."
+      },
+      {
+        "event": "steam-mount-blade-ii-bannerlord",
+        "topic": "games",
+        "text": "Mount & Blade II: Bannerlord gets its full release on Steam in October.",
+        "url": "https://store.steampowered.com/app/261550/",
+        "note": "The Steam store lists Oct 25, 2022 as the release date for Mount & Blade II: Bannerlord on this platform."
+      },
+      {
+        "event": "oscar-animation-encanto",
+        "topic": "film",
+        "text": "The Best Animated Feature Oscar goes to Encanto.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2022",
+        "note": "The Academy names Encanto in its Best Animated Feature winning entry for the 2022 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-07",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "albums-kasabian-velociraptor",
+        "topic": "music",
+        "text": "“Velociraptor!” by Kasabian tops the UK albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Kasabian at the top of the albums chart on 01 October 2011."
+      },
+      {
+        "event": "theatrical-rango",
+        "topic": "film",
+        "text": "Rango arrives in North American cinemas in March.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives Mar 4, 2011 as the domestic release date for Rango."
+      },
+      {
+        "event": "event-an-earthquake-and-tsunami-trigger-the-fukushima-nuclear",
+        "topic": "world",
+        "text": "An earthquake and tsunami trigger the Fukushima nuclear disaster.",
+        "url": "https://www.history.com/a-year-in-history/2011",
+        "note": "HISTORY places this event on March 11, 2011, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-08",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "singles-blur-country-house",
+        "topic": "music",
+        "text": "August sees “Country House” by Blur reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Blur at the top of the singles chart on 26 August 1995."
+      },
+      {
+        "event": "ucl-ajax-1995",
+        "topic": "sports",
+        "text": "Ajax lifts the Champions League trophy with a 1–0 win over AC Milan.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1994–95 row lists Ajax as champion over AC Milan, score 1–0."
+      },
+      {
+        "event": "theatrical-waterworld",
+        "topic": "film",
+        "text": "July brings Waterworld to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Jul 28, 1995 as the domestic release date for Waterworld."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-09",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "nobel-physiology-or-medicine-1985",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes research on cholesterol regulation.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1985-10-14 prize citation for Physiology or Medicine credits research on cholesterol regulation."
+      },
+      {
+        "event": "event-champaign-illinois-hosts-the-first-farm-aid-concert",
+        "topic": "music",
+        "text": "Champaign, Illinois, hosts the first Farm Aid concert.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "HISTORY places this event on September 22, 1985, in its calendar for that year."
+      },
+      {
+        "event": "oscar-pic-amadeus",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Amadeus.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1985",
+        "note": "The Academy names Amadeus in its Best Picture winning entry for the 1985 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-10",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "singles-will-young-leave-right-now",
+        "topic": "music",
+        "text": "“Leave Right Now” by Will Young tops the UK singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Will Young at the top of the singles chart on 06 December 2003."
+      },
+      {
+        "event": "oscar-pic-chicago",
+        "topic": "film",
+        "text": "Chicago takes the Oscar for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2003",
+        "note": "The Academy names Chicago in its Best Picture winning entry for the 2003 ceremony."
+      },
+      {
+        "event": "event-concorde-makes-its-last-commercial-flight",
+        "topic": "tech",
+        "text": "Concorde makes its last commercial flight.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY places this event on October 24, 2003, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-11",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "albums-tracy-chapman-tracy-chapman",
+        "topic": "music",
+        "text": "“Tracy Chapman” by Tracy Chapman reaches No. 1 on the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Tracy Chapman at the top of the albums chart on 02 July 1988."
+      },
+      {
+        "event": "oscar-actress-moonstruck",
+        "topic": "film",
+        "text": "Cher wins the Best Actress Oscar for Moonstruck.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1988",
+        "note": "The Academy names Moonstruck in its Best Actress winning entry for the 1988 ceremony."
+      },
+      {
+        "event": "event-the-chicago-cubs-play-under-the-lights-at-wrigley-field",
+        "topic": "sports",
+        "text": "The Chicago Cubs play under the lights at Wrigley Field for the first time.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "HISTORY places this event on August 8, 1988, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-12",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "nobel-imre-kertesz-literature-2002",
+        "topic": "books",
+        "text": "Imre Kertész wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2002-10-10 names Imre Kertész among its laureates."
+      },
+      {
+        "event": "singles-enrique-iglesias-hero",
+        "topic": "music",
+        "text": "“Hero” by Enrique Iglesias reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Enrique Iglesias at the top of the singles chart on 02 February 2002."
+      },
+      {
+        "event": "theatrical-austin-powers-in-goldmember",
+        "topic": "film",
+        "text": "The comedy Austin Powers in Goldmember opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2002/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 2002 as the domestic release date for Austin Powers in Goldmember."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-13",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "albums-michael-ball-michael-ball",
+        "topic": "music",
+        "text": "Michael Ball’s self-titled album reaches No. 1 in Britain.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Michael Ball at the top of the albums chart on 30 May 1992."
+      },
+      {
+        "event": "theatrical-unlawful-entry",
+        "topic": "film",
+        "text": "The thriller Unlawful Entry opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
+        "note": "The Numbers gives Jun 26, 1992 as the domestic release date for Unlawful Entry."
+      },
+      {
+        "event": "cricket-pakistan-1992",
+        "topic": "sports",
+        "text": "Pakistan wins the men’s Cricket World Cup with England as runner-up.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 1992 standings name Pakistan as champion and England as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-14",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "pulitzer-rabbit-is-rich",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to John Updike for Rabbit Is Rich.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Rabbit Is Rich as its fiction winner for 1982."
+      },
+      {
+        "event": "albums-paul-mccartney-tug-of-war",
+        "topic": "music",
+        "text": "“Tug of War” by Paul McCartney reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Paul McCartney at the top of the albums chart on 08 May 1982."
+      },
+      {
+        "event": "event-fast-times-at-ridgemont-high-makes-its-debut",
+        "topic": "film",
+        "text": "Fast Times at Ridgemont High makes its debut.",
+        "url": "https://www.history.com/a-year-in-history/1982",
+        "note": "HISTORY places this event on August 13, 1982, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-15",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "albums-sting-nothing-like-the-sun",
+        "topic": "music",
+        "text": "“Nothing Like the Sun” by Sting hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Sting at the top of the albums chart on 24 October 1987."
+      },
+      {
+        "event": "theatrical-outrageous-fortune",
+        "topic": "film",
+        "text": "The comedy Outrageous Fortune opens in North American theaters in January.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Jan 30, 1987 as the domestic release date for Outrageous Fortune."
+      },
+      {
+        "event": "cricket-australia-1987",
+        "topic": "sports",
+        "text": "Australia wins the men’s Cricket World Cup with England as runner-up.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 1987 standings name Australia as champion and England as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-16",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "albums-jeff-lynnes-elo-from-out-of-nowhere",
+        "topic": "music",
+        "text": "November sees “From Out of Nowhere” by Jeff Lynne’s ELO reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jeff Lynne’s ELO at the top of the albums chart on 14 November 2019."
+      },
+      {
+        "event": "theatrical-pokemon-detective-pikachu",
+        "topic": "film",
+        "text": "The comedy Pokémon: Detective Pikachu opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives May 10, 2019 as the domestic release date for Pokémon: Detective Pikachu."
+      },
+      {
+        "event": "cricket-england-2019",
+        "topic": "sports",
+        "text": "England wins the men’s Cricket World Cup with New Zealand as runner-up.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 2019 standings name England as champion and New Zealand as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-17",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "singles-the-prodigy-firestarter",
+        "topic": "music",
+        "text": "“Firestarter” takes The Prodigy to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Prodigy at the top of the singles chart on 30 March 1996."
+      },
+      {
+        "event": "ucl-juventus-1996",
+        "topic": "sports",
+        "text": "Juventus beats Ajax on penalties in the Champions League final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1995–96 row lists Juventus as champion over Ajax, score 1–1 (4–2)."
+      },
+      {
+        "event": "oscar-pic-braveheart",
+        "topic": "film",
+        "text": "Braveheart takes the Oscar for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1996",
+        "note": "The Academy names Braveheart in its Best Picture winning entry for the 1996 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-18",
+    "year": 1968,
+    "clues": [
+      {
+        "event": "nobel-yasunari-kawabata-literature-1968",
+        "topic": "books",
+        "text": "Yasunari Kawabata wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1968-10-17 names Yasunari Kawabata among its laureates."
+      },
+      {
+        "event": "f1-graham-hill-1968",
+        "topic": "sports",
+        "text": "Graham Hill wins the Formula One drivers’ title with 48 points.",
+        "url": "https://www.formula1.com/en/results/1968/drivers",
+        "note": "Formula 1 ranks Graham Hill first with 48 points in the 1968 drivers’ table."
+      },
+      {
+        "event": "event-activists-form-the-american-indian-movement",
+        "topic": "world",
+        "text": "Activists form the American Indian Movement.",
+        "url": "https://www.history.com/a-year-in-history/1968",
+        "note": "HISTORY places this event on July 28, 1968, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-19",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "albums-post-malone-beerbongs-bentleys",
+        "topic": "music",
+        "text": "“Beerbongs & Bentleys” takes Post Malone to the top of Britain’s albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Post Malone at the top of the albums chart on 10 May 2018."
+      },
+      {
+        "event": "oscar-actress-three-billboards-outside-ebbing-missouri",
+        "topic": "film",
+        "text": "Three Billboards Outside Ebbing, Missouri earns Frances McDormand the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2018",
+        "note": "The Academy names Three Billboards Outside Ebbing, Missouri in its Best Actress winning entry for the 2018 ceremony."
+      },
+      {
+        "event": "steam-celeste",
+        "topic": "games",
+        "text": "Steam adds Celeste to its January releases.",
+        "url": "https://store.steampowered.com/app/504230/",
+        "note": "The Steam store lists Jan 25, 2018 as the release date for Celeste on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-20",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "singles-phil-collins-you-cant-hurry-love",
+        "topic": "music",
+        "text": "“You Can’t Hurry Love” by Phil Collins tops the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Phil Collins at the top of the singles chart on 15 January 1983."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1983",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes the discovery of jumping genes.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1983-10-10 prize citation for Physiology or Medicine credits the discovery of jumping genes."
+      },
+      {
+        "event": "oscar-female-tootsie",
+        "topic": "film",
+        "text": "Tootsie earns Jessica Lange the Oscar for Best Supporting Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1983",
+        "note": "The Academy names Tootsie in its Best Supporting Actress winning entry for the 1983 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-21",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "albums-two-unlimited-no-limits",
+        "topic": "music",
+        "text": "2 Unlimited reach No. 1 on the UK albums chart with “No Limits!”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Two Unlimited at the top of the albums chart on 12 June 1993."
+      },
+      {
+        "event": "theatrical-cool-runnings",
+        "topic": "film",
+        "text": "Cool Runnings hits the big screen in North America in October.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives Oct 1, 1993 as the domestic release date for Cool Runnings."
+      },
+      {
+        "event": "fifa-roberto-baggio-1993",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Roberto Baggio.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Roberto Baggio with the 1993 award."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-22",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "ucl-nottingham-forest-1980",
+        "topic": "sports",
+        "text": "Nottingham Forest beats Hamburg 1–0 in the European Cup final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1979–80 row lists Nottingham Forest as champion over Hamburg, score 1–0."
+      },
+      {
+        "event": "albums-the-police-zenyatta-mondatta",
+        "topic": "music",
+        "text": "October sees “Zenyatta Mondatta” by the Police reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Police at the top of the albums chart on 11 October 1980."
+      },
+      {
+        "event": "event-dallas-ends-its-season-with-the-shooting-of-j-r",
+        "topic": "tv",
+        "text": "Dallas ends its season with the shooting of J. R.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on March 21, 1980, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-23",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "albums-metallica-death-magnetic",
+        "topic": "music",
+        "text": "“Death Magnetic” by Metallica reaches No. 1 on the UK albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Metallica at the top of the albums chart on 20 September 2008."
+      },
+      {
+        "event": "f1-lewis-hamilton-2008",
+        "topic": "sports",
+        "text": "Lewis Hamilton tops Formula One’s final drivers’ standings on 98 points.",
+        "url": "https://www.formula1.com/en/results/2008/drivers",
+        "note": "Formula 1 ranks Lewis Hamilton first with 98 points in the 2008 drivers’ table."
+      },
+      {
+        "event": "theatrical-quantum-of-solace",
+        "topic": "film",
+        "text": "Quantum of Solace opens in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Nov 14, 2008 as the domestic release date for Quantum of Solace."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-24",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "singles-roxy-music-jealous-guy",
+        "topic": "music",
+        "text": "“Jealous Guy” by Roxy Music reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Roxy Music at the top of the singles chart on 14 March 1981."
+      },
+      {
+        "event": "event-abc-premieres-the-soap-opera-dynasty",
+        "topic": "tv",
+        "text": "ABC premieres the soap opera Dynasty.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on January 12, 1981, in its calendar for that year."
+      },
+      {
+        "event": "event-ronald-reagan-fires-more-than-11-000-air-traffic-contro",
+        "topic": "world",
+        "text": "Ronald Reagan fires more than 11,000 air traffic controllers.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on August 5, 1981, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-25",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "singles-cornershop-brimful-of-asha",
+        "topic": "music",
+        "text": "“Brimful of Asha” by Cornershop tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Cornershop at the top of the singles chart on 28 February 1998."
+      },
+      {
+        "event": "theatrical-city-of-angels",
+        "topic": "film",
+        "text": "The drama City of Angels opens in North American theaters in April.",
+        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
+        "note": "The Numbers gives Apr 10, 1998 as the domestic release date for City of Angels."
+      },
+      {
+        "event": "fifa-zinedine-zidane-1998",
+        "topic": "sports",
+        "text": "Zinedine Zidane takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Zinedine Zidane with the 1998 award."
+      }
+    ]
+  },
+  {
+    "id": "rb-035-26",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "wmen-bjorn-borg-tanner",
+        "topic": "sports",
+        "text": "Björn Borg defeats Roscoe Tanner in the Wimbledon men’s singles final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1979 results list Björn Borg as singles champion and Tanner as runner-up."
+      },
+      {
+        "event": "heritage-95",
+        "topic": "heritage",
+        "text": "UNESCO adds Dubrovnik’s Old City to the World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Old City of Dubrovnik in 1979 under site number 95."
+      },
+      {
+        "event": "singles-village-people-y-m-c-a",
+        "topic": "music",
+        "text": "Village People take “Y.M.C.A.” to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Village People at the top of the singles chart on 06 January 1979."
+      }
+    ]
+  }
+]
