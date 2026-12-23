@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-033-01",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "albums-james-morrison-the-awakening",
+        "topic": "music",
+        "text": "“The Awakening” by James Morrison climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists James Morrison at the top of the albums chart on 08 October 2011."
+      },
+      {
+        "event": "theatrical-just-go-with-it",
+        "topic": "film",
+        "text": "Just Go With It opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives Feb 11, 2011 as the domestic release date for Just Go With It."
+      },
+      {
+        "event": "event-the-repeal-of-the-us-militarys-dont-ask-dont-tell-polic",
+        "topic": "world",
+        "text": "The repeal of the US military’s “Don’t Ask, Don’t Tell” policy takes effect.",
+        "url": "https://www.history.com/a-year-in-history/2011",
+        "note": "HISTORY places this event on September 20, 2011, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-02",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "albums-bruce-springsteen-western-stars",
+        "topic": "music",
+        "text": "“Western Stars” by Bruce Springsteen reaches No. 1 on the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Bruce Springsteen at the top of the albums chart on 27 June 2019."
+      },
+      {
+        "event": "steam-beat-saber",
+        "topic": "games",
+        "text": "Beat Saber gets its full release on Steam in May.",
+        "url": "https://store.steampowered.com/app/620980/",
+        "note": "The Steam store lists May 21, 2019 as the release date for Beat Saber on this platform."
+      },
+      {
+        "event": "theatrical-shazam",
+        "topic": "film",
+        "text": "Shazam! arrives in North American cinemas in April.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives Apr 5, 2019 as the domestic release date for Shazam!."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-03",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "nobel-physiology-or-medicine-2018",
+        "topic": "science",
+        "text": "A new approach to cancer treatment earns Nobel recognition in Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2018-10-01 prize citation for Physiology or Medicine credits a new approach to cancer treatment."
+      },
+      {
+        "event": "singles-drake-in-my-feelings",
+        "topic": "music",
+        "text": "“In My Feelings” by Drake tops the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Drake at the top of the singles chart on 26 July 2018."
+      },
+      {
+        "event": "oscar-animation-coco",
+        "topic": "film",
+        "text": "The Best Animated Feature Oscar goes to Coco.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2018",
+        "note": "The Academy names Coco in its Best Animated Feature winning entry for the 2018 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-04",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "albums-james-arthur-bitter-sweet-love",
+        "topic": "music",
+        "text": "“Bitter Sweet Love” by James Arthur climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists James Arthur at the top of the albums chart on 08 February 2024."
+      },
+      {
+        "event": "steam-sons-of-the-forest",
+        "topic": "games",
+        "text": "Sons Of The Forest gets its full release on Steam in February.",
+        "url": "https://store.steampowered.com/app/1326470/",
+        "note": "The Steam store lists Feb 22, 2024 as the release date for Sons Of The Forest on this platform."
+      },
+      {
+        "event": "theatrical-kung-fu-panda-4",
+        "topic": "film",
+        "text": "The comedy Kung Fu Panda 4 opens in North American theaters in March.",
+        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
+        "note": "The Numbers gives Mar 8, 2024 as the domestic release date for Kung Fu Panda 4."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-05",
+    "year": 1958,
+    "clues": [
+      {
+        "event": "f1-mike-hawthorn-1958",
+        "topic": "sports",
+        "text": "Mike Hawthorn tops Formula One’s final drivers’ standings on 42 points.",
+        "url": "https://www.formula1.com/en/results/1958/drivers",
+        "note": "Formula 1 ranks Mike Hawthorn first with 42 points in the 1958 drivers’ table."
+      },
+      {
+        "event": "nobel-chemistry-1958",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes the structure of insulin.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1958-10-28 prize citation for Chemistry credits the structure of insulin."
+      },
+      {
+        "event": "event-guinea-declares-independence-from-france",
+        "topic": "world",
+        "text": "Guinea declares independence from France.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "HISTORY places this event on October 2, 1958, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-06",
+    "year": 1959,
+    "clues": [
+      {
+        "event": "f1-jack-brabham-1959",
+        "topic": "sports",
+        "text": "31 points give Jack Brabham the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1959/drivers",
+        "note": "Formula 1 ranks Jack Brabham first with 31 points in the 1959 drivers’ table."
+      },
+      {
+        "event": "oscar-support-the-big-country",
+        "topic": "film",
+        "text": "Burl Ives takes Best Supporting Actor at the Oscars for The Big Country.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1959",
+        "note": "The Academy names The Big Country in its Best Supporting Actor winning entry for the 1959 ceremony."
+      },
+      {
+        "event": "event-ella-fitzgerald-becomes-the-first-black-woman-to-win-a",
+        "topic": "music",
+        "text": "Ella Fitzgerald becomes the first Black woman to win a Grammy.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "HISTORY places this event on May 4, 1959, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-07",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-the-script-freedom-child",
+        "topic": "music",
+        "text": "“Freedom Child” by the Script reaches No. 1 on the UK albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Script at the top of the albums chart on 14 September 2017."
+      },
+      {
+        "event": "theatrical-transformers-the-last-knight",
+        "topic": "film",
+        "text": "Transformers: The Last Knight joins the June lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
+        "note": "The Numbers gives Jun 21, 2017 as the domestic release date for Transformers: The Last Knight."
+      },
+      {
+        "event": "steam-cuphead",
+        "topic": "games",
+        "text": "Cuphead arrives on Steam in September.",
+        "url": "https://store.steampowered.com/app/268910/",
+        "note": "The Steam store lists Sep 29, 2017 as the release date for Cuphead on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-08",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "albums-avril-lavigne-let-go",
+        "topic": "music",
+        "text": "“Let Go” by Avril Lavigne tops the UK albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Avril Lavigne at the top of the albums chart on 11 January 2003."
+      },
+      {
+        "event": "event-california-elects-arnold-schwarzenegger-governor",
+        "topic": "world",
+        "text": "California elects Arnold Schwarzenegger governor.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY places this event on October 7, 2003, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-elf",
+        "topic": "film",
+        "text": "Elf joins the November lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives Nov 7, 2003 as the domestic release date for Elf."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-09",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "heritage-86",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to the pyramid fields at Giza.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur in 1979 under site number 86."
+      },
+      {
+        "event": "ucl-nottingham-forest-1979",
+        "topic": "sports",
+        "text": "Nottingham Forest lifts the European Cup trophy with a 1–0 win over Malmö FF.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1978–79 row lists Nottingham Forest as champion over Malmö FF, score 1–0."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1979",
+        "topic": "science",
+        "text": "The Nobel Prize in Medicine honors the development of CT scans.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1979-10-11 prize citation for Physiology or Medicine credits the development of CT scans."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-10",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "theatrical-safe-house",
+        "topic": "film",
+        "text": "The thriller Safe House opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
+        "note": "The Numbers gives Feb 10, 2012 as the domestic release date for Safe House."
+      },
+      {
+        "event": "steam-ftl-faster-than-light",
+        "topic": "games",
+        "text": "PC gamers get FTL: Faster Than Light on Steam in September.",
+        "url": "https://store.steampowered.com/app/212680/",
+        "note": "The Steam store lists Sep 14, 2012 as the release date for FTL: Faster Than Light on this platform."
+      },
+      {
+        "event": "albums-linkin-park-living-things",
+        "topic": "music",
+        "text": "July sees “Living Things” by Linkin Park reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Linkin Park at the top of the albums chart on 07 July 2012."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-11",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "theatrical-steel-magnolias",
+        "topic": "film",
+        "text": "The comedy Steel Magnolias opens in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
+        "note": "The Numbers gives Nov 15, 1989 as the domestic release date for Steel Magnolias."
+      },
+      {
+        "event": "albums-simply-red-a-new-flame",
+        "topic": "music",
+        "text": "“A New Flame” takes Simply Red to the top of Britain’s albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Simply Red at the top of the albums chart on 25 February 1989."
+      },
+      {
+        "event": "event-nolan-ryan-records-his-5-000th-strikeout",
+        "topic": "sports",
+        "text": "Nolan Ryan records his 5,000th strikeout.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "HISTORY places this event on August 22, 1989, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-12",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "singles-mcfly-five-colours-in-her-hair",
+        "topic": "music",
+        "text": "“Five Colours in Her Hair” by McFly tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists McFly at the top of the singles chart on 10 April 2004."
+      },
+      {
+        "event": "ucl-porto-2004",
+        "topic": "sports",
+        "text": "Monaco loses the Champions League final 3–0 to Porto.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2003–04 row lists Porto as champion over Monaco, score 3–0."
+      },
+      {
+        "event": "theatrical-shrek-2",
+        "topic": "film",
+        "text": "May brings Shrek 2 to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
+        "note": "The Numbers gives May 19, 2004 as the domestic release date for Shrek 2."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-13",
+    "year": 1968,
+    "clues": [
+      {
+        "event": "singles-manfred-mann-mighty-quinn",
+        "topic": "music",
+        "text": "“Mighty Quinn” by Manfred Mann reaches No. 1 on the UK singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Manfred Mann at the top of the singles chart on 14 February 1968."
+      },
+      {
+        "event": "oscar-support-cool-hand-luke",
+        "topic": "film",
+        "text": "George Kennedy takes Best Supporting Actor at the Oscars for Cool Hand Luke.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1968",
+        "note": "The Academy names Cool Hand Luke in its Best Supporting Actor winning entry for the 1968 ceremony."
+      },
+      {
+        "event": "ucl-manchester-united-1968",
+        "topic": "sports",
+        "text": "Manchester United lifts the European Cup trophy with a 4–1 win over Benfica.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1967–68 row lists Manchester United as champion over Benfica, score 4–1."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-14",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "albums-gerry-cinnamon-the-bonny",
+        "topic": "music",
+        "text": "“The Bonny” by Gerry Cinnamon tops the UK albums chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Gerry Cinnamon at the top of the albums chart on 30 April 2020."
+      },
+      {
+        "event": "theatrical-onward",
+        "topic": "film",
+        "text": "Onward joins the March lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Mar 6, 2020 as the domestic release date for Onward."
+      },
+      {
+        "event": "steam-half-life-alyx",
+        "topic": "games",
+        "text": "Half-Life: Alyx debuts on Steam in March.",
+        "url": "https://store.steampowered.com/app/546560/",
+        "note": "The Steam store lists Mar 23, 2020 as the release date for Half-Life: Alyx on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-15",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "singles-alexandra-burke-hallelujah",
+        "topic": "music",
+        "text": "“Hallelujah” takes Alexandra Burke to the top of Britain’s singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Alexandra Burke at the top of the singles chart on 27 December 2008."
+      },
+      {
+        "event": "oscar-actress-la-vie-en-rose",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Marion Cotillard for La Vie en Rose.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2008",
+        "note": "The Academy names La Vie en Rose in its Best Actress winning entry for the 2008 ceremony."
+      },
+      {
+        "event": "event-voters-elect-barack-obama-as-the-first-black-us-preside",
+        "topic": "world",
+        "text": "Voters elect Barack Obama as the first Black US president.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "HISTORY places this event on November 4, 2008, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-16",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "singles-martine-mccutcheon-perfect-moment",
+        "topic": "music",
+        "text": "April sees “Perfect Moment” by Martine McCutcheon reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Martine McCutcheon at the top of the singles chart on 17 April 1999."
+      },
+      {
+        "event": "theatrical-notting-hill",
+        "topic": "film",
+        "text": "The romantic comedy Notting Hill opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
+        "note": "The Numbers gives May 28, 1999 as the domestic release date for Notting Hill."
+      },
+      {
+        "event": "event-the-us-hands-control-of-the-panama-canal-to-panama",
+        "topic": "world",
+        "text": "The US hands control of the Panama Canal to Panama.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "HISTORY places this event on December 31, 1999, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-17",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "albums-george-michael-older",
+        "topic": "music",
+        "text": "“Older” by George Michael tops the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists George Michael at the top of the albums chart on 25 May 1996."
+      },
+      {
+        "event": "cricket-sri-lanka-1996",
+        "topic": "sports",
+        "text": "Sri Lanka wins the men’s Cricket World Cup with Australia as runner-up.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 1996 standings name Sri Lanka as champion and Australia as runner-up."
+      },
+      {
+        "event": "theatrical-the-rock",
+        "topic": "film",
+        "text": "The action film The Rock opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
+        "note": "The Numbers gives Jun 7, 1996 as the domestic release date for The Rock."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-18",
+    "year": 1961,
+    "clues": [
+      {
+        "event": "nobel-ivo-andric-literature-1961",
+        "topic": "books",
+        "text": "Ivo Andrić wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1961-10-26 names Ivo Andrić among its laureates."
+      },
+      {
+        "event": "f1-phil-hill-1961",
+        "topic": "sports",
+        "text": "Phil Hill tops Formula One’s final drivers’ standings on 34 points.",
+        "url": "https://www.formula1.com/en/results/1961/drivers",
+        "note": "Formula 1 ranks Phil Hill first with 34 points in the 1961 drivers’ table."
+      },
+      {
+        "event": "singles-del-shannon-runaway",
+        "topic": "music",
+        "text": "“Runaway” by Del Shannon tops the UK singles chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Del Shannon at the top of the singles chart on 29 June 1961."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-19",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "albums-dire-straits-money-for-nothing",
+        "topic": "music",
+        "text": "“Money for Nothing” takes Dire Straits to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Dire Straits at the top of the albums chart on 29 October 1988."
+      },
+      {
+        "event": "nobel-physics-1988",
+        "topic": "science",
+        "text": "The Nobel Prize in Physics honors the discovery of the muon neutrino.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1988-10-19 prize citation for Physics credits the discovery of the muon neutrino."
+      },
+      {
+        "event": "oscar-pic-the-last-emperor",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to The Last Emperor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1988",
+        "note": "The Academy names The Last Emperor in its Best Picture winning entry for the 1988 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-20",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "f1-jackie-stewart-1973",
+        "topic": "sports",
+        "text": "71 points give Jackie Stewart the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1973/drivers",
+        "note": "Formula 1 ranks Jackie Stewart first with 71 points in the 1973 drivers’ table."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1973",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes the study of social and individual behavior.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1973-10-11 prize citation for Physiology or Medicine credits the study of social and individual behavior."
+      },
+      {
+        "event": "singles-sweet-blockbuster",
+        "topic": "music",
+        "text": "“Blockbuster” by Sweet reaches No. 1 on the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sweet at the top of the singles chart on 27 January 1973."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-21",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "albums-chris-rea-auberge",
+        "topic": "music",
+        "text": "“Auberge” by Chris Rea reaches No. 1 on the UK albums chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Chris Rea at the top of the albums chart on 09 March 1991."
+      },
+      {
+        "event": "event-hostage-terry-anderson-goes-free-in-lebanon",
+        "topic": "world",
+        "text": "Hostage Terry Anderson goes free in Lebanon.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "HISTORY places this event on December 4, 1991, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actress-misery",
+        "topic": "film",
+        "text": "Kathy Bates wins the Best Actress Oscar for Misery.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1991",
+        "note": "The Academy names Misery in its Best Actress winning entry for the 1991 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-22",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "albums-mika-life-in-cartoon-motion",
+        "topic": "music",
+        "text": "February sees “Life in Cartoon Motion” by Mika reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Mika at the top of the albums chart on 17 February 2007."
+      },
+      {
+        "event": "fifa-kaka-2007",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Kaká.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Kaká with the 2007 award."
+      },
+      {
+        "event": "theatrical-300",
+        "topic": "film",
+        "text": "The action film 300 opens in North American theaters in March.",
+        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
+        "note": "The Numbers gives Mar 9, 2007 as the domestic release date for 300."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-23",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "nobel-herta-muller-literature-2009",
+        "topic": "books",
+        "text": "Herta Müller wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2009-10-08 names Herta Müller among its laureates."
+      },
+      {
+        "event": "singles-jls-beat-again",
+        "topic": "music",
+        "text": "“Beat Again” by JLS tops the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists JLS at the top of the singles chart on 25 July 2009."
+      },
+      {
+        "event": "oscar-animation-wall-e",
+        "topic": "film",
+        "text": "The Best Animated Feature Oscar goes to WALL-E.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2009",
+        "note": "The Academy names WALL-E in its Best Animated Feature winning entry for the 2009 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-24",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "albums-thompson-twins-into-the-gap",
+        "topic": "music",
+        "text": "February sees “Into the Gap” by Thompson Twins reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Thompson Twins at the top of the albums chart on 25 February 1984."
+      },
+      {
+        "event": "theatrical-places-in-the-heart",
+        "topic": "film",
+        "text": "The drama Places in the Heart opens in North American theaters in September.",
+        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
+        "note": "The Numbers gives Sep 21, 1984 as the domestic release date for Places in the Heart."
+      },
+      {
+        "event": "event-kareem-abdul-jabbar-takes-the-nba-career-scoring-lead",
+        "topic": "sports",
+        "text": "Kareem Abdul-Jabbar takes the NBA career scoring lead.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on April 5, 1984, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-25",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "albums-status-quo-on-the-level",
+        "topic": "music",
+        "text": "March sees “On the Level” by Status Quo reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Status Quo at the top of the albums chart on 01 March 1975."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1975",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes research on tumor viruses and cellular DNA.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1975-10-16 prize citation for Physiology or Medicine credits research on tumor viruses and cellular DNA."
+      },
+      {
+        "event": "cricket-the-west-indies-1975",
+        "topic": "sports",
+        "text": "The West Indies win the men’s Cricket World Cup ahead of Australia.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 1975 standings name The West Indies as champion and Australia as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "rb-033-26",
+    "year": 1966,
+    "clues": [
+      {
+        "event": "nobel-shmuel-agnon-literature-1966",
+        "topic": "books",
+        "text": "Shmuel Agnon shares the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1966-10-20 names Shmuel Agnon among its laureates."
+      },
+      {
+        "event": "f1-jack-brabham-1966",
+        "topic": "sports",
+        "text": "42 points give Jack Brabham the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1966/drivers",
+        "note": "Formula 1 ranks Jack Brabham first with 42 points in the 1966 drivers’ table."
+      },
+      {
+        "event": "singles-walker-brothers-the-sun-aint-gonna-shine-anymore",
+        "topic": "music",
+        "text": "The Walker Brothers top the UK chart with “The Sun Ain’t Gonna Shine Anymore”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Walker Brothers at the top of the singles chart on 17 March 1966."
+      }
+    ]
+  }
+]
