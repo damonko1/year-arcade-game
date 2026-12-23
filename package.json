@@ -1,0 +1,26 @@
+{
+  "name": "recallbuzzer",
+  "version": "1.0.0",
+  "description": "A five-round year guessing trivia game with timed clues and live duels",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/damonko1/year-arcade-game.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/damonko1/year-arcade-game/issues"
+  },
+  "homepage": "https://github.com/damonko1/year-arcade-game#readme",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "lucide-static": "^1.96.0"
+  }
+}

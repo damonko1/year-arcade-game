@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RecallBuzzer • Year Trivia</title>
+    <link rel="icon" href="/buzzer.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button class="brand" data-act="home">
+        <img src="buzzer.svg" alt="" />RecallBuzzer
+      </button>
+      <nav>
+        <button class="circle" aria-label="Statistics" data-act="stats">
+          <img src="chart-no-axes-column.svg" alt="" />
+        </button>
+        <button class="circle" aria-label="Toggle sound" data-act="sound">
+          <img id="sound" src="volume-2.svg" alt="" />
+        </button>
+        <button class="circle" aria-label="How to play" data-act="help">
+          <img src="circle-question-mark.svg" alt="" />
+        </button>
+      </nav>
+    </header>
+    <main></main>
+    <template id="lobby">
+      <section class="lobby">
+        <img class="mascot" src="buzzer.svg" alt="" />
+        <h1><span>Recall</span><span>Buzzer</span></h1>
+        <p class="tag">Three clues. One year. Beat the clock.</p>
+        <div class="modes">
+          <button class="mode yellow" data-act="daily">
+            <svg viewBox="0 0 86 80" class="art" aria-hidden="true">
+              <g transform="rotate(-9 43 40)">
+                <rect
+                  x="10"
+                  y="16"
+                  width="66"
+                  height="56"
+                  rx="9"
+                  fill="#ff8c78"
+                />
+                <rect
+                  x="10"
+                  y="11"
+                  width="66"
+                  height="55"
+                  rx="9"
+                  fill="#fffdf2"
+                />
+                <path
+                  d="M10 30V20Q10 11 19 11H67Q76 11 76 20V30Z"
+                  fill="#ff534b"
+                />
+                <path d="M26 6v12M60 6v12" stroke-width="8" />
+                <path d="M26 6v12M60 6v12" stroke="white" stroke-width="2" />
+                <path
+                  d="m43 34 4 8 10 2-7 7 1 9-8-5-9 5 2-10-7-6 10-2Z"
+                  fill="#ffcf35"
+                  stroke-width="3"
+                />
+              </g>
+            </svg>
+            <strong>Daily Challenge</strong
+            ><small id="daily">5 rounds • New every day</small>
+          </button>
+          <button class="mode mint" data-act="practice">
+            <svg viewBox="0 0 86 80" class="art" aria-hidden="true">
+              <g transform="rotate(8 43 40)">
+                <path d="M8 49 41 36 77 46V61L45 75 8 63Z" fill="#7264bf" />
+                <path d="M8 49 40 34 77 46 45 61Z" fill="#c8b7ff" />
+                <path d="M45 61V74" />
+                <ellipse cx="34" cy="45" rx="12" ry="5" fill="#322a44" />
+                <rect x="30" y="16" width="8" height="29" fill="white" />
+                <circle cx="34" cy="18" r="15" fill="#ff534c" />
+                <path d="M26 16q1-5 6-6" stroke="white" />
+                <ellipse cx="58" cy="44" rx="7" ry="4.5" fill="#ffce32" />
+              </g>
+            </svg>
+            <strong>Practice</strong><small>Unlimited games</small>
+          </button>
+          <button class="mode purple" data-act="ranked">
+            <svg viewBox="0 0 86 80" class="art" aria-hidden="true">
+              <g id="blade">
+                <path d="M9 6 26 10 62 46 50 58 13 21Z" fill="#fffdf8" />
+                <path
+                  d="M15 13 57 54 51 57 15 21Z"
+                  fill="#a7c3e5"
+                  stroke="none"
+                />
+                <path d="M55 54 71 70" stroke-width="13" />
+                <path d="M55 54 71 70" stroke="#ff6456" stroke-width="6" />
+                <rect
+                  x="40"
+                  y="48"
+                  width="33"
+                  height="9"
+                  rx="4"
+                  transform="rotate(-45 56 52)"
+                  fill="#ffcc31"
+                />
+              </g>
+              <use href="#blade" transform="translate(86 0) scale(-1 1)" />
+            </svg>
+            <strong>Ranked Duel</strong><small>Live 1v1 trivia</small>
+          </button>
+        </div>
+        <button class="guide" data-act="help">
+          <img src="circle-question-mark.svg" alt="" />How to play
+        </button>
+      </section></template
+    >
+    <dialog></dialog>
+    <div id="error" role="alert"></div>
+  </body>
+</html>
