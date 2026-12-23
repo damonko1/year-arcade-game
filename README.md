@@ -28,7 +28,7 @@ Guests use a browser cookie. With no client ID set, Google sign-in stays hidden.
 
 ## Development
 
-See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Edit `trivia.js` to add a set with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
+See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Append a numbered JSON batch under `bank/` and run `npm run check-bank` and `npm test`. See [progress](QUESTION_BANK_PROGRESS.md). Give each set a permanent ID and year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
 
 Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for launch checks and ideas.
 

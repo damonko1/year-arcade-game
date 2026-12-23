@@ -39,9 +39,14 @@ test("Repeated years are allowed in the bank but never in a game", () => {
   for (let i = 0; i < 31; i++) {
     const now = Date.UTC(2026, 0, i + 1);
     const daily = deck(true, now);
-    assert.deepEqual(deck(true, now + 3600000), daily);
+    assert.deepEqual(deck(true, now + 86399999), daily);
     assert.equal(new Set(daily.map((q) => q.year)).size, 5);
-    assert.ok(deck(false, now).every((q) => !daily.includes(q)));
+    // Practice and private rooms both use the non-Daily deck.
+    for (let j = 0; j < 2; j++) {
+      const other = deck(false, now);
+      assert.equal(new Set(other.map(q => q.year)).size, 5);
+      assert.ok(other.every(q => !daily.includes(q)));
+    }
   }
 });
 test("daily persistence and private duels", async (t) => {
@@ -76,6 +81,12 @@ test("daily persistence and private duels", async (t) => {
   const daily = await a("play", "daily");
   assert.deepEqual(daily.clues, (await b("play", "daily")).clues);
   assert.equal(daily.clues.length, 1);
+  assert.deepEqual(daily.history, []);
+  assert.equal(daily.year, undefined);
+  assert.equal(daily.questions, undefined);
+  assert.equal((await fetch("http://localhost:" + PORT + "/bank/001.json")).status, 404);
+  for (const question of bank)
+    assert.deepEqual(Object.keys(question).sort(), ["clues", "year"]);
   assert.equal((await a("guess", null, 0, 1700)).history.length, 0);
   const skip = (player, clue, round = 0) =>
     player("skip", null, round, null, null, clue);
@@ -129,7 +140,12 @@ test("daily persistence and private duels", async (t) => {
   assert.ok((await c("play", "join", null, null, room.code)).error);
   assert.equal((await a("guess", null, 0, 1912)).locked, undefined);
   await wait(3100);
-  assert.deepEqual((await a("status")).clues, (await b("status")).clues);
+  const duel = await a("status");
+  assert.deepEqual(duel.clues, (await b("status")).clues);
+  assert(!deck(true).some(q => q.clues[0] === duel.clues[0]));
+  const practice = await c("play", "practice");
+  assert(!deck(true).some(q => q.clues[0] === practice.clues[0]));
+  await c("leave");
   assert.equal((await skip(a, 1)).clues.length, 2);
   assert.equal((await b("status")).clues.length, 1);
   const first = await a("guess", null, 0, 1995);

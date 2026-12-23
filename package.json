@@ -4,7 +4,8 @@
   "description": "A five-round year guessing trivia game with timed clues and live duels",
   "scripts": {
     "test": "node --test test.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "check-bank": "node check-bank.js"
   },
   "repository": {
     "type": "git",
