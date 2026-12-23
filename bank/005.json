@@ -1,0 +1,542 @@
+[
+  {
+    "year": 1939,
+    "id": "rb-005-01",
+    "clues": [
+      {
+        "event": "oregon-ncaa",
+        "topic": "sports",
+        "text": "Oregon beats Ohio State to win the first NCAA men’s basketball tournament.",
+        "url": "https://www.history.com/a-year-in-history/1939",
+        "note": "The Mar 27 entry records the inaugural final."
+      },
+      {
+        "event": "ny-fair",
+        "topic": "life",
+        "text": "New York opens its World’s Fair on April 30.",
+        "url": "https://www.history.com/a-year-in-history/1939",
+        "note": "The Apr 30 entry records the fair’s opening day."
+      },
+      {
+        "event": "batman-comics",
+        "topic": "books",
+        "text": "Batman makes his first appearance in Detective Comics No. 27.",
+        "url": "https://www.history.com/a-year-in-history/1939",
+        "note": "The Mar 30 entry records the issue reaching newsstands."
+      }
+    ]
+  },
+  {
+    "year": 1940,
+    "id": "rb-005-02",
+    "clues": [
+      {
+        "event": "nhl-telecast",
+        "topic": "sports",
+        "text": "US viewers watch an NHL game on television for the first time.",
+        "url": "https://www.history.com/a-year-in-history/1940",
+        "note": "The Feb 25 entry records the US telecast."
+      },
+      {
+        "event": "grapes-pulitzer",
+        "topic": "books",
+        "text": "John Steinbeck earns a Pulitzer Prize for The Grapes of Wrath.",
+        "url": "https://www.history.com/a-year-in-history/1940",
+        "note": "The May 06 entry records the award to Steinbeck."
+      },
+      {
+        "event": "paris-occupation",
+        "topic": "world",
+        "text": "German troops enter Paris and impose a curfew.",
+        "url": "https://www.history.com/a-year-in-history/1940",
+        "note": "The Jun 14 entry records the occupation of the city."
+      }
+    ]
+  },
+  {
+    "year": 1941,
+    "id": "rb-005-03",
+    "clues": [
+      {
+        "event": "dimaggio",
+        "topic": "sports",
+        "text": "Joe DiMaggio’s hitting streak ends after 56 games.",
+        "url": "https://www.history.com/a-year-in-history/1941",
+        "note": "The Jul 17 entry records the end of the Yankees star’s run."
+      },
+      {
+        "event": "citizen-kane",
+        "topic": "film",
+        "text": "Citizen Kane premieres at the RKO Palace Theater.",
+        "url": "https://www.history.com/a-year-in-history/1941",
+        "note": "The May 01 entry records the film debut."
+      },
+      {
+        "event": "pearl-harbor",
+        "topic": "world",
+        "text": "Japanese aircraft attack Pearl Harbor.",
+        "url": "https://www.history.com/a-year-in-history/1941",
+        "note": "The Dec 07 entry records the morning attack in Hawaii."
+      }
+    ]
+  },
+  {
+    "year": 1942,
+    "id": "rb-005-04",
+    "clues": [
+      {
+        "event": "farm-labor",
+        "topic": "life",
+        "text": "The US and Mexico sign a farm labor agreement.",
+        "url": "https://www.history.com/a-year-in-history/1942",
+        "note": "The Aug 04 entry records the bilateral signing."
+      },
+      {
+        "event": "casablanca",
+        "topic": "film",
+        "text": "Casablanca premieres in New York City.",
+        "url": "https://www.history.com/a-year-in-history/1942",
+        "note": "The Nov 26 entry records the New York screening."
+      },
+      {
+        "event": "frank-diary",
+        "topic": "books",
+        "text": "Anne Frank gets a diary for her 13th birthday.",
+        "url": "https://www.history.com/a-year-in-history/1942",
+        "note": "The Jun 12 entry records the gift in Amsterdam."
+      }
+    ]
+  },
+  {
+    "year": 1943,
+    "id": "rb-005-05",
+    "clues": [
+      {
+        "event": "oklahoma-musical",
+        "topic": "art",
+        "text": "The musical Oklahoma! opens on Broadway.",
+        "url": "https://www.history.com/a-year-in-history/1943",
+        "note": "The Mar 31 entry records the stage premiere."
+      },
+      {
+        "event": "zoot-suit",
+        "topic": "life",
+        "text": "The Zoot Suit Riots break out in Los Angeles.",
+        "url": "https://www.history.com/a-year-in-history/1943",
+        "note": "The Jun 03 entry records the start of the violence."
+      },
+      {
+        "event": "guadalcanal",
+        "topic": "world",
+        "text": "Japanese troops evacuate Guadalcanal, leaving US forces in control.",
+        "url": "https://www.history.com/a-year-in-history/1943",
+        "note": "The Feb 08 entry records the withdrawal."
+      }
+    ]
+  },
+  {
+    "year": 1944,
+    "id": "rb-005-06",
+    "clues": [
+      {
+        "event": "nuxhall",
+        "topic": "sports",
+        "text": "Joe Nuxhall makes his major league baseball debut at just 15.",
+        "url": "https://www.history.com/a-year-in-history/1944",
+        "note": "The Jun 10 entry records his first MLB appearance."
+      },
+      {
+        "event": "glenn-miller",
+        "topic": "music",
+        "text": "Bandleader Glenn Miller disappears on a flight over the English Channel.",
+        "url": "https://www.history.com/a-year-in-history/1944",
+        "note": "The Dec 15 entry records the disappearance."
+      },
+      {
+        "event": "d-day",
+        "topic": "world",
+        "text": "Allied forces land on the beaches of Normandy on D-Day.",
+        "url": "https://www.history.com/a-year-in-history/1944",
+        "note": "The Jun 06 entry records the coastal assault."
+      }
+    ]
+  },
+  {
+    "year": 1945,
+    "id": "rb-005-07",
+    "clues": [
+      {
+        "event": "microwave-patent",
+        "topic": "tech",
+        "text": "Raytheon files a patent application for microwave cooking.",
+        "url": "https://www.history.com/a-year-in-history/1945",
+        "note": "The Oct 08 entry records the filing date."
+      },
+      {
+        "event": "empire-state-crash",
+        "topic": "life",
+        "text": "A US military plane crashes into the Empire State Building.",
+        "url": "https://www.history.com/a-year-in-history/1945",
+        "note": "The Jul 28 entry records the collision."
+      },
+      {
+        "event": "fdr-death",
+        "topic": "world",
+        "text": "Franklin D. Roosevelt dies in office.",
+        "url": "https://www.history.com/a-year-in-history/1945",
+        "note": "The Apr 12 entry records the president’s death."
+      }
+    ]
+  },
+  {
+    "year": 1946,
+    "id": "rb-005-08",
+    "clues": [
+      {
+        "event": "spock",
+        "topic": "books",
+        "text": "Dr. Spock publishes The Common Sense Book of Baby and Child Care.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "The Jul 14 entry records the parenting book’s release."
+      },
+      {
+        "event": "bikini",
+        "topic": "life",
+        "text": "Louis Réard introduces the bikini at a Paris swimming pool.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "The Jul 05 entry records the swimsuit unveiling."
+      },
+      {
+        "event": "nuremberg",
+        "topic": "world",
+        "text": "The Nuremberg tribunal sentences 12 Nazi leaders to death.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "The Oct 01 entry records the verdicts and sentences."
+      }
+    ]
+  },
+  {
+    "year": 1947,
+    "id": "rb-005-09",
+    "clues": [
+      {
+        "event": "dior-look",
+        "topic": "art",
+        "text": "Christian Dior unveils the fashions known as the New Look.",
+        "url": "https://www.history.com/a-year-in-history/1947",
+        "note": "The Feb 12 entry records the collection launch."
+      },
+      {
+        "event": "robinson",
+        "topic": "sports",
+        "text": "Jackie Robinson breaks modern Major League Baseball’s color barrier in Brooklyn.",
+        "url": "https://www.history.com/a-year-in-history/1947",
+        "note": "The April 15 entry records his appearance at Ebbets Field."
+      },
+      {
+        "event": "partition",
+        "topic": "world",
+        "text": "India and Pakistan gain independence from Britain.",
+        "url": "https://www.history.com/a-year-in-history/1947",
+        "note": "The Aug 15 entry records the Indian Independence Bill taking effect."
+      }
+    ]
+  },
+  {
+    "year": 1948,
+    "id": "rb-005-10",
+    "clues": [
+      {
+        "event": "rover",
+        "topic": "tech",
+        "text": "The original Land Rover makes its debut at an Amsterdam auto show.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "The Apr 30 entry records the Dutch unveiling."
+      },
+      {
+        "event": "nascar",
+        "topic": "sports",
+        "text": "Stock car racing gets a new governing body with the founding of NASCAR.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "The Feb 21 entry records the association’s formation."
+      },
+      {
+        "event": "gandhi",
+        "topic": "world",
+        "text": "An assassin kills Mahatma Gandhi in India.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "The Jan 30 entry records Gandhi’s assassination."
+      }
+    ]
+  },
+  {
+    "year": 1949,
+    "id": "rb-005-11",
+    "clues": [
+      {
+        "event": "salesman",
+        "topic": "art",
+        "text": "Arthur Miller wins the drama Pulitzer for Death of a Salesman.",
+        "url": "https://www.history.com/a-year-in-history/1949",
+        "note": "The May 02 entry records the play’s award."
+      },
+      {
+        "event": "nba-merger",
+        "topic": "sports",
+        "text": "Two rival basketball leagues merge to form the NBA.",
+        "url": "https://www.history.com/a-year-in-history/1949",
+        "note": "The Aug 03 entry records the BAA and NBL merger."
+      },
+      {
+        "event": "berlin-blockade",
+        "topic": "world",
+        "text": "The Soviet Union lifts its blockade of West Berlin.",
+        "url": "https://www.history.com/a-year-in-history/1949",
+        "note": "The May 12 entry records the end of the blockade."
+      }
+    ]
+  },
+  {
+    "year": 1950,
+    "id": "rb-005-12",
+    "clues": [
+      {
+        "event": "vw-bus",
+        "topic": "business",
+        "text": "Volkswagen starts production of its famous bus.",
+        "url": "https://www.history.com/a-year-in-history/1950",
+        "note": "The Mar 08 entry records the vehicle entering production."
+      },
+      {
+        "event": "cinderella",
+        "topic": "film",
+        "text": "Disney brings its animated Cinderella to theaters.",
+        "url": "https://www.history.com/a-year-in-history/1950",
+        "note": "The Feb 15 entry records the film opening."
+      },
+      {
+        "event": "korea",
+        "topic": "world",
+        "text": "North Korean forces invade South Korea, starting the Korean War.",
+        "url": "https://www.history.com/a-year-in-history/1950",
+        "note": "The Jun 25 entry records the invasion."
+      }
+    ]
+  },
+  {
+    "year": 1951,
+    "id": "rb-005-13",
+    "clues": [
+      {
+        "event": "univac",
+        "topic": "tech",
+        "text": "The US Census Bureau dedicates its UNIVAC computer.",
+        "url": "https://www.history.com/a-year-in-history/1951",
+        "note": "The Jun 14 entry records the dedication ceremony."
+      },
+      {
+        "event": "catcher",
+        "topic": "books",
+        "text": "J. D. Salinger publishes The Catcher in the Rye.",
+        "url": "https://www.history.com/a-year-in-history/1951",
+        "note": "The Jul 16 entry records the novel’s release."
+      },
+      {
+        "event": "lucy",
+        "topic": "tv",
+        "text": "CBS introduces viewers to I Love Lucy.",
+        "url": "https://www.history.com/a-year-in-history/1951",
+        "note": "The Oct 15 entry records the network premiere."
+      }
+    ]
+  },
+  {
+    "year": 1952,
+    "id": "rb-005-14",
+    "clues": [
+      {
+        "event": "hound-dog",
+        "topic": "music",
+        "text": "Big Mama Thornton makes the original recording of Hound Dog.",
+        "url": "https://www.history.com/a-year-in-history/1952",
+        "note": "The Aug 13 entry records the session before Elvis’s version."
+      },
+      {
+        "event": "london-smog",
+        "topic": "life",
+        "text": "A deadly blanket of smog settles over London in December.",
+        "url": "https://www.history.com/a-year-in-history/1952",
+        "note": "The Dec 05 entry records the start of the smog."
+      },
+      {
+        "event": "elizabeth-accession",
+        "topic": "world",
+        "text": "Elizabeth II becomes queen when her father George VI dies.",
+        "url": "https://www.history.com/a-year-in-history/1952",
+        "note": "The Feb 06 entry records her accession."
+      }
+    ]
+  },
+  {
+    "year": 1953,
+    "id": "rb-005-15",
+    "clues": [
+      {
+        "event": "corvette",
+        "topic": "tech",
+        "text": "Chevrolet shows off a prototype Corvette at GM Motorama.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "The Jan 17 entry records the prototype unveiling."
+      },
+      {
+        "event": "oscar-telecast",
+        "topic": "tv",
+        "text": "NBC televises the Academy Awards for the first time.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "The Mar 19 entry records the first TV broadcast."
+      },
+      {
+        "event": "everest",
+        "topic": "world",
+        "text": "Edmund Hillary and Tenzing Norgay reach the summit of Mount Everest.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "The May 29 entry records the summit climb."
+      }
+    ]
+  },
+  {
+    "year": 1954,
+    "id": "rb-005-16",
+    "clues": [
+      {
+        "event": "sports-illustrated",
+        "topic": "books",
+        "text": "The first issue of Sports Illustrated hits newsstands.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "The Aug 16 entry records the magazine debut."
+      },
+      {
+        "event": "godzilla",
+        "topic": "film",
+        "text": "Japanese theaters introduce audiences to the original Godzilla.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "The Nov 03 entry records the Japanese release."
+      },
+      {
+        "event": "brown",
+        "topic": "world",
+        "text": "The US Supreme Court rules against school segregation in Brown v. Board of Education.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "The May 17 entry records the court’s decision."
+      }
+    ]
+  },
+  {
+    "year": 1956,
+    "id": "rb-005-17",
+    "clues": [
+      {
+        "event": "plath-hughes",
+        "topic": "books",
+        "text": "Sylvia Plath meets fellow poet Ted Hughes.",
+        "url": "https://www.history.com/a-year-in-history/1956",
+        "note": "The Feb 25 entry records the couple’s first encounter."
+      },
+      {
+        "event": "nasser",
+        "topic": "world",
+        "text": "Egyptian voters elect Gamal Abdel Nasser president.",
+        "url": "https://www.history.com/a-year-in-history/1956",
+        "note": "The Jun 23 entry records the Egyptian vote."
+      },
+      {
+        "event": "kelly-wedding",
+        "topic": "film",
+        "text": "Movie star Grace Kelly marries Prince Rainier of Monaco.",
+        "url": "https://www.history.com/a-year-in-history/1956",
+        "note": "The Apr 19 entry records their wedding."
+      }
+    ]
+  },
+  {
+    "year": 1957,
+    "id": "rb-005-18",
+    "clues": [
+      {
+        "event": "frisbee",
+        "topic": "life",
+        "text": "Wham-O starts making the flying discs that become known as Frisbees.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "The Jan 23 entry records the first production run."
+      },
+      {
+        "event": "gibson",
+        "topic": "sports",
+        "text": "Althea Gibson becomes the first Black player to win Wimbledon singles.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "The Jul 06 entry records Gibson’s win."
+      },
+      {
+        "event": "rome-treaty",
+        "topic": "world",
+        "text": "Six countries sign the Treaty of Rome to create the European Economic Community.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "The Mar 25 entry records the founding treaty."
+      }
+    ]
+  },
+  {
+    "year": 1958,
+    "id": "rb-005-19",
+    "clues": [
+      {
+        "event": "ramen",
+        "topic": "life",
+        "text": "Momofuku Ando creates Chicken Ramen instant noodles in Japan.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "The Aug 25 entry records the development of the noodles."
+      },
+      {
+        "event": "brazil-cup",
+        "topic": "sports",
+        "text": "Pelé helps Brazil beat host Sweden for its first men’s World Cup title.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "The Jun 29 entry records the final in Sweden."
+      },
+      {
+        "event": "nasa",
+        "topic": "science",
+        "text": "The US creates its civilian space agency, NASA.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "The Jul 29 entry records the space agency legislation."
+      }
+    ]
+  },
+  {
+    "year": 1959,
+    "id": "rb-005-20",
+    "clues": [
+      {
+        "event": "raisin",
+        "topic": "art",
+        "text": "Lorraine Hansberry brings A Raisin in the Sun to Broadway.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "The Mar 11 entry records the Broadway opening."
+      },
+      {
+        "event": "barbie",
+        "topic": "games",
+        "text": "The Barbie doll makes her debut at New York’s American Toy Fair.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "The Mar 09 entry records the toy fair display."
+      },
+      {
+        "event": "castro",
+        "topic": "world",
+        "text": "Fidel Castro takes office as Cuba’s prime minister.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "The Feb 16 entry records his swearing-in."
+      }
+    ]
+  }
+]
