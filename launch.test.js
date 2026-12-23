@@ -47,6 +47,7 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
         DB,
         PORT,
         PLAYTEST: "false",
+        DAILY_LAUNCH_DATE: new Date().toISOString().slice(0, 10),
         NODE_ENV: "production",
         GOOGLE_CLIENT_ID: "",
       },
@@ -98,6 +99,8 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
   await start(copy);
   assert.deepEqual(await api("status"), before);
   const completed = await api("play", { mode: "daily" });
+  assert.equal(completed.dailyNumber, 1);
+  assert.equal(completed.streak, 1);
   assert.equal(completed.history.length, 5);
   assert.equal(completed.points, before.best);
   await api("leave");

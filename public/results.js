@@ -1,0 +1,130 @@
+// Scoring uses the effective clock. Display the time the player spent answering.
+function answerTime(row) {
+  return (row.ms - (row.skippedMs ?? 0)) / 1000;
+}
+function stats(rows) {
+  return {
+    exact: rows.filter((r) => r.year === r.guess).length,
+    close: rows.filter(
+      (r) => r.guess != null && Math.abs(r.year - r.guess) <= 3,
+    ).length,
+    average: (
+      rows.reduce((sum, r) => sum + answerTime(r), 0) / rows.length
+    ).toFixed(1),
+  };
+}
+function dailyLabel(s) {
+  return s.dailyNumber ? "#" + String(s.dailyNumber).padStart(3, "0") : "Daily";
+}
+function shareScore(s) {
+  const daily = s.mode === "daily";
+  const { exact } = stats(s.history);
+  const tiles = s.history.map((r) => {
+    if (r.guess == null) return "⬜";
+    if (r.guess === r.year) return "🟩";
+    return Math.abs(r.year - r.guess) <= 3 ? "🟨" : "🟦";
+  });
+  return [
+    "RecallBuzzer " + (daily ? dailyLabel(s) : "• " + names[s.mode]),
+    tiles.join(" "),
+    fmt(s.points) + " / 5,000",
+    "🎯 " + exact + (exact === 1 ? " exact guess" : " exact guesses"),
+    ...(daily ? ["🔥 " + s.streak + "-day streak"] : []),
+    "",
+    "Can you beat me?",
+    location.origin,
+  ].join("\n");
+}
+function review(row) {
+  return `<div class="review">${row.clues
+    .map(
+      (c, i) =>
+        `<div class="${i * 10000 > row.ms ? "unseen" : ""}"><span>0${i + 1}</span>${c}</div>`,
+    )
+    .join("")}</div>`;
+}
+function resultTitle(s) {
+  if (s.forfeit)
+    return s.forfeit === "You left" ? "You left" : "Friend left · You win";
+  if (s.mode === "daily" && s.dailyNumber)
+    return "Daily " + dailyLabel(s) + " complete";
+  if (s.mode !== "friend") return names[s.mode] + " complete";
+  if (s.points === s.rival) return "Draw";
+  return s.points > s.rival ? "You win!" : "Friend wins";
+}
+function resultRow(r, i, range) {
+  const delta = r.guess == null ? null : r.guess - r.year;
+  const diff =
+    delta == null
+      ? "—"
+      : delta === 0
+        ? "Exact"
+        : (delta > 0 ? "+" : "−") + Math.abs(delta) + "y";
+  const time = answerTime(r).toFixed(1) + "s";
+  const offset =
+    delta == null ? "" : `<i style="left:${50 + (delta * 45) / range}%"></i>`;
+  return `<details name="rounds" class="${delta === 0 ? "hit" : ""}">
+    <summary class="result-row" style="--index:${i}">
+      <span>${r.year}</span>
+      <span class="points-only">${r.guess ?? "—"}</span>
+      <span class="points-only">${time}</span>
+      <span class="points-only meter"><i style="width:${r.points / 10}%"></i></span>
+      <span class="accuracy-only offset">${offset}</span>
+      <span class="accuracy-only diff">${diff}</span>
+      <strong>+${fmt(r.points)}</strong>
+      ${ico("chevron-right")}
+    </summary>
+    <div class="round-info">${r.guess == null ? "No guess" : "Your guess " + r.guess} · ${time}
+    ${r.opponent ? `<br>Friend · ${r.opponent.guess ?? "No guess"} · +${r.opponent.points} pts` : ""}</div>
+    ${review(r)}
+  </details>`;
+}
+function breakdown(rows) {
+  const { exact, close, average } = stats(rows);
+  const range = Math.max(
+    5,
+    ...rows.map((r) => (r.guess == null ? 0 : Math.abs(r.guess - r.year))),
+  );
+  return `<div class="summary"><span><b>${exact}</b> exact</span><span><b>${close}/${rows.length}</b> within 3 yrs</span><span><b>${average}s</b> avg</span></div>
+    <div class="switch" role="group" aria-label="Results view">
+      <button aria-pressed="true" data-view="points">Points</button>
+      <button aria-pressed="false" data-view="accuracy">Accuracy</button>
+    </div>
+    <div class="breakdown" data-view="points">
+      <div class="result-row labels"><span>Year</span>
+      <span class="points-only">Guess</span><span class="points-only">Time</span><span class="points-only"></span>
+      <span class="accuracy-only axis">Early <span>Exact</span> Late</span><span class="accuracy-only">Diff</span>
+      <span>Pts</span></div>
+      ${rows.map((r, i) => resultRow(r, i, range)).join("")}
+    </div>`;
+}
+function results(s) {
+  screen = "results";
+  const duel = s.mode === "friend",
+    rows = s.history;
+  const primary = duel
+    ? "New duel"
+    : s.mode === "daily"
+      ? "Practice"
+      : "Play again";
+  show(
+    "results",
+    `<section class="final">
+    <span class="kicker">${resultTitle(s)}</span>
+    <div class="big">${fmt(s.points)}<small>${duel ? " vs " + fmt(s.rival) : " / 5,000"}</small></div>
+    ${rows.length ? breakdown(rows) : ""}
+    ${button(duel ? "friend" : "practice", ico("rotate-ccw") + primary, "gold")}
+    <div class="actions">
+      ${button("leave", ico("house") + "Home", "purple")}
+      ${rows.length ? button("copy", ico("copy") + "Copy score", "blue") + button("scorecard", ico("share") + "Share card", "blue") : ""}
+    </div>
+  </section>`,
+  );
+  for (const tab of main.querySelectorAll(".switch button")) {
+    tab.onclick = () => {
+      for (const b of tab.parentNode.children)
+        b.setAttribute("aria-pressed", b === tab);
+      $(".breakdown").dataset.view = tab.dataset.view;
+    };
+  }
+}

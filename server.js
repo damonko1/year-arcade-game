@@ -17,6 +17,19 @@ import { deck } from "./deck.js";
 import { score } from "./public/rules.js";
 
 const day = () => new Date().toISOString().slice(0, 10);
+const launchDate = process.env.DAILY_LAUNCH_DATE;
+if (launchDate && (!/^\d{4}-\d{2}-\d{2}$/.test(launchDate) ||
+    !Number.isFinite(Date.parse(launchDate)) ||
+    new Date(launchDate).toISOString().slice(0, 10) !== launchDate)) {
+  throw new Error("DAILY_LAUNCH_DATE must be a valid UTC date (YYYY-MM-DD)");
+}
+function dailyResult(id) {
+  const { daily, streak } = get(id);
+  const dailyNumber = launchDate && daily.date >= launchDate
+    ? 1 + (Date.parse(daily.date) - Date.parse(launchDate)) / 86400000
+    : null;
+  return { dailyNumber, streak };
+}
 const active = new Map(),
   rooms = new Map();
 const ROOM_TIMEOUT = 10 * 60 * 1000;
@@ -230,6 +243,7 @@ function api(p, { action, mode, guess, round, code, clue }) {
     round: g.round,
     elapsed,
     done: Boolean(g.done),
+    ...(g.done && g.mode === "daily" ? dailyResult(id) : {}),
 
     forfeit: g.forfeit
       ? g.forfeit === id

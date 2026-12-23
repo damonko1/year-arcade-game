@@ -30,3 +30,7 @@ The [deployment configuration](render.yaml) runs the tests before startup. Autom
 - [ ] Check midnight UTC rollover and interrupted games on real devices. Set up error monitoring and fix the biggest problems from playtesting.
 
 See [FUTURE.md](FUTURE.md) and [the question bank brief](QUESTION_BANK_PROMPT.md).
+
+## Daily numbering
+
+Set `DAILY_LAUNCH_DATE` on the server to the public launch date in UTC (`YYYY-MM-DD`). Leave it unset for unnumbered playtests. The launch date is #001 and each midnight UTC adds one, even on days without players. Keep the original date across deployments.
