@@ -2,6 +2,10 @@
 
 Guess the year shared by three events. Each game has five rounds. Clues arrive at 0, 10 and 20 seconds. Lock in once before 30 seconds. **Next clue** jumps to 20 or 10 seconds remaining, with exactly the same time and clue cost as waiting. In a duel it only advances your clock. The answer stays hidden until both players finish.
 
+## Free playtest
+
+[Deploy to Render](https://render.com/deploy?repo=https://github.com/damonko1/year-arcade-game) using the included free guest-only configuration. Progress is temporary. Read [the launch checklist](LAUNCH.md) first.
+
 ## Play locally
 
 Use Node.js 24 or later.
@@ -16,7 +20,7 @@ Open [localhost on port 3000](http://localhost:3000). Set `PORT` to change the p
 
 - **Daily Challenge** uses the same five years for everyone each UTC day. Leaving a round keeps its clock running. Complete consecutive days to build a streak.
 - **Practice** draws five distinct years. Practice and private duels exclude today’s Daily sets.
-- **Play a Friend** creates a private six-character code valid for ten minutes. A second player on the same server enters it to start a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
+- **Play a Friend** creates a private six-character code valid for ten minutes. Share the invite link to fill in the code automatically, or send the code. Joining starts a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
 
 ## Scoring
 

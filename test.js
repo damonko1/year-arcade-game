@@ -153,6 +153,7 @@ test("daily persistence and private duels", async (t) => {
 test("optional Google profile imports guest stats once and signs out", async (t) => {
   process.env.DB = ":memory:";
   process.env.GOOGLE_CLIENT_ID = "test-client";
+  process.env.PLAYTEST = "false";
   const { OAuth2Client } = await import("google-auth-library");
   const { identify, get, save, signIn, signOut } =
     await import("./profiles.js");

@@ -1,7 +1,18 @@
 import { createServer } from "node:http";
 import { readFileSync, readdirSync } from "node:fs";
 import { randomInt } from "node:crypto";
-import { save, get, identify, clientId, signIn, signOut } from "./profiles.js";
+import { checkTraffic } from "./traffic.js";
+import {
+  save,
+  get,
+  identify,
+  clientId,
+  signIn,
+  signOut,
+  ready,
+  deleteProfile,
+  playtest,
+} from "./profiles.js";
 import { deck } from "./deck.js";
 import { score } from "./public/rules.js";
 
@@ -114,6 +125,11 @@ function api(p, { action, mode, guess, round, code, clue }) {
   const now = Date.now(),
     id = p.id;
   let g = active.get(id);
+  // Yesterday's active Daily must never replace today's progress.
+  if (g?.mode === "daily" && p.daily?.date !== day()) {
+    active.delete(id);
+    g = null;
+  }
   if (g) advance(g, now);
   if (action === "leave") {
     rooms.delete(roomFor(id));
@@ -242,6 +258,13 @@ setInterval(() => {
   const now = Date.now();
   for (const [code, room] of rooms) if (now >= room.expires) rooms.delete(code);
   for (const [id, g] of active) {
+    if (
+      g.mode === "daily" &&
+      new Date(g.start).toISOString().slice(0, 10) !== day()
+    ) {
+      active.delete(id);
+      continue;
+    }
     advance(g, now);
     if (now - g.start > 3600000) active.delete(id);
   }
@@ -274,6 +297,19 @@ asset(
 createServer(async (req, res) => {
   try {
     const path = req.url.split("?")[0];
+    res.setHeader("X-Content-Type-Options", "nosniff");
+    res.setHeader("Referrer-Policy", "same-origin");
+    res.setHeader("X-Frame-Options", "DENY");
+    if (path === "/healthz") {
+      try {
+        ready();
+        res.end("ok");
+      } catch {
+        res.writeHead(503);
+        res.end("unavailable");
+      }
+      return;
+    }
     if (
       path === "/api" &&
       req.method === "POST" &&
@@ -282,12 +318,44 @@ createServer(async (req, res) => {
       let body = "";
       for await (const chunk of req) {
         body += chunk;
-        if (body.length > 8192) throw Error();
+        if (body.length > 8192) {
+          res.writeHead(413);
+          return res.end();
+        }
       }
       const data = JSON.parse(body);
+      if (!data || typeof data !== "object" || Array.isArray(data))
+        throw new TypeError("Invalid request");
+      const delay = checkTraffic(req, data);
+      if (delay) {
+        res.writeHead(429, {
+          "Retry-After": delay,
+          "Content-Type": "application/json",
+        });
+        return res.end(JSON.stringify({ retryAfter: delay }));
+      }
       const { player, token } = identify(req, res);
       res.setHeader("Content-Type", "application/json");
       res.setHeader("Cache-Control", "no-store");
+      if (data.action === "deleteProfile") {
+        if (
+          !req.headers.origin ||
+          new URL(req.headers.origin).host !== req.headers.host ||
+          data.confirm !== true
+        ) {
+          res.writeHead(403);
+          return res.end("{}");
+        }
+        const game = active.get(player.id);
+        if (game && !game.done)
+          return res.end(
+            JSON.stringify({ error: "Finish or leave your game first." }),
+          );
+        rooms.delete(roomFor(player.id));
+        active.delete(player.id);
+        deleteProfile(res, player, token);
+        return res.end(JSON.stringify({ reload: true }));
+      }
       if (data.action === "login" || data.action === "logout") {
         if (data.action === "logout") signOut(res, token);
         else {
@@ -311,6 +379,7 @@ createServer(async (req, res) => {
       }
       const result = api(player, data);
       if (!result.mode && !result.waiting) {
+        result.playtest = playtest;
         result.signedIn = !!token;
         if (!token) result.clientId = clientId;
       }
@@ -324,8 +393,9 @@ createServer(async (req, res) => {
     res.setHeader("Content-Type", file[1]);
     res.end(file[0]);
   } catch (err) {
-    console.error(err);
-    res.writeHead(400);
+    const malformed = err instanceof SyntaxError || err instanceof TypeError;
+    if (!malformed) console.error("Request failed", err.code || err.name);
+    res.writeHead(malformed ? 400 : 500);
     res.end();
   }
 }).listen(process.env.PORT || 3000);

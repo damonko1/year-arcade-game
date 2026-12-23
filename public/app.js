@@ -17,6 +17,12 @@ const modeButton = ([id, icon, name, caption]) =>
 const main = $("main"),
   modal = $("dialog"),
   year = new Date().getUTCFullYear();
+const invitation = location.hash
+  .match(/^#room=([A-HJ-NP-Z2-9]{6})$/i)?.[1]
+  .toUpperCase();
+function roomUrl(code) {
+  return location.origin + "/#room=" + code;
+}
 const fmt = (n) => n.toLocaleString("en-US");
 const names = {
   daily: "Daily Challenge",
@@ -54,10 +60,21 @@ function request(action = "status", data = {}) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action, round, ...data }),
       });
+      if (res.status === 429) {
+        const seconds = Number(res.headers.get("Retry-After")) || 60;
+        $("#error").textContent =
+          "Too many requests. Try again in " + seconds + "s.";
+        timer = setTimeout(() => request(), seconds * 1000);
+        return;
+      }
       if (!res.ok) throw Error("Could not load game");
       const s = await res.json();
       if (s.reload) {
         location.reload();
+        return;
+      }
+      if (s.error && action === "deleteProfile") {
+        message("Profile unchanged", s.error);
         return;
       }
       if (s.error && action === "login") {
@@ -66,8 +83,15 @@ function request(action = "status", data = {}) {
       }
       stamp = (performance.now() + start) / 2;
       $("#error").textContent = "";
+      const lostGame =
+        state.mode && !state.done && !s.mode && action !== "leave";
       state = s;
       render(s, action);
+      if (lostGame)
+        message(
+          "Game ended",
+          "That game is no longer active. Start another game from the lobby.",
+        );
       if (s.waiting) timer = setTimeout(() => request(), 700);
       else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
         const delay =
@@ -94,6 +118,12 @@ function show(view, content) {
   main.innerHTML = content;
 }
 function lobby() {
+  if (!screen && invitation) {
+    history.replaceState(null, "", location.pathname);
+    friend();
+    $("#code").value = invitation;
+    return;
+  }
   screen = "home";
   const list = choices.map(([id, icon, label, hint]) =>
     modeButton([id, icon, label, (id === "daily" && state.daily) || hint]),
@@ -116,13 +146,15 @@ function profile() {
     ["Best score", fmt(best)],
     ["Exact years", exact],
   ];
+  screen = "profile";
   show(
     "profile",
     `<section class="panel"><span class="kicker">${signedIn ? "Synced" : "Guest"} profile</span><h2>Your stats</h2>
  <div class="metrics">${fields.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
- <p>${signedIn ? "Your progress is synced to your account." : "Your guest stats are saved in this browser."}</p>
+ <p>${signedIn ? "Your progress is synced to your account." : state.playtest ? "Playtest stats are temporary. They reset when the server sleeps or restarts." : "This browser remembers your guest profile."}</p>
  ${signedIn ? button("logout", "Sign out", "blue") : clientId ? '<p>First sign-in copies your stats. Returning players load their existing profile.</p><div id="google"></div>' : ""}
- ${button("home", "Back to lobby", "purple")}</section>`,
+ ${button("home", "Back to lobby", "purple")}
+ ${button("privacy", "Privacy & saved data", "help")}</section>`,
   );
   if (!clientId || signedIn) return;
   function init() {
@@ -171,8 +203,9 @@ function waiting(s) {
   show(
     "room",
     `<section class="panel"><span class="kicker">Private studio</span><h2>Invite a friend</h2>
- <p>Share this code. The duel starts when they join.</p>
+ <p>Send the link or code. The duel starts when your friend joins.</p>
  <div class="ticket"><label>Room code</label><h2>${s.code}</h2>${button("invite", ico("copy") + "Copy code", "help")}</div>
+ ${button("inviteLink", ico("copy") + "Copy invite link", "gold")}
  <div class="status"><i></i>Waiting for your friend</div>
  ${button("leave", "Cancel", "purple")}</section>`,
   );
@@ -202,6 +235,32 @@ document.addEventListener("click", async (e) => {
   }
   if (a === "friend") friend();
   if (a === "profile") profile();
+  if (a === "privacy") {
+    const account = state.playtest
+      ? "This browser uses a guest cookie. All playtest profiles reset when the server sleeps or restarts."
+      : state.signedIn
+        ? "A sign-in cookie connects this browser to your Google-linked profile. We store a Google account identifier. Your guest profile stays separate."
+        : "A guest cookie connects this browser to your profile. Clearing cookies removes your access to it.";
+    message(
+      "Your saved data",
+      account +
+        "<br><br>We save stats, streaks and Daily progress on the server. Private games are temporary. Your sound preference stays on this device.<br><br>Deleting this profile removes it from the game." +
+        (state.playtest ? "" : " Older backups may retain a copy."),
+      button("close", "Done", "gold") +
+        button("confirmDelete", "Delete profile", "purple"),
+    );
+  }
+  if (a === "confirmDelete")
+    message(
+      "Delete this profile?",
+      (state.signedIn
+        ? "Your Google-linked profile will be deleted across devices. Your guest stats will remain."
+        : "Your guest profile will be deleted.") +
+        " This permanently removes its scores, streak and Daily progress.",
+      button("close", "Keep my profile", "gold") +
+        button("deleteProfile", "Delete permanently", "purple"),
+    );
+  if (a === "deleteProfile") request("deleteProfile", { confirm: true });
   if (a === "results") results(state);
   if (a === "home") {
     if (state.mode && !state.done)
@@ -220,28 +279,30 @@ document.addEventListener("click", async (e) => {
   if (a === "help")
     message(
       "How to play",
-      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. Skipping costs the same as waiting and only affects your clock.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC.`,
+      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC.`,
     );
-  if (a === "invite" || a === "copy") {
+  if (a === "inviteLink" || a === "invite" || a === "copy") {
     const text =
-      a === "invite"
-        ? state.code
-        : "RecallBuzzer • " +
-          names[state.mode] +
-          "\n" +
-          fmt(state.points) +
-          " / 5,000\n" +
-          state.history
-            .map((r) =>
-              r.guess === r.year
-                ? "🎯"
-                : r.points >= 700
-                  ? "🟩"
-                  : r.points >= 350
-                    ? "🟨"
-                    : "🟧",
-            )
-            .join("");
+      a === "inviteLink"
+        ? roomUrl(state.code)
+        : a === "invite"
+          ? state.code
+          : "RecallBuzzer • " +
+            names[state.mode] +
+            "\n" +
+            fmt(state.points) +
+            " / 5,000\n" +
+            state.history
+              .map((r) =>
+                r.guess === r.year
+                  ? "🎯"
+                  : r.points >= 700
+                    ? "🟩"
+                    : r.points >= 350
+                      ? "🟨"
+                      : "🟧",
+              )
+              .join("");
     try {
       await navigator.clipboard.writeText(text);
       b.innerHTML = ico("check") + "Copied";
@@ -294,16 +355,13 @@ function round(s) {
   if (matchMedia("(pointer:fine)").matches)
     input.focus({ preventScroll: true });
 }
+// Keep the visible time consistent across the reveal and results.
+// The server handles clue costs independently of time spent answering.
+function answerTime(row) {
+  return (row.ms - (row.skippedMs ?? 0)) / 1000;
+}
 function answer(s) {
-  const {
-    year,
-    guess,
-    ms,
-    skippedMs = 0,
-    points,
-    clues,
-    opponent,
-  } = s.history.at(-1);
+  const { year, guess, ms, points, clues, opponent } = s.history.at(-1);
   const off = Math.abs(year - guess);
   const exact = guess === year,
     close = off <= 3;
@@ -322,11 +380,8 @@ function answer(s) {
           ? "Clue " + (Math.floor(ms / 10000) + 1)
           : "Your guess " + guess) +
         " · " +
-        ((ms - skippedMs) / 1000).toFixed(1) +
+        answerTime(s.history.at(-1)).toFixed(1) +
         "s";
-  const skipNote = skippedMs
-    ? `<small>${(skippedMs / 1000).toFixed(1)}s skipped · ${(ms / 1000).toFixed(1)}s scored</small>`
-    : "";
   show(
     "answer",
     `<section class="reveal panel ${exact ? "exact" : close ? "close-call" : ""}">
@@ -337,7 +392,7 @@ function answer(s) {
     .split("")
     .map((digit, i) => `<b style="--index:${i}">${digit}</b>`)
     .join("")}</div>
-  <div class="guess-summary">${subtitle}${skipNote}</div>
+  <div class="guess-summary">${subtitle}</div>
   <div class="award" aria-label="${points} points earned"><span aria-hidden="true">+<span class="earned">${fmt(points)}</span> pts</span></div>
   ${opponent ? `<div class="opponent">Friend · ${opponent.guess ?? "No guess"} · +${opponent.points} pts</div>` : ""}
   <div class="review">${clues.map((c, i) => `<div><span>0${i + 1}</span>${c}</div>`).join("")}</div>
@@ -364,9 +419,9 @@ function results(s) {
  <div class="big">${fmt(s.points)}<small>${duel ? " vs " + fmt(s.rival) : " / 5,000"}</small></div>
  ${
    rows.length
-     ? `<div class="summary">${rows.filter((r) => r.year === r.guess).length} exact · ${(rows.reduce((t, r) => t + r.ms, 0) / 1000 / rows.length).toFixed(1)}s average${rows.some((r) => r.skippedMs) ? " incl. skips" : ""}</div>
+     ? `<div class="summary">${rows.filter((r) => r.year === r.guess).length} exact · ${(rows.reduce((t, r) => t + answerTime(r), 0) / rows.length).toFixed(1)}s average</div>
  <table><thead><tr><th>Year</th><th>Guess</th><th>Time</th><th colspan="2">Points</th></tr></thead><tbody>
- ${rows.map((r) => `<tr><td>${r.year}</td><td>${r.guess ?? "—"}</td><td>${(r.ms / 1000).toFixed(1)}s</td><td><div class="meter"><i style="width:${r.points / 10}%;background:${r.guess === r.year ? "var(--gold)" : "var(--aqua)"}"></i></div></td><td>+${r.points}</td></tr>`).join("")}
+ ${rows.map((r) => `<tr><td>${r.year}</td><td>${r.guess ?? "—"}</td><td>${answerTime(r).toFixed(1)}s</td><td><div class="meter"><i style="width:${r.points / 10}%;background:${r.guess === r.year ? "var(--gold)" : "var(--aqua)"}"></i></div></td><td>+${r.points}</td></tr>`).join("")}
  </tbody></table>`
      : ""
  }

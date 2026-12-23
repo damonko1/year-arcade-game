@@ -18,7 +18,8 @@ See [LAUNCH.md](LAUNCH.md) for the first playtest and [the question bank prompt]
 
 ## First updates after launch
 
-- [ ] Let a friend open a private invitation link and tap Ready. Add a rematch vote so the same pair can play again without exchanging another code.
+- [x] Let a friend open a private invitation link and tap Join room.
+- [ ] Add a rematch vote so the same pair can play again without exchanging another code.
 - [ ] Add a spoiler-free daily score card with the date, exact years and a challenge link. Keep correct years out of the share text.
 - [ ] Let players review each round, see the score calculation and report an ambiguous clue.
 - [ ] Show a daily score distribution once there are enough completed games. Display the actual sample size and explain how ties are counted.

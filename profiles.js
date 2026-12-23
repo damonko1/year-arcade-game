@@ -16,7 +16,8 @@ export const get = (id) =>
   JSON.parse(
     db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
   );
-export const clientId = process.env.GOOGLE_CLIENT_ID;
+export const playtest = process.env.PLAYTEST === "true";
+export const clientId = playtest ? undefined : process.env.GOOGLE_CLIENT_ID;
 const google = new OAuth2Client(clientId);
 const makeGuest = () => ({
   id: randomUUID(),
@@ -88,4 +89,22 @@ export async function signIn(res, credential, guest) {
     Date.now() + 1000 * lifetime,
   );
   setCookie(res, "rb_login", token, lifetime);
+}
+
+export function ready() {
+  db.prepare("SELECT 1 FROM players LIMIT 1").get();
+}
+
+export function deleteProfile(res, player, token) {
+  db.exec("BEGIN IMMEDIATE");
+  try {
+    db.prepare("DELETE FROM sessions WHERE player=?").run(player.id);
+    db.prepare("DELETE FROM accounts WHERE player=?").run(player.id);
+    db.prepare("DELETE FROM players WHERE id=?").run(player.id);
+    db.exec("COMMIT");
+  } catch (err) {
+    db.exec("ROLLBACK");
+    throw err;
+  }
+  setCookie(res, token ? "rb_login" : "rb", "", 0);
 }

@@ -1028,12 +1028,6 @@ dialog {
   font: 14px Mono;
   margin-top: 18px;
 }
-.guess-summary small {
-  display: block;
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 4px;
-}
 .reveal canvas {
   mask-image: linear-gradient(black 35%, #0002 63%, transparent 95%);
 }

@@ -3,3 +3,6 @@ output/
 .playwright-cli/
 *.sqlite*
 .DS_Store
+.env
+.env.*
+backups/

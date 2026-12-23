@@ -1,28 +1,32 @@
-# RecallBuzzer first release
+# RecallBuzzer playtest
 
-## Private playtest
+## Free friend test
 
-The local game is ready to test. Daily, Practice and Play a Friend work as a guest. On one computer use a normal window and a private window for two independent players. Both players need to reach the same server. A localhost link only reaches the machine opening it.
+[Open the free Render setup](https://render.com/deploy?repo=https://github.com/damonko1/year-arcade-game)
 
-### Decisions for the owner
+1. Sign in or create a Render account. Choose a workspace with free hours available.
+2. Review the configuration from `main`. Confirm one **Free** web service, no persistent disk, no paid database and no other paid resources. Check the workspace billing limits before approving. Cancel if a paid plan is required.
+3. Wait for the health check to pass. Share the resulting HTTPS address ending in `.onrender.com`. A localhost address only works on the computer running the game.
+4. For a duel, open Play a Friend, create a room and copy the invite link. Your friend opens the link and taps Join room. Room codes expire after ten minutes. Use separate browsers or devices.
+5. Invite a small group first. Try two phones on different networks. Ask which clues felt ambiguous, how often players wanted another clue and whether the score felt fair.
 
-- [ ] Choose a hosting account and spending limit, and authorize access to this repository for deployment. A provider URL is enough for the first test.
-- [ ] Choose guest-only or Google sign-in for launch. Guest-only is the faster path. Add a domain later if you want one.
-- [ ] Invite a few friends with different trivia backgrounds to play on their phones. Ask when they skipped, which events felt ambiguous, whether the score matched their intuition, and whether they wanted another game.
-- [ ] Review a sample of new sets and decide if the clue order feels right. No need to personally write all the clues.
+[Render's free service](https://render.com/docs/free) sleeps after 15 minutes without traffic. Expect a cold start on the next visit. This configuration uses guest profiles and in-memory SQLite. Stats, rooms and streaks disappear when the process stops. Google sign-in is disabled. The server address is public and room codes only control access to individual duels.
 
-### Technical work for a shared test link
+The [deployment configuration](render.yaml) runs the tests before startup. Automatic redeployment is off so code pushes do not interrupt a game. Deploy the latest commit manually between playtests. Use `/healthz` to confirm the service responds.
 
-- [ ] Deploy one long-running Node 24 instance with HTTPS. Install with `npm ci`, run `npm test`, and launch with `npm start`. Use the host's assigned `PORT`. Set `NODE_ENV=production` and point `DB` at a file on a writable persistent volume. Preserve the original Host header.
-- [ ] Verify a guest can complete Daily, refresh, close the browser, and return with the same streak. Restart the server between games and confirm the profile survives. Configure backups and restore a test copy.
-- [ ] Run a duel on two phones on different networks. Check the numeric keyboard, double skips, a timeout, lock-in privacy, sound, reduced motion and the score copy button. Check what happens when a phone sleeps. Live rooms run in memory and end when the server restarts.
-- [ ] If enabling Google, the owner needs access to a Google Cloud project. Register the exact web origin, set `GOOGLE_CLIENT_ID`, and test first sign-in and returning on another device. No client secret belongs in the repo or chat.
+## Local checks completed
 
-## Before promoting a public Daily
+- [x] Validated the free configuration against Render's Blueprint schema.
+- [x] Tested guest profile deletion, privacy controls, a full Daily and the invite-link flow with separate browser sessions.
+- [x] Tested limits on login and room requests, and the general API limit logic.
+- [x] Tested a file-backed guest streak and Daily results across a restart and backup restore on temporary test data.
 
-- [ ] Reach 150 reviewed sets as a first content milestone. Schedule them so a set cannot repeat during the first 30 days. Random drawing alone does not guarantee this. Keep the active Daily stable when importing a new batch.
-- [ ] Verify UTC rollover, including a player who still has yesterday’s game open. Review guest cookie and account data handling, provide a way to remove data, and publish a short explanation of what is saved.
-- [ ] Limit abusive room joins, sign-in attempts and excessive API traffic. Add error monitoring and test a recovery from a lost connection.
-- [ ] Write down what changed after the private playtest. Fix confusing clues, scoring surprises and any launch-blocking bugs.
+## Later, for saved stats
 
-The full 1,000-set bank, ranked matchmaking, cosmetic rewards and global leaderboards can follow. See [FUTURE.md](FUTURE.md) and [the question bank prompt](QUESTION_BANK_PROMPT.md).
+- [ ] Get budget approval before switching to paid compute and persistent storage. Configure one Node 24 instance, HTTPS and a persistent volume. Set `DB` to a file on that volume, remove `PLAYTEST` and keep `NODE_ENV=production`. A free playtest has no durable data to migrate.
+- [ ] Run `npm run backup` with the same file-backed `DB`. The command writes a new SQLite copy, checks its integrity and prints its path. Use `BACKUP_DIR` to choose a private destination. Schedule off-host copies, limit retention, and test recovery on a separate instance before switching over. Never commit a backup.
+- [ ] Optional Google sync requires a Google web client ID and registered JavaScript origins. Test sign-in and returning on another device. No client secret belongs in this repository or chat.
+- [ ] Reach 150 verified sets, schedule the first month without repeat sets and keep an active Daily stable during content updates.
+- [ ] Check midnight UTC rollover and interrupted games on real devices. Set up error monitoring and fix the biggest problems from playtesting.
+
+See [FUTURE.md](FUTURE.md) and [the question bank brief](QUESTION_BANK_PROMPT.md).
