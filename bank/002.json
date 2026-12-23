@@ -1,0 +1,461 @@
+[
+  {
+    "id": "rb-002-01",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "game-boy-japan",
+        "topic": "games",
+        "text": "Nintendo launches the Game Boy in Japan.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo’s chronology places the handheld’s Japanese introduction alongside Tetris."
+      },
+      {
+        "event": "swift-birth",
+        "topic": "music",
+        "text": "Taylor Swift is born in Pennsylvania.",
+        "url": "https://mn.gov/gov-stat/pdf/2018_08_31_Taylor_Swift_Day_pdf.pdf#page=1",
+        "note": "The state proclamation lists Reading and December 13."
+      },
+      {
+        "event": "berlin-wall",
+        "topic": "world",
+        "text": "The Berlin Wall falls.",
+        "url": "https://history.state.gov/departmenthistory/short-history/berlinwall",
+        "note": "The State Department dates the start of dismantling to November 9."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-02",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "nevermind",
+        "topic": "music",
+        "text": "Nirvana releases Nevermind.",
+        "url": "https://www.nirvana.com/timelines/",
+        "note": "The band’s chronology lists the album release before October gold certification."
+      },
+      {
+        "event": "web-software",
+        "topic": "tech",
+        "text": "Tim Berners-Lee releases his World Wide Web software.",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+        "note": "CERN dates the software release separately from earlier development."
+      },
+      {
+        "event": "soviet-flag",
+        "topic": "world",
+        "text": "The Soviet flag comes down over the Kremlin for the last time.",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+        "note": "The State Department records the flag change on December 25."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-03",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "galileo-jupiter",
+        "topic": "science",
+        "text": "NASA’s Galileo spacecraft reaches Jupiter.",
+        "url": "https://www.jpl.nasa.gov/missions/galileo/",
+        "note": "JPL dates arrival in the Jovian system to December 7."
+      },
+      {
+        "event": "jordan-return",
+        "topic": "sports",
+        "text": "Michael Jordan announces his NBA comeback by fax with “I’m back.”",
+        "url": "https://www.nba.com/news/legendary-moments-michael-jordan-returns-nba-1995",
+        "note": "The NBA dates the two-word fax to March 18."
+      },
+      {
+        "event": "toy-story",
+        "topic": "film",
+        "text": "Pixar’s Toy Story opens in theaters.",
+        "url": "https://www.pixar.com/our-story",
+        "note": "Pixar dates the theatrical release to November 22."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-04",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "deep-blue",
+        "topic": "tech",
+        "text": "IBM’s Deep Blue defeats Garry Kasparov in a chess match.",
+        "url": "https://www.ibm.com/history/deep-blue",
+        "note": "IBM describes the computer’s victory in the New York rematch."
+      },
+      {
+        "event": "philosophers-stone",
+        "topic": "books",
+        "text": "The first Harry Potter book is published in the UK.",
+        "url": "https://www.jkrowling.com/about/",
+        "note": "Rowling’s biography distinguishes UK publication from the later conclusion of the series."
+      },
+      {
+        "event": "titanic-film",
+        "topic": "film",
+        "text": "James Cameron’s Titanic opens in US theaters.",
+        "url": "https://www.the-numbers.com/movie/Titanic-%281997%29",
+        "note": "The Numbers lists the domestic wide release on December 19."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-05",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "euro-launch",
+        "topic": "business",
+        "text": "The euro makes its debut for electronic payments.",
+        "url": "https://www.consilium.europa.eu/en/euro-at-25/",
+        "note": "The Council dates electronic use to January 1, before cash circulates."
+      },
+      {
+        "event": "serena-us-open",
+        "topic": "sports",
+        "text": "Serena Williams wins her first Grand Slam singles title at the US Open.",
+        "url": "https://www.olympics.com/ioc/news/serena-williams-grand-slam-tennis-women",
+        "note": "The Olympics record identifies the US Open final against Hingis."
+      },
+      {
+        "event": "spongebob",
+        "topic": "tv",
+        "text": "Nickelodeon gives viewers their first look at SpongeBob SquarePants.",
+        "url": "https://www.kpbs.org/news/2024/05/01/the-iconic-spongebob-squarepants-made-his-tv-debut-25-years-ago",
+        "note": "The May preview precedes the July series launch."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-06",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "wikipedia-launch",
+        "topic": "internet",
+        "text": "Wikipedia goes live.",
+        "url": "https://www.history.com/this-day-in-history/january-15/wikipedia-launches",
+        "note": "The chronology records the encyclopedia’s launch in January."
+      },
+      {
+        "event": "shrek",
+        "topic": "film",
+        "text": "The original Shrek opens in theaters.",
+        "url": "https://www.cinemablend.com/movies/jason-momoa-found-out-shrek-5-mid-interview-zendaya",
+        "note": "CinemaBlend dates the original film’s theatrical arrival."
+      },
+      {
+        "event": "ipod",
+        "topic": "tech",
+        "text": "Apple unveils the first iPod.",
+        "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+        "note": "Apple announces its pocket music player on October 23."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-07",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "gmail",
+        "topic": "internet",
+        "text": "Google announces Gmail on April Fools’ Day.",
+        "url": "https://www.computinghistory.org.uk/det/57262/Google-launches-Gmail/",
+        "note": "The computing museum dates Google’s announcement to April 1."
+      },
+      {
+        "event": "red-sox-title",
+        "topic": "sports",
+        "text": "The Boston Red Sox end an 86-year World Series drought.",
+        "url": "https://www.redsoxfoundation.org/assets/FenwayHonors_v4.pdf#page=14",
+        "note": "The foundation credits the team that ends the long title drought."
+      },
+      {
+        "event": "facebook-harvard",
+        "topic": "internet",
+        "text": "Facebook launches at Harvard.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The February 4 entry describes Zuckerberg’s campus launch."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-08",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "netflix-streaming",
+        "topic": "tv",
+        "text": "Netflix starts streaming movies to subscribers.",
+        "url": "https://www.wired.com/2007/01/netflix-starts-/",
+        "note": "Wired reports the January introduction of streaming for subscribers."
+      },
+      {
+        "event": "deathly-hallows",
+        "topic": "books",
+        "text": "The final Harry Potter novel goes on sale in the US.",
+        "url": "https://mg.co.za/news/south-africa/2007-07-21-the-wait-is-over-harry-potter-finale-goes-on-sale/",
+        "note": "The release report describes US midnight sales of Deathly Hallows."
+      },
+      {
+        "event": "iphone",
+        "topic": "tech",
+        "text": "Apple unveils the original iPhone at Macworld.",
+        "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "note": "Apple’s Macworld announcement introduces the phone on January 9."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-09",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "bolt-berlin",
+        "topic": "sports",
+        "text": "Usain Bolt runs the 100 meters in a record 9.58 seconds in Berlin.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The August 16 entry records a world championship win in Berlin."
+      },
+      {
+        "event": "avatar",
+        "topic": "film",
+        "text": "US moviegoers meet the Na’vi in James Cameron’s Avatar.",
+        "url": "https://www.20thcenturystudios.com/movies/avatar",
+        "note": "The studio lists the December 18 release of Cameron’s film."
+      },
+      {
+        "event": "obama-inauguration",
+        "topic": "world",
+        "text": "Barack Obama is sworn in as US president for the first time.",
+        "url": "https://guides.loc.gov/presidential-inaugurations/2001",
+        "note": "The Library of Congress distinguishes the January 20 ceremony from his second."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-10",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "avengers",
+        "topic": "film",
+        "text": "Marvel releases The Avengers to close out its first phase of movies.",
+        "url": "https://www.gamesradar.com/how-to-watch-marvel-movies-in-order-mcu/",
+        "note": "The release chronology places the team film at the end of Phase One."
+      },
+      {
+        "event": "gangnam-style",
+        "topic": "music",
+        "text": "PSY’s Gangnam Style video goes viral.",
+        "url": "https://abcnews.com/Entertainment/Music/south-korean-rapper-psys-gangnam-style-viral/story?id=16996559",
+        "note": "ABC reports the video’s international popularity in August."
+      },
+      {
+        "event": "london-olympics",
+        "topic": "sports",
+        "text": "London hosts its third Summer Olympics.",
+        "url": "https://www.olympics.com.au/games/london-2012/",
+        "note": "Australia’s Olympic committee counts London’s third turn as host."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-11",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "ice-bucket",
+        "topic": "internet",
+        "text": "The Ice Bucket Challenge goes viral for ALS awareness.",
+        "url": "https://www.als.org/ibc-how-it-started",
+        "note": "The ALS Association traces the worldwide campaign to the summer."
+      },
+      {
+        "event": "shake-it-off",
+        "topic": "music",
+        "text": "Taylor Swift releases the video for Shake It Off.",
+        "url": "https://abcnews.com/Entertainment/taylor-swift-releases-video-song-shake-off/story?id=25028511",
+        "note": "ABC reports the video release on August 18, ahead of the album."
+      },
+      {
+        "event": "germany-argentina",
+        "topic": "sports",
+        "text": "Germany beats Argentina in extra time to win the men’s World Cup.",
+        "url": "https://www.uefa.com/european-qualifiers/news/0252-0d041909b876-94c8ce6b802f-1000--gotze-goal-wins-germany-the-world-cup/",
+        "note": "UEFA records Götze’s extra-time winner in the July final."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-12",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "cubs-title",
+        "topic": "sports",
+        "text": "The Chicago Cubs break a 108-year World Series drought.",
+        "url": "https://www.mlb.com/news/chicago-cubs-win-2016-world-series-c207938228",
+        "note": "MLB reports the end of the Cubs’ title drought."
+      },
+      {
+        "event": "pokemon-go",
+        "topic": "games",
+        "text": "Pokémon GO launches in Australia, New Zealand and the US.",
+        "url": "https://press.pokemon.com/en/GET-UP-AND-GO-POKEMON-GO-AVAILABLE-TODAY-ON-IPHONE-AND-ANDROID-DEVICES",
+        "note": "The July launch notice lists three initial markets."
+      },
+      {
+        "event": "brexit",
+        "topic": "world",
+        "text": "The UK votes to leave the European Union.",
+        "url": "https://commonslibrary.parliament.uk/brexit-how-did-the-uk-vote/",
+        "note": "The Commons records a Leave majority in the June 23 referendum."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-13",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "old-town-road",
+        "topic": "music",
+        "text": "Lil Nas X sets a Billboard Hot 100 record as Old Town Road spends a 17th week at No. 1.",
+        "url": "https://www.sonymusic.ca/press_release/lil-nas-x-takes-the-old-town-road-to-the-record-books",
+        "note": "Sony reports a record seventeenth consecutive week in July."
+      },
+      {
+        "event": "endgame",
+        "topic": "film",
+        "text": "Avengers: Endgame makes its box office debut.",
+        "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion",
+        "note": "Axios identifies the film’s debut in its box office comparison."
+      },
+      {
+        "event": "notre-dame",
+        "topic": "world",
+        "text": "Fire damages Notre-Dame cathedral in Paris.",
+        "url": "https://www.history.com/articles/2019-events",
+        "note": "The April 15 account describes the cathedral roof fire."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-14",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "new-horizons",
+        "topic": "games",
+        "text": "Animal Crossing: New Horizons lands on Nintendo Switch.",
+        "url": "https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/",
+        "note": "Nintendo lists March 20 as the Switch release date."
+      },
+      {
+        "event": "parasite-oscar",
+        "topic": "film",
+        "text": "Parasite becomes the first non-English-language film to win Best Picture.",
+        "url": "https://www.festival-cannes.com/en/press/press-releases/parasite-the-2019-palme-d-or-winner-triumphs-at-the-oscars-2020/",
+        "note": "Cannes records the language milestone among the film’s four Oscar wins."
+      },
+      {
+        "event": "covid-pandemic",
+        "topic": "science",
+        "text": "The WHO describes COVID-19 as a pandemic.",
+        "url": "https://www.who.int/docs/default-source/coronaviruse/situation-reports/20200311-sitrep-51-CoViD-19.pdf#page=1",
+        "note": "WHO’s March 11 situation report uses the pandemic characterization."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-15",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "wordle-sale",
+        "topic": "games",
+        "text": "The New York Times buys Wordle.",
+        "url": "https://www.theguardian.com/games/2022/jan/31/wordle-new-york-times-buys",
+        "note": "The Guardian reports the purchase on January 31."
+      },
+      {
+        "event": "chatgpt",
+        "topic": "tech",
+        "text": "ChatGPT launches publicly.",
+        "url": "https://openai.com/index/chatgpt/",
+        "note": "OpenAI introduces the public research preview on November 30."
+      },
+      {
+        "event": "argentina-france",
+        "topic": "sports",
+        "text": "Argentina beats France on penalties to win the men’s World Cup in Qatar.",
+        "url": "https://www.uefa.com/european-qualifiers/news/027b-169a7e398f21-87e26fc718e2-1000--france-at-the-2022-world-cup-results-squad-scorers/",
+        "note": "UEFA records the shootout result after a draw in Qatar."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-16",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "eras-tour",
+        "topic": "music",
+        "text": "Taylor Swift kicks off the Eras Tour in Arizona.",
+        "url": "https://discover.ticketmaster.com/taylor-swift-the-eras-tour-2023/",
+        "note": "Ticketmaster lists Glendale on March 17 as the opening stop."
+      },
+      {
+        "event": "chandrayaan",
+        "topic": "science",
+        "text": "India's Chandrayaan-3 lands on the Moon.",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/aug/doc2023825244401.pdf#page=2",
+        "note": "India’s government dates the soft landing to August 23."
+      },
+      {
+        "event": "barbenheimer",
+        "topic": "film",
+        "text": "Barbie and Oppenheimer share an opening weekend at the box office.",
+        "url": "https://www.cinemablend.com/movies/avengers-doomsday-box-office-dune-three-dunesday",
+        "note": "The box office retrospective dates both debuts to the same July weekend."
+      }
+    ]
+  },
+  {
+    "id": "rb-002-17",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "vision-pro",
+        "topic": "tech",
+        "text": "Apple sets a February US launch date for its Vision Pro headset.",
+        "url": "https://www.apple.com/newsroom/2024/01/apple-vision-pro-available-in-the-us-on-february-2/",
+        "note": "Apple announces February 2 availability across the US."
+      },
+      {
+        "event": "eclipse-americas",
+        "topic": "science",
+        "text": "A total solar eclipse crosses Mexico, the US and Canada.",
+        "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/",
+        "note": "NASA maps totality from Mexico through the US into Canada."
+      },
+      {
+        "event": "paris-olympics",
+        "topic": "sports",
+        "text": "Paris hosts the Summer Olympics for the third time.",
+        "url": "https://www.olympics.com.au/games/paris-2024/",
+        "note": "The Australian Olympic Committee counts three Paris editions."
+      }
+    ]
+  }
+]
