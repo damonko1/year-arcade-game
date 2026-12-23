@@ -1,14 +1,15 @@
 export function available(ms) {
-  return Math.max(
-    0,
-    1000 - Math.floor(ms / 100) - 150 * Math.floor(ms / 10000),
-  );
+  return ms >= 30000 ? 0 : 1000 - ms / 200 - 100 * Math.floor(ms / 10000);
 }
-export function score(year, guess, ms) {
+export function score(
+  year,
+  guess,
+  ms,
+  currentYear = new Date().getUTCFullYear(),
+) {
   if (guess == null || ms >= 30000) return 0;
-  const sigma = year < 1900 ? 10 : year < 2000 ? 5 : 3;
-  return Math.max(
-    5,
-    Math.round(available(ms) * Math.exp(-0.5 * ((year - guess) / sigma) ** 2)),
-  );
+  const width = 4 + (currentYear - year) / 12;
+  const accuracy =
+    guess === year ? 1 : 0.9 * Math.exp(-0.5 * ((guess - year) / width) ** 2);
+  return Math.max(10, Math.round(available(ms) * accuracy));
 }

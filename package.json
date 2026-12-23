@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A five-round year guessing trivia game with timed clues and live duels",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test test.js",
     "start": "node server.js"
   },
   "repository": {
@@ -19,8 +19,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@fontsource-variable/nunito": "^5.3.1",
-    "@fontsource/lilita-one": "^5.3.1",
-    "lucide-static": "^1.96.0"
+    "@fontsource/jersey-15": "^5.3.1",
+    "google-auth-library": "^11.4.1"
   }
 }

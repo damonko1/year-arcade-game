@@ -1,8 +1,8 @@
 # RecallBuzzer
 
-Guess the year behind three different events. Each five-round game draws from a starter bank of 38 years. Clues appear at 0, 10 and 20 seconds with no category preview. Lock in once before 30 seconds.
+Guess the year shared by three events. Each game has five rounds. Clues arrive at 0, 10 and 20 seconds. Lock in once before 30 seconds.
 
-## Run locally
+## Play locally
 
 Use Node.js 24 or later.
 
@@ -12,20 +12,24 @@ npm test
 npm start
 ```
 
-Open [localhost on port 3000](http://localhost:3000). Override the port with `PORT` or the SQLite file with `DB` (default `recall.sqlite`).
+Open [localhost on port 3000](http://localhost:3000). Set `PORT` to change the port and `DB` to change the SQLite file (default `recall.sqlite`).
 
-- **Daily Challenge** uses the same five years for everyone each UTC day. Returning to an unfinished game resumes the clock, including time spent away.
-- **Practice** draws five random years without repeats within a game.
-- **Ranked Duel** pairs two players on the same server. Try it in a regular browser window and a private window. Both players get the same events on a shared clock. Guesses stay hidden until both lock in or time expires. Ratings start at 1000 and update using Elo with K = 32. Leaving through the game menu forfeits the duel.
+- **Daily Challenge** uses the same five years for everyone each UTC day. Leaving a round keeps its clock running. Complete consecutive days to build a streak.
+- **Practice** draws five distinct years from the bank.
+- **Play a Friend** creates a private six-character code valid for ten minutes. A second player on the same server enters it to start a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
 
 ## Scoring
 
-Start at 1,000 points. Each 100 ms costs one point and each new clue costs 150 more. Multiply remaining points by a Gaussian based on the error in years. The standard deviation is 10 years before 1900, 5 from 1900–1999, and 3 from 2000 onward. Round to the nearest point with a minimum of 5 for a valid guess. Timeouts score zero.
+Start at 1,000 points. Each second costs 5 points and each new clue costs 100. An exact guess earns all remaining points. Other guesses earn 90% of the remainder times a Gaussian based on year error. The curve widens by one year for every 12 years of historical distance, starting at four years. Round to the nearest point with a minimum of 10 per valid guess. Timeouts score zero.
+
+## Profiles
+
+Guests use a browser cookie. With no client ID set, Google sign-in stays hidden. To enable it, create a Google web client, register the site's JavaScript origin including the port for development, then set `GOOGLE_CLIENT_ID` on the server. Preserve the original Host header behind a proxy. First sign-in copies guest progress into the account. Returning players load their existing account, and signing out restores their separate guest profile. Account sessions last 30 days.
 
 ## Development
 
-Edit `trivia.js` to add a year and three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
+Edit `trivia.js` to add a year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
 
-This prototype uses a single Node process. SQLite stores anonymous profiles, ratings and daily progress. Clearing the browser cookie loses access to the profile. The queue, live matches and practice runs are in memory. A public deployment needs a Node host with persistent storage. Static hosting alone cannot run the game server.
+Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for launch checks and ideas.
 
-Fonts are Lilita One and Nunito via Fontsource. Interface icons are from Lucide. The buzzer and mode illustrations are original SVGs.
+The studio art was created for RecallBuzzer with image generation. The wordmark and mode symbols are original SVGs. The interface uses Jersey 15, Inter, Space Mono and Lucide.

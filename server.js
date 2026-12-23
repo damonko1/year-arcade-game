@@ -1,23 +1,30 @@
 import { createServer } from "node:http";
-import { readFileSync } from "node:fs";
-import { DatabaseSync } from "node:sqlite";
-import { randomUUID } from "node:crypto";
+import { readFileSync, readdirSync } from "node:fs";
+import { randomInt } from "node:crypto";
+import { save, get, identify, clientId, signIn, signOut } from "./profiles.js";
 import { bank } from "./trivia.js";
 import { score } from "./public/rules.js";
 
-const db = new DatabaseSync(process.env.DB || "recall.sqlite");
-db.exec("CREATE TABLE IF NOT EXISTS players(id TEXT PRIMARY KEY, data TEXT)");
-const save = (p) =>
-  db
-    .prepare("INSERT OR REPLACE INTO players VALUES (?,?)")
-    .run(p.id, JSON.stringify(p));
-const get = (id) =>
-  JSON.parse(
-    db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
-  );
 const day = () => new Date().toISOString().slice(0, 10);
 const active = new Map(),
-  queue = new Map();
+  rooms = new Map();
+const ROOM_TIMEOUT = 10 * 60 * 1000;
+function hostRoom(id) {
+  const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  let code;
+  do {
+    code = Array.from(
+      { length: 6 },
+      () => alphabet[randomInt(alphabet.length)],
+    ).join("");
+  } while (rooms.has(code));
+  rooms.set(code, { id, expires: Date.now() + ROOM_TIMEOUT });
+  return code;
+}
+function roomFor(id) {
+  for (const [code, room] of rooms) if (room.id === id) return code;
+}
+
 function deck(daily) {
   let seed = Math.floor(Date.now() / 86400000);
   // Mix adjacent UTC days before drawing the first question.
@@ -36,12 +43,12 @@ function create(mode, ...ids) {
     ids,
     questions: deck(mode === "daily"),
     round: 0,
-    start: Date.now() + (ids.length === 2 ? 1300 : 0),
+    start: Date.now() + (ids.length === 2 ? 3000 : 0),
     history: [],
     answers: {},
   };
   for (const id of ids) {
-    queue.delete(id);
+    rooms.delete(roomFor(id));
     active.set(id, game);
   }
   if (mode === "daily") {
@@ -56,20 +63,11 @@ function total(g, id) {
 }
 function end(g, forfeit) {
   g.done = true;
-  const [a, b] = g.ids.map(get);
-  if (b) {
-    const result = forfeit
-      ? Number(forfeit === b.id)
-      : Math.sign(total(g, a.id) - total(g, b.id)) / 2 + 0.5;
-    const delta = Math.round(
-      32 * (result - 1 / (1 + 10 ** ((b.rating - a.rating) / 400))),
-    );
-    a.rating += delta;
-    b.rating -= delta;
-    g.delta = { [a.id]: delta, [b.id]: -delta };
-    g.forfeit = forfeit;
-  }
-  for (const p of [a, b].filter(Boolean)) {
+  if (forfeit) g.forfeit = forfeit;
+  for (const p of g.ids.map(get)) {
+    p.exact =
+      (p.exact || 0) +
+      g.history.filter((r) => r.answers[p.id].guess === r.year).length;
     p.played++;
     p.best = Math.max(p.best, total(g, p.id));
     if (g.mode === "daily") {
@@ -112,49 +110,53 @@ function next(g, now) {
   g.answers = {};
   delete g.reveal;
 }
-function api(p, { action, mode, guess, round }) {
+function api(p, { action, mode, guess, round, code }) {
   const now = Date.now(),
     id = p.id;
   let g = active.get(id);
   if (g) advance(g, now);
   if (action === "leave") {
-    queue.delete(id);
-    if (g?.mode === "ranked" && !g.done) end(g, id);
+    rooms.delete(roomFor(id));
+    if (g?.mode === "friend" && !g.done) end(g, id);
     active.delete(id);
     g = null;
   }
+  let error;
   if (action === "play" && (!g || g.done)) {
+    g = null;
     p = get(id);
     active.delete(id);
-    queue.delete(id);
+    rooms.delete(roomFor(id));
     if (mode === "daily") {
       g = p.daily?.date === day() ? p.daily.game : create(mode, id);
       active.set(id, g);
     } else if (mode === "practice") g = create(mode, id);
-    else if (mode === "ranked") {
-      const rival = [...queue]
-        .filter(([, v]) => now - v.time < 4000)
-        .sort(
-          (a, b) =>
-            Math.abs(a[1].rating - p.rating) - Math.abs(b[1].rating - p.rating),
-        )[0];
-      if (rival) g = create(mode, rival[0], id);
-      else {
-        queue.set(id, { time: now, rating: p.rating });
-        g = null;
-      }
+    else if (mode === "host") hostRoom(id);
+    else if (mode === "join") {
+      const room = rooms.get(code);
+      if (
+        !room ||
+        room.expires <= now ||
+        room.id === id ||
+        active.has(room.id)
+      ) {
+        error = "Room unavailable. Check the code or ask for a new one.";
+      } else g = create("friend", room.id, id);
     }
   }
-  if (queue.has(id)) {
-    queue.get(id).time = now;
-    return { waiting: true, rating: p.rating };
+  const hosted = roomFor(id);
+  if (hosted) {
+    if (rooms.get(hosted).expires > now) return { waiting: true, code: hosted };
+    rooms.delete(hosted);
+    error = "Your room expired. Create a new one to play.";
   }
   if (!g) {
-    const { played, best, rating, streak, last, daily } = get(id);
+    const { played, best, exact, streak, last, daily } = get(id);
     return {
       played,
       best,
-      rating,
+      exact: exact || 0,
+      error,
       streak:
         last >= new Date(now - 86400000).toISOString().slice(0, 10)
           ? streak
@@ -195,14 +197,13 @@ function api(p, { action, mode, guess, round }) {
       }
     }
   }
-  const elapsed = now - g.start;
+  const elapsed = Date.now() - g.start;
   return {
     mode: g.mode,
     round: g.round,
     elapsed,
     done: Boolean(g.done),
-    delta: g.delta?.[id],
-    rating: get(id).rating,
+
     forfeit: g.forfeit
       ? g.forfeit === id
         ? "You left"
@@ -227,7 +228,7 @@ function api(p, { action, mode, guess, round }) {
 }
 setInterval(() => {
   const now = Date.now();
-  for (const [id, v] of queue) if (now - v.time > 5000) queue.delete(id);
+  for (const [code, room] of rooms) if (now >= room.expires) rooms.delete(code);
   for (const [id, g] of active) {
     advance(g, now);
     if (now - g.start > 3600000) active.delete(id);
@@ -238,50 +239,26 @@ const assets = new Map();
 function asset(url, file, type) {
   assets.set("/" + url, [readFileSync(file), type]);
 }
-for (const file of [
-  "index.html",
-  "app.js",
-  "rules.js",
-  "style.css",
-  "buzzer.svg",
-]) {
-  asset(
-    file,
-    "public/" + file,
-    file.endsWith("svg")
-      ? "image/svg+xml"
-      : file.endsWith("css")
-        ? "text/css"
-        : file.endsWith("html")
-          ? "text/html"
-          : "text/javascript",
-  );
+const mime = {
+  svg: "image/svg+xml",
+  css: "text/css",
+  html: "text/html",
+  js: "text/javascript",
+  woff2: "font/woff2",
+  png: "image/png",
+  txt: "text/plain",
+};
+for (const dir of ["", "assets/"]) {
+  for (const name of readdirSync("public/" + dir)) {
+    const type = mime[name.split(".").at(-1)];
+    if (type) asset(dir + name, "public/" + dir + name, type);
+  }
 }
 asset(
-  "title.woff2",
-  "node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2",
+  "pixel.woff2",
+  "node_modules/@fontsource/jersey-15/files/jersey-15-latin-400-normal.woff2",
   "font/woff2",
 );
-asset(
-  "body.woff2",
-  "node_modules/@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2",
-  "font/woff2",
-);
-for (const icon of [
-  "volume-2",
-  "volume-x",
-  "chart-no-axes-column",
-  "circle-question-mark",
-  "arrow-right",
-  "x",
-  "lock",
-]) {
-  asset(
-    icon + ".svg",
-    "node_modules/lucide-static/icons/" + icon + ".svg",
-    "image/svg+xml",
-  );
-}
 createServer(async (req, res) => {
   try {
     const path = req.url.split("?")[0];
@@ -293,22 +270,39 @@ createServer(async (req, res) => {
       let body = "";
       for await (const chunk of req) {
         body += chunk;
-        if (body.length > 1024) throw Error();
+        if (body.length > 8192) throw Error();
       }
-      const id = req.headers.cookie?.match(/(?:^|; )rb=([a-f0-9-]+)/)?.[1];
-      let p = id && get(id);
-      if (!p) {
-        p = { id: randomUUID(), played: 0, best: 0, streak: 0, rating: 1000 };
-        save(p);
-        res.setHeader(
-          "Set-Cookie",
-          "rb=" +
-            p.id +
-            "; HttpOnly; SameSite=Strict; Path=/; Max-Age=31536000",
-        );
-      }
+      const data = JSON.parse(body);
+      const { player, token } = identify(req, res);
       res.setHeader("Content-Type", "application/json");
-      return res.end(JSON.stringify(api(p, JSON.parse(body))));
+      res.setHeader("Cache-Control", "no-store");
+      if (data.action === "login" || data.action === "logout") {
+        if (data.action === "logout") signOut(res, token);
+        else {
+          if (
+            token ||
+            !req.headers.origin ||
+            new URL(req.headers.origin).host !== req.headers.host
+          )
+            return res.end(
+              JSON.stringify({ error: "Sign-in origin mismatch." }),
+            );
+          try {
+            await signIn(res, data.credential, player);
+          } catch {
+            return res.end(
+              JSON.stringify({ error: "Sign-in failed. Please try again." }),
+            );
+          }
+        }
+        return res.end(JSON.stringify({ reload: true }));
+      }
+      const result = api(player, data);
+      if (!result.mode && !result.waiting) {
+        result.signedIn = !!token;
+        if (!token) result.clientId = clientId;
+      }
+      return res.end(JSON.stringify(result));
     }
     const file = assets.get(path === "/" ? "/index.html" : path);
     if (!file) {
