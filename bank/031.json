@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-031-01",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "singles-rednex-cotton-eye-joe",
+        "topic": "music",
+        "text": "“Cotton Eye Joe” by Rednex tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Rednex at the top of the singles chart on 14 January 1995."
+      },
+      {
+        "event": "theatrical-dangerous-minds",
+        "topic": "film",
+        "text": "The drama Dangerous Minds opens in North American theaters in August.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Aug 11, 1995 as the domestic release date for Dangerous Minds."
+      },
+      {
+        "event": "event-the-million-man-march-takes-place-in-washington-dc",
+        "topic": "world",
+        "text": "The Million Man March takes place in Washington, DC.",
+        "url": "https://www.history.com/a-year-in-history/1995",
+        "note": "HISTORY places this event on October 16, 1995, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-02",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "event-general-motors-announces-its-ev1-electric-car",
+        "topic": "tech",
+        "text": "General Motors announces its EV1 electric car.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "HISTORY places this event on January 4, 1996, in its calendar for that year."
+      },
+      {
+        "event": "event-carl-lewis-wins-his-fourth-straight-olympic-long-jump-t",
+        "topic": "sports",
+        "text": "Carl Lewis wins his fourth straight Olympic long jump title.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "HISTORY places this event on July 29, 1996, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-the-birdcage",
+        "topic": "film",
+        "text": "The comedy The Birdcage opens in North American theaters in March.",
+        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
+        "note": "The Numbers gives Mar 8, 1996 as the domestic release date for The Birdcage."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-03",
+    "year": 1964,
+    "clues": [
+      {
+        "event": "singles-cilla-black-anyone-who-had-a-heart",
+        "topic": "music",
+        "text": "“Anyone Who Had a Heart” takes Cilla Black to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Cilla Black at the top of the singles chart on 27 February 1964."
+      },
+      {
+        "event": "nobel-physics-1964",
+        "topic": "science",
+        "text": "Work on the physics behind lasers and masers earns Nobel recognition in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1964-10-29 prize citation for Physics credits work on the physics behind lasers and masers."
+      },
+      {
+        "event": "f1-john-surtees-1964",
+        "topic": "sports",
+        "text": "John Surtees tops Formula One’s final drivers’ standings on 40 points.",
+        "url": "https://www.formula1.com/en/results/1964/drivers",
+        "note": "Formula 1 ranks John Surtees first with 40 points in the 1964 drivers’ table."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-04",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "steam-marvels-spider-man-remastered",
+        "topic": "games",
+        "text": "Marvel’s Spider-Man Remastered debuts on Steam in August.",
+        "url": "https://store.steampowered.com/app/1817070/",
+        "note": "The Steam store lists Aug 12, 2022 as the release date for Marvel’s Spider-Man Remastered on this platform."
+      },
+      {
+        "event": "fifa-karim-benzema-2022",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Karim Benzema.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Karim Benzema with the 2022 award."
+      },
+      {
+        "event": "oscar-actor-king-richard",
+        "topic": "film",
+        "text": "Will Smith takes Best Actor at the Oscars for King Richard.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2022",
+        "note": "The Academy names King Richard in its Best Actor winning entry for the 2022 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-05",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "event-flint-michigan-switches-its-water-supply-to-the-flint-r",
+        "topic": "life",
+        "text": "Flint, Michigan, switches its water supply to the Flint River.",
+        "url": "https://www.history.com/a-year-in-history/2014",
+        "note": "HISTORY places this event on April 25, 2014, in its calendar for that year."
+      },
+      {
+        "event": "oscar-pic-12-years-a-slave",
+        "topic": "film",
+        "text": "12 Years a Slave wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2014",
+        "note": "The Academy names 12 Years a Slave in its Best Picture winning entry for the 2014 ceremony."
+      },
+      {
+        "event": "event-one-world-trade-center-opens-in-new-york-city",
+        "topic": "art",
+        "text": "One World Trade Center opens in New York City.",
+        "url": "https://www.history.com/a-year-in-history/2014",
+        "note": "HISTORY places this event on November 3, 2014, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-06",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "nobel-chemistry-2004",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes research on how cells break down proteins.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2004-10-06 prize citation for Chemistry credits research on how cells break down proteins."
+      },
+      {
+        "event": "theatrical-spider-man-2",
+        "topic": "film",
+        "text": "North American moviegoers get to see Spider-Man 2 in June.",
+        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
+        "note": "The Numbers gives Jun 30, 2004 as the domestic release date for Spider-Man 2."
+      },
+      {
+        "event": "event-a-tsunami-devastates-coastlines-around-the-indian-ocean",
+        "topic": "world",
+        "text": "A tsunami devastates coastlines around the Indian Ocean in December.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY places this event on December 26, 2004, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-07",
+    "year": 1954,
+    "clues": [
+      {
+        "event": "f1-juan-manuel-fangio-1954",
+        "topic": "sports",
+        "text": "Juan Manuel Fangio tops Formula One’s final drivers’ standings on 42 points.",
+        "url": "https://www.formula1.com/en/results/1954/drivers",
+        "note": "Formula 1 ranks Juan Manuel Fangio first with 42 points in the 1954 drivers’ table."
+      },
+      {
+        "event": "singles-don-cornell-hold-my-hand",
+        "topic": "music",
+        "text": "October sees “Hold My Hand” by Don Cornell reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Don Cornell at the top of the singles chart on 08 October 1954."
+      },
+      {
+        "event": "oscar-actress-roman-holiday",
+        "topic": "film",
+        "text": "Roman Holiday earns Audrey Hepburn the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1954",
+        "note": "The Academy names Roman Holiday in its Best Actress winning entry for the 1954 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-08",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "wmen-stan-smith-nastase",
+        "topic": "sports",
+        "text": "Stan Smith beats Ilie Năstase in the Wimbledon men’s singles final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1972 results list Stan Smith as singles champion and Nastase as runner-up."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1972",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes the structure of antibodies.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1972-10-12 prize citation for Physiology or Medicine credits the structure of antibodies."
+      },
+      {
+        "event": "singles-little-jimmy-osmond-long-haired-lover-from-liverpool",
+        "topic": "music",
+        "text": "“Long Haired Lover from Liverpool” by Little Jimmy Osmond reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Little Jimmy Osmond at the top of the singles chart on 23 December 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-09",
+    "year": 1958,
+    "clues": [
+      {
+        "event": "event-chevrolet-starts-selling-the-el-camino",
+        "topic": "life",
+        "text": "Chevrolet starts selling the El Camino.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "HISTORY places this event on October 16, 1958, in its calendar for that year."
+      },
+      {
+        "event": "fifa-raymond-kopa-1958",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Raymond Kopa.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Raymond Kopa with the 1958 award."
+      },
+      {
+        "event": "singles-perry-como-magic-moments",
+        "topic": "music",
+        "text": "“Magic Moments” takes Perry Como to the top of Britain’s singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Perry Como at the top of the singles chart on 28 February 1958."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-10",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "theatrical-marley-me",
+        "topic": "film",
+        "text": "Marley & Me opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Dec 25, 2008 as the domestic release date for Marley & Me."
+      },
+      {
+        "event": "event-john-mccain-picks-sarah-palin-as-his-running-mate",
+        "topic": "world",
+        "text": "John McCain picks Sarah Palin as his running mate.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "HISTORY places this event on August 29, 2008, in its calendar for that year."
+      },
+      {
+        "event": "event-satoshi-nakamoto-publishes-the-paper-introducing-bitcoi",
+        "topic": "internet",
+        "text": "Satoshi Nakamoto publishes the paper introducing Bitcoin.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "HISTORY places this event on October 31, 2008, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-11",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "event-ozzy-osbourne-bites-the-head-off-a-bat-onstage",
+        "topic": "music",
+        "text": "Ozzy Osbourne bites the head off a bat onstage.",
+        "url": "https://www.history.com/a-year-in-history/1982",
+        "note": "HISTORY places this event on January 20, 1982, in its calendar for that year."
+      },
+      {
+        "event": "event-freshman-michael-jordan-hits-the-winning-shot-for-north",
+        "topic": "sports",
+        "text": "Freshman Michael Jordan hits the winning shot for North Carolina in the NCAA final.",
+        "url": "https://www.history.com/a-year-in-history/1982",
+        "note": "HISTORY places this event on March 29, 1982, in its calendar for that year."
+      },
+      {
+        "event": "event-argentine-forces-invade-the-falkland-islands",
+        "topic": "world",
+        "text": "Argentine forces invade the Falkland Islands.",
+        "url": "https://www.history.com/a-year-in-history/1982",
+        "note": "HISTORY places this event on April 2, 1982, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-12",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "theatrical-witness",
+        "topic": "film",
+        "text": "The drama Witness opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
+        "note": "The Numbers gives Feb 8, 1985 as the domestic release date for Witness."
+      },
+      {
+        "event": "event-blockbuster-opens-its-first-video-rental-store",
+        "topic": "business",
+        "text": "Blockbuster opens its first video rental store.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "HISTORY places this event on October 19, 1985, in its calendar for that year."
+      },
+      {
+        "event": "event-stars-gather-to-record-the-charity-single-we-are-the-wo",
+        "topic": "music",
+        "text": "Stars gather to record the charity single “We Are the World”.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "HISTORY places this event on January 28, 1985, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-13",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "ucl-barcelona-2006",
+        "topic": "sports",
+        "text": "Barcelona beats Arsenal 2–1 in the Champions League final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2005–06 row lists Barcelona as champion over Arsenal, score 2–1."
+      },
+      {
+        "event": "singles-scissor-sisters-i-dont-feel-like-dancin",
+        "topic": "music",
+        "text": "“I Don’t Feel Like Dancin’” by Scissor Sisters reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Scissor Sisters at the top of the singles chart on 16 September 2006."
+      },
+      {
+        "event": "theatrical-ice-age-the-meltdown",
+        "topic": "film",
+        "text": "The adventure film Ice Age: The Meltdown opens in North American theaters in March.",
+        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
+        "note": "The Numbers gives Mar 31, 2006 as the domestic release date for Ice Age: The Meltdown."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-14",
+    "year": 1956,
+    "clues": [
+      {
+        "event": "fifa-stanley-matthews-1956",
+        "topic": "sports",
+        "text": "Stanley Matthews wins the men’s Ballon d’Or in soccer.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Stanley Matthews with the 1956 award."
+      },
+      {
+        "event": "oscar-actress-the-rose-tattoo",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Anna Magnani for The Rose Tattoo.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1956",
+        "note": "The Academy names The Rose Tattoo in its Best Actress winning entry for the 1956 ceremony."
+      },
+      {
+        "event": "singles-doris-day-whatever-will-be-will-be",
+        "topic": "music",
+        "text": "“Whatever Will Be, Will Be” by Doris Day reaches No. 1 on the UK singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Doris Day at the top of the singles chart on 10 August 1956."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-15",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "heritage-28",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Yellowstone National Park as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Yellowstone National Park in 1978 under site number 28."
+      },
+      {
+        "event": "oscar-support-julia",
+        "topic": "film",
+        "text": "The Best Supporting Actor Oscar goes to Jason Robards for Julia.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1978",
+        "note": "The Academy names Julia in its Best Supporting Actor winning entry for the 1978 ceremony."
+      },
+      {
+        "event": "event-bob-marley-headlines-the-one-love-peace-concert",
+        "topic": "music",
+        "text": "Bob Marley headlines the One Love Peace Concert.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY places this event on April 22, 1978, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-16",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "fifa-rodri-2024",
+        "topic": "sports",
+        "text": "Rodri takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Rodri with the 2024 award."
+      },
+      {
+        "event": "steam-black-myth-wukong",
+        "topic": "games",
+        "text": "PC gamers get Black Myth: Wukong on Steam in August.",
+        "url": "https://store.steampowered.com/app/2358720/",
+        "note": "The Steam store lists Aug 19, 2024 as the release date for Black Myth: Wukong on this platform."
+      },
+      {
+        "event": "theatrical-wicked",
+        "topic": "film",
+        "text": "The musical Wicked opens in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
+        "note": "The Numbers gives Nov 22, 2024 as the domestic release date for Wicked."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-17",
+    "year": 1957,
+    "clues": [
+      {
+        "event": "ucl-real-madrid-1957",
+        "topic": "sports",
+        "text": "Fiorentina loses the European Cup final 2–0 to Real Madrid.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1956–57 row lists Real Madrid as champion over Fiorentina, score 2–0."
+      },
+      {
+        "event": "albums-frank-sinatra-a-swingin-affair",
+        "topic": "music",
+        "text": "“A Swingin’ Affair!” by Frank Sinatra climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Frank Sinatra at the top of the albums chart on 21 September 1957."
+      },
+      {
+        "event": "oscar-pic-around-the-world-in-80-days",
+        "topic": "film",
+        "text": "Around the World in 80 Days wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1957",
+        "note": "The Academy names Around the World in 80 Days in its Best Picture winning entry for the 1957 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-18",
+    "year": 1946,
+    "clues": [
+      {
+        "event": "oscar-female-national-velvet",
+        "topic": "film",
+        "text": "The Best Supporting Actress Oscar goes to Anne Revere for National Velvet.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1946",
+        "note": "The Academy names National Velvet in its Best Supporting Actress winning entry for the 1946 ceremony."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1946",
+        "topic": "science",
+        "text": "The Medicine Nobel recognizes mutations caused by X-rays.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1946-10-31 prize citation for Physiology or Medicine credits mutations caused by X-rays."
+      },
+      {
+        "event": "event-future-us-president-george-w-bush-is-born",
+        "topic": "world",
+        "text": "Future US president George W. Bush is born.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "HISTORY places this event on July 6, 1946, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-19",
+    "year": 1966,
+    "clues": [
+      {
+        "event": "nobel-physiology-or-medicine-1966",
+        "topic": "science",
+        "text": "The Nobel Prize in Medicine honors viruses that cause tumors.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1966-10-13 prize citation for Physiology or Medicine credits viruses that cause tumors."
+      },
+      {
+        "event": "fifa-bobby-charlton-1966",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Bobby Charlton.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Bobby Charlton with the 1966 award."
+      },
+      {
+        "event": "oscar-actress-darling",
+        "topic": "film",
+        "text": "Julie Christie takes Best Actress at the Oscars for Darling.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1966",
+        "note": "The Academy names Darling in its Best Actress winning entry for the 1966 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-20",
+    "year": 1955,
+    "clues": [
+      {
+        "event": "nobel-halldor-laxness-literature-1955",
+        "topic": "books",
+        "text": "Halldór Laxness wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1955-10-27 names Halldór Laxness among its laureates."
+      },
+      {
+        "event": "oscar-actress-the-country-girl",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Grace Kelly for The Country Girl.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1955",
+        "note": "The Academy names The Country Girl in its Best Actress winning entry for the 1955 ceremony."
+      },
+      {
+        "event": "singles-tennessee-ernie-ford-give-me-your-word",
+        "topic": "music",
+        "text": "“Give Me Your Word” by Tennessee Ernie Ford climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tennessee Ernie Ford at the top of the singles chart on 11 March 1955."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-21",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "fifa-paolo-rossi-1982",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Paolo Rossi.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Paolo Rossi with the 1982 award."
+      },
+      {
+        "event": "singles-renee-renato-save-your-love",
+        "topic": "music",
+        "text": "“Save Your Love” by Renée & Renato hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Renée & Renato at the top of the singles chart on 18 December 1982."
+      },
+      {
+        "event": "emmy-barney-miller",
+        "topic": "tv",
+        "text": "The Emmy for Outstanding Comedy Series goes to Barney Miller.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1982/outstanding-comedy-series",
+        "note": "The Television Academy lists Barney Miller as the 1982 winner in the comedy series category."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-22",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "albums-morgan-wallen-im-the-problem",
+        "topic": "music",
+        "text": "Morgan Wallen’s “I’m the Problem” reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Morgan Wallen at the top of the albums chart on 29 May 2025."
+      },
+      {
+        "event": "ucl-paris-saint-germain-2025",
+        "topic": "sports",
+        "text": "Paris Saint-Germain beats Inter Milan 5–0 in the Champions League final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2024–25 row lists Paris Saint-Germain as champion over Inter Milan, score 5–0."
+      },
+      {
+        "event": "theatrical-sinners",
+        "topic": "film",
+        "text": "Sinners joins the April lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
+        "note": "The Numbers gives Apr 18, 2025 as the domestic release date for Sinners."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-23",
+    "year": 1964,
+    "clues": [
+      {
+        "event": "oscar-female-the-v-i-p-s",
+        "topic": "film",
+        "text": "The V.I.P.s earns Margaret Rutherford the Oscar for Best Supporting Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1964",
+        "note": "The Academy names The V.I.P.s in its Best Supporting Actress winning entry for the 1964 ceremony."
+      },
+      {
+        "event": "fifa-denis-law-1964",
+        "topic": "sports",
+        "text": "Denis Law wins the men’s Ballon d’Or in soccer.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Denis Law with the 1964 award."
+      },
+      {
+        "event": "singles-searchers-needles-and-pins",
+        "topic": "music",
+        "text": "The Searchers top the UK singles chart with “Needles and Pins”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Searchers at the top of the singles chart on 30 January 1964."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-24",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "event-arnold-schwarzenegger-marries-maria-shriver",
+        "topic": "life",
+        "text": "Arnold Schwarzenegger marries Maria Shriver.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY places this event on April 26, 1986, in its calendar for that year."
+      },
+      {
+        "event": "singles-chris-de-burgh-the-lady-in-red",
+        "topic": "music",
+        "text": "“The Lady in Red” by Chris de Burgh reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Chris de Burgh at the top of the singles chart on 02 August 1986."
+      },
+      {
+        "event": "theatrical-ruthless-people",
+        "topic": "film",
+        "text": "Ruthless People arrives in North American cinemas in June.",
+        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
+        "note": "The Numbers gives Jun 27, 1986 as the domestic release date for Ruthless People."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-25",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "albums-blossoms-ribbon-around-the-bomb",
+        "topic": "music",
+        "text": "“Ribbon Around the Bomb” by Blossoms climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Blossoms at the top of the albums chart on 12 May 2022."
+      },
+      {
+        "event": "steam-powerwash-simulator",
+        "topic": "games",
+        "text": "PC gamers get PowerWash Simulator on Steam in July.",
+        "url": "https://store.steampowered.com/app/1290000/",
+        "note": "The Steam store lists Jul 14, 2022 as the release date for PowerWash Simulator on this platform."
+      },
+      {
+        "event": "theatrical-smile",
+        "topic": "film",
+        "text": "The horror film Smile opens in North American theaters in September.",
+        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
+        "note": "The Numbers gives Sep 30, 2022 as the domestic release date for Smile."
+      }
+    ]
+  },
+  {
+    "id": "rb-031-26",
+    "year": 1956,
+    "clues": [
+      {
+        "event": "ucl-real-madrid-1956",
+        "topic": "sports",
+        "text": "Real Madrid lifts the European Cup trophy with a 4–3 win over Stade de Reims.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1955–56 row lists Real Madrid as champion over Stade de Reims, score 4–3."
+      },
+      {
+        "event": "nobel-physics-1956",
+        "topic": "science",
+        "text": "The Nobel Prize in Physics honors the transistor effect.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1956-11-01 prize citation for Physics credits the transistor effect."
+      },
+      {
+        "event": "singles-johnnie-ray-just-walkin-in-the-rain",
+        "topic": "music",
+        "text": "“Just Walkin’ in the Rain” by Johnnie Ray hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Johnnie Ray at the top of the singles chart on 16 November 1956."
+      }
+    ]
+  }
+]
