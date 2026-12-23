@@ -1,10 +1,10 @@
 # RecallBuzzer bank
 
-Through 007 • 150 verified sets • 450 verified clues • 0 saved drafts • 117 years (1804–2024). Targets are 150 for launch and 1,000 total. Content checks and all five game tests passed.
+Through 008 • 170 verified sets • 510 verified clues • 0 saved drafts • 135 years (1800–2026). Targets are 150 for launch and 1,000 total. Content checks and all five game tests passed.
 
-Clues by topic — art 14, books 28, business 14, exploration 2, film 48, games 18, internet 7, life 40, music 31, radio 2, science 34, sports 72, tech 24, tv 25, world 91. Run `npm run check-bank` for decades.
+Clues by topic — art 16, books 34, business 17, exploration 4, film 52, games 19, internet 7, life 49, music 35, radio 2, science 41, sports 80, tech 27, tv 25, world 102. Run `npm run check-bank` for decades.
 
-Next — 008, 20–25 sets beyond launch. Fill missing early years and continue researching recent events through 2026.
+Next — 009, add 25 sets with varied sports, music, technology and world events.
 
 001–002 reviewed all 38 legacy slots. Emma replaces Vienna, Galileo replaces Windows 95, the euro replaces Y2K and Bolt replaces the uncertain Minecraft release. Use the web software release and Shake It Off video for specific milestones. Watch US and baseball concentration. Similarity alerts require editorial review. Automated checks cannot establish source support or independence.
 
