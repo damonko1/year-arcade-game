@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import { readFileSync, readdirSync } from "node:fs";
 import { randomInt } from "node:crypto";
 import { save, get, identify, clientId, signIn, signOut } from "./profiles.js";
-import { bank } from "./trivia.js";
+import { deck } from "./deck.js";
 import { score } from "./public/rules.js";
 
 const day = () => new Date().toISOString().slice(0, 10);
@@ -25,18 +25,6 @@ function roomFor(id) {
   for (const [code, room] of rooms) if (room.id === id) return code;
 }
 
-function deck(daily) {
-  let seed = Math.floor(Date.now() / 86400000);
-  // Mix adjacent UTC days before drawing the first question.
-  for (let i = 0; i < 4; i++) seed = (seed * 16807) % 2147483647;
-  const random = () =>
-    daily ? (seed = (seed * 16807) % 2147483647) / 2147483647 : Math.random();
-  const pool = [...bank];
-  return Array.from(
-    { length: 5 },
-    () => pool.splice(Math.floor(random() * pool.length), 1)[0],
-  );
-}
 function create(mode, ...ids) {
   const game = {
     mode,
@@ -82,6 +70,16 @@ function end(g, forfeit) {
     save(p);
   }
 }
+// Only the player who skips gives up time. Both players still start together.
+function elapsedFor(g, id, now) {
+  return now - g.start + (g.skipped?.[id] ?? 0);
+}
+function saveDaily(g) {
+  if (g.mode !== "daily") return;
+  const player = get(g.ids[0]);
+  player.daily.game = g;
+  save(player);
+}
 function advance(g, now) {
   if (g.done) return;
   if (g.reveal) {
@@ -89,28 +87,30 @@ function advance(g, now) {
     return;
   }
   const q = g.questions[g.round];
-  if (now - g.start >= 30000) {
-    for (const id of g.ids)
-      g.answers[id] ??= { guess: null, ms: 30000, points: 0 };
+  for (const id of g.ids) {
+    if (elapsedFor(g, id, now) >= 30000)
+      g.answers[id] ??= {
+        guess: null,
+        ms: 30000,
+        skippedMs: g.skipped?.[id] ?? 0,
+        points: 0,
+      };
   }
   if (g.ids.every((id) => g.answers[id])) {
     g.reveal = now;
     g.history.push({ ...q, answers: g.answers });
     if (g.round === 4) end(g);
-    else if (g.mode === "daily") {
-      const p = get(g.ids[0]);
-      p.daily.game = g;
-      save(p);
-    }
+    else saveDaily(g);
   }
 }
 function next(g, now) {
   g.round++;
   g.start = now;
   g.answers = {};
+  g.skipped = {};
   delete g.reveal;
 }
-function api(p, { action, mode, guess, round, code }) {
+function api(p, { action, mode, guess, round, code, clue }) {
   const now = Date.now(),
     id = p.id;
   let g = active.get(id);
@@ -173,6 +173,20 @@ function api(p, { action, mode, guess, round, code }) {
   const q = g.questions[g.round],
     other = g.ids.find((x) => x !== id);
   if (!g.done && round === g.round) {
+    const ms = elapsedFor(g, id, now);
+    // Bind the request to the visible clue so retries and late clicks are harmless.
+    if (
+      action === "skip" &&
+      !g.reveal &&
+      !g.answers[id] &&
+      ms >= 0 &&
+      (clue === 1 || clue === 2) &&
+      Math.floor(ms / 10000) + 1 === clue
+    ) {
+      g.skipped ??= {};
+      g.skipped[id] = clue * 10000 - (now - g.start);
+      saveDaily(g);
+    }
     if (
       action === "guess" &&
       !g.reveal &&
@@ -183,21 +197,18 @@ function api(p, { action, mode, guess, round, code }) {
     ) {
       g.answers[id] ??= {
         guess,
-        ms: now - g.start,
-        points: score(q.year, guess, now - g.start),
+        ms,
+        skippedMs: g.skipped?.[id] ?? 0,
+        points: score(q.year, guess, ms),
       };
       advance(g, now);
     }
     if (action === "next" && g.reveal && !other) {
       next(g, now);
-      if (g.mode === "daily") {
-        const player = get(id);
-        player.daily.game = g;
-        save(player);
-      }
+      saveDaily(g);
     }
   }
-  const elapsed = Date.now() - g.start;
+  const elapsed = elapsedFor(g, id, Date.now());
   return {
     mode: g.mode,
     round: g.round,
@@ -210,6 +221,7 @@ function api(p, { action, mode, guess, round, code }) {
         : "Opponent left"
       : null,
     locked: g.answers[id]?.guess,
+    timedOut: g.answers[id]?.guess === null,
     rivalLocked: !!g.answers[other],
     points: total(g, id),
     rival: other ? total(g, other) : null,

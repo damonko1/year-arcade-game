@@ -2,9 +2,12 @@
 
 Check off items as they ship. The later sections are options to revisit after playtesting.
 
+See [LAUNCH.md](LAUNCH.md) for the first playtest and [the question bank prompt](QUESTION_BANK_PROMPT.md) for the content project.
+
 ## Before sharing the first public link
 
-- [ ] **Expand the clue bank.** Start with a month of daily games without repeated clue sets. Five rounds a day for 30 days takes 150 sets. Track when each set last appeared and keep today's five out of Practice.
+- [ ] **Expand the clue bank.** Start with a month of daily games without repeated clue sets. Five rounds a day for 30 days takes 150 sets. Track when each set last appeared.
+- [x] Keep today’s five sets out of Practice and friend duels.
 - [ ] **Check each event.** Save a source and a brief explanation for each answer. Specify country, release format or milestone when multiple dates could be correct. Have a second reader flag giveaways and events that share a topic.
 - [ ] **Playtest the clue order.** Ask trivia fans and casual players to play the same ten rounds. Note which clue helped them. Replace first clues nobody recognizes and third clues that need specialist knowledge.
 - [ ] **Check scoring against real guesses.** Compare median points by era and clue number. Try the same rounds with and without the exact-year bonus. Watch for players who consistently benefit from guessing a midpoint immediately.

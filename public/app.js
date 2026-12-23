@@ -195,6 +195,11 @@ document.addEventListener("click", async (e) => {
   beep(520);
   if (["daily", "practice", "host"].includes(a)) request("play", { mode: a });
   if (["leave", "next", "logout"].includes(a)) request(a);
+  if (a === "skip") {
+    if (b.disabled || state.locked || state.timedOut) return;
+    b.disabled = true;
+    request("skip", { clue: state.clues.length });
+  }
   if (a === "friend") friend();
   if (a === "profile") profile();
   if (a === "results") results(state);
@@ -215,7 +220,7 @@ document.addEventListener("click", async (e) => {
   if (a === "help")
     message(
       "How to play",
-      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. A new clue at 10 and 20 seconds costs another 100 each.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC.`,
+      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. Skipping costs the same as waiting and only affects your clock.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC.`,
     );
   if (a === "invite" || a === "copy") {
     const text =
@@ -263,11 +268,14 @@ function round(s) {
  <div class="clock"><div><i></i></div><span id="seconds"></span></div>
  <div id="clues" aria-live="polite"></div>
  ${
-   s.locked
-     ? `<h2>${s.locked} locked in</h2>`
-     : `<form><label for="year">Your guess</label>
+   s.timedOut
+     ? "<h2>Time’s up</h2>"
+     : s.locked
+       ? `<h2>${s.locked} locked in</h2>`
+       : `<form><label for="year">Your guess</label>
  <div class="inputRow"><input id="year" autocomplete="off" inputmode="numeric" placeholder="YYYY" maxlength="4" required><button class="gold">Lock in ${ico("zap")}</button></div>
- <small id="hint">1800 – ${year}</small></form>`
+ <small id="hint">1800 – ${year}</small></form>
+ <button class="skip" data-act="skip" type="button"></button>`
  }
  ${duel ? '<div id="rival" class="status"></div>' : ""}</section>`,
   );
@@ -287,20 +295,55 @@ function round(s) {
     input.focus({ preventScroll: true });
 }
 function answer(s) {
-  const { year, guess, ms, points, clues, opponent } = s.history.at(-1);
+  const {
+    year,
+    guess,
+    ms,
+    skippedMs = 0,
+    points,
+    clues,
+    opponent,
+  } = s.history.at(-1);
   const off = Math.abs(year - guess);
-  beep(off ? 590 : 920);
+  const exact = guess === year,
+    close = off <= 3;
+  const headline =
+    guess == null
+      ? "Time’s up"
+      : exact
+        ? "Spot on!"
+        : off === 1
+          ? "One year off!"
+          : off + " years off";
+  const subtitle =
+    guess == null
+      ? "No guess this round"
+      : (exact
+          ? "Clue " + (Math.floor(ms / 10000) + 1)
+          : "Your guess " + guess) +
+        " · " +
+        ((ms - skippedMs) / 1000).toFixed(1) +
+        "s";
+  const skipNote = skippedMs
+    ? `<small>${(skippedMs / 1000).toFixed(1)}s skipped · ${(ms / 1000).toFixed(1)}s scored</small>`
+    : "";
   show(
     "answer",
-    `<section class="reveal panel"><span class="kicker">Round ${s.round + 1} of 5</span>
- <h2>${guess == null ? "Time’s up" : !off ? "Spot on!" : off + " year" + (off === 1 ? "" : "s") + " off"}</h2>
- <div class="big">${year}</div>
- <p>${guess == null ? "No guess" : `You guessed <b>${guess}</b> in ${(ms / 1000).toFixed(1)}s`}</p>
- <h3>+${points} points</h3>
- ${opponent ? `<p>Friend · ${opponent.guess ?? "No guess"} · +${opponent.points} points</p>` : ""}
- <div class="review">${clues.map((c, i) => `<div><span>0${i + 1}</span>${c}</div>`).join("")}</div>
- ${s.done ? button("results", "See results", "gold") : opponent ? '<div id="next"></div>' : button("next", "Next round " + ico("arrow-right"), "gold")}</section>`,
+    `<section class="reveal panel ${exact ? "exact" : close ? "close-call" : ""}">
+  ${exact ? '<canvas aria-hidden="true"></canvas>' : ""}
+  <span class="kicker">Round ${s.round + 1} / 5</span>
+  <h2>${headline}</h2>
+  <div class="flaps" role="img" aria-label="Correct year ${year}">${String(year)
+    .split("")
+    .map((digit, i) => `<b style="--index:${i}">${digit}</b>`)
+    .join("")}</div>
+  <div class="guess-summary">${subtitle}${skipNote}</div>
+  <div class="award" aria-label="${points} points earned"><span aria-hidden="true">+<span class="earned">${fmt(points)}</span> pts</span></div>
+  ${opponent ? `<div class="opponent">Friend · ${opponent.guess ?? "No guess"} · +${opponent.points} pts</div>` : ""}
+  <div class="review">${clues.map((c, i) => `<div><span>0${i + 1}</span>${c}</div>`).join("")}</div>
+  ${s.done ? button("results", "See results", "gold") : opponent ? '<div id="next"></div>' : button("next", "Next round " + ico("arrow-right"), "gold")}</section>`,
   );
+  if (s.reveal < 1200) celebrate(s.history.at(-1), muted ? null : audio);
 }
 function results(s) {
   screen = "results";
@@ -321,7 +364,7 @@ function results(s) {
  <div class="big">${fmt(s.points)}<small>${duel ? " vs " + fmt(s.rival) : " / 5,000"}</small></div>
  ${
    rows.length
-     ? `<div class="summary">${rows.filter((r) => r.year === r.guess).length} exact · ${(rows.reduce((t, r) => t + r.ms, 0) / 1000 / rows.length).toFixed(1)}s average</div>
+     ? `<div class="summary">${rows.filter((r) => r.year === r.guess).length} exact · ${(rows.reduce((t, r) => t + r.ms, 0) / 1000 / rows.length).toFixed(1)}s average${rows.some((r) => r.skippedMs) ? " incl. skips" : ""}</div>
  <table><thead><tr><th>Year</th><th>Guess</th><th>Time</th><th colspan="2">Points</th></tr></thead><tbody>
  ${rows.map((r) => `<tr><td>${r.year}</td><td>${r.guess ?? "—"}</td><td>${(r.ms / 1000).toFixed(1)}s</td><td><div class="meter"><i style="width:${r.points / 10}%;background:${r.guess === r.year ? "var(--gold)" : "var(--aqua)"}"></i></div></td><td>+${r.points}</td></tr>`).join("")}
  </tbody></table>`
@@ -342,9 +385,14 @@ function render(s, action) {
   }
   if (s.forfeit || (s.done && action === "play" && s.mode === "daily"))
     return results(s);
-  const key = [s.mode, s.round, s.reveal != null, s.locked, s.elapsed < 0].join(
-    "-",
-  );
+  const key = [
+    s.mode,
+    s.round,
+    s.reveal != null,
+    s.locked,
+    s.timedOut,
+    s.elapsed < 0,
+  ].join("-");
   if (screen !== key) {
     screen = key;
     if (s.reveal != null) answer(s);
@@ -364,16 +412,31 @@ function render(s, action) {
           `<div class="${i === s.clues.length - 1 ? "current" : "past"}"><span>Clue 0${i + 1}</span><p>${c}</p></div>`,
       )
       .join("");
+    const skip = $(".skip");
+    if (skip) {
+      const count = s.clues.length;
+      skip.hidden = count >= 3;
+      if (count < 3) {
+        skip.innerHTML =
+          "Next clue " +
+          ico("arrow-right") +
+          "<span>" +
+          (30 - count * 10) +
+          "s left</span>";
+        skip.disabled = false;
+      }
+    }
     clues.dataset.num = s.clues.length;
-    beep(670);
+    if (!s.timedOut && !s.locked) beep(670);
   }
+  if ($(".skip") && action === "status") $(".skip").disabled = false;
   if ($("#next"))
     $("#next").textContent =
       "Next round in " + Math.ceil((5500 - s.reveal) / 1000) + "s";
   if ($("#rival"))
     $("#rival").textContent = s.rivalLocked
       ? "✓ Friend locked in"
-      : s.locked
+      : s.locked || s.timedOut
         ? "Waiting for your friend"
         : "Friend is thinking…";
   tick();

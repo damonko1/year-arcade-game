@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { score, available } from "./public/rules.js";
 import { bank } from "./trivia.js";
+import { deck, draw } from "./deck.js";
 import { spawn } from "node:child_process";
 import { setTimeout as wait } from "node:timers/promises";
 test("hybrid timing, distance, minimum and timeout", () => {
@@ -18,12 +19,29 @@ test("hybrid timing, distance, minimum and timeout", () => {
   assert.equal(score(2020, 2020, 30000), 0);
   assert.equal(score(2020, null, 0), 0);
 });
-test("distinct years and three different clues", () => {
-  assert.equal(new Set(bank.map((q) => q.year)).size, bank.length);
+test("distinct sets with three different clues", () => {
+  assert.equal(
+    new Set(bank.map((q) => JSON.stringify([...q.clues].sort()))).size,
+    bank.length,
+  );
   for (const q of bank) {
     assert.ok(q.year >= 1800 && q.year <= new Date().getUTCFullYear());
     assert.equal(q.clues.length, 3);
     assert.equal(new Set(q.clues).size, 3);
+  }
+});
+test("Repeated years are allowed in the bank but never in a game", () => {
+  const repeated = Array.from({ length: 1000 }, (_, i) => ({
+    year: 1800 + Math.floor(i / 5),
+  }));
+  const years = draw(repeated, () => 0).map((q) => q.year);
+  assert.deepEqual(years, [1800, 1801, 1802, 1803, 1804]);
+  for (let i = 0; i < 31; i++) {
+    const now = Date.UTC(2026, 0, i + 1);
+    const daily = deck(true, now);
+    assert.deepEqual(deck(true, now + 3600000), daily);
+    assert.equal(new Set(daily.map((q) => q.year)).size, 5);
+    assert.ok(deck(false, now).every((q) => !daily.includes(q)));
   }
 });
 test("daily persistence and private duels", async (t) => {
@@ -35,11 +53,11 @@ test("daily persistence and private duels", async (t) => {
   t.after(() => proc.kill());
   function client() {
     let cookie = "";
-    return async (action, mode, round, guess, code) => {
+    return async (action, mode, round, guess, code, clue) => {
       const r = await fetch("http://localhost:" + PORT + "/api", {
         method: "POST",
         headers: { cookie, "Content-Type": "application/json" },
-        body: JSON.stringify({ action, mode, round, guess, code }),
+        body: JSON.stringify({ action, mode, round, guess, code, clue }),
       });
       cookie ||= r.headers.get("set-cookie").split(";")[0];
       return r.json();
@@ -59,8 +77,32 @@ test("daily persistence and private duels", async (t) => {
   assert.deepEqual(daily.clues, (await b("play", "daily")).clues);
   assert.equal(daily.clues.length, 1);
   assert.equal((await a("guess", null, 0, 1700)).history.length, 0);
+  const skip = (player, clue, round = 0) =>
+    player("skip", null, round, null, null, clue);
+  assert.equal((await skip(a, 2)).clues.length, 1);
+  assert.equal((await skip(a, 1, 1)).clues.length, 1);
+  const second = await skip(a, 1);
+  assert.equal(second.clues.length, 2);
+  assert.ok(second.elapsed >= 10000 && second.elapsed < 11000);
+  assert.equal((await skip(a, 1)).clues.length, 2);
+  await a("leave");
+  assert.equal((await a("play", "daily")).clues.length, 2);
+  const third = await skip(a, 2);
+  assert.equal(third.clues.length, 3);
+  assert.ok(third.elapsed >= 20000 && third.elapsed < 21000);
+  assert.equal((await skip(a, 3)).history.length, 0);
   for (let i = 0; i < 5; i++) {
     const r = await a("guess", null, i, 1900);
+    const result = r.history.at(-1);
+    if (i === 0) {
+      assert.ok(result.ms >= 20000);
+      assert.ok(result.skippedMs > 0);
+      assert.ok(result.ms - result.skippedMs < 10000);
+    } else {
+      assert.ok(result.ms < 10000);
+      assert.equal(result.skippedMs, 0);
+    }
+    assert.equal(result.points, score(result.year, result.guess, result.ms));
     assert.equal(r.history.length, i + 1);
     assert.equal(r.done, i === 4);
     if (i < 4) {
@@ -88,12 +130,17 @@ test("daily persistence and private duels", async (t) => {
   assert.equal((await a("guess", null, 0, 1912)).locked, undefined);
   await wait(3100);
   assert.deepEqual((await a("status")).clues, (await b("status")).clues);
+  assert.equal((await skip(a, 1)).clues.length, 2);
+  assert.equal((await b("status")).clues.length, 1);
   const first = await a("guess", null, 0, 1995);
   assert.equal(first.history.length, 0);
+  assert.equal((await skip(a, 2)).clues.length, 2);
   assert.equal((await b("status")).rivalLocked, true);
   await a("guess", null, 0, 1800);
   const result = await b("guess", null, 0, 1990);
   assert.equal(result.history[0].opponent.guess, 1995);
+  assert.ok(result.history[0].opponent.ms >= 10000);
+  assert.ok(result.history[0].ms < 10000);
   assert.equal(result.rival, (await a("status")).points);
   await a("leave");
   const won = await b("status");

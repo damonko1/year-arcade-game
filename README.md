@@ -1,6 +1,6 @@
 # RecallBuzzer
 
-Guess the year shared by three events. Each game has five rounds. Clues arrive at 0, 10 and 20 seconds. Lock in once before 30 seconds.
+Guess the year shared by three events. Each game has five rounds. Clues arrive at 0, 10 and 20 seconds. Lock in once before 30 seconds. **Next clue** jumps to 20 or 10 seconds remaining, with exactly the same time and clue cost as waiting. In a duel it only advances your clock. The answer stays hidden until both players finish.
 
 ## Play locally
 
@@ -15,7 +15,7 @@ npm start
 Open [localhost on port 3000](http://localhost:3000). Set `PORT` to change the port and `DB` to change the SQLite file (default `recall.sqlite`).
 
 - **Daily Challenge** uses the same five years for everyone each UTC day. Leaving a round keeps its clock running. Complete consecutive days to build a streak.
-- **Practice** draws five distinct years from the bank.
+- **Practice** draws five distinct years. Practice and private duels exclude today’s Daily sets.
 - **Play a Friend** creates a private six-character code valid for ten minutes. A second player on the same server enters it to start a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
 
 ## Scoring
@@ -28,7 +28,7 @@ Guests use a browser cookie. With no client ID set, Google sign-in stays hidden.
 
 ## Development
 
-Edit `trivia.js` to add a year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
+See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Edit `trivia.js` to add a set with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
 
 Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for launch checks and ideas.
 

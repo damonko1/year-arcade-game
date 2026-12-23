@@ -908,3 +908,202 @@ dialog {
     font-size: 21px;
   }
 }
+
+/* Skip leaves the input alone so a partly typed guess survives a clue change. */
+.skip:not([hidden]) {
+  display: inline-flex;
+  padding: 10px 14px;
+  margin-top: 12px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: #e6e0ff;
+  background: #231c49;
+  font-weight: 600;
+  font-size: 14px;
+}
+.skip[hidden] {
+  display: none;
+}
+.skip svg {
+  width: 16px;
+  height: 16px;
+}
+.skip span {
+  font: 13px Mono;
+  color: #c4b9ea;
+}
+.skip:hover {
+  border-color: #ae9bee;
+}
+.skip:disabled {
+  opacity: 0.65;
+}
+
+.reveal {
+  width: min(540px, 100%);
+}
+.answer #studio:after {
+  transition: background 0.35s;
+}
+.answer #studio:has(.exact):after {
+  background: #07051c20;
+}
+.reveal.exact {
+  background:
+    radial-gradient(ellipse at 50% 12%, #513263, transparent 53%),
+    linear-gradient(#1f164a, #0c0924 88%);
+  border-color: #ffdf86;
+  box-shadow:
+    0 8px 0 #070522,
+    0 0 0 3px #100b30,
+    0 0 0 4px #ffbb50ab,
+    0 0 55px #ffbc422e;
+}
+.reveal canvas {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 3;
+}
+.reveal h2 {
+  margin: 6px 0 14px;
+  font-size: clamp(34px, 6vh, 54px);
+  line-height: 1;
+}
+.exact h2 {
+  color: #fff4cd;
+  text-shadow:
+    0 3px #bf5b32,
+    0 0 24px #ffbf5480;
+}
+.exact h2::before,
+.exact h2::after {
+  content: "✦";
+  color: var(--gold);
+  font: 0.58em Inter;
+  display: inline-block;
+  margin: 0 0.6em;
+  vertical-align: middle;
+}
+.close-call h2 {
+  color: var(--aqua);
+}
+.flaps {
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+  perspective: 600px;
+}
+.flaps b {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: clamp(50px, 9vh, 80px);
+  aspect-ratio: 0.84;
+  border: 1px solid #8174bb;
+  border-radius: 7px;
+  color: #ffe08a;
+  text-shadow: 0 4px #ad532e;
+  font: clamp(62px, 11.4vh, 100px)/1 Pixel;
+  background: linear-gradient(#312856, #1f183c 49%, #100e27 50%, #171131);
+  box-shadow:
+    0 4px #06051b,
+    inset 0 2px #fff1;
+}
+.flaps b:after {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 2px;
+  background: #09071a85;
+}
+.exact .flaps b {
+  border-color: #ffcf737d;
+}
+.guess-summary {
+  color: #dbd5f2;
+  font: 14px Mono;
+  margin-top: 18px;
+}
+.guess-summary small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+.reveal canvas {
+  mask-image: linear-gradient(black 35%, #0002 63%, transparent 95%);
+}
+.award {
+  font: 42px/1 Pixel;
+  color: var(--aqua);
+  margin: 6px auto;
+}
+.opponent,
+#next {
+  color: #cec5ed;
+  font: 14px Mono;
+}
+.reveal .review {
+  margin: 14px auto;
+}
+.reveal .review div {
+  padding: 9px 0;
+}
+@media (max-width: 440px) {
+  .flaps b {
+    width: 17vw;
+    font-size: 21vw;
+  }
+  .reveal .review div {
+    font-size: 14px;
+  }
+  .guess-summary {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flaps b {
+    animation: flip-in 0.36s cubic-bezier(0.2, 0.75, 0.28, 1.3) backwards;
+    animation-delay: calc(var(--index) * 75ms);
+  }
+  .exact h2 {
+    animation: pop-title 0.42s ease-out;
+  }
+  .exact h2::before,
+  .exact h2::after {
+    animation: pop-title 0.44s 0.4s backwards;
+  }
+  .award {
+    animation: pop-title 0.34s 0.25s backwards;
+  }
+  .clock i {
+    transition: width 0.09s linear;
+  }
+}
+@keyframes flip-in {
+  from {
+    transform: rotateX(-90deg);
+    opacity: 0;
+  }
+  to {
+    transform: rotateX(0);
+    opacity: 1;
+  }
+}
+@keyframes pop-title {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
