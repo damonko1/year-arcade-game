@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-030-01",
+    "year": 1961,
+    "clues": [
+      {
+        "event": "nobel-chemistry-1961",
+        "topic": "science",
+        "text": "The Nobel Prize in Chemistry honors work on how plants absorb carbon dioxide.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1961-11-02 prize citation for Chemistry credits how plants absorb carbon dioxide."
+      },
+      {
+        "event": "singles-frankie-vaughan-tower-of-strength",
+        "topic": "music",
+        "text": "“Tower of Strength” takes Frankie Vaughan to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Frankie Vaughan at the top of the singles chart on 07 December 1961."
+      },
+      {
+        "event": "oscar-actress-butterfield-8",
+        "topic": "film",
+        "text": "Elizabeth Taylor wins the Best Actress Oscar for Butterfield 8.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1961",
+        "note": "The Academy names Butterfield 8 in its Best Actress winning entry for the 1961 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-02",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "singles-evanescence-bring-me-to-life",
+        "topic": "music",
+        "text": "“Bring Me to Life” by Evanescence reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Evanescence at the top of the singles chart on 14 June 2003."
+      },
+      {
+        "event": "event-lebron-james-plays-his-first-nba-game",
+        "topic": "sports",
+        "text": "LeBron James plays his first NBA game.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY places this event on October 29, 2003, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-bruce-almighty",
+        "topic": "film",
+        "text": "The comedy Bruce Almighty opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives May 23, 2003 as the domestic release date for Bruce Almighty."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-03",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "event-paul-mccartney-receives-a-knighthood",
+        "topic": "music",
+        "text": "Paul McCartney receives a knighthood.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "HISTORY places this event on March 11, 1997, in its calendar for that year."
+      },
+      {
+        "event": "event-mike-tyson-bites-evander-holyfields-ear-during-their-re",
+        "topic": "sports",
+        "text": "Mike Tyson bites Evander Holyfield’s ear during their rematch.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "HISTORY places this event on June 28, 1997, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-liar-liar",
+        "topic": "film",
+        "text": "The comedy Liar Liar opens in North American theaters in March.",
+        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
+        "note": "The Numbers gives Mar 21, 1997 as the domestic release date for Liar Liar."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-04",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "albums-shania-twain-come-on-over",
+        "topic": "music",
+        "text": "“Come on Over” takes Shania Twain to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Shania Twain at the top of the albums chart on 11 September 1999."
+      },
+      {
+        "event": "event-susan-lucci-finally-wins-an-emmy-on-her-19th-nomination",
+        "topic": "tv",
+        "text": "Susan Lucci finally wins an Emmy on her 19th nomination.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "HISTORY places this event on May 21, 1999, in its calendar for that year."
+      },
+      {
+        "event": "event-vladimir-putin-takes-over-as-acting-president-of-russia",
+        "topic": "world",
+        "text": "Vladimir Putin takes over as acting president of Russia.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "HISTORY places this event on December 31, 1999, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-05",
+    "year": 1965,
+    "clues": [
+      {
+        "event": "nobel-richard-p-feynman-physics-1965",
+        "topic": "science",
+        "text": "Richard P. Feynman shares the Nobel Prize in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physics record dated 1965-10-21 names Richard P. Feynman among its laureates."
+      },
+      {
+        "event": "oscar-female-zorba-the-greek",
+        "topic": "film",
+        "text": "The Best Supporting Actress Oscar goes to Lila Kedrova for Zorba the Greek.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1965",
+        "note": "The Academy names Zorba the Greek in its Best Supporting Actress winning entry for the 1965 ceremony."
+      },
+      {
+        "event": "singles-the-rolling-stones-the-last-time",
+        "topic": "music",
+        "text": "“The Last Time” takes The Rolling Stones to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Rolling Stones at the top of the singles chart on 18 March 1965."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-06",
+    "year": 1952,
+    "clues": [
+      {
+        "event": "f1-alberto-ascari-1952",
+        "topic": "sports",
+        "text": "Alberto Ascari wins the Formula One drivers’ title with 36 points.",
+        "url": "https://www.formula1.com/en/results/1952/drivers",
+        "note": "Formula 1 ranks Alberto Ascari first with 36 points in the 1952 drivers’ table."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1952",
+        "topic": "science",
+        "text": "The tuberculosis drug streptomycin earns Nobel recognition in Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1952-10-23 prize citation for Physiology or Medicine credits the tuberculosis drug streptomycin."
+      },
+      {
+        "event": "oscar-pic-an-american-in-paris",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to An American in Paris.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1952",
+        "note": "The Academy names An American in Paris in its Best Picture winning entry for the 1952 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-07",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "event-john-singleton-becomes-the-first-black-nominee-for-the",
+        "topic": "film",
+        "text": "John Singleton becomes the first Black nominee for the Best Director Oscar.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "HISTORY places this event on February 19, 1992, in its calendar for that year."
+      },
+      {
+        "event": "event-a-fire-breaks-out-at-windsor-castle",
+        "topic": "life",
+        "text": "A fire breaks out at Windsor Castle.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "HISTORY places this event on November 20, 1992, in its calendar for that year."
+      },
+      {
+        "event": "event-larry-bird-retires-from-the-boston-celtics",
+        "topic": "sports",
+        "text": "Larry Bird retires from the Boston Celtics.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "HISTORY places this event on August 18, 1992, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-08",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "nobel-physics-1971",
+        "topic": "science",
+        "text": "The invention of holography earns Nobel recognition in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1971-11-02 prize citation for Physics credits the invention of holography."
+      },
+      {
+        "event": "event-anti-nuclear-protesters-set-sail-from-vancouver-aboard",
+        "topic": "life",
+        "text": "Anti-nuclear protesters set sail from Vancouver aboard the Greenpeace.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY places this event on September 15, 1971, in its calendar for that year."
+      },
+      {
+        "event": "event-the-ed-sullivan-show-airs-its-last-episode",
+        "topic": "tv",
+        "text": "The Ed Sullivan Show airs its last episode.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY places this event on June 6, 1971, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-09",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "albums-kaiser-chiefs-yours-truly-angry-mob",
+        "topic": "music",
+        "text": "“Yours Truly, Angry Mob” by Kaiser Chiefs reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Kaiser Chiefs at the top of the albums chart on 10 March 2007."
+      },
+      {
+        "event": "cricket-australia-2007",
+        "topic": "sports",
+        "text": "Australia wins the men’s Cricket World Cup with Sri Lanka as runner-up.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 2007 standings name Australia as champion and Sri Lanka as runner-up."
+      },
+      {
+        "event": "theatrical-i-am-legend",
+        "topic": "film",
+        "text": "I Am Legend opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
+        "note": "The Numbers gives Dec 14, 2007 as the domestic release date for I am Legend."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-10",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "singles-justin-bieber-sorry",
+        "topic": "music",
+        "text": "“Sorry” by Justin Bieber climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Justin Bieber at the top of the singles chart on 26 November 2015."
+      },
+      {
+        "event": "oscar-actress-still-alice",
+        "topic": "film",
+        "text": "Julianne Moore takes Best Actress at the Oscars for Still Alice.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2015",
+        "note": "The Academy names Still Alice in its Best Actress winning entry for the 2015 ceremony."
+      },
+      {
+        "event": "event-the-us-supreme-court-legalizes-same-sex-marriage-nation",
+        "topic": "world",
+        "text": "The US Supreme Court legalizes same-sex marriage nationwide in Obergefell v. Hodges.",
+        "url": "https://www.history.com/a-year-in-history/2015",
+        "note": "HISTORY places this event on June 26, 2015, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-11",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "singles-calvin-harris-sam-smith-promises",
+        "topic": "music",
+        "text": "September sees “Promises” by Calvin Harris & Sam Smith reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Calvin Harris & Sam Smith at the top of the singles chart on 13 September 2018."
+      },
+      {
+        "event": "theatrical-incredibles-2",
+        "topic": "film",
+        "text": "Incredibles 2 joins the June lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
+        "note": "The Numbers gives Jun 15, 2018 as the domestic release date for Incredibles 2."
+      },
+      {
+        "event": "steam-among-us",
+        "topic": "games",
+        "text": "Among Us launches on Steam in November.",
+        "url": "https://store.steampowered.com/app/945360/",
+        "note": "The Steam store lists Nov 16, 2018 as the release date for Among Us on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-12",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "event-the-pg-13-movie-rating-makes-its-debut",
+        "topic": "film",
+        "text": "The PG-13 movie rating makes its debut.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on July 1, 1984, in its calendar for that year."
+      },
+      {
+        "event": "event-the-soviet-union-announces-a-boycott-of-the-los-angeles",
+        "topic": "world",
+        "text": "The Soviet Union announces a boycott of the Los Angeles Olympics.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on May 8, 1984, in its calendar for that year."
+      },
+      {
+        "event": "event-mary-lou-retton-scores-two-perfect-tens-on-her-way-to-o",
+        "topic": "sports",
+        "text": "Mary Lou Retton scores two perfect tens on her way to Olympic gold.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on August 3, 1984, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-13",
+    "year": 1967,
+    "clues": [
+      {
+        "event": "oscar-support-the-fortune-cookie",
+        "topic": "film",
+        "text": "The Fortune Cookie earns Walter Matthau the Oscar for Best Supporting Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1967",
+        "note": "The Academy names The Fortune Cookie in its Best Supporting Actor winning entry for the 1967 ceremony."
+      },
+      {
+        "event": "f1-denny-hulme-1967",
+        "topic": "sports",
+        "text": "Denny Hulme finishes first in Formula One with 51 championship points.",
+        "url": "https://www.formula1.com/en/results/1967/drivers",
+        "note": "Formula 1 ranks Denny Hulme first with 51 points in the 1967 drivers’ table."
+      },
+      {
+        "event": "singles-engelbert-humperdinck-the-last-waltz",
+        "topic": "music",
+        "text": "September sees “The Last Waltz” by Engelbert Humperdinck reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Engelbert Humperdinck at the top of the singles chart on 06 September 1967."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-14",
+    "year": 1959,
+    "clues": [
+      {
+        "event": "nobel-salvatore-quasimodo-literature-1959",
+        "topic": "books",
+        "text": "Salvatore Quasimodo wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1959-10-22 names Salvatore Quasimodo among its laureates."
+      },
+      {
+        "event": "ucl-real-madrid-1959",
+        "topic": "sports",
+        "text": "Real Madrid lifts the European Cup trophy with a 2–0 win over Stade de Reims.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1958–59 row lists Real Madrid as champion over Stade de Reims, score 2–0."
+      },
+      {
+        "event": "event-ray-charles-records-whatd-i-say",
+        "topic": "music",
+        "text": "Ray Charles records “What’d I Say”.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "HISTORY places this event on February 18, 1959, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-15",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "f1-emerson-fittipaldi-1974",
+        "topic": "sports",
+        "text": "55 points give Emerson Fittipaldi the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1974/drivers",
+        "note": "Formula 1 ranks Emerson Fittipaldi first with 55 points in the 1974 drivers’ table."
+      },
+      {
+        "event": "nobel-physics-1974",
+        "topic": "science",
+        "text": "The Physics Nobel honors radio astronomy, including the discovery of pulsars.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1974-10-15 prize citation for Physics credits the discovery of pulsars."
+      },
+      {
+        "event": "event-the-watergate-book-all-the-presidents-men-hits-shelves",
+        "topic": "books",
+        "text": "The Watergate book All the President’s Men hits shelves.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY places this event on June 15, 1974, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-16",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "f1-nico-rosberg-2016",
+        "topic": "sports",
+        "text": "Nico Rosberg tops Formula One’s final drivers’ standings on 385 points.",
+        "url": "https://www.formula1.com/en/results/2016/drivers",
+        "note": "Formula 1 ranks Nico Rosberg first with 385 points in the 2016 drivers’ table."
+      },
+      {
+        "event": "event-hillary-clinton-accepts-the-democratic-presidential-nom",
+        "topic": "world",
+        "text": "Hillary Clinton accepts the Democratic presidential nomination.",
+        "url": "https://www.history.com/a-year-in-history/2016",
+        "note": "HISTORY places this event on July 28, 2016, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-captain-america-civil-war",
+        "topic": "film",
+        "text": "Captain America: Civil War arrives in North American cinemas in May.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives May 6, 2016 as the domestic release date for Captain America: Civil War."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-17",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "singles-kendrick-lamar-not-like-us",
+        "topic": "music",
+        "text": "February sees “Not Like Us” by Kendrick Lamar reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kendrick Lamar at the top of the singles chart on 27 February 2025."
+      },
+      {
+        "event": "steam-hollow-knight-silksong",
+        "topic": "games",
+        "text": "Hollow Knight: Silksong launches on Steam in September.",
+        "url": "https://store.steampowered.com/app/1030300/",
+        "note": "The Steam store lists Sep 4, 2025 as the release date for Hollow Knight: Silksong on this platform."
+      },
+      {
+        "event": "emmy-the-studio",
+        "topic": "tv",
+        "text": "The Studio wins the Emmy for Outstanding Comedy Series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2025/outstanding-comedy-series",
+        "note": "The Television Academy lists The Studio as the 2025 winner in the comedy series category."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-18",
+    "year": 1953,
+    "clues": [
+      {
+        "event": "event-nbc-broadcasts-the-first-televised-oscars",
+        "topic": "tv",
+        "text": "NBC broadcasts the first televised Oscars.",
+        "url": "https://www.history.com/a-year-in-history/1953",
+        "note": "HISTORY places this event on March 19, 1953, in its calendar for that year."
+      },
+      {
+        "event": "singles-guy-mitchell-she-wears-red-feathers",
+        "topic": "music",
+        "text": "“She Wears Red Feathers” by Guy Mitchell climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Guy Mitchell at the top of the singles chart on 13 March 1953."
+      },
+      {
+        "event": "nobel-winston-churchill-literature-1953",
+        "topic": "books",
+        "text": "Winston Churchill wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1953-10-15 names Winston Churchill among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-19",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "event-the-us-food-and-drug-administration-approves-viagra",
+        "topic": "science",
+        "text": "The US Food and Drug Administration approves Viagra.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "HISTORY places this event on March 27, 1998, in its calendar for that year."
+      },
+      {
+        "event": "event-the-house-judiciary-committee-recommends-impeaching-bil",
+        "topic": "world",
+        "text": "The House Judiciary Committee recommends impeaching Bill Clinton.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "HISTORY places this event on December 16, 1998, in its calendar for that year."
+      },
+      {
+        "event": "event-john-glenn-returns-to-space",
+        "topic": "exploration",
+        "text": "John Glenn returns to space.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "HISTORY places this event on October 29, 1998, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-20",
+    "year": 1968,
+    "clues": [
+      {
+        "event": "nobel-physiology-or-medicine-1968",
+        "topic": "science",
+        "text": "The Medicine Nobel honors work on deciphering the genetic code.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1968-10-16 prize citation for Physiology or Medicine credits cracking the genetic code."
+      },
+      {
+        "event": "fifa-george-best-1968",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to George Best.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits George Best with the 1968 award."
+      },
+      {
+        "event": "singles-mary-hopkin-those-were-the-days",
+        "topic": "music",
+        "text": "“Those Were the Days” takes Mary Hopkin to the top of Britain’s singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Mary Hopkin at the top of the singles chart on 25 September 1968."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-21",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "singles-hearsay-pure-and-simple",
+        "topic": "music",
+        "text": "March sees “Pure and Simple” by Hear’Say reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Hear’Say at the top of the singles chart on 24 March 2001."
+      },
+      {
+        "event": "theatrical-spy-kids",
+        "topic": "film",
+        "text": "Spy Kids joins the March lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
+        "note": "The Numbers gives Mar 30, 2001 as the domestic release date for Spy Kids."
+      },
+      {
+        "event": "event-enron-files-for-bankruptcy-protection",
+        "topic": "business",
+        "text": "Enron files for bankruptcy protection.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "HISTORY places this event on December 2, 2001, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-22",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "oscar-support-the-sunshine-boys",
+        "topic": "film",
+        "text": "George Burns takes Best Supporting Actor at the Oscars for The Sunshine Boys.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1976",
+        "note": "The Academy names The Sunshine Boys in its Best Supporting Actor winning entry for the 1976 ceremony."
+      },
+      {
+        "event": "f1-james-hunt-1976",
+        "topic": "sports",
+        "text": "James Hunt finishes first in Formula One with 69 championship points.",
+        "url": "https://www.formula1.com/en/results/1976/drivers",
+        "note": "Formula 1 ranks James Hunt first with 69 points in the 1976 drivers’ table."
+      },
+      {
+        "event": "singles-brotherhood-of-man-save-your-kisses-for-me",
+        "topic": "music",
+        "text": "“Save Your Kisses for Me” by Brotherhood of Man tops the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Brotherhood of Man at the top of the singles chart on 27 March 1976."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-23",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "nobel-physics-2009",
+        "topic": "science",
+        "text": "The Physics Nobel recognizes breakthroughs in fiber optics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2009-10-06 prize citation for Physics credits advances in fiber-optic communication."
+      },
+      {
+        "event": "albums-susan-boyle-i-dreamed-a-dream",
+        "topic": "music",
+        "text": "“I Dreamed a Dream” takes Susan Boyle to the top of Britain’s albums chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Susan Boyle at the top of the albums chart on 05 December 2009."
+      },
+      {
+        "event": "theatrical-the-hangover",
+        "topic": "film",
+        "text": "The Hangover joins the June lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
+        "note": "The Numbers gives Jun 5, 2009 as the domestic release date for The Hangover."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-24",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "albums-billie-eilish-happier-than-ever",
+        "topic": "music",
+        "text": "August sees “Happier Than Ever” by Billie Eilish reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Billie Eilish at the top of the albums chart on 12 August 2021."
+      },
+      {
+        "event": "event-kamala-harris-takes-the-oath-as-the-first-female-us-vic",
+        "topic": "world",
+        "text": "Kamala Harris takes the oath as the first female US vice president.",
+        "url": "https://www.history.com/a-year-in-history/2021",
+        "note": "HISTORY places this event on January 20, 2021, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-black-widow",
+        "topic": "film",
+        "text": "The action film Black Widow opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives Jul 9, 2021 as the domestic release date for Black Widow."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-25",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "theatrical-the-photograph",
+        "topic": "film",
+        "text": "The Photograph arrives in North American cinemas in February.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Feb 14, 2020 as the domestic release date for The Photograph."
+      },
+      {
+        "event": "event-kim-ng-becomes-major-league-baseballs-first-female-gene",
+        "topic": "sports",
+        "text": "Kim Ng becomes Major League Baseball’s first female general manager.",
+        "url": "https://www.history.com/a-year-in-history/2020",
+        "note": "HISTORY places this event on November 13, 2020, in its calendar for that year."
+      },
+      {
+        "event": "event-the-pandemic-shuts-down-broadway-theaters",
+        "topic": "life",
+        "text": "The pandemic shuts down Broadway theaters.",
+        "url": "https://www.history.com/a-year-in-history/2020",
+        "note": "HISTORY places this event on March 12, 2020, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-030-26",
+    "year": 1948,
+    "clues": [
+      {
+        "event": "event-norman-mailer-publishes-his-debut-novel-the-naked-and-t",
+        "topic": "books",
+        "text": "Norman Mailer publishes his debut novel, The Naked and the Dead.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "HISTORY places this event on May 4, 1948, in its calendar for that year."
+      },
+      {
+        "event": "event-harry-truman-signs-the-marshall-plan-into-law",
+        "topic": "world",
+        "text": "Harry Truman signs the Marshall Plan into law.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "HISTORY’s April 3 entry dates the aid legislation to 1948."
+      },
+      {
+        "event": "oscar-actor-a-double-life",
+        "topic": "film",
+        "text": "Ronald Colman takes Best Actor at the Oscars for A Double Life.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1948",
+        "note": "The Academy names A Double Life in its Best Actor winning entry for the 1948 ceremony."
+      }
+    ]
+  }
+]
