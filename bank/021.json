@@ -472,7 +472,7 @@
       {
         "event": "heritage-150",
         "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Mammoth Cave National Park.",
+        "text": "Mammoth Cave National Park joins UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Mammoth Cave National Park in 1981 under site number 150."
       },

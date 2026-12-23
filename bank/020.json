@@ -94,9 +94,9 @@
       {
         "event": "wmen-rafael-nadal-tomas-berdych",
         "topic": "sports",
-        "text": "Rafael Nadal beats Tomas Berdych in the men’s singles final at Wimbledon.",
+        "text": "Rafael Nadal beats Tomáš Berdych in the men’s singles final at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 2010 results list Rafael Nadal as singles champion and Tomas Berdych as runner-up."
+        "note": "The 2010 results list Rafael Nadal as singles champion and Tomáš Berdych as runner-up."
       },
       {
         "event": "emmy-modern-family",
@@ -249,9 +249,9 @@
       {
         "event": "wwomen-petra-kvitova-maria-sharapova",
         "topic": "sports",
-        "text": "Maria Sharapova loses the women’s singles final to Petra Kvitova at Wimbledon.",
+        "text": "Maria Sharapova loses the women’s singles final to Petra Kvitová at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2011 results list Petra Kvitova as singles champion and Maria Sharapova as runner-up."
+        "note": "The 2011 results list Petra Kvitová as singles champion and Maria Sharapova as runner-up."
       },
       {
         "event": "nobel-tawakkol-karman-peace-2011",
@@ -661,7 +661,7 @@
       {
         "event": "super-bowl-los-angeles-raiders-washington-38",
         "topic": "sports",
-        "text": "The Los Angeles Raiders beat Washington 38–9 at the Super Bowl in Fla.) Stadium.",
+        "text": "The Los Angeles Raiders beat Washington 38–9 at the Super Bowl in Tampa.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 38–9 title game at Tampa (Fla.) Stadium to Jan. 22, 1984."
       },

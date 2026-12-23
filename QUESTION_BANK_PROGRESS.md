@@ -4,7 +4,7 @@ Through 040 • 973 verified sets • 2919 verified clues • 0 saved drafts •
 
 Clues by topic — art 37, books 162, business 32, exploration 19, film 639, games 91, heritage 89, internet 15, life 104, music 627, radio 2, science 131, sports 505, tech 94, tv 115, world 257. Run `npm run check-bank` for decades.
 
-Next — 041, continue the reviewed sets, checking similar wording and source dates.
+Next — 041, add the final 27 reviewed sets and confirm the full bank.
 
 001–002 reviewed all 38 legacy slots. Emma replaces Vienna, Galileo replaces Windows 95, the euro replaces Y2K and Bolt replaces the uncertain Minecraft release. Use the web software release and Shake It Off video for specific milestones. Watch US and baseball concentration. Similarity alerts require editorial review. Automated checks cannot establish source support or independence.
 

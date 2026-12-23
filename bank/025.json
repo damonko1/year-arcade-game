@@ -6,7 +6,7 @@
       {
         "event": "wmen-boris-becker-curren",
         "topic": "sports",
-        "text": "Boris Becker takes the men’s singles title at Wimbledon against Curren.",
+        "text": "Boris Becker takes the men’s singles title at Wimbledon against Kevin Curren.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1985 results list Boris Becker as singles champion and Curren as runner-up."
       },
@@ -276,7 +276,7 @@
       {
         "event": "wwomen-lindsay-davenport-graf",
         "topic": "sports",
-        "text": "Lindsay Davenport beats Graf in the women’s singles final at Wimbledon.",
+        "text": "Lindsay Davenport beats Steffi Graf in the women’s singles final at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1999 results list Lindsay Davenport as singles champion and Graf as runner-up."
       },
@@ -438,7 +438,7 @@
       {
         "event": "wwomen-martina-navratilova-mandlikova",
         "topic": "sports",
-        "text": "Martina Navratilova takes the women’s singles title at Wimbledon against Mandlikova.",
+        "text": "Martina Navratilova takes the women’s singles title at Wimbledon against Hana Mandlíková.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1986 results list Martina Navratilova as singles champion and Mandlikova as runner-up."
       },
@@ -546,9 +546,9 @@
       {
         "event": "usmen-marin-cilic-kei-nishikori",
         "topic": "sports",
-        "text": "Marin Cilic beats Kei Nishikori in the men’s singles final at the US Open.",
+        "text": "Marin Čilić beats Kei Nishikori in the men’s singles final at the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2014 results list Marin Cilic as singles champion and Kei Nishikori as runner-up."
+        "note": "The 2014 results list Marin Čilić as singles champion and Kei Nishikori as runner-up."
       },
       {
         "event": "albums-kaiser-chiefs-education-education-education-war",
