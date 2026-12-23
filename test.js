@@ -20,6 +20,8 @@ test("hybrid timing, distance, minimum and timeout", () => {
   assert.equal(score(2020, null, 0), 0);
 });
 test("distinct sets with three different clues", () => {
+  assert.ok(bank.length >= 1000);
+  assert.equal(new Set(bank.flatMap(q => q.clues)).size, bank.length * 3);
   assert.equal(
     new Set(bank.map((q) => JSON.stringify([...q.clues].sort()))).size,
     bank.length,
