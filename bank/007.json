@@ -1,0 +1,542 @@
+[
+  {
+    "year": 2000,
+    "id": "rb-007-01",
+    "clues": [
+      {
+        "event": "aol-deal",
+        "topic": "internet",
+        "text": "AOL and Time Warner announce plans to merge.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Jan 10 entry records the deal announcement."
+      },
+      {
+        "event": "venus-wimbledon",
+        "topic": "sports",
+        "text": "Venus Williams wins her first Wimbledon singles title.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Jul 08 entry records her breakthrough at Wimbledon."
+      },
+      {
+        "event": "majoras-mask",
+        "topic": "games",
+        "text": "The Legend of Zelda: Majora’s Mask joins the Nintendo 64 lineup.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo lists the title among that year’s additions to its console library."
+      }
+    ]
+  },
+  {
+    "year": 2001,
+    "id": "rb-007-02",
+    "clues": [
+      {
+        "event": "mariners",
+        "topic": "sports",
+        "text": "Seattle sets an American League record with its 115th win of the season.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "The Oct 05 entry records the record-breaking win over Texas."
+      },
+      {
+        "event": "patriot-act",
+        "topic": "world",
+        "text": "George W. Bush signs the Patriot Act.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "The Oct 26 entry records the signing."
+      },
+      {
+        "event": "gamecube",
+        "topic": "games",
+        "text": "Nintendo launches the GameCube in Japan and then in the US.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo dates the two launches to September and November."
+      }
+    ]
+  },
+  {
+    "year": 2002,
+    "id": "rb-007-03",
+    "clues": [
+      {
+        "event": "lakers-nets",
+        "topic": "sports",
+        "text": "The Lakers sweep the New Jersey Nets in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The league records a four-game Los Angeles win in the season ending that year."
+      },
+      {
+        "event": "milosevic",
+        "topic": "world",
+        "text": "Former Yugoslav president Slobodan Milošević goes on trial for war crimes.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "The Feb 12 entry records the trial opening."
+      },
+      {
+        "event": "spider-man",
+        "topic": "film",
+        "text": "Sam Raimi’s Spider-Man earns over $100 million in its opening weekend.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "The May 05 entry records the May box office milestone."
+      }
+    ]
+  },
+  {
+    "year": 2003,
+    "id": "rb-007-04",
+    "clues": [
+      {
+        "event": "lawrence",
+        "topic": "world",
+        "text": "The US Supreme Court strikes down a Texas sodomy law in Lawrence v. Texas.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The Jun 26 entry records the court ruling."
+      },
+      {
+        "event": "sars",
+        "topic": "science",
+        "text": "The World Health Organization declares SARS contained worldwide.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The Jul 05 entry records the containment announcement."
+      },
+      {
+        "event": "advance-sp",
+        "topic": "games",
+        "text": "Nintendo releases the Game Boy Advance SP.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo lists the handheld in its March releases."
+      }
+    ]
+  },
+  {
+    "year": 2004,
+    "id": "rb-007-05",
+    "clues": [
+      {
+        "event": "madrid",
+        "topic": "world",
+        "text": "Bombs strike commuter trains in Madrid.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The Mar 11 entry records the train attacks."
+      },
+      {
+        "event": "ds",
+        "topic": "games",
+        "text": "Nintendo rolls out the dual-screen Nintendo DS in Japan and the US.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo records both launches near year’s end."
+      },
+      {
+        "event": "jackson-halftime",
+        "topic": "music",
+        "text": "Janet Jackson and Justin Timberlake’s Super Bowl duet ends in a wardrobe malfunction.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "The Feb 01 entry records the halftime incident."
+      }
+    ]
+  },
+  {
+    "year": 2005,
+    "id": "rb-007-06",
+    "clues": [
+      {
+        "event": "felt",
+        "topic": "world",
+        "text": "Mark Felt’s family identifies him as the Watergate source Deep Throat.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The May 31 entry records the family disclosure."
+      },
+      {
+        "event": "foxx-ray",
+        "topic": "film",
+        "text": "Jamie Foxx earns the Best Actor Oscar for Ray.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2005",
+        "note": "The Academy names Foxx as the leading actor winner at this ceremony."
+      },
+      {
+        "event": "london-bombings",
+        "topic": "life",
+        "text": "Bombers strike London’s transit system during the July 7 morning rush.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The Jul 07 entry records the transit attacks."
+      }
+    ]
+  },
+  {
+    "year": 2006,
+    "id": "rb-007-07",
+    "clues": [
+      {
+        "event": "frey",
+        "topic": "tv",
+        "text": "Oprah confronts James Frey on air about fabrications in A Million Little Pieces.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Jan 26 entry records the live interview."
+      },
+      {
+        "event": "manley",
+        "topic": "sports",
+        "text": "Effa Manley becomes the first woman elected to the Baseball Hall of Fame.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Feb 27 entry records her election."
+      },
+      {
+        "event": "wii",
+        "topic": "games",
+        "text": "Nintendo launches the Wii with its new control system.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo places the console launch at the end of the year."
+      }
+    ]
+  },
+  {
+    "year": 2007,
+    "id": "rb-007-08",
+    "clues": [
+      {
+        "event": "simpsons",
+        "topic": "tv",
+        "text": "The Simpsons airs its 400th episode.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The May 20 entry records the broadcast milestone."
+      },
+      {
+        "event": "gore-nobel",
+        "topic": "science",
+        "text": "Al Gore shares the Nobel Peace Prize with the UN climate panel.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The Oct 12 entry records the joint award."
+      },
+      {
+        "event": "departed",
+        "topic": "film",
+        "text": "The Departed takes Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2007",
+        "note": "The Academy lists the film as the ceremony’s Best Picture winner."
+      }
+    ]
+  },
+  {
+    "year": 2008,
+    "id": "rb-007-09",
+    "clues": [
+      {
+        "event": "yankee-stadium",
+        "topic": "sports",
+        "text": "The original Yankee Stadium hosts its last baseball game.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "The Sep 21 entry records the final game at the old park."
+      },
+      {
+        "event": "writers",
+        "topic": "tv",
+        "text": "Hollywood writers end a 100-day strike.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "The Feb 12 entry records the end of the work stoppage."
+      },
+      {
+        "event": "wii-fit",
+        "topic": "games",
+        "text": "Wii Fit brings Nintendo’s Balance Board to Europe.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo places the European rollout in April."
+      }
+    ]
+  },
+  {
+    "year": 2009,
+    "id": "rb-007-10",
+    "clues": [
+      {
+        "event": "maersk",
+        "topic": "world",
+        "text": "Somali pirates seize the Maersk Alabama.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Apr 08 entry records the cargo ship hijacking."
+      },
+      {
+        "event": "toyota-hybrid",
+        "topic": "business",
+        "text": "Toyota announces it has sold more than a million hybrids in the US.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Mar 11 entry records the company’s sales announcement."
+      },
+      {
+        "event": "slumdog",
+        "topic": "film",
+        "text": "Slumdog Millionaire wins the Oscar for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2009",
+        "note": "The Academy lists the film under the top award for this ceremony."
+      }
+    ]
+  },
+  {
+    "year": 2010,
+    "id": "rb-007-11",
+    "clues": [
+      {
+        "event": "galaxy-two",
+        "topic": "games",
+        "text": "Nintendo brings Super Mario Galaxy 2 to the Wii.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo dates the sequel to its summer lineup."
+      },
+      {
+        "event": "deepwater",
+        "topic": "world",
+        "text": "An explosion on the Deepwater Horizon rig starts a massive Gulf oil spill.",
+        "url": "https://www.history.com/a-year-in-history/2010",
+        "note": "The Apr 20 entry records the start of the spill."
+      },
+      {
+        "event": "miners",
+        "topic": "life",
+        "text": "Rescuers bring the last of 33 Chilean miners to safety after 69 days underground.",
+        "url": "https://www.history.com/a-year-in-history/2010",
+        "note": "The Oct 13 entry records the final rescue."
+      }
+    ]
+  },
+  {
+    "year": 2011,
+    "id": "rb-007-12",
+    "clues": [
+      {
+        "event": "three-ds",
+        "topic": "games",
+        "text": "Nintendo releases the 3DS with glasses-free 3D graphics.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo dates the handheld’s debut to early in the year."
+      },
+      {
+        "event": "last-shuttle",
+        "topic": "science",
+        "text": "NASA wraps up its final space shuttle mission.",
+        "url": "https://www.history.com/a-year-in-history/2011",
+        "note": "The Jul 21 entry records the program’s final mission ending."
+      },
+      {
+        "event": "william-kate",
+        "topic": "world",
+        "text": "Prince William marries Kate Middleton.",
+        "url": "https://www.history.com/a-year-in-history/2011",
+        "note": "The Apr 29 entry records the royal wedding."
+      }
+    ]
+  },
+  {
+    "year": 2012,
+    "id": "rb-007-13",
+    "clues": [
+      {
+        "event": "wallenda-falls",
+        "topic": "life",
+        "text": "Nik Wallenda crosses Niagara Falls on a tightrope.",
+        "url": "https://www.history.com/a-year-in-history/2012",
+        "note": "The Jun 15 entry records the aerialist’s crossing."
+      },
+      {
+        "event": "wii-u",
+        "topic": "games",
+        "text": "Nintendo launches the Wii U, its first high-definition home console.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo dates the new system’s launch to November."
+      },
+      {
+        "event": "sandy",
+        "topic": "world",
+        "text": "Superstorm Sandy hits the New Jersey coast.",
+        "url": "https://www.history.com/a-year-in-history/2012",
+        "note": "The Oct 29 entry records the storm’s landfall."
+      }
+    ]
+  },
+  {
+    "year": 2013,
+    "id": "rb-007-14",
+    "clues": [
+      {
+        "event": "house-cards",
+        "topic": "internet",
+        "text": "Netflix starts streaming House of Cards.",
+        "url": "https://www.history.com/a-year-in-history/2013",
+        "note": "The Feb 01 entry records the February launch."
+      },
+      {
+        "event": "snowden",
+        "topic": "tech",
+        "text": "Edward Snowden’s disclosures expose mass surveillance in the US.",
+        "url": "https://www.history.com/a-year-in-history/2013",
+        "note": "The Jun 05 entry records the public revelations."
+      },
+      {
+        "event": "benedict",
+        "topic": "world",
+        "text": "Pope Benedict XVI steps down.",
+        "url": "https://www.history.com/a-year-in-history/2013",
+        "note": "The Feb 28 entry records the date he leaves office."
+      }
+    ]
+  },
+  {
+    "year": 2014,
+    "id": "rb-007-15",
+    "clues": [
+      {
+        "event": "felipe",
+        "topic": "world",
+        "text": "Felipe VI becomes king of Spain after his father abdicates.",
+        "url": "https://www.history.com/a-year-in-history/2014",
+        "note": "The Jun 19 entry records the change of monarch."
+      },
+      {
+        "event": "mcconaughey",
+        "topic": "film",
+        "text": "Matthew McConaughey takes home an Oscar for Dallas Buyers Club.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2014",
+        "note": "The Academy identifies him as the leading actor winner."
+      },
+      {
+        "event": "mh370",
+        "topic": "life",
+        "text": "Malaysia Airlines Flight 370 vanishes with over 200 people aboard.",
+        "url": "https://www.history.com/a-year-in-history/2014",
+        "note": "The Mar 08 entry records the flight’s disappearance."
+      }
+    ]
+  },
+  {
+    "year": 2015,
+    "id": "rb-007-16",
+    "clues": [
+      {
+        "event": "one-child",
+        "topic": "world",
+        "text": "China announces plans to end its one-child policy.",
+        "url": "https://www.history.com/a-year-in-history/2015",
+        "note": "The Oct 29 entry records the policy announcement."
+      },
+      {
+        "event": "redmayne",
+        "topic": "film",
+        "text": "Eddie Redmayne wins Best Actor at the Oscars for The Theory of Everything.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2015",
+        "note": "The Academy records the leading actor award for this performance."
+      },
+      {
+        "event": "ireland",
+        "topic": "life",
+        "text": "Irish voters approve same-sex marriage in a referendum.",
+        "url": "https://www.history.com/a-year-in-history/2015",
+        "note": "The May 23 entry records the referendum result."
+      }
+    ]
+  },
+  {
+    "year": 2016,
+    "id": "rb-007-17",
+    "clues": [
+      {
+        "event": "teresa",
+        "topic": "life",
+        "text": "The Catholic Church declares Mother Teresa a saint.",
+        "url": "https://www.history.com/a-year-in-history/2016",
+        "note": "The Sep 04 entry records her canonization."
+      },
+      {
+        "event": "paris-agreement",
+        "topic": "world",
+        "text": "The Paris climate agreement enters into force.",
+        "url": "https://www.history.com/a-year-in-history/2016",
+        "note": "The Nov 04 entry records the effective date."
+      },
+      {
+        "event": "dicaprio",
+        "topic": "film",
+        "text": "Leonardo DiCaprio wins the Best Actor Oscar for The Revenant.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2016",
+        "note": "The ceremony results name DiCaprio as the leading actor winner."
+      }
+    ]
+  },
+  {
+    "year": 2017,
+    "id": "rb-007-18",
+    "clues": [
+      {
+        "event": "warriors-five",
+        "topic": "sports",
+        "text": "Golden State beats Cleveland in five games in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a four-to-one Warriors victory for the season ending that year."
+      },
+      {
+        "event": "grenfell",
+        "topic": "world",
+        "text": "Fire engulfs London’s Grenfell Tower, killing 72 people.",
+        "url": "https://www.history.com/a-year-in-history/2017",
+        "note": "The Jun 14 entry records the tower fire."
+      },
+      {
+        "event": "moonlight",
+        "topic": "film",
+        "text": "Moonlight wins Best Picture at the Academy Awards.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2017",
+        "note": "The Academy records Moonlight as the ceremony’s winning picture."
+      }
+    ]
+  },
+  {
+    "year": 2018,
+    "id": "rb-007-19",
+    "clues": [
+      {
+        "event": "lamar",
+        "topic": "music",
+        "text": "Kendrick Lamar wins the Pulitzer Prize for Music for DAMN.",
+        "url": "https://www.history.com/a-year-in-history/2018",
+        "note": "The Apr 16 entry records the prize announcement."
+      },
+      {
+        "event": "thai-cave",
+        "topic": "life",
+        "text": "Rescuers bring the last members of a Thai soccer team out of a flooded cave.",
+        "url": "https://www.history.com/a-year-in-history/2018",
+        "note": "The Jul 10 entry records the final rescues."
+      },
+      {
+        "event": "harry-meghan",
+        "topic": "world",
+        "text": "Prince Harry marries Meghan Markle.",
+        "url": "https://www.history.com/a-year-in-history/2018",
+        "note": "The May 19 entry records the wedding."
+      }
+    ]
+  },
+  {
+    "year": 2019,
+    "id": "rb-007-20",
+    "clues": [
+      {
+        "event": "akihito",
+        "topic": "world",
+        "text": "Japan’s Emperor Akihito gives up the throne.",
+        "url": "https://www.history.com/a-year-in-history/2019",
+        "note": "The Apr 30 entry records his abdication."
+      },
+      {
+        "event": "us-fourth",
+        "topic": "sports",
+        "text": "The US wins its fourth Women’s World Cup in soccer.",
+        "url": "https://www.history.com/a-year-in-history/2019",
+        "note": "The Jul 07 entry records the record title."
+      },
+      {
+        "event": "thunberg",
+        "topic": "life",
+        "text": "Time names teenage climate activist Greta Thunberg Person of the Year.",
+        "url": "https://www.history.com/a-year-in-history/2019",
+        "note": "The Dec 11 entry records the magazine’s selection."
+      }
+    ]
+  }
+]
