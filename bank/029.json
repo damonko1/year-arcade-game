@@ -6,7 +6,7 @@
       {
         "event": "nobel-patrick-white-literature-1973",
         "topic": "books",
-        "text": "Patrick White wins the Nobel Prize in Literature.",
+        "text": "Patrick White takes the literature Nobel for his epic storytelling.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1973-10-25 names Patrick White among its laureates."
       },
@@ -168,9 +168,9 @@
       {
         "event": "theatrical-jaws-3-d",
         "topic": "film",
-        "text": "Jaws 3-D makes its North American theatrical debut in July.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Jul 22, 1983 as the domestic release date for Jaws 3-D."
+        "text": "Jaws 3-D comes to North American theaters with Dennis Quaid playing Mike Brody.",
+        "url": "https://www.the-numbers.com/movie/Jaws-3-D-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 22nd, 1983."
       },
       {
         "event": "singles-k-c-the-sunshine-band-give-it-up",
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-the-santa-clause",
         "topic": "film",
-        "text": "The Santa Clause joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
-        "note": "The Numbers gives Nov 11, 1994 as the domestic release date for The Santa Clause."
+        "text": "Tim Allen plays Scott Calvin when The Santa Clause opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Santa-Clause-The-(1994)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 11th, 1994."
       }
     ]
   },
@@ -303,7 +303,7 @@
       {
         "event": "albums-the-xx-i-see-you",
         "topic": "music",
-        "text": "“I See You” takes The xx to the top of Britain’s albums chart in January.",
+        "text": "The xx land a UK No. 1 album with “I See You” in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists The xx at the top of the albums chart on 26 January 2017."
       },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-cars-3",
         "topic": "film",
-        "text": "North American moviegoers get to see Cars 3 in June.",
-        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
-        "note": "The Numbers gives Jun 16, 2017 as the domestic release date for Cars 3."
+        "text": "Owen Wilson voices Lightning McQueen again as Cars 3 opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Cars-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 16th, 2017."
       }
     ]
   },
@@ -337,7 +337,7 @@
       {
         "event": "cricket-the-west-indies-1979",
         "topic": "sports",
-        "text": "The West Indies win the men’s Cricket World Cup ahead of England.",
+        "text": "England finishes runner-up to the West Indies at the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1979 standings name The West Indies as champion and England as runner-up."
       },
@@ -519,9 +519,9 @@
       {
         "event": "emmy-thirtysomething",
         "topic": "tv",
-        "text": "Thirtysomething takes the top drama series prize at the Emmys.",
+        "text": "L.A. Law loses the Emmy for outstanding drama series to thirtysomething.",
         "url": "https://www.emmys.com/awards/nominees-winners/1988/outstanding-drama-series",
-        "note": "The Television Academy lists Thirtysomething as the 1988 winner in the drama series category."
+        "note": "The Television Academy lists Thirtysomething as the 1988 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "event-greg-louganis-wins-olympic-gold-a-day-after-injuring-hi",
@@ -560,9 +560,9 @@
       {
         "event": "theatrical-cars-2",
         "topic": "film",
-        "text": "Cars 2 arrives in North American cinemas in June.",
-        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives Jun 24, 2011 as the domestic release date for Cars 2."
+        "text": "Cars 2 races into North American theaters with Owen Wilson as Lightning McQueen.",
+        "url": "https://www.the-numbers.com/movie/Cars-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 24th, 2011."
       }
     ]
   },
@@ -600,7 +600,7 @@
       {
         "event": "nobel-john-steinbeck-literature-1962",
         "topic": "books",
-        "text": "John Steinbeck wins the Nobel Prize in Literature.",
+        "text": "The Nobel Prize in Literature honors John Steinbeck’s blend of humor and social insight.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1962-10-05 names John Steinbeck among its laureates."
       },
@@ -627,9 +627,9 @@
       {
         "event": "theatrical-malice",
         "topic": "film",
-        "text": "North American moviegoers get to see Malice in October.",
-        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
-        "note": "The Numbers gives Oct 1, 1993 as the domestic release date for Malice."
+        "text": "Alec Baldwin and Nicole Kidman star in Malice, out in North America in October.",
+        "url": "https://www.the-numbers.com/movie/Malice-(1993)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on October 1st, 1993."
       },
       {
         "event": "event-fleetwood-mac-reunites-to-play-dont-stop-for-bill-clint",
@@ -681,7 +681,7 @@
       {
         "event": "ucl-ac-milan-1963",
         "topic": "sports",
-        "text": "AC Milan beats Benfica 2–1 in the European Cup final.",
+        "text": "AC Milan edges Benfica by a goal to win the European Cup 2–1.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1962–63 row lists AC Milan as champion over Benfica, score 2–1."
       },

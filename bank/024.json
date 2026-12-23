@@ -6,7 +6,7 @@
       {
         "event": "wwomen-venus-williams-serena-williams",
         "topic": "sports",
-        "text": "Venus Williams beats Serena Williams in the women’s singles final at Wimbledon.",
+        "text": "Venus defeats Serena 7–5, 6–4 in an all-Williams Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2008 results list Venus Williams as singles champion and Serena Williams as runner-up."
       },
@@ -47,7 +47,7 @@
       {
         "event": "world-cup-uruguay-1950",
         "topic": "sports",
-        "text": "Uruguay beats Brazil 2-1 to win the men’s soccer World Cup.",
+        "text": "Uruguay defeats Brazil 2–1 to secure the men’s soccer World Cup.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1950 results list Uruguay as champion with the score Uruguay 2-1 Brazil."
       }
@@ -128,9 +128,9 @@
       {
         "event": "theatrical-beverly-hills-cop-ii",
         "topic": "film",
-        "text": "Beverly Hills Cop II joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives May 20, 1987 as the domestic release date for Beverly Hills Cop II."
+        "text": "Eddie Murphy stars in the May release of Beverly Hills Cop II in North America.",
+        "url": "https://www.the-numbers.com/movie/Beverly-Hills-Cop-II",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 20th, 1987."
       }
     ]
   },
@@ -155,9 +155,9 @@
       {
         "event": "theatrical-maleficent",
         "topic": "film",
-        "text": "Maleficent joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives May 30, 2014 as the domestic release date for Maleficent."
+        "text": "Angelina Jolie takes the title role in Maleficent’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Maleficent",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 30th, 2014."
       }
     ]
   },
@@ -168,7 +168,7 @@
       {
         "event": "mlb-cardinals-brewers",
         "topic": "sports",
-        "text": "The Brewers fall to the Cardinals in a seven-game World Series.",
+        "text": "The Brewers take the Cardinals to Game 7 but lose the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1982 series record lists a 4-3 win for the Cardinals."
       },
@@ -182,9 +182,9 @@
       {
         "event": "theatrical-firefox",
         "topic": "film",
-        "text": "Firefox opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Jun 18, 1982 as the domestic release date for Firefox."
+        "text": "Clint Eastwood stars in Firefox, a June thriller in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Firefox-(1982)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 18th, 1982."
       }
     ]
   },
@@ -195,7 +195,7 @@
       {
         "event": "usmen-lleyton-hewitt-pete-sampras",
         "topic": "sports",
-        "text": "Lleyton Hewitt takes the men’s singles title at the US Open against Pete Sampras.",
+        "text": "Lleyton Hewitt wins the last two sets 6–1 to beat Pete Sampras for the US Open title.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2001 results list Lleyton Hewitt as singles champion and Pete Sampras as runner-up."
       },
@@ -209,9 +209,9 @@
       {
         "event": "theatrical-jurassic-park-iii",
         "topic": "film",
-        "text": "The action film Jurassic Park III opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Jul 18, 2001 as the domestic release date for Jurassic Park III."
+        "text": "Jurassic Park III opens in North America with Sam Neill back as Dr. Alan Grant.",
+        "url": "https://www.the-numbers.com/movie/Jurassic-Park-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2001."
       }
     ]
   },
@@ -249,7 +249,7 @@
       {
         "event": "mlb-giants-tigers",
         "topic": "sports",
-        "text": "The Giants sweep the Tigers in the World Series.",
+        "text": "The Giants win the World Series without giving up a game to the Tigers.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2012 series record lists a 4-0 win for the Giants."
       },
@@ -303,7 +303,7 @@
       {
         "event": "usmen-pete-sampras-cedric-pioline",
         "topic": "sports",
-        "text": "Cédric Pioline loses the men’s singles final to Pete Sampras at the US Open.",
+        "text": "Pete Sampras takes the US Open without losing a set to finalist Cédric Pioline.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1993 results list Pete Sampras as singles champion and Cédric Pioline as runner-up."
       },
@@ -344,9 +344,9 @@
       {
         "event": "theatrical-trading-places",
         "topic": "film",
-        "text": "North American moviegoers get to see Trading Places in June.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Jun 8, 1983 as the domestic release date for Trading Places."
+        "text": "Trading Places pairs Dan Aykroyd with Eddie Murphy in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Trading-Places",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 8th, 1983."
       }
     ]
   },
@@ -371,9 +371,9 @@
       {
         "event": "theatrical-man-of-steel",
         "topic": "film",
-        "text": "The action film Man of Steel opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives Jun 14, 2013 as the domestic release date for Man of Steel."
+        "text": "Henry Cavill plays Clark Kent as Man of Steel arrives in North America.",
+        "url": "https://www.the-numbers.com/movie/Man-of-Steel",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 14th, 2013."
       }
     ]
   },
@@ -411,7 +411,7 @@
       {
         "event": "wwomen-venus-williams-lindsey-davenport",
         "topic": "sports",
-        "text": "Venus Williams beats Lindsay Davenport in the Wimbledon women’s singles final.",
+        "text": "Venus Williams outlasts Lindsay Davenport 9–7 in the deciding set at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2005 results list Venus Williams as singles champion and Lindsay Davenport as runner-up."
       },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-hitch",
         "topic": "film",
-        "text": "Hitch joins the February lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Feb 11, 2005 as the domestic release date for Hitch."
+        "text": "Will Smith stars in the romantic comedy Hitch, out in North America in February.",
+        "url": "https://www.the-numbers.com/movie/Hitch",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 11th, 2005."
       }
     ]
   },
@@ -479,9 +479,9 @@
       {
         "event": "theatrical-home-alone",
         "topic": "film",
-        "text": "The comedy Home Alone opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
-        "note": "The Numbers gives Nov 16, 1990 as the domestic release date for Home Alone."
+        "text": "North American moviegoers meet Macaulay Culkin’s Kevin in Home Alone.",
+        "url": "https://www.the-numbers.com/movie/Home-Alone",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 16th, 1990."
       }
     ]
   },
@@ -499,16 +499,16 @@
       {
         "event": "mlb-marlins-yankees",
         "topic": "sports",
-        "text": "The Marlins take the World Series over the Yankees, 4 games to 2.",
+        "text": "The Marlins defeat the Yankees in six games to become World Series champions.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2003 series record lists a 4-2 win for the Marlins."
       },
       {
         "event": "oscar-animation-spirited-away",
         "topic": "film",
-        "text": "The Academy names Spirited Away Best Animated Feature.",
+        "text": "Hayao Miyazaki wins the animated feature Oscar for Spirited Away.",
         "url": "https://www.oscars.org/oscars/ceremonies/2003",
-        "note": "The Academy names Spirited Away in its Best Animated Feature winning entry for the 2003 ceremony."
+        "note": "The Academy names Spirited Away in its Best Animated Feature winning entry for the 2003 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -533,9 +533,9 @@
       {
         "event": "emmy-the-west-wing",
         "topic": "tv",
-        "text": "The West Wing wins its first Emmy for Outstanding Drama Series.",
+        "text": "The West Wing wins its first drama series Emmy, beating ER and Law & Order.",
         "url": "https://www.emmys.com/awards/nominees-winners/2000/outstanding-drama-series",
-        "note": "The Television Academy lists The West Wing as the 2000 winner in the drama series category."
+        "note": "The Television Academy lists The West Wing as the 2000 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -546,7 +546,7 @@
       {
         "event": "super-bowl-kansas-city-san-francisco-25",
         "topic": "sports",
-        "text": "Kansas City beats San Francisco 25–22 at the Super Bowl in Las Vegas.",
+        "text": "Las Vegas hosts a 25–22 Super Bowl win for Kansas City over San Francisco.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 25–22 title game at Allegiant Stadium (Las Vegas) to Feb. 11, 2024."
       },
@@ -560,9 +560,9 @@
       {
         "event": "theatrical-despicable-me-4",
         "topic": "film",
-        "text": "Despicable Me 4 opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Jul 3, 2024 as the domestic release date for Despicable Me 4."
+        "text": "Despicable Me 4 returns Steve Carell’s Gru to North American screens.",
+        "url": "https://www.the-numbers.com/movie/Despicable-Me-4-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 3rd, 2024."
       }
     ]
   },

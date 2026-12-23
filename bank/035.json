@@ -6,7 +6,7 @@
       {
         "event": "f1-michael-schumacher-1994",
         "topic": "sports",
-        "text": "Michael Schumacher wins the Formula One drivers’ title with 92 points.",
+        "text": "Benetton’s Michael Schumacher clinches the F1 drivers’ championship on 92 points.",
         "url": "https://www.formula1.com/en/results/1994/drivers",
         "note": "Formula 1 ranks Michael Schumacher first with 92 points in the 1994 drivers’ table."
       },
@@ -155,9 +155,9 @@
       {
         "event": "oscar-animation-encanto",
         "topic": "film",
-        "text": "The Best Animated Feature Oscar goes to Encanto.",
+        "text": "Encanto prevails over Flee in the Academy’s animated feature category.",
         "url": "https://www.oscars.org/oscars/ceremonies/2022",
-        "note": "The Academy names Encanto in its Best Animated Feature winning entry for the 2022 ceremony."
+        "note": "The Academy names Encanto in its Best Animated Feature winning entry for the 2022 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -202,14 +202,14 @@
       {
         "event": "ucl-ajax-1995",
         "topic": "sports",
-        "text": "Ajax lifts the Champions League trophy with a 1–0 win over AC Milan.",
+        "text": "Ajax scores the only goal against AC Milan in the Champions League final.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1994–95 row lists Ajax as champion over AC Milan, score 1–0."
       },
       {
         "event": "theatrical-waterworld",
         "topic": "film",
-        "text": "July brings Waterworld to the North American box office.",
+        "text": "Waterworld makes a July 28 splash in North American theaters for Universal.",
         "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
         "note": "The Numbers gives Jul 28, 1995 as the domestic release date for Waterworld."
       }
@@ -236,9 +236,9 @@
       {
         "event": "oscar-pic-amadeus",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Amadeus.",
+        "text": "Amadeus tops The Killing Fields for the Best Picture prize at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1985",
-        "note": "The Academy names Amadeus in its Best Picture winning entry for the 1985 ceremony."
+        "note": "The Academy names Amadeus in its Best Picture winning entry for the 1985 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -256,9 +256,9 @@
       {
         "event": "oscar-pic-chicago",
         "topic": "film",
-        "text": "Chicago takes the Oscar for Best Picture.",
+        "text": "Chicago beats Gangs of New York to the Academy’s top award.",
         "url": "https://www.oscars.org/oscars/ceremonies/2003",
-        "note": "The Academy names Chicago in its Best Picture winning entry for the 2003 ceremony."
+        "note": "The Academy names Chicago in its Best Picture winning entry for the 2003 ceremony, with nominees grouped by category."
       },
       {
         "event": "event-concorde-makes-its-last-commercial-flight",
@@ -337,14 +337,14 @@
       {
         "event": "theatrical-unlawful-entry",
         "topic": "film",
-        "text": "The thriller Unlawful Entry opens in North American theaters in June.",
+        "text": "The Fox thriller Unlawful Entry opens across North America in June.",
         "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
         "note": "The Numbers gives Jun 26, 1992 as the domestic release date for Unlawful Entry."
       },
       {
         "event": "cricket-pakistan-1992",
         "topic": "sports",
-        "text": "Pakistan wins the men’s Cricket World Cup with England as runner-up.",
+        "text": "Pakistan takes the men’s Cricket World Cup while England settles for second.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1992 standings name Pakistan as champion and England as runner-up."
       }
@@ -398,7 +398,7 @@
       {
         "event": "cricket-australia-1987",
         "topic": "sports",
-        "text": "Australia wins the men’s Cricket World Cup with England as runner-up.",
+        "text": "England comes up short as Australia wins the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1987 standings name Australia as champion and England as runner-up."
       }
@@ -425,7 +425,7 @@
       {
         "event": "cricket-england-2019",
         "topic": "sports",
-        "text": "England wins the men’s Cricket World Cup with New Zealand as runner-up.",
+        "text": "England lifts the men’s Cricket World Cup, with New Zealand in second place.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 2019 standings name England as champion and New Zealand as runner-up."
       }
@@ -452,9 +452,9 @@
       {
         "event": "oscar-pic-braveheart",
         "topic": "film",
-        "text": "Braveheart takes the Oscar for Best Picture.",
+        "text": "Mel Gibson shares the Best Picture Oscar for Braveheart, beating Apollo 13.",
         "url": "https://www.oscars.org/oscars/ceremonies/1996",
-        "note": "The Academy names Braveheart in its Best Picture winning entry for the 1996 ceremony."
+        "note": "The Academy names Braveheart in its Best Picture winning entry for the 1996 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -472,7 +472,7 @@
       {
         "event": "f1-graham-hill-1968",
         "topic": "sports",
-        "text": "Graham Hill wins the Formula One drivers’ title with 48 points.",
+        "text": "Graham Hill takes Lotus to the top of the F1 drivers’ table with 48 points.",
         "url": "https://www.formula1.com/en/results/1968/drivers",
         "note": "Formula 1 ranks Graham Hill first with 48 points in the 1968 drivers’ table."
       },
@@ -553,7 +553,7 @@
       {
         "event": "theatrical-cool-runnings",
         "topic": "film",
-        "text": "Cool Runnings hits the big screen in North America in October.",
+        "text": "Disney releases Cool Runnings in North America on the first day of October.",
         "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
         "note": "The Numbers gives Oct 1, 1993 as the domestic release date for Cool Runnings."
       },
@@ -607,7 +607,7 @@
       {
         "event": "f1-lewis-hamilton-2008",
         "topic": "sports",
-        "text": "Lewis Hamilton tops Formula One’s final drivers’ standings on 98 points.",
+        "text": "Lewis Hamilton claims the Formula One crown for McLaren with 98 points.",
         "url": "https://www.formula1.com/en/results/2008/drivers",
         "note": "Formula 1 ranks Lewis Hamilton first with 98 points in the 2008 drivers’ table."
       },

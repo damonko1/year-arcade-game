@@ -20,9 +20,9 @@
       {
         "event": "oscar-pic-patton",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Patton.",
+        "text": "Patton beats Airport to the Best Picture Oscar.",
         "url": "https://www.oscars.org/oscars/ceremonies/1971",
-        "note": "The Academy names Patton in its Best Picture winning entry for the 1971 ceremony."
+        "note": "The Academy names Patton in its Best Picture winning entry for the 1971 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -47,7 +47,7 @@
       {
         "event": "summer-games-munich",
         "topic": "sports",
-        "text": "Munich welcomes athletes for the Summer Olympics.",
+        "text": "Munich hosts the Summer Games.",
         "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
         "note": "The summer host table pairs Munich with 1972."
       }
@@ -74,9 +74,9 @@
       {
         "event": "oscar-pic-the-godfather",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to The Godfather.",
+        "text": "The Godfather takes the Academy’s top prize over Cabaret.",
         "url": "https://www.oscars.org/oscars/ceremonies/1973",
-        "note": "The Academy names The Godfather in its Best Picture winning entry for the 1973 ceremony."
+        "note": "The Academy names The Godfather in its Best Picture winning entry for the 1973 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -101,7 +101,7 @@
       {
         "event": "world-cup-west-germany-1974",
         "topic": "sports",
-        "text": "West Germany beats the Netherlands 2-1 to win the men’s soccer World Cup.",
+        "text": "The Netherlands loses the men’s World Cup final 2–1 to West Germany.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1974 results list West Germany as champion with the score West Germany 2-1 Netherlands."
       }
@@ -148,7 +148,7 @@
       {
         "event": "nba2-boston-celtics-phoenix-suns",
         "topic": "sports",
-        "text": "The Boston Celtics take the NBA Finals over the Phoenix Suns, 4 games to 2.",
+        "text": "Boston clinches the NBA championship in six games against the Phoenix Suns.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Boston Celtics in the season ending in 1976."
       },
@@ -182,9 +182,9 @@
       {
         "event": "oscar-pic-rocky",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Rocky.",
+        "text": "Rocky knocks out All the President’s Men in the Oscar race for Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/1977",
-        "note": "The Academy names Rocky in its Best Picture winning entry for the 1977 ceremony."
+        "note": "The Academy names Rocky in its Best Picture winning entry for the 1977 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -202,14 +202,14 @@
       {
         "event": "oscar-pic-annie-hall",
         "topic": "film",
-        "text": "Annie Hall takes the Oscar for Best Picture.",
+        "text": "The Academy picks Annie Hall over The Goodbye Girl for Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/1978",
-        "note": "The Academy names Annie Hall in its Best Picture winning entry for the 1978 ceremony."
+        "note": "The Academy names Annie Hall in its Best Picture winning entry for the 1978 ceremony, with nominees grouped by category."
       },
       {
         "event": "world-cup-argentina-1978",
         "topic": "sports",
-        "text": "Argentina beats the Netherlands 3-1 to win the men’s soccer World Cup.",
+        "text": "Argentina puts three goals past the Netherlands to claim the men’s soccer World Cup.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1978 results list Argentina as champion with the score Argentina 3-1 Netherlands."
       }
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-airplane",
         "topic": "film",
-        "text": "Airplane! hits the big screen in North America in July.",
-        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
-        "note": "The Numbers gives Jul 4, 1980 as the domestic release date for Airplane!."
+        "text": "Leslie Nielsen plays Dr. Rumack as Airplane! lands in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Airplane",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 4th, 1980."
       }
     ]
   },
@@ -310,16 +310,16 @@
       {
         "event": "world-cup-italy-1982",
         "topic": "sports",
-        "text": "Italy beats West Germany 3-1 to win the men’s soccer World Cup.",
+        "text": "Italy defeats West Germany 3–1 in the final of the men’s World Cup.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1982 results list Italy as champion with the score Italy 3-1 West Germany."
       },
       {
         "event": "theatrical-rocky-iii",
         "topic": "film",
-        "text": "May brings Rocky III to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives May 28, 1982 as the domestic release date for Rocky III."
+        "text": "Rocky III brings Sylvester Stallone back as Rocky Balboa in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Rocky-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 28th, 1982."
       }
     ]
   },
@@ -371,9 +371,9 @@
       {
         "event": "theatrical-the-karate-kid",
         "topic": "film",
-        "text": "The Karate Kid hits the big screen in North America in June.",
-        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives Jun 22, 1984 as the domestic release date for The Karate Kid."
+        "text": "North American audiences meet Ralph Macchio’s Daniel LaRusso in The Karate Kid.",
+        "url": "https://www.the-numbers.com/movie/Karate-Kid-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 22nd, 1984."
       }
     ]
   },
@@ -425,7 +425,7 @@
       {
         "event": "world-cup-argentina-1986",
         "topic": "sports",
-        "text": "Argentina beats West Germany 3-2 to win the men’s soccer World Cup.",
+        "text": "A 3–2 win over West Germany gives Argentina the men’s World Cup title.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1986 results list Argentina as champion with the score Argentina 3-2 West Germany."
       }
@@ -445,7 +445,7 @@
       {
         "event": "wwomen-martina-navratilova-steffi-graf",
         "topic": "sports",
-        "text": "Martina Navratilova takes the women’s singles title at Wimbledon against Steffi Graf.",
+        "text": "Martina Navratilova beats Steffi Graf 7–5, 6–3 for the Wimbledon title.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1987 results list Martina Navratilova as singles champion and Steffi Graf as runner-up."
       },
@@ -479,7 +479,7 @@
       {
         "event": "summer-games-seoul",
         "topic": "sports",
-        "text": "Seoul welcomes athletes for the Summer Olympics.",
+        "text": "The Summer Olympics come to Seoul.",
         "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
         "note": "The summer host table pairs Seoul with 1988."
       }
@@ -587,9 +587,9 @@
       {
         "event": "theatrical-sister-act",
         "topic": "film",
-        "text": "May brings Sister Act to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives May 29, 1992 as the domestic release date for Sister Act."
+        "text": "Whoopi Goldberg plays Deloris in the North American release of Sister Act.",
+        "url": "https://www.the-numbers.com/movie/Sister-Act",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 29th, 1992."
       }
     ]
   },
@@ -614,9 +614,9 @@
       {
         "event": "theatrical-jurassic-park",
         "topic": "film",
-        "text": "June brings Jurassic Park to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
-        "note": "The Numbers gives Jun 11, 1993 as the domestic release date for Jurassic Park."
+        "text": "Sam Neill and Laura Dern star as Jurassic Park opens across North America.",
+        "url": "https://www.the-numbers.com/movie/Jurassic-Park-(1993)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 11th, 1993."
       }
     ]
   },
@@ -641,7 +641,7 @@
       {
         "event": "world-cup-brazil-1994",
         "topic": "sports",
-        "text": "Brazil beats Italy on penalties to win the men’s World Cup.",
+        "text": "Brazil outshoots Italy on penalties for the men’s soccer world championship.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1994 results list Brazil as champion with the score 0-0, then Brazil defeated Italy 3-2 in penalties."
       }
@@ -661,16 +661,16 @@
       {
         "event": "mlb-braves-indians",
         "topic": "sports",
-        "text": "The Indians fall to the Braves in a six-game World Series.",
+        "text": "The Braves clinch the World Series in Game 6 against Cleveland.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1995 series record lists a 4-2 win for the Braves."
       },
       {
         "event": "theatrical-batman-forever",
         "topic": "film",
-        "text": "Batman Forever makes its North American theatrical debut in June.",
-        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
-        "note": "The Numbers gives Jun 16, 1995 as the domestic release date for Batman Forever."
+        "text": "Val Kilmer wears the cape in Batman Forever’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Batman-Forever-(1995)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 16th, 1995."
       }
     ]
   }

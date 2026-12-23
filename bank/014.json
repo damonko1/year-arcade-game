@@ -20,9 +20,9 @@
       {
         "event": "theatrical-armageddon",
         "topic": "film",
-        "text": "The adventure film Armageddon opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
-        "note": "The Numbers gives Jul 1, 1998 as the domestic release date for Armageddon."
+        "text": "Bruce Willis plays Harry Stamper as Armageddon reaches North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Armageddon",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1998."
       }
     ]
   },
@@ -74,9 +74,9 @@
       {
         "event": "theatrical-ghost",
         "topic": "film",
-        "text": "Ghost joins the July lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
-        "note": "The Numbers gives Jul 13, 1990 as the domestic release date for Ghost."
+        "text": "Ghost pairs Patrick Swayze with Demi Moore in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Ghost-(1990)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 13th, 1990."
       }
     ]
   },
@@ -87,16 +87,16 @@
       {
         "event": "heritage-89",
         "topic": "heritage",
-        "text": "UNESCO puts Historic Cairo on the World Heritage List.",
+        "text": "Egypt’s Historic Cairo joins UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Historic Cairo in 1979 under site number 89."
       },
       {
         "event": "emmy-taxi",
         "topic": "tv",
-        "text": "Taxi wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Taxi beats All in the Family for its first comedy series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1979/outstanding-comedy-series",
-        "note": "The Television Academy lists Taxi as the 1979 winner in the comedy series category."
+        "note": "The Television Academy lists Taxi as the 1979 winner in the comedy series category alongside the network and fellow nominees."
       },
       {
         "event": "singles-art-garfunkel-bright-eyes",
@@ -128,9 +128,9 @@
       {
         "event": "theatrical-fast-five",
         "topic": "film",
-        "text": "The action film Fast Five opens in North American theaters in April.",
-        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives Apr 29, 2011 as the domestic release date for Fast Five."
+        "text": "Vin Diesel and Paul Walker star in Fast Five’s North American rollout.",
+        "url": "https://www.the-numbers.com/movie/Fast-Five",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 29th, 2011."
       }
     ]
   },
@@ -155,9 +155,9 @@
       {
         "event": "theatrical-furious-7",
         "topic": "film",
-        "text": "The action film Furious 7 opens in North American theaters in April.",
-        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
-        "note": "The Numbers gives Apr 3, 2015 as the domestic release date for Furious 7."
+        "text": "Furious 7 brings Vin Diesel back as Dominic Toretto in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Furious-7",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 3rd, 2015."
       }
     ]
   },
@@ -209,9 +209,9 @@
       {
         "event": "theatrical-x-men-the-last-stand",
         "topic": "film",
-        "text": "The action film X-Men: The Last Stand opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
-        "note": "The Numbers gives May 26, 2006 as the domestic release date for X-Men: The Last Stand."
+        "text": "Hugh Jackman plays Wolverine in X-Men: The Last Stand, out in North America in May.",
+        "url": "https://www.the-numbers.com/movie/X-Men-The-Last-Stand",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 26th, 2006."
       }
     ]
   },
@@ -249,7 +249,7 @@
       {
         "event": "super-bowl-baltimore-san-francisco-34",
         "topic": "sports",
-        "text": "Baltimore wins the Super Bowl with a 34–31 victory over San Francisco.",
+        "text": "Baltimore holds off San Francisco 34–31 at the Super Bowl in the Superdome.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 34–31 title game at Mercedes-Benz Superdome (New Orleans) to Feb. 3, 2013."
       },
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-despicable-me-2",
         "topic": "film",
-        "text": "Despicable Me 2 makes its North American theatrical debut in July.",
-        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives Jul 3, 2013 as the domestic release date for Despicable Me 2."
+        "text": "Steve Carell voices Gru as Despicable Me 2 opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Despicable-Me-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 3rd, 2013."
       }
     ]
   },
@@ -276,7 +276,7 @@
       {
         "event": "super-bowl-pittsburgh-minnesota-16",
         "topic": "sports",
-        "text": "Pittsburgh beats Minnesota 16–6 in the Super Bowl.",
+        "text": "Pittsburgh limits Minnesota to six points in a Super Bowl win at Tulane Stadium.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 16–6 title game at Tulane Stadium (New Orleans) to Jan. 12, 1975."
       },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-apollo-13",
         "topic": "film",
-        "text": "Apollo 13 arrives in North American cinemas in June.",
-        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
-        "note": "The Numbers gives Jun 30, 1995 as the domestic release date for Apollo 13."
+        "text": "Tom Hanks plays astronaut Jim Lovell in Apollo 13’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Apollo-13",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 30th, 1995."
       }
     ]
   },
@@ -337,9 +337,9 @@
       {
         "event": "emmy-all-in-the-family",
         "topic": "tv",
-        "text": "All in the Family wins its first Emmy for Outstanding Comedy Series.",
+        "text": "CBS lands the comedy series Emmy as All in the Family edges out Arnie.",
         "url": "https://www.emmys.com/awards/nominees-winners/1971/outstanding-comedy-series",
-        "note": "The Television Academy lists All in the Family as the 1971 winner in the comedy series category."
+        "note": "The Television Academy lists All in the Family as the 1971 winner in the comedy series category alongside the network and fellow nominees."
       },
       {
         "event": "singles-t-rex-hot-love",
@@ -357,7 +357,7 @@
       {
         "event": "super-bowl-new-york-jets-baltimore-16",
         "topic": "sports",
-        "text": "The New York Jets win the Super Bowl with a 16–7 victory over Baltimore.",
+        "text": "The Jets beat Baltimore 16–7 in Super Bowl III at Miami’s Orange Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 16–7 title game at Orange Bowl (Miami) to Jan. 12, 1969."
       },
@@ -371,9 +371,9 @@
       {
         "event": "oscar-pic-oliver",
         "topic": "film",
-        "text": "Oliver! wins Best Picture at the Oscars.",
+        "text": "Oliver! wins the Oscar for Best Picture over Funny Girl.",
         "url": "https://www.oscars.org/oscars/ceremonies/1969",
-        "note": "The Academy names Oliver! in its Best Picture winning entry for the 1969 ceremony."
+        "note": "The Academy names Oliver! in its Best Picture winning entry for the 1969 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-spider-man-3",
         "topic": "film",
-        "text": "Spider-Man 3 joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives May 4, 2007 as the domestic release date for Spider-Man 3."
+        "text": "Spider-Man 3 swings into North America with Tobey Maguire as Peter Parker.",
+        "url": "https://www.the-numbers.com/movie/Spider-Man-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 4th, 2007."
       }
     ]
   },
@@ -465,7 +465,7 @@
       {
         "event": "nba2-boston-celtics-san-francisco-warriors",
         "topic": "sports",
-        "text": "The Boston Celtics take the NBA Finals over the San Francisco Warriors, 4 games to 1.",
+        "text": "The San Francisco Warriors manage just one win against Boston in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-1 victory for the Boston Celtics in the season ending in 1964."
       },
@@ -560,9 +560,9 @@
       {
         "event": "theatrical-octopussy",
         "topic": "film",
-        "text": "Octopussy opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Jun 10, 1983 as the domestic release date for Octopussy."
+        "text": "Roger Moore plays James Bond as Octopussy reaches North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Octopussy",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 10th, 1983."
       }
     ]
   },
@@ -573,16 +573,16 @@
       {
         "event": "heritage-2",
         "topic": "heritage",
-        "text": "UNESCO puts City of Quito on the World Heritage List.",
+        "text": "UNESCO names Ecuador’s city of Quito a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of City of Quito in 1978 under site number 2."
       },
       {
         "event": "emmy-the-rockford-files",
         "topic": "tv",
-        "text": "The Rockford Files wins the Emmy for Outstanding Drama Series.",
+        "text": "The Rockford Files outdoes Columbo in the Emmy race for best drama series.",
         "url": "https://www.emmys.com/awards/nominees-winners/1978/outstanding-drama-series",
-        "note": "The Television Academy lists The Rockford Files as the 1978 winner in the drama series category."
+        "note": "The Television Academy lists The Rockford Files as the 1978 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "singles-commodores-three-times-a-lady",

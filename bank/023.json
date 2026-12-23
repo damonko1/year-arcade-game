@@ -40,7 +40,7 @@
       {
         "event": "mlb-d-backs-yankees",
         "topic": "sports",
-        "text": "The D-backs beat the Yankees in seven games to win the World Series.",
+        "text": "The Diamondbacks deny the Yankees a championship in a seven-game World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2001 series record lists a 4-3 win for the D-backs."
       },
@@ -60,7 +60,7 @@
       {
         "event": "super-bowl-tampa-bay-kansas-city-31",
         "topic": "sports",
-        "text": "Tampa Bay beats Kansas City 31–9 in the Super Bowl.",
+        "text": "Tampa Bay holds Kansas City to nine points in a Super Bowl victory in Tampa.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 31–9 title game at Raymond James Stadium (Tampa, Fla.) to Feb. 7, 2021."
       },
@@ -74,9 +74,9 @@
       {
         "event": "oscar-animation-soul",
         "topic": "film",
-        "text": "The Academy names Soul Best Animated Feature.",
+        "text": "Soul beats Onward for the Academy’s animated feature prize.",
         "url": "https://www.oscars.org/oscars/ceremonies/2021",
-        "note": "The Academy names Soul in its Best Animated Feature winning entry for the 2021 ceremony."
+        "note": "The Academy names Soul in its Best Animated Feature winning entry for the 2021 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -94,7 +94,7 @@
       {
         "event": "mlb-red-sox-dodgers",
         "topic": "sports",
-        "text": "The Red Sox beat the Dodgers in five games to win the World Series.",
+        "text": "The Red Sox dispatch the Dodgers 4–1 in the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2018 series record lists a 4-1 win for the Red Sox."
       },
@@ -168,16 +168,16 @@
       {
         "event": "super-bowl-dallas-buffalo-52",
         "topic": "sports",
-        "text": "Buffalo falls to Dallas in the Super Bowl, 52–17.",
+        "text": "Dallas overwhelms Buffalo 52–17 in the Super Bowl at the Rose Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 52–17 title game at Rose Bowl (Pasadena, Calif.) to Jan. 31, 1993."
       },
       {
         "event": "emmy-picket-fences",
         "topic": "tv",
-        "text": "Picket Fences wins its first Emmy for Outstanding Drama Series.",
+        "text": "Picket Fences beats Homefront for its first drama series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1993/outstanding-drama-series",
-        "note": "The Television Academy lists Picket Fences as the 1993 winner in the drama series category."
+        "note": "The Television Academy lists Picket Fences as the 1993 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "singles-2-unlimited-no-limit",
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-rise-of-the-planet-of-the-apes",
         "topic": "film",
-        "text": "The adventure film Rise of the Planet of the Apes opens in North American theaters in August.",
-        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives Aug 5, 2011 as the domestic release date for Rise of the Planet of the Apes."
+        "text": "North America gets Rise of the Planet of the Apes starring James Franco and Andy Serkis.",
+        "url": "https://www.the-numbers.com/movie/Rise-of-the-Planet-of-the-Apes",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 5th, 2011."
       }
     ]
   },
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-flashdance",
         "topic": "film",
-        "text": "Flashdance joins the April lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Apr 15, 1983 as the domestic release date for Flashdance."
+        "text": "Jennifer Beals plays Alex Owens in Flashdance’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Flashdance-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 15th, 1983."
       }
     ]
   },
@@ -276,7 +276,7 @@
       {
         "event": "usmen-daniil-medvedev-novak-djokovic",
         "topic": "sports",
-        "text": "Daniil Medvedev takes the men’s singles title at the US Open against Novak Djokovic.",
+        "text": "Daniil Medvedev wins all three sets 6–4 against Novak Djokovic in the US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2021 results list Daniil Medvedev as singles champion and Novak Djokovic as runner-up."
       },
@@ -303,7 +303,7 @@
       {
         "event": "heritage-91",
         "topic": "heritage",
-        "text": "UNESCO puts Rome’s historic center on the World Heritage List.",
+        "text": "UNESCO lists the historic center of Rome as a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Historic Centre of Rome, the Properties of the Holy See in that City Enjoying Extraterritorial Rights and San Paolo Fuori le Mura in 1980 under site number 91."
       },
@@ -330,7 +330,7 @@
       {
         "event": "nba2-houston-rockets-new-york-knicks",
         "topic": "sports",
-        "text": "The Houston Rockets seal the NBA title in Game 7 against the New York Knicks.",
+        "text": "Houston needs all seven games to beat the Knicks for the NBA title.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-3 victory for the Houston Rockets in the season ending in 1994."
       },
@@ -391,16 +391,16 @@
       {
         "event": "mlb-phillies-rays",
         "topic": "sports",
-        "text": "The Phillies win baseball’s World Series 4-1 against the Rays.",
+        "text": "The Phillies clinch baseball’s title in five games against the Rays.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2008 series record lists a 4-1 win for the Phillies."
       },
       {
         "event": "theatrical-mamma-mia",
         "topic": "film",
-        "text": "Mamma Mia! joins the July lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Jul 18, 2008 as the domestic release date for Mamma Mia!."
+        "text": "Meryl Streep stars as Donna when Mamma Mia! opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Mamma-Mia",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2008."
       }
     ]
   },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-beverly-hills-cop",
         "topic": "film",
-        "text": "Beverly Hills Cop joins the December lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives Dec 5, 1984 as the domestic release date for Beverly Hills Cop."
+        "text": "Eddie Murphy brings Axel Foley to North American theaters in Beverly Hills Cop.",
+        "url": "https://www.the-numbers.com/movie/Beverly-Hills-Cop",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 5th, 1984."
       }
     ]
   },
@@ -492,7 +492,7 @@
       {
         "event": "usmen-novak-djokovic-daniil-medvedev",
         "topic": "sports",
-        "text": "Novak Djokovic takes the men’s singles title at the US Open against Daniil Medvedev.",
+        "text": "Novak Djokovic claims the US Open in straight sets over Daniil Medvedev.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2023 results list Novak Djokovic as singles champion and Daniil Medvedev as runner-up."
       },
@@ -533,9 +533,9 @@
       {
         "event": "theatrical-moana",
         "topic": "film",
-        "text": "The musical Moana opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Nov 23, 2016 as the domestic release date for Moana."
+        "text": "Auliʻi Cravalho voices Moana opposite Dwayne Johnson in the film’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Moana-(2016)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 23rd, 2016."
       }
     ]
   },
@@ -546,7 +546,7 @@
       {
         "event": "wwomen-angelique-kerber-serena-williams",
         "topic": "sports",
-        "text": "Angelique Kerber beats Serena Williams in the women’s singles final at Wimbledon.",
+        "text": "Angelique Kerber wins both sets 6–3 against Serena Williams for the Wimbledon title.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2018 results list Angelique Kerber as singles champion and Serena Williams as runner-up."
       },
@@ -560,9 +560,9 @@
       {
         "event": "theatrical-mission-impossiblefallout",
         "topic": "film",
-        "text": "The action film Mission: Impossible—Fallout opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
-        "note": "The Numbers gives Jul 27, 2018 as the domestic release date for Mission: Impossible—Fallout."
+        "text": "Tom Cruise plays Ethan Hunt as Mission: Impossible – Fallout opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Mission-Impossible-Fallout",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 27th, 2018."
       }
     ]
   },
@@ -573,7 +573,7 @@
       {
         "event": "usmen-andre-agassi-todd-martin",
         "topic": "sports",
-        "text": "Andre Agassi takes the men’s singles title at the US Open against Todd Martin.",
+        "text": "Andre Agassi loses two tiebreaks but beats Todd Martin in a five-set US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1999 results list Andre Agassi as singles champion and Todd Martin as runner-up."
       },
@@ -587,9 +587,9 @@
       {
         "event": "oscar-pic-shakespeare-in-love",
         "topic": "film",
-        "text": "Shakespeare in Love takes the Oscar for Best Picture.",
+        "text": "Shakespeare in Love beats Elizabeth to win Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1999",
-        "note": "The Academy names Shakespeare in Love in its Best Picture winning entry for the 1999 ceremony."
+        "note": "The Academy names Shakespeare in Love in its Best Picture winning entry for the 1999 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -614,9 +614,9 @@
       {
         "event": "theatrical-brave",
         "topic": "film",
-        "text": "The adventure film Brave opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
-        "note": "The Numbers gives Jun 22, 2012 as the domestic release date for Brave."
+        "text": "North American audiences hear Kelly Macdonald as Merida in Brave.",
+        "url": "https://www.the-numbers.com/movie/Brave",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 22nd, 2012."
       }
     ]
   },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-city-slickers",
         "topic": "film",
-        "text": "City Slickers joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
-        "note": "The Numbers gives Jun 7, 1991 as the domestic release date for City Slickers."
+        "text": "The comedy City Slickers opens in North America with Billy Crystal as Mitch Robbins.",
+        "url": "https://www.the-numbers.com/movie/City-Slickers",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 7th, 1991."
       }
     ]
   },
@@ -668,9 +668,9 @@
       {
         "event": "theatrical-bad-boys-for-life",
         "topic": "film",
-        "text": "The action film Bad Boys For Life opens in North American theaters in January.",
-        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
-        "note": "The Numbers gives Jan 17, 2020 as the domestic release date for Bad Boys For Life."
+        "text": "Bad Boys for Life reunites Will Smith and Martin Lawrence in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Bad-Boys-For-Life-(Bad-Boys-3)-(2020)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on January 17th, 2020."
       }
     ]
   }

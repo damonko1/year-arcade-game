@@ -33,7 +33,7 @@
       {
         "event": "super-bowl-kansas-city-minnesota-23",
         "topic": "sports",
-        "text": "Kansas City beats Minnesota 23–7 in the Super Bowl.",
+        "text": "A 23–7 Super Bowl win over Minnesota gives Kansas City the title at Tulane Stadium.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 23–7 title game at Tulane Stadium (New Orleans) to Jan. 11, 1970."
       },
@@ -195,7 +195,7 @@
       {
         "event": "mlb-athletics-mets",
         "topic": "sports",
-        "text": "The Athletics take the World Series over the Mets, 4 games to 3.",
+        "text": "The Athletics deny the Mets a World Series title in Game 7.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1973 series record lists a 4-3 win for the Athletics."
       },
@@ -283,9 +283,9 @@
       {
         "event": "oscar-pic-the-sting",
         "topic": "film",
-        "text": "The Sting takes the Oscar for Best Picture.",
+        "text": "The Sting beats American Graffiti for Hollywood’s Best Picture Oscar.",
         "url": "https://www.oscars.org/oscars/ceremonies/1974",
-        "note": "The Academy names The Sting in its Best Picture winning entry for the 1974 ceremony."
+        "note": "The Academy names The Sting in its Best Picture winning entry for the 1974 ceremony, with nominees grouped by category."
       },
       {
         "event": "event-muhammad-ali-wins-the-rumble-in-the-jungle",
@@ -330,7 +330,7 @@
       {
         "event": "mlb-reds-red-sox",
         "topic": "sports",
-        "text": "The Reds beat the Red Sox in seven games to win the World Series.",
+        "text": "The Reds edge the Red Sox 4–3 in baseball’s championship series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1975 series record lists a 4-3 win for the Reds."
       },
@@ -391,7 +391,7 @@
       {
         "event": "super-bowl-pittsburgh-dallas-21",
         "topic": "sports",
-        "text": "Dallas falls to Pittsburgh in the Super Bowl, 21–17.",
+        "text": "Pittsburgh edges Dallas by four points in Miami’s Orange Bowl to win the Super Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 21–17 title game at Orange Bowl (Miami) to Jan. 18, 1976."
       },
@@ -438,7 +438,7 @@
       {
         "event": "nba2-portland-trail-blazers-philadelphia-76ers",
         "topic": "sports",
-        "text": "The Philadelphia 76ers fall to the Portland Trail Blazers in a six-game NBA Finals.",
+        "text": "Portland’s Trail Blazers claim the NBA crown over Philadelphia in Game 6.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Portland Trail Blazers in the season ending in 1977."
       },
@@ -553,7 +553,7 @@
       {
         "event": "usmen-john-mcenroe-vitas-gerulaitis",
         "topic": "sports",
-        "text": "John McEnroe takes the men’s singles title at the US Open against Vitas Gerulaitis.",
+        "text": "John McEnroe wins the US Open without dropping a set in the final against Vitas Gerulaitis.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1979 results list John McEnroe as singles champion and Vitas Gerulaitis as runner-up."
       },
@@ -587,9 +587,9 @@
       {
         "event": "oscar-pic-the-deer-hunter",
         "topic": "film",
-        "text": "The Deer Hunter takes the Oscar for Best Picture.",
+        "text": "The Deer Hunter tops Coming Home in the Academy’s Best Picture vote.",
         "url": "https://www.oscars.org/oscars/ceremonies/1979",
-        "note": "The Academy names The Deer Hunter in its Best Picture winning entry for the 1979 ceremony."
+        "note": "The Academy names The Deer Hunter in its Best Picture winning entry for the 1979 ceremony, with nominees grouped by category."
       }
     ]
   }

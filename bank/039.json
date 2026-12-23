@@ -101,7 +101,7 @@
       {
         "event": "theatrical-aquaman",
         "topic": "film",
-        "text": "Aquaman makes its North American theatrical debut in December.",
+        "text": "Warner Bros. launches Aquaman in North America on December 21.",
         "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
         "note": "The Numbers gives Dec 21, 2018 as the domestic release date for Aquaman."
       }
@@ -128,7 +128,7 @@
       {
         "event": "theatrical-mr-peabody-sherman",
         "topic": "film",
-        "text": "The adventure film Mr. Peabody & Sherman opens in North American theaters in March.",
+        "text": "Fox releases Mr. Peabody & Sherman in North American theaters on March 7.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
         "note": "The Numbers gives Mar 7, 2014 as the domestic release date for Mr. Peabody & Sherman."
       }
@@ -195,7 +195,7 @@
       {
         "event": "ucl-ac-milan-1994",
         "topic": "sports",
-        "text": "AC Milan beats Barcelona 4–0 in the Champions League final.",
+        "text": "AC Milan routs Barcelona 4–0 to take the Champions League crown.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1993–94 row lists AC Milan as champion over Barcelona, score 4–0."
       },
@@ -236,7 +236,7 @@
       {
         "event": "theatrical-ghostbusters-ii",
         "topic": "film",
-        "text": "Ghostbusters II arrives in North American cinemas in June.",
+        "text": "Ghostbusters II brings the comedy series back to North American screens in June.",
         "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
         "note": "The Numbers gives Jun 16, 1989 as the domestic release date for Ghostbusters II."
       }
@@ -263,7 +263,7 @@
       {
         "event": "cricket-india-2011",
         "topic": "sports",
-        "text": "India wins the men’s Cricket World Cup with Sri Lanka as runner-up.",
+        "text": "Sri Lanka finishes second to India in the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 2011 standings name India as champion and Sri Lanka as runner-up."
       }
@@ -310,7 +310,7 @@
       {
         "event": "theatrical-raya-and-the-last-dragon",
         "topic": "film",
-        "text": "Raya and the Last Dragon joins the March lineup at North American movie theaters.",
+        "text": "Disney’s Raya and the Last Dragon reaches North American moviegoers in early March.",
         "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
         "note": "The Numbers gives Mar 5, 2021 as the domestic release date for Raya and the Last Dragon."
       },
@@ -344,7 +344,7 @@
       {
         "event": "f1-damon-hill-1996",
         "topic": "sports",
-        "text": "Damon Hill tops Formula One’s final drivers’ standings on 97 points.",
+        "text": "Damon Hill tops Formula One’s drivers’ standings for Williams with 97 points.",
         "url": "https://www.formula1.com/en/results/1996/drivers",
         "note": "Formula 1 ranks Damon Hill first with 97 points in the 1996 drivers’ table."
       }
@@ -391,7 +391,7 @@
       {
         "event": "f1-lewis-hamilton-2017",
         "topic": "sports",
-        "text": "Lewis Hamilton tops Formula One’s final drivers’ standings on 363 points.",
+        "text": "A 363-point campaign gives Mercedes driver Lewis Hamilton the F1 crown.",
         "url": "https://www.formula1.com/en/results/2017/drivers",
         "note": "Formula 1 ranks Lewis Hamilton first with 363 points in the 2017 drivers’ table."
       },
@@ -479,7 +479,7 @@
       {
         "event": "theatrical-mission-impossible-2",
         "topic": "film",
-        "text": "Mission: Impossible 2 opens in North American theaters in May.",
+        "text": "Paramount opens Mission: Impossible 2 in North America on May 24.",
         "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
         "note": "The Numbers gives May 24, 2000 as the domestic release date for Mission: Impossible 2."
       }
@@ -499,7 +499,7 @@
       {
         "event": "steam-hades-ii",
         "topic": "games",
-        "text": "Hades II gets its full release on Steam in September.",
+        "text": "The full version of Hades II lands on Steam on September 25.",
         "url": "https://store.steampowered.com/app/1145350/",
         "note": "The Steam store lists Sep 25, 2025 as the release date for Hades II on this platform."
       },
@@ -519,7 +519,7 @@
       {
         "event": "nobel-mo-yan-literature-2012",
         "topic": "books",
-        "text": "Mo Yan wins the Nobel Prize in Literature.",
+        "text": "Mo Yan’s mix of folklore and history wins him the literature Nobel.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 2012-10-11 names Mo Yan among its laureates."
       },
@@ -560,7 +560,7 @@
       {
         "event": "theatrical-hook",
         "topic": "film",
-        "text": "The adventure film Hook opens in North American theaters in December.",
+        "text": "Hook starts its North American box office run two weeks before Christmas.",
         "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
         "note": "The Numbers gives Dec 11, 1991 as the domestic release date for Hook."
       }
@@ -641,7 +641,7 @@
       {
         "event": "theatrical-superbad",
         "topic": "film",
-        "text": "Superbad makes its North American theatrical debut in August.",
+        "text": "Sony gives the comedy Superbad an August 17 opening in North America.",
         "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
         "note": "The Numbers gives Aug 17, 2007 as the domestic release date for Superbad."
       }
@@ -668,7 +668,7 @@
       {
         "event": "theatrical-robocop-2",
         "topic": "film",
-        "text": "The action film RoboCop 2 opens in North American theaters in June.",
+        "text": "Orion Pictures brings RoboCop 2 to North America in June.",
         "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
         "note": "The Numbers gives Jun 22, 1990 as the domestic release date for RoboCop 2."
       }
@@ -695,7 +695,7 @@
       {
         "event": "cricket-australia-2015",
         "topic": "sports",
-        "text": "Australia wins the men’s Cricket World Cup with New Zealand as runner-up.",
+        "text": "Australia tops New Zealand for the men’s cricket world championship.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 2015 standings name Australia as champion and New Zealand as runner-up."
       }

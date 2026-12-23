@@ -13,9 +13,9 @@
       {
         "event": "theatrical-robots",
         "topic": "film",
-        "text": "The adventure film Robots opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Mar 11, 2005 as the domestic release date for Robots."
+        "text": "Ewan McGregor voices Rodney Copperbottom as Robots opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Robots-(2005)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 11th, 2005."
       },
       {
         "event": "event-angela-merkel-takes-office-as-german-chancellor",
@@ -121,7 +121,7 @@
       {
         "event": "f1-emerson-fittipaldi-1972",
         "topic": "sports",
-        "text": "61 points give Emerson Fittipaldi the Formula One drivers’ crown.",
+        "text": "Lotus driver Emerson Fittipaldi claims the Formula One title with 61 points.",
         "url": "https://www.formula1.com/en/results/1972/drivers",
         "note": "Formula 1 ranks Emerson Fittipaldi first with 61 points in the 1972 drivers’ table."
       },
@@ -175,7 +175,7 @@
       {
         "event": "f1-alberto-ascari-1953",
         "topic": "sports",
-        "text": "Alberto Ascari wins the Formula One drivers’ title with 34.5 points.",
+        "text": "Ferrari’s Alberto Ascari takes the F1 championship with 34½ points.",
         "url": "https://www.formula1.com/en/results/1953/drivers",
         "note": "Formula 1 ranks Alberto Ascari first with 34.5 points in the 1953 drivers’ table."
       },
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-click",
         "topic": "film",
-        "text": "Click joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
-        "note": "The Numbers gives Jun 23, 2006 as the domestic release date for Click."
+        "text": "Click brings Adam Sandler and Kate Beckinsale to North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Click-(2006)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 23rd, 2006."
       }
     ]
   },
@@ -357,7 +357,7 @@
       {
         "event": "f1-michael-schumacher-2002",
         "topic": "sports",
-        "text": "Michael Schumacher wins the Formula One drivers’ title with 144 points.",
+        "text": "Michael Schumacher racks up 144 points on his way to the F1 title for Ferrari.",
         "url": "https://www.formula1.com/en/results/2002/drivers",
         "note": "Formula 1 ranks Michael Schumacher first with 144 points in the 2002 drivers’ table."
       },
@@ -425,7 +425,7 @@
       {
         "event": "rugby-new-zealand-2015",
         "topic": "sports",
-        "text": "New Zealand beats Australia 34–17 in the men’s Rugby World Cup final.",
+        "text": "New Zealand doubles Australia’s score in a 34–17 men’s Rugby World Cup win.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 2015 final lists New Zealand as the winner by 34–17 over Australia."
       }
@@ -445,7 +445,7 @@
       {
         "event": "ucl-ajax-1971",
         "topic": "sports",
-        "text": "Ajax lifts the European Cup trophy with a 2–0 win over Panathinaikos.",
+        "text": "Ajax holds Panathinaikos scoreless to take the European Cup 2–0.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1970–71 row lists Ajax as champion over Panathinaikos, score 2–0."
       },
@@ -479,9 +479,9 @@
       {
         "event": "theatrical-dick-tracy",
         "topic": "film",
-        "text": "North American moviegoers get to see Dick Tracy in June.",
-        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
-        "note": "The Numbers gives Jun 15, 1990 as the domestic release date for Dick Tracy."
+        "text": "Warren Beatty plays the title detective in Dick Tracy’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Dick-Tracy",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 15th, 1990."
       }
     ]
   },
@@ -526,9 +526,9 @@
       {
         "event": "theatrical-the-four-seasons",
         "topic": "film",
-        "text": "The comedy The Four Seasons opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
-        "note": "The Numbers gives May 22, 1981 as the domestic release date for The Four Seasons."
+        "text": "Alan Alda stars in the comedy The Four Seasons, out in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Four-Seasons-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 22nd, 1981."
       },
       {
         "event": "event-ronald-reagan-picks-sandra-day-oconnor-for-the-supreme",
@@ -607,16 +607,16 @@
       {
         "event": "nobel-physics-2000",
         "topic": "science",
-        "text": "The invention of the integrated circuit earns Nobel recognition in Physics.",
+        "text": "Jack Kilby shares the Nobel Prize in Physics for his role in inventing the integrated circuit.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The 2000-10-10 prize citation for Physics credits the invention of the integrated circuit."
       },
       {
         "event": "theatrical-dinosaur",
         "topic": "film",
-        "text": "The adventure film Dinosaur opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
-        "note": "The Numbers gives May 19, 2000 as the domestic release date for Dinosaur."
+        "text": "D.B. Sweeney voices Aladar when Dinosaur reaches North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Dinosaur",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2000."
       }
     ]
   },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-fletch",
         "topic": "film",
-        "text": "May brings Fletch to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
-        "note": "The Numbers gives May 31, 1985 as the domestic release date for Fletch."
+        "text": "Chevy Chase takes the title role as Fletch opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Fletch",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 31st, 1985."
       }
     ]
   },
@@ -661,16 +661,16 @@
       {
         "event": "f1-sebastian-vettel-2010",
         "topic": "sports",
-        "text": "Sebastian Vettel wins the Formula One drivers’ title with 256 points.",
+        "text": "Sebastian Vettel leads the final Formula One standings with 256 points.",
         "url": "https://www.formula1.com/en/results/2010/drivers",
         "note": "Formula 1 ranks Sebastian Vettel first with 256 points in the 2010 drivers’ table."
       },
       {
         "event": "theatrical-iron-man-2",
         "topic": "film",
-        "text": "Iron Man 2 joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
-        "note": "The Numbers gives May 7, 2010 as the domestic release date for Iron Man 2."
+        "text": "Iron Man 2 arrives in North America with Sam Rockwell as Justin Hammer.",
+        "url": "https://www.the-numbers.com/movie/Iron-Man-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 7th, 2010."
       }
     ]
   },

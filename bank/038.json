@@ -74,7 +74,7 @@
       {
         "event": "theatrical-eternals",
         "topic": "film",
-        "text": "Eternals opens in North American theaters in November.",
+        "text": "Disney releases Eternals theatrically in North America on November 5.",
         "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
         "note": "The Numbers gives Nov 5, 2021 as the domestic release date for Eternals."
       }
@@ -121,7 +121,7 @@
       {
         "event": "theatrical-outbreak",
         "topic": "film",
-        "text": "Outbreak hits the big screen in North America in March.",
+        "text": "Outbreak starts its North American run as a March thriller from Warner Bros.",
         "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
         "note": "The Numbers gives Mar 10, 1995 as the domestic release date for Outbreak."
       },
@@ -229,14 +229,14 @@
       {
         "event": "f1-mika-hakkinen-1998",
         "topic": "sports",
-        "text": "100 points give Mika Häkkinen the Formula One drivers’ crown.",
+        "text": "Mika Häkkinen hits 100 points to finish first in Formula One for McLaren.",
         "url": "https://www.formula1.com/en/results/1998/drivers",
         "note": "Formula 1 ranks Mika Häkkinen first with 100 points in the 1998 drivers’ table."
       },
       {
         "event": "theatrical-rush-hour",
         "topic": "film",
-        "text": "North American moviegoers get to see Rush Hour in September.",
+        "text": "New Line opens the action movie Rush Hour in North America on September 18.",
         "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
         "note": "The Numbers gives Sep 18, 1998 as the domestic release date for Rush Hour."
       }
@@ -290,7 +290,7 @@
       {
         "event": "theatrical-commando",
         "topic": "film",
-        "text": "Commando joins the October lineup at North American movie theaters.",
+        "text": "Fox brings Commando to North American screens in early October.",
         "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
         "note": "The Numbers gives Oct 4, 1985 as the domestic release date for Commando."
       }
@@ -344,7 +344,7 @@
       {
         "event": "theatrical-lucy",
         "topic": "film",
-        "text": "Lucy makes its North American theatrical debut in July.",
+        "text": "Lucy joins Universal’s North American action lineup on July 25.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
         "note": "The Numbers gives Jul 25, 2014 as the domestic release date for Lucy."
       }
@@ -371,7 +371,7 @@
       {
         "event": "theatrical-shutter-island",
         "topic": "film",
-        "text": "Shutter Island joins the February lineup at North American movie theaters.",
+        "text": "Paramount rolls out the thriller Shutter Island in North America on February 19.",
         "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
         "note": "The Numbers gives Feb 19, 2010 as the domestic release date for Shutter Island."
       }
@@ -398,7 +398,7 @@
       {
         "event": "theatrical-the-living-daylights",
         "topic": "film",
-        "text": "The Living Daylights makes its North American theatrical debut in July.",
+        "text": "The Living Daylights closes out July with its North American release.",
         "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
         "note": "The Numbers gives Jul 31, 1987 as the domestic release date for The Living Daylights."
       }
@@ -445,14 +445,14 @@
       {
         "event": "steam-satisfactory",
         "topic": "games",
-        "text": "Satisfactory gets its full release on Steam in September.",
+        "text": "Satisfactory leaves early access on Steam on September 10.",
         "url": "https://store.steampowered.com/app/526870/",
         "note": "The Steam store lists Sep 10, 2024 as the release date for Satisfactory on this platform."
       },
       {
         "event": "theatrical-sonic-the-hedgehog-3",
         "topic": "film",
-        "text": "The adventure film Sonic the Hedgehog 3 opens in North American theaters in December.",
+        "text": "Paramount sends Sonic the Hedgehog 3 into North American cinemas five days before Christmas.",
         "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
         "note": "The Numbers gives Dec 20, 2024 as the domestic release date for Sonic the Hedgehog 3."
       }
@@ -472,7 +472,7 @@
       {
         "event": "ucl-psv-1988",
         "topic": "sports",
-        "text": "PSV beats Benfica on penalties in the European Cup final.",
+        "text": "A shootout gives PSV the European Cup over Benfica.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1987–88 row lists PSV as champion over Benfica, score 0–0 (6–5)."
       },
@@ -492,7 +492,7 @@
       {
         "event": "theatrical-my-girl",
         "topic": "film",
-        "text": "The comedy My Girl opens in North American theaters in November.",
+        "text": "My Girl begins its North American theatrical run in late November.",
         "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
         "note": "The Numbers gives Nov 27, 1991 as the domestic release date for My Girl."
       },
@@ -526,14 +526,14 @@
       {
         "event": "theatrical-inspector-gadget",
         "topic": "film",
-        "text": "Inspector Gadget hits the big screen in North America in July.",
+        "text": "Disney releases the adventure Inspector Gadget in North America on July 23.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
         "note": "The Numbers gives Jul 23, 1999 as the domestic release date for Inspector Gadget."
       },
       {
         "event": "rugby-australia-1999",
         "topic": "sports",
-        "text": "Australia beats France 35–12 in the men’s Rugby World Cup final.",
+        "text": "Australia claims the men’s Rugby World Cup with a 35–12 victory over France.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 1999 final lists Australia as the winner by 35–12 over France."
       }
@@ -634,7 +634,7 @@
       {
         "event": "f1-sebastian-vettel-2012",
         "topic": "sports",
-        "text": "Sebastian Vettel wins the Formula One drivers’ title with 281 points.",
+        "text": "Red Bull’s Sebastian Vettel captures the F1 title with a 281-point season.",
         "url": "https://www.formula1.com/en/results/2012/drivers",
         "note": "Formula 1 ranks Sebastian Vettel first with 281 points in the 2012 drivers’ table."
       },
@@ -688,7 +688,7 @@
       {
         "event": "theatrical-bronco-billy",
         "topic": "film",
-        "text": "Bronco Billy makes its North American theatrical debut in June.",
+        "text": "Bronco Billy rides into North American cinemas for Warner Bros. in June.",
         "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
         "note": "The Numbers gives Jun 11, 1980 as the domestic release date for Bronco Billy."
       },

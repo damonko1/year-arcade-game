@@ -6,7 +6,7 @@
       {
         "event": "wmen-goran-ivanisevic-pat-rafter",
         "topic": "sports",
-        "text": "Goran Ivanišević takes the men’s singles title at Wimbledon against Pat Rafter.",
+        "text": "Goran Ivanišević wins a five-set Wimbledon thriller over Pat Rafter, 9–7 in the fifth.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 2001 results list Goran Ivanišević as singles champion and Pat Rafter as runner-up."
       },
@@ -40,7 +40,7 @@
       {
         "event": "super-bowl-denver-green-bay-31",
         "topic": "sports",
-        "text": "Denver beats Green Bay 31–24 at the Super Bowl in San Diego.",
+        "text": "A 31–24 victory over Green Bay gives Denver the Super Bowl in San Diego.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 31–24 title game at Qualcomm Stadium (San Diego) to Jan. 25, 1998."
       },
@@ -74,9 +74,9 @@
       {
         "event": "theatrical-a-time-to-kill",
         "topic": "film",
-        "text": "A Time to Kill makes its North American theatrical debut in July.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Jul 24, 1996 as the domestic release date for A Time to Kill."
+        "text": "Sandra Bullock and Samuel L. Jackson star as A Time to Kill opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Time-to-Kill-A-(1996)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1996."
       }
     ]
   },
@@ -87,7 +87,7 @@
       {
         "event": "wmen-john-mcenroe-borg",
         "topic": "sports",
-        "text": "John McEnroe beats Björn Borg in the men’s singles final at Wimbledon.",
+        "text": "John McEnroe takes two tiebreaks to beat Björn Borg for the Wimbledon title.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1981 results list John McEnroe as singles champion and Borg as runner-up."
       },
@@ -114,7 +114,7 @@
       {
         "event": "usmen-ivan-lendl-miloslav-mecir",
         "topic": "sports",
-        "text": "Ivan Lendl takes the men’s singles title at the US Open against Miloslav Mečíř.",
+        "text": "Ivan Lendl finishes the US Open final with a 6–0 set against Miloslav Mečíř.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1986 results list Ivan Lendl as singles champion and Miloslav Mečíř as runner-up."
       },
@@ -128,9 +128,9 @@
       {
         "event": "theatrical-back-to-school",
         "topic": "film",
-        "text": "Back to School makes its North American theatrical debut in June.",
-        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
-        "note": "The Numbers gives Jun 13, 1986 as the domestic release date for Back to School."
+        "text": "Rodney Dangerfield plays Thornton Melon in Back to School on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Back-to-School",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 13th, 1986."
       }
     ]
   },
@@ -168,7 +168,7 @@
       {
         "event": "nba2-chicago-bulls-portland-trail-blazers",
         "topic": "sports",
-        "text": "The Portland Trail Blazers fall to the Chicago Bulls in a six-game NBA Finals.",
+        "text": "The Bulls put away Portland in Game 6 to become NBA champions.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1992."
       },
@@ -222,7 +222,7 @@
       {
         "event": "wwomen-petra-kvitova-eugenie-bouchard",
         "topic": "sports",
-        "text": "Eugenie Bouchard loses the women’s singles final to Petra Kvitová at Wimbledon.",
+        "text": "Petra Kvitová drops only three games in her Wimbledon win over Eugenie Bouchard.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2014 results list Petra Kvitová as singles champion and Eugenie Bouchard as runner-up."
       },
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-us",
         "topic": "film",
-        "text": "Us joins the March lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
-        "note": "The Numbers gives Mar 22, 2019 as the domestic release date for Us."
+        "text": "Lupita Nyong’o plays two roles in Us, a March horror release in North America.",
+        "url": "https://www.the-numbers.com/movie/Us-(2019)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 22nd, 2019."
       }
     ]
   },
@@ -276,7 +276,7 @@
       {
         "event": "heritage-251",
         "topic": "heritage",
-        "text": "UNESCO adds Agra Fort to its World Heritage List.",
+        "text": "UNESCO adds India’s Agra Fort to its roster of World Heritage sites.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Agra Fort in 1983 under site number 251."
       },
@@ -330,16 +330,16 @@
       {
         "event": "wmen-andre-agassi-ivanisevic",
         "topic": "sports",
-        "text": "Andre Agassi takes the men’s singles title at Wimbledon against Goran Ivanišević.",
+        "text": "Andre Agassi edges Goran Ivanišević 6–4 in the fifth set to win Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1992 results list Andre Agassi as singles champion and Ivanisevic as runner-up."
       },
       {
         "event": "theatrical-unforgiven",
         "topic": "film",
-        "text": "Unforgiven makes its North American theatrical debut in August.",
-        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives Aug 7, 1992 as the domestic release date for Unforgiven."
+        "text": "Unforgiven opens in North America with Clint Eastwood as William Munny.",
+        "url": "https://www.the-numbers.com/movie/Unforgiven",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 7th, 1992."
       },
       {
         "event": "singles-wet-wet-wet-goodnight-girl",
@@ -357,7 +357,7 @@
       {
         "event": "wwomen-venus-williams-marion-bartoli-fra",
         "topic": "sports",
-        "text": "Venus Williams beats Marion Bartoli in the Wimbledon women’s singles final.",
+        "text": "Venus Williams beats Marion Bartoli 6–4, 6–1 for the Wimbledon singles trophy.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2007 results list Venus Williams as singles champion and Marion Bartoli as runner-up."
       },
@@ -371,9 +371,9 @@
       {
         "event": "theatrical-knocked-up",
         "topic": "film",
-        "text": "The romantic comedy Knocked Up opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Jun 1, 2007 as the domestic release date for Knocked Up."
+        "text": "Seth Rogen and Katherine Heigl star in Knocked Up’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Knocked-Up",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 1st, 2007."
       }
     ]
   },
@@ -384,7 +384,7 @@
       {
         "event": "usmen-mats-wilander-ivan-lendl",
         "topic": "sports",
-        "text": "Mats Wilander takes the men’s singles title at the US Open against Ivan Lendl.",
+        "text": "Mats Wilander outlasts Ivan Lendl over five sets in the US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1988 results list Mats Wilander as singles champion and Ivan Lendl as runner-up."
       },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-staying-alive",
         "topic": "film",
-        "text": "The drama Staying Alive opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Jul 15, 1983 as the domestic release date for Staying Alive."
+        "text": "John Travolta returns as Tony Manero in Staying Alive in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Staying-Alive",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 15th, 1983."
       }
     ]
   },
@@ -452,9 +452,9 @@
       {
         "event": "theatrical-deep-impact",
         "topic": "film",
-        "text": "Deep Impact joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
-        "note": "The Numbers gives May 8, 1998 as the domestic release date for Deep Impact."
+        "text": "Deep Impact opens in North America with Robert Duvall and Téa Leoni in the cast.",
+        "url": "https://www.the-numbers.com/movie/Deep-Impact",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 8th, 1998."
       }
     ]
   },
@@ -479,9 +479,9 @@
       {
         "event": "theatrical-dragnet",
         "topic": "film",
-        "text": "Dragnet hits the big screen in North America in June.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Jun 26, 1987 as the domestic release date for Dragnet."
+        "text": "Dan Aykroyd plays Friday alongside Tom Hanks in Dragnet’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Dragnet",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1987."
       }
     ]
   },
@@ -492,7 +492,7 @@
       {
         "event": "wwomen-simona-halep-serena-williams",
         "topic": "sports",
-        "text": "Simona Halep beats Serena Williams in the women’s singles final at Wimbledon.",
+        "text": "Simona Halep claims Wimbledon with a 6–2, 6–2 win over Serena Williams.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2019 results list Simona Halep as singles champion and Serena Williams as runner-up."
       },
@@ -506,9 +506,9 @@
       {
         "event": "theatrical-jumanji-the-next-level",
         "topic": "film",
-        "text": "The adventure film Jumanji: The Next Level opens in North American theaters in December.",
-        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
-        "note": "The Numbers gives Dec 13, 2019 as the domestic release date for Jumanji: The Next Level."
+        "text": "Dwayne Johnson plays Bravestone as Jumanji: The Next Level opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Jumanji-The-Next-Level-(2019)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 13th, 2019."
       }
     ]
   },
@@ -553,16 +553,16 @@
       {
         "event": "super-bowl-new-york-giants-denver-39",
         "topic": "sports",
-        "text": "The New York Giants win the Super Bowl with a 39–20 victory over Denver.",
+        "text": "The New York Giants score 39 against Denver to win the Super Bowl at the Rose Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 39–20 title game at Rose Bowl (Pasadena, Calif.) to Jan. 25, 1987."
       },
       {
         "event": "theatrical-la-bamba",
         "topic": "film",
-        "text": "La Bamba opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Jul 24, 1987 as the domestic release date for La Bamba."
+        "text": "Lou Diamond Phillips portrays Ritchie Valens in La Bamba, out in North America in July.",
+        "url": "https://www.the-numbers.com/movie/Bamba-La-(1987)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1987."
       }
     ]
   },
@@ -573,7 +573,7 @@
       {
         "event": "wmen-pat-cash-lendl",
         "topic": "sports",
-        "text": "Pat Cash beats Ivan Lendl in the Wimbledon men’s singles final.",
+        "text": "Pat Cash takes the opening tiebreak and wins Wimbledon in three sets over Ivan Lendl.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1987 results list Pat Cash as singles champion and Lendl as runner-up."
       },

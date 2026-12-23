@@ -60,16 +60,16 @@
       {
         "event": "usmen-jannik-sinner-taylor-fritz",
         "topic": "sports",
-        "text": "Jannik Sinner beats Taylor Fritz in the men’s singles final at the US Open.",
+        "text": "Jannik Sinner seals the US Open title with a 7–5 third set against Taylor Fritz.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2024 results list Jannik Sinner as singles champion and Taylor Fritz as runner-up."
       },
       {
         "event": "emmy-shogun",
         "topic": "tv",
-        "text": "Shōgun wins the Emmy for Outstanding Drama Series.",
+        "text": "FX takes the drama series Emmy with Shōgun, beating The Crown.",
         "url": "https://www.emmys.com/awards/nominees-winners/2024/outstanding-drama-series",
-        "note": "The Television Academy lists Shōgun as the 2024 winner in the drama series category."
+        "note": "The Television Academy lists Shōgun as the 2024 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "singles-sabrina-carpenter-espresso",
@@ -101,9 +101,9 @@
       {
         "event": "emmy-veep",
         "topic": "tv",
-        "text": "Veep wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Veep edges out Modern Family in the race for the comedy series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2015/outstanding-comedy-series",
-        "note": "The Television Academy lists Veep as the 2015 winner in the comedy series category."
+        "note": "The Television Academy lists Veep as the 2015 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -114,7 +114,7 @@
       {
         "event": "heritage-231",
         "topic": "heritage",
-        "text": "UNESCO adds Red Fort Complex to its World Heritage List.",
+        "text": "India’s Red Fort Complex becomes a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Red Fort Complex in 2007 under site number 231."
       },
@@ -148,16 +148,16 @@
       {
         "event": "super-bowl-kansas-city-philadelphia-38",
         "topic": "sports",
-        "text": "Kansas City wins the Super Bowl with a 38–35 victory over Philadelphia.",
+        "text": "Kansas City edges Philadelphia by three points in the Super Bowl in Arizona.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 38–35 title game at State Farm Stadium (Glendale, Ariz.) to Feb. 12, 2023."
       },
       {
         "event": "theatrical-sound-of-freedom",
         "topic": "film",
-        "text": "Sound of Freedom makes its North American theatrical debut in July.",
-        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
-        "note": "The Numbers gives Jul 4, 2023 as the domestic release date for Sound of Freedom."
+        "text": "Sound of Freedom opens in North America on July 4 with Jim Caviezel as Ballard.",
+        "url": "https://www.the-numbers.com/movie/Sound-of-Freedom-(2023)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 4th, 2023."
       }
     ]
   },
@@ -182,9 +182,9 @@
       {
         "event": "emmy-northern-exposure",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Drama Series goes to Northern Exposure.",
+        "text": "Northern Exposure brings home the drama series Emmy for CBS.",
         "url": "https://www.emmys.com/awards/nominees-winners/1992/outstanding-drama-series",
-        "note": "The Television Academy lists Northern Exposure as the 1992 winner in the drama series category."
+        "note": "The Television Academy lists Northern Exposure as the 1992 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -222,7 +222,7 @@
       {
         "event": "usmen-boris-becker-ivan-lendl",
         "topic": "sports",
-        "text": "Boris Becker beats Ivan Lendl in the men’s singles final at the US Open.",
+        "text": "Boris Becker wins two tiebreaks on his way past Ivan Lendl in the US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1989 results list Boris Becker as singles champion and Ivan Lendl as runner-up."
       },
@@ -236,9 +236,9 @@
       {
         "event": "oscar-actor-rain-man",
         "topic": "film",
-        "text": "Dustin Hoffman takes Best Actor at the Oscars for Rain Man.",
+        "text": "Rain Man brings Dustin Hoffman the Academy Award for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1989",
-        "note": "The Academy names Rain Man in its Best Actor winning entry for the 1989 ceremony."
+        "note": "The Academy names Rain Man in its Best Actor winning entry for the 1989 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -256,16 +256,16 @@
       {
         "event": "super-bowl-san-francisco-miami-38",
         "topic": "sports",
-        "text": "San Francisco wins the Super Bowl with a 38–16 victory over Miami.",
+        "text": "San Francisco beats Miami 38–16 in a Super Bowl played at Stanford Stadium.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 38–16 title game at Stanford (Calif.) Stadium to Jan. 20, 1985."
       },
       {
         "event": "theatrical-cocoon",
         "topic": "film",
-        "text": "The comedy Cocoon opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
-        "note": "The Numbers gives Jun 21, 1985 as the domestic release date for Cocoon."
+        "text": "North American theaters release Cocoon, featuring Barret Oliver as David.",
+        "url": "https://www.the-numbers.com/movie/Cocoon",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 21st, 1985."
       }
     ]
   },
@@ -290,9 +290,9 @@
       {
         "event": "emmy-the-practice",
         "topic": "tv",
-        "text": "The Practice wins its first Emmy for Outstanding Drama Series.",
+        "text": "The Practice beats Law & Order for its first top drama win at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1998/outstanding-drama-series",
-        "note": "The Television Academy lists The Practice as the 1998 winner in the drama series category."
+        "note": "The Television Academy lists The Practice as the 1998 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -310,7 +310,7 @@
       {
         "event": "mlb-marlins-indians",
         "topic": "sports",
-        "text": "The Marlins take the World Series over the Indians, 4 games to 3.",
+        "text": "The Marlins win a seven-game World Series against Cleveland.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1997 series record lists a 4-3 win for the Marlins."
       },
@@ -337,16 +337,16 @@
       {
         "event": "super-bowl-kansas-city-san-francisco-31",
         "topic": "sports",
-        "text": "Kansas City beats San Francisco 31–20 at the Super Bowl in Miami.",
+        "text": "A 31–20 win against San Francisco gives Kansas City the Super Bowl at Hard Rock Stadium.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 31–20 title game at Hard Rock Stadium (Miami) to Feb. 2, 2020."
       },
       {
         "event": "emmy-schitts-creek",
         "topic": "tv",
-        "text": "Schitt’s Creek takes the top comedy series prize at the Emmys.",
+        "text": "Pop TV’s Schitt’s Creek wins the comedy series Emmy over Dead to Me.",
         "url": "https://www.emmys.com/awards/nominees-winners/2020/outstanding-comedy-series",
-        "note": "The Television Academy lists Schitt’s Creek as the 2020 winner in the comedy series category."
+        "note": "The Television Academy lists Schitt’s Creek as the 2020 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -357,7 +357,7 @@
       {
         "event": "wmen-boris-becker-edberg",
         "topic": "sports",
-        "text": "Boris Becker takes the men’s singles title at Wimbledon against Stefan Edberg.",
+        "text": "Boris Becker opens the Wimbledon final 6–0 and beats Stefan Edberg in three sets.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1989 results list Boris Becker as singles champion and Edberg as runner-up."
       },
@@ -398,9 +398,9 @@
       {
         "event": "theatrical-superman-ii",
         "topic": "film",
-        "text": "The adventure film Superman II opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
-        "note": "The Numbers gives Jun 19, 1981 as the domestic release date for Superman II."
+        "text": "Christopher Reeve returns to North American screens in Superman II.",
+        "url": "https://www.the-numbers.com/movie/Superman-II",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 19th, 1981."
       }
     ]
   },
@@ -425,9 +425,9 @@
       {
         "event": "emmy-30-rock",
         "topic": "tv",
-        "text": "30 Rock wins its first Emmy for Outstanding Comedy Series.",
+        "text": "30 Rock claims its first Emmy as best comedy series in a contest with The Office.",
         "url": "https://www.emmys.com/awards/nominees-winners/2007/outstanding-comedy-series",
-        "note": "The Television Academy lists 30 Rock as the 2007 winner in the comedy series category."
+        "note": "The Television Academy lists 30 Rock as the 2007 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -452,9 +452,9 @@
       {
         "event": "theatrical-the-da-vinci-code",
         "topic": "film",
-        "text": "The Da Vinci Code opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
-        "note": "The Numbers gives May 19, 2006 as the domestic release date for The Da Vinci Code."
+        "text": "Tom Hanks stars as Robert Langdon in The Da Vinci Code’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Da-Vinci-Code-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2006."
       }
     ]
   },
@@ -465,7 +465,7 @@
       {
         "event": "nba2-los-angeles-lakers-orlando-magic",
         "topic": "sports",
-        "text": "The Los Angeles Lakers seal the NBA title in Game 5 against the Orlando Magic.",
+        "text": "The Orlando Magic last five games against the Lakers in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-1 victory for the Los Angeles Lakers in the season ending in 2009."
       },
@@ -506,9 +506,9 @@
       {
         "event": "emmy-everybody-loves-raymond",
         "topic": "tv",
-        "text": "Everybody Loves Raymond wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Everybody Loves Raymond beats Friends for its first comedy series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2003/outstanding-comedy-series",
-        "note": "The Television Academy lists Everybody Loves Raymond as the 2003 winner in the comedy series category."
+        "note": "The Television Academy lists Everybody Loves Raymond as the 2003 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -546,7 +546,7 @@
       {
         "event": "usmen-stan-wawrinka-novak-djokovic",
         "topic": "sports",
-        "text": "Stan Wawrinka takes the men’s singles title at the US Open against Novak Djokovic.",
+        "text": "Stan Wawrinka drops the opening set but beats Novak Djokovic to win the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2016 results list Stan Wawrinka as singles champion and Novak Djokovic as runner-up."
       },
@@ -560,9 +560,9 @@
       {
         "event": "oscar-pic-spotlight",
         "topic": "film",
-        "text": "Spotlight takes the Oscar for Best Picture.",
+        "text": "The Academy votes Spotlight Best Picture over The Big Short.",
         "url": "https://www.oscars.org/oscars/ceremonies/2016",
-        "note": "The Academy names Spotlight in its Best Picture winning entry for the 2016 ceremony."
+        "note": "The Academy names Spotlight in its Best Picture winning entry for the 2016 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -614,9 +614,9 @@
       {
         "event": "emmy-hacks",
         "topic": "tv",
-        "text": "Hacks takes the top comedy series prize at the Emmys.",
+        "text": "Hacks beats The Bear to win the Emmy for best comedy series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2024/outstanding-comedy-series",
-        "note": "The Television Academy lists Hacks as the 2024 winner in the comedy series category."
+        "note": "The Television Academy lists Hacks as the 2024 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -627,7 +627,7 @@
       {
         "event": "usmen-carlos-alcaraz-jannik-sinner",
         "topic": "sports",
-        "text": "Carlos Alcaraz beats Jannik Sinner in the men’s singles final at the US Open.",
+        "text": "Carlos Alcaraz defeats Jannik Sinner in a four-set US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2025 results list Carlos Alcaraz as singles champion and Jannik Sinner as runner-up."
       },
@@ -654,7 +654,7 @@
       {
         "event": "super-bowl-philadelphia-new-england-41",
         "topic": "sports",
-        "text": "Philadelphia beats New England 41–33 at the Super Bowl in Minneapolis.",
+        "text": "Philadelphia wins a 74-point Super Bowl shootout with New England in Minneapolis.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 41–33 title game at U.S. Bank Stadium (Minneapolis) to Feb. 4, 2018."
       },

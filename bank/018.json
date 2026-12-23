@@ -20,9 +20,9 @@
       {
         "event": "theatrical-guardians-of-the-galaxy",
         "topic": "film",
-        "text": "Guardians of the Galaxy hits the big screen in North America in August.",
-        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Aug 1, 2014 as the domestic release date for Guardians of the Galaxy."
+        "text": "North American audiences meet Chris Pratt’s Peter Quill in Guardians of the Galaxy.",
+        "url": "https://www.the-numbers.com/movie/Guardians-of-the-Galaxy",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 1st, 2014."
       }
     ]
   },
@@ -101,9 +101,9 @@
       {
         "event": "theatrical-x-men",
         "topic": "film",
-        "text": "The action film X-Men opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
-        "note": "The Numbers gives Jul 14, 2000 as the domestic release date for X-Men."
+        "text": "Patrick Stewart plays Xavier opposite Hugh Jackman in X-Men’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/X-Men-(2000)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 14th, 2000."
       }
     ]
   },
@@ -128,9 +128,9 @@
       {
         "event": "emmy-ally-mcbeal",
         "topic": "tv",
-        "text": "Ally McBeal wins the Emmy for Outstanding Comedy Series.",
+        "text": "Fox wins the Emmy for best comedy series with Ally McBeal.",
         "url": "https://www.emmys.com/awards/nominees-winners/1999/outstanding-comedy-series",
-        "note": "The Television Academy lists Ally McBeal as the 1999 winner in the comedy series category."
+        "note": "The Television Academy lists Ally McBeal as the 1999 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "event": "mlb-athletics-dodgers",
         "topic": "sports",
-        "text": "The Athletics win baseball’s World Series 4-1 against the Dodgers.",
+        "text": "The Athletics beat the Dodgers in five games for baseball’s biggest prize.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1974 series record lists a 4-1 win for the Athletics."
       },
@@ -209,7 +209,7 @@
       {
         "event": "world-cup-west-germany-1990",
         "topic": "sports",
-        "text": "West Germany beats Argentina 1-0 to win the men’s soccer World Cup.",
+        "text": "West Germany shuts out Argentina 1–0 for the men’s World Cup trophy.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1990 results list West Germany as champion with the score West Germany 1-0 Argentina."
       }
@@ -229,9 +229,9 @@
       {
         "event": "emmy-cheers",
         "topic": "tv",
-        "text": "Cheers wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Cheers picks up its first comedy series Emmy, beating M*A*S*H.",
         "url": "https://www.emmys.com/awards/nominees-winners/1983/outstanding-comedy-series",
-        "note": "The Television Academy lists Cheers as the 1983 winner in the comedy series category."
+        "note": "The Television Academy lists Cheers as the 1983 winner in the comedy series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-men-at-work-business-as-usual",
@@ -290,9 +290,9 @@
       {
         "event": "emmy-succession",
         "topic": "tv",
-        "text": "Succession wins its first Emmy for Outstanding Drama Series.",
+        "text": "Succession beats Better Call Saul for its first Emmy as best drama series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2020/outstanding-drama-series",
-        "note": "The Television Academy lists Succession as the 2020 winner in the drama series category."
+        "note": "The Television Academy lists Succession as the 2020 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -310,16 +310,16 @@
       {
         "event": "mlb-cardinals-rangers",
         "topic": "sports",
-        "text": "The Cardinals win baseball’s World Series 4-3 against the Rangers.",
+        "text": "The Rangers lose the deciding seventh game of the World Series to the Cardinals.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2011 series record lists a 4-3 win for the Cardinals."
       },
       {
         "event": "theatrical-transformers-dark-of-the-moon",
         "topic": "film",
-        "text": "Transformers: Dark of the Moon joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives Jun 29, 2011 as the domestic release date for Transformers: Dark of the Moon."
+        "text": "Shia LaBeouf stars as Transformers: Dark of the Moon opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Transformers-Dark-of-the-Moon-(2011)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 2011."
       }
     ]
   },
@@ -337,7 +337,7 @@
       {
         "event": "heritage-151",
         "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Olympic National Park.",
+        "text": "Olympic National Park enters the US roster of World Heritage sites.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Olympic National Park in 1981 under site number 151."
       },
@@ -371,9 +371,9 @@
       {
         "event": "emmy-ted-lasso",
         "topic": "tv",
-        "text": "Ted Lasso wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Apple TV+ earns the comedy series Emmy with Ted Lasso’s first win in the category.",
         "url": "https://www.emmys.com/awards/nominees-winners/2021/outstanding-comedy-series",
-        "note": "The Television Academy lists Ted Lasso as the 2021 winner in the comedy series category."
+        "note": "The Television Academy lists Ted Lasso as the 2021 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -418,16 +418,16 @@
       {
         "event": "wwomen-serena-williams-vera-zvonareva",
         "topic": "sports",
-        "text": "Vera Zvonareva loses the women’s singles final to Serena Williams at Wimbledon.",
+        "text": "Serena Williams concedes just five games to Vera Zvonareva in the Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2010 results list Serena Williams as singles champion and Vera Zvonareva as runner-up."
       },
       {
         "event": "oscar-pic-the-hurt-locker",
         "topic": "film",
-        "text": "The Hurt Locker takes the Oscar for Best Picture.",
+        "text": "The Hurt Locker defeats Avatar in the race for the Academy’s biggest prize.",
         "url": "https://www.oscars.org/oscars/ceremonies/2010",
-        "note": "The Academy names The Hurt Locker in its Best Picture winning entry for the 2010 ceremony."
+        "note": "The Academy names The Hurt Locker in its Best Picture winning entry for the 2010 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -452,9 +452,9 @@
       {
         "event": "emmy-the-golden-girls",
         "topic": "tv",
-        "text": "The Golden Girls wins its first Emmy for Outstanding Comedy Series.",
+        "text": "The Golden Girls beats Family Ties for its first Emmy as TV’s best comedy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1986/outstanding-comedy-series",
-        "note": "The Television Academy lists The Golden Girls as the 1986 winner in the comedy series category."
+        "note": "The Television Academy lists The Golden Girls as the 1986 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -499,16 +499,16 @@
       {
         "event": "super-bowl-new-england-atlanta-34",
         "topic": "sports",
-        "text": "New England wins the Super Bowl with a 34–28 victory over Atlanta.",
+        "text": "Atlanta loses the Super Bowl to New England 34–28 in Houston.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 34–28 title game at NRG Stadium (Houston) to Feb. 5, 2017."
       },
       {
         "event": "emmy-the-handmaids-tale",
         "topic": "tv",
-        "text": "The Handmaid’s Tale wins the Emmy for Outstanding Drama Series.",
+        "text": "Hulu’s The Handmaid’s Tale beats This Is Us to the top drama Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2017/outstanding-drama-series",
-        "note": "The Television Academy lists The Handmaid’s Tale as the 2017 winner in the drama series category."
+        "note": "The Television Academy lists The Handmaid’s Tale as the 2017 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -546,7 +546,7 @@
       {
         "event": "nba2-chicago-bulls-phoenix-suns",
         "topic": "sports",
-        "text": "The Chicago Bulls take the NBA Finals over the Phoenix Suns, 4 games to 2.",
+        "text": "Chicago’s Bulls beat the Phoenix Suns 4–2 for the NBA championship.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1993."
       },
@@ -560,9 +560,9 @@
       {
         "event": "emmy-seinfeld",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Comedy Series goes to Seinfeld.",
+        "text": "Seinfeld tops Cheers and Home Improvement in the Emmys’ comedy series race.",
         "url": "https://www.emmys.com/awards/nominees-winners/1993/outstanding-comedy-series",
-        "note": "The Television Academy lists Seinfeld as the 1993 winner in the comedy series category."
+        "note": "The Television Academy lists Seinfeld as the 1993 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -587,9 +587,9 @@
       {
         "event": "theatrical-true-lies",
         "topic": "film",
-        "text": "The action film True Lies opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
-        "note": "The Numbers gives Jul 15, 1994 as the domestic release date for True Lies."
+        "text": "Arnold Schwarzenegger plays Harry Tasker in True Lies, out in North America in July.",
+        "url": "https://www.the-numbers.com/movie/True-Lies",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 15th, 1994."
       }
     ]
   },
@@ -600,14 +600,14 @@
       {
         "event": "heritage-1389",
         "topic": "heritage",
-        "text": "UNESCO puts Site of Xanadu on the World Heritage List.",
+        "text": "The site of Xanadu in China makes UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Site of Xanadu in 2012 under site number 1389."
       },
       {
         "event": "super-bowl-new-york-giants-new-england-21",
         "topic": "sports",
-        "text": "The New York Giants beat New England 21–17 at the Super Bowl in Indianapolis.",
+        "text": "Indianapolis hosts the Giants’ 21–17 Super Bowl victory over New England.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 21–17 title game at Lucas Oil Stadium (Indianapolis) to Feb. 5, 2012."
       },
@@ -627,16 +627,16 @@
       {
         "event": "heritage-445",
         "topic": "heritage",
-        "text": "UNESCO puts Brasilia on the World Heritage List.",
+        "text": "Brazil’s Brasília gains UNESCO World Heritage status.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Brasilia in 1987 under site number 445."
       },
       {
         "event": "emmy-l-a-law",
         "topic": "tv",
-        "text": "L.A. Law wins its first Emmy for Outstanding Drama Series.",
+        "text": "L.A. Law wins its first drama Emmy over fellow nominee Moonlighting.",
         "url": "https://www.emmys.com/awards/nominees-winners/1987/outstanding-drama-series",
-        "note": "The Television Academy lists L.A. Law as the 1987 winner in the drama series category."
+        "note": "The Television Academy lists L.A. Law as the 1987 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-michael-jackson-bad",
@@ -668,9 +668,9 @@
       {
         "event": "emmy-the-pitt",
         "topic": "tv",
-        "text": "The Pitt takes the top drama series prize at the Emmys.",
+        "text": "The Pitt edges out Andor for the Emmy honoring television’s best drama series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2025/outstanding-drama-series",
-        "note": "The Television Academy lists The Pitt as the 2025 winner in the drama series category."
+        "note": "The Television Academy lists The Pitt as the 2025 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   }

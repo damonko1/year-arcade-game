@@ -47,9 +47,9 @@
       {
         "event": "theatrical-oz-the-great-and-powerful",
         "topic": "film",
-        "text": "Oz the Great and Powerful joins the March lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives Mar 8, 2013 as the domestic release date for Oz the Great and Powerful."
+        "text": "James Franco plays Oz when Oz the Great and Powerful opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Oz-The-Great-and-Powerful",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 8th, 2013."
       }
     ]
   },
@@ -60,7 +60,7 @@
       {
         "event": "usmen-andre-agassi-michael-stich",
         "topic": "sports",
-        "text": "Andre Agassi takes the men’s singles title at the US Open against Michael Stich.",
+        "text": "Andre Agassi takes the US Open title with a straight-sets win over Michael Stich.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1994 results list Andre Agassi as singles champion and Michael Stich as runner-up."
       },
@@ -101,9 +101,9 @@
       {
         "event": "emmy-modern-family",
         "topic": "tv",
-        "text": "Modern Family wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Modern Family beats 30 Rock to earn its first Emmy for best comedy series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2010/outstanding-comedy-series",
-        "note": "The Television Academy lists Modern Family as the 2010 winner in the comedy series category."
+        "note": "The Television Academy lists Modern Family as the 2010 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "event": "nobel-jose-saramago-literature-1998",
         "topic": "books",
-        "text": "José Saramago wins the Nobel Prize in Literature.",
+        "text": "José Saramago’s imaginative parables earn him the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1998-10-08 names José Saramago among its laureates."
       },
@@ -155,9 +155,9 @@
       {
         "event": "theatrical-the-waterboy",
         "topic": "film",
-        "text": "The comedy The Waterboy opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
-        "note": "The Numbers gives Nov 6, 1998 as the domestic release date for The Waterboy."
+        "text": "The Waterboy introduces North American audiences to Adam Sandler’s Bobby Boucher.",
+        "url": "https://www.the-numbers.com/movie/Waterboy-The-(1998)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 6th, 1998."
       }
     ]
   },
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-sleepless-in-seattle",
         "topic": "film",
-        "text": "Sleepless in Seattle joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
-        "note": "The Numbers gives Jun 25, 1993 as the domestic release date for Sleepless in Seattle."
+        "text": "Tom Hanks and Meg Ryan star in Sleepless in Seattle, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Sleepless-in-Seattle",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 25th, 1993."
       }
     ]
   },
@@ -249,7 +249,7 @@
       {
         "event": "wwomen-petra-kvitova-maria-sharapova",
         "topic": "sports",
-        "text": "Maria Sharapova loses the women’s singles final to Petra Kvitová at Wimbledon.",
+        "text": "Petra Kvitová denies Maria Sharapova the Wimbledon crown, 6–3, 6–4.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2011 results list Petra Kvitová as singles champion and Maria Sharapova as runner-up."
       },
@@ -290,9 +290,9 @@
       {
         "event": "oscar-pic-gandhi",
         "topic": "film",
-        "text": "Gandhi takes the Oscar for Best Picture.",
+        "text": "Richard Attenborough’s Gandhi beats E.T. for Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1983",
-        "note": "The Academy names Gandhi in its Best Picture winning entry for the 1983 ceremony."
+        "note": "The Academy names Gandhi in its Best Picture winning entry for the 1983 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -317,9 +317,9 @@
       {
         "event": "emmy-homeland",
         "topic": "tv",
-        "text": "Homeland takes the top drama series prize at the Emmys.",
+        "text": "Homeland beats Breaking Bad and Boardwalk Empire for the drama series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2012/outstanding-drama-series",
-        "note": "The Television Academy lists Homeland as the 2012 winner in the drama series category."
+        "note": "The Television Academy lists Homeland as the 2012 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -330,7 +330,7 @@
       {
         "event": "usmen-ivan-lendl-john-mcenroe",
         "topic": "sports",
-        "text": "Ivan Lendl takes the men’s singles title at the US Open against John McEnroe.",
+        "text": "Ivan Lendl wins the opening tiebreak and sweeps John McEnroe in the US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 1985 results list Ivan Lendl as singles champion and John McEnroe as runner-up."
       },
@@ -344,9 +344,9 @@
       {
         "event": "emmy-the-cosby-show",
         "topic": "tv",
-        "text": "The Cosby Show takes the top comedy series prize at the Emmys.",
+        "text": "The Cosby Show tops Cheers in the Emmy vote for best comedy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1985/outstanding-comedy-series",
-        "note": "The Television Academy lists The Cosby Show as the 1985 winner in the comedy series category."
+        "note": "The Television Academy lists The Cosby Show as the 1985 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -384,7 +384,7 @@
       {
         "event": "heritage-1040",
         "topic": "heritage",
-        "text": "UNESCO recognizes Masada as World Heritage.",
+        "text": "UNESCO designates Masada in Israel a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Masada in 2001 under site number 1040."
       },
@@ -411,7 +411,7 @@
       {
         "event": "super-bowl-new-york-giants-new-england-17",
         "topic": "sports",
-        "text": "The New York Giants beat New England 17–14 at the Super Bowl in Glendale, Ariz.",
+        "text": "New England drops a 17–14 Super Bowl to the New York Giants in Glendale.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 17–14 title game at University of Phoenix Stadium (Glendale, Ariz.) to Feb. 3, 2008."
       },
@@ -425,9 +425,9 @@
       {
         "event": "emmy-mad-men",
         "topic": "tv",
-        "text": "Mad Men wins its first Emmy for Outstanding Drama Series.",
+        "text": "Mad Men gives AMC a drama series Emmy with its first win in the category.",
         "url": "https://www.emmys.com/awards/nominees-winners/2008/outstanding-drama-series",
-        "note": "The Television Academy lists Mad Men as the 2008 winner in the drama series category."
+        "note": "The Television Academy lists Mad Men as the 2008 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -465,7 +465,7 @@
       {
         "event": "usmen-roger-federer-lleyton-hewitt",
         "topic": "sports",
-        "text": "Roger Federer takes the men’s singles title at the US Open against Lleyton Hewitt.",
+        "text": "Roger Federer wins two sets 6–0 in his US Open victory over Lleyton Hewitt.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2004 results list Roger Federer as singles champion and Lleyton Hewitt as runner-up."
       },
@@ -479,9 +479,9 @@
       {
         "event": "emmy-arrested-development",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Comedy Series goes to Arrested Development.",
+        "text": "Arrested Development takes comedy honors at the Emmys over Everybody Loves Raymond.",
         "url": "https://www.emmys.com/awards/nominees-winners/2004/outstanding-comedy-series",
-        "note": "The Television Academy lists Arrested Development as the 2004 winner in the comedy series category."
+        "note": "The Television Academy lists Arrested Development as the 2004 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -519,7 +519,7 @@
       {
         "event": "mlb-reds-athletics",
         "topic": "sports",
-        "text": "The Reds sweep the Athletics in the World Series.",
+        "text": "The Reds take four straight from the Athletics to claim the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1990 series record lists a 4-0 win for the Reds."
       },
@@ -560,9 +560,9 @@
       {
         "event": "theatrical-john-wick-chapter-4",
         "topic": "film",
-        "text": "The action film John Wick: Chapter 4 opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
-        "note": "The Numbers gives Mar 24, 2023 as the domestic release date for John Wick: Chapter 4."
+        "text": "Keanu Reeves returns to North American cinemas in John Wick: Chapter 4.",
+        "url": "https://www.the-numbers.com/movie/John-Wick-Chapter-4-(2023)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 24th, 2023."
       }
     ]
   },
@@ -580,16 +580,16 @@
       {
         "event": "mlb-astros-phillies",
         "topic": "sports",
-        "text": "The Astros take the World Series over the Phillies, 4 games to 2.",
+        "text": "The Astros close out the Phillies in Game 6 of the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2022 series record lists a 4-2 win for the Astros."
       },
       {
         "event": "theatrical-uncharted",
         "topic": "film",
-        "text": "The adventure film Uncharted opens in North American theaters in February.",
-        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
-        "note": "The Numbers gives Feb 18, 2022 as the domestic release date for Uncharted."
+        "text": "Tom Holland plays Nathan Drake in Uncharted’s North American theatrical debut.",
+        "url": "https://www.the-numbers.com/movie/Uncharted-(2022)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 18th, 2022."
       }
     ]
   },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-minions",
         "topic": "film",
-        "text": "Minions joins the July lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
-        "note": "The Numbers gives Jul 10, 2015 as the domestic release date for Minions."
+        "text": "Sandra Bullock voices Scarlet Overkill as Minions arrives in North America.",
+        "url": "https://www.the-numbers.com/movie/Minions",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 10th, 2015."
       }
     ]
   },
@@ -668,9 +668,9 @@
       {
         "event": "theatrical-gremlins",
         "topic": "film",
-        "text": "Gremlins makes its North American theatrical debut in June.",
-        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives Jun 8, 1984 as the domestic release date for Gremlins."
+        "text": "Gremlins opens in North America with Zach Galligan as Billy Peltzer.",
+        "url": "https://www.the-numbers.com/movie/Gremlins",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 8th, 1984."
       }
     ]
   }

@@ -47,9 +47,9 @@
       {
         "event": "theatrical-bruce-almighty",
         "topic": "film",
-        "text": "The comedy Bruce Almighty opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives May 23, 2003 as the domestic release date for Bruce Almighty."
+        "text": "Jim Carrey plays Bruce Nolan in Bruce Almighty’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Bruce-Almighty",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 23rd, 2003."
       }
     ]
   },
@@ -74,9 +74,9 @@
       {
         "event": "theatrical-liar-liar",
         "topic": "film",
-        "text": "The comedy Liar Liar opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Mar 21, 1997 as the domestic release date for Liar Liar."
+        "text": "Liar Liar arrives on North American screens with Jim Carrey as Fletcher Reede.",
+        "url": "https://www.the-numbers.com/movie/Liar-Liar",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 21st, 1997."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "event": "f1-alberto-ascari-1952",
         "topic": "sports",
-        "text": "Alberto Ascari wins the Formula One drivers’ title with 36 points.",
+        "text": "Alberto Ascari earns Ferrari the Formula One drivers’ crown on 36 points.",
         "url": "https://www.formula1.com/en/results/1952/drivers",
         "note": "Formula 1 ranks Alberto Ascari first with 36 points in the 1952 drivers’ table."
       },
@@ -195,7 +195,7 @@
       {
         "event": "nobel-physics-1971",
         "topic": "science",
-        "text": "The invention of holography earns Nobel recognition in Physics.",
+        "text": "Dennis Gabor wins the physics Nobel for inventing holography.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The 1971-11-02 prize citation for Physics credits the invention of holography."
       },
@@ -229,16 +229,16 @@
       {
         "event": "cricket-australia-2007",
         "topic": "sports",
-        "text": "Australia wins the men’s Cricket World Cup with Sri Lanka as runner-up.",
+        "text": "Australia claims the men’s Cricket World Cup, leaving Sri Lanka in second place.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 2007 standings name Australia as champion and Sri Lanka as runner-up."
       },
       {
         "event": "theatrical-i-am-legend",
         "topic": "film",
-        "text": "I Am Legend opens in North American theaters in December.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Dec 14, 2007 as the domestic release date for I am Legend."
+        "text": "Will Smith stars as Robert Neville in I Am Legend’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/I-am-Legend",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 14th, 2007."
       }
     ]
   },
@@ -283,9 +283,9 @@
       {
         "event": "theatrical-incredibles-2",
         "topic": "film",
-        "text": "Incredibles 2 joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
-        "note": "The Numbers gives Jun 15, 2018 as the domestic release date for Incredibles 2."
+        "text": "Holly Hunter voices Elastigirl in Incredibles 2, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Incredibles-2-(2018)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 15th, 2018."
       },
       {
         "event": "steam-among-us",
@@ -364,7 +364,7 @@
       {
         "event": "ucl-real-madrid-1959",
         "topic": "sports",
-        "text": "Real Madrid lifts the European Cup trophy with a 2–0 win over Stade de Reims.",
+        "text": "Real Madrid shuts out Stade de Reims 2–0 in the European Cup final.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1958–59 row lists Real Madrid as champion over Stade de Reims, score 2–0."
       },
@@ -384,7 +384,7 @@
       {
         "event": "f1-emerson-fittipaldi-1974",
         "topic": "sports",
-        "text": "55 points give Emerson Fittipaldi the Formula One drivers’ crown.",
+        "text": "Emerson Fittipaldi finishes atop the F1 standings with 55 points for McLaren.",
         "url": "https://www.formula1.com/en/results/1974/drivers",
         "note": "Formula 1 ranks Emerson Fittipaldi first with 55 points in the 1974 drivers’ table."
       },
@@ -452,9 +452,9 @@
       {
         "event": "emmy-the-studio",
         "topic": "tv",
-        "text": "The Studio wins the Emmy for Outstanding Comedy Series.",
+        "text": "The Studio takes the comedy series Emmy for Apple TV+ over Abbott Elementary.",
         "url": "https://www.emmys.com/awards/nominees-winners/2025/outstanding-comedy-series",
-        "note": "The Television Academy lists The Studio as the 2025 winner in the comedy series category."
+        "note": "The Television Academy lists The Studio as the 2025 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -553,9 +553,9 @@
       {
         "event": "theatrical-spy-kids",
         "topic": "film",
-        "text": "Spy Kids joins the March lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Mar 30, 2001 as the domestic release date for Spy Kids."
+        "text": "Antonio Banderas plays Gregorio Cortez as Spy Kids opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Spy-Kids",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 30th, 2001."
       },
       {
         "event": "event-enron-files-for-bankruptcy-protection",
@@ -614,9 +614,9 @@
       {
         "event": "theatrical-the-hangover",
         "topic": "film",
-        "text": "The Hangover joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
-        "note": "The Numbers gives Jun 5, 2009 as the domestic release date for The Hangover."
+        "text": "The Hangover reaches North America with Bradley Cooper and Ed Helms in the cast.",
+        "url": "https://www.the-numbers.com/movie/Hangover-The-(2009)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 5th, 2009."
       }
     ]
   },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-black-widow",
         "topic": "film",
-        "text": "The action film Black Widow opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
-        "note": "The Numbers gives Jul 9, 2021 as the domestic release date for Black Widow."
+        "text": "Scarlett Johansson stars as Natasha Romanoff in Black Widow’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Black-Widow-(2021)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 9th, 2021."
       }
     ]
   },

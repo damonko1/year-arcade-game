@@ -74,9 +74,9 @@
       {
         "event": "oscar-animation-coco",
         "topic": "film",
-        "text": "The Best Animated Feature Oscar goes to Coco.",
+        "text": "The Academy chooses Coco over The Boss Baby for Best Animated Feature.",
         "url": "https://www.oscars.org/oscars/ceremonies/2018",
-        "note": "The Academy names Coco in its Best Animated Feature winning entry for the 2018 ceremony."
+        "note": "The Academy names Coco in its Best Animated Feature winning entry for the 2018 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -101,9 +101,9 @@
       {
         "event": "theatrical-kung-fu-panda-4",
         "topic": "film",
-        "text": "The comedy Kung Fu Panda 4 opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Mar 8, 2024 as the domestic release date for Kung Fu Panda 4."
+        "text": "Jack Black returns as the voice of Po in Kung Fu Panda 4’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Kung-Fu-Panda-4-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 8th, 2024."
       }
     ]
   },
@@ -128,7 +128,7 @@
       {
         "event": "event-guinea-declares-independence-from-france",
         "topic": "world",
-        "text": "Guinea declares independence from France.",
+        "text": "Guinea breaks away from France and declares itself independent.",
         "url": "https://www.history.com/a-year-in-history/1958",
         "note": "HISTORY places this event on October 2, 1958, in its calendar for that year."
       }
@@ -141,7 +141,7 @@
       {
         "event": "f1-jack-brabham-1959",
         "topic": "sports",
-        "text": "31 points give Jack Brabham the Formula One drivers’ crown.",
+        "text": "Jack Brabham wins the F1 crown driving a Cooper Climax with 31 points.",
         "url": "https://www.formula1.com/en/results/1959/drivers",
         "note": "Formula 1 ranks Jack Brabham first with 31 points in the 1959 drivers’ table."
       },
@@ -175,9 +175,9 @@
       {
         "event": "theatrical-transformers-the-last-knight",
         "topic": "film",
-        "text": "Transformers: The Last Knight joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
-        "note": "The Numbers gives Jun 21, 2017 as the domestic release date for Transformers: The Last Knight."
+        "text": "Mark Wahlberg stars in Transformers: The Last Knight on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Transformers-The-Last-Knight",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 21st, 2017."
       },
       {
         "event": "steam-cuphead",
@@ -209,9 +209,9 @@
       {
         "event": "theatrical-elf",
         "topic": "film",
-        "text": "Elf joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives Nov 7, 2003 as the domestic release date for Elf."
+        "text": "North American audiences meet Will Ferrell’s Buddy in Elf.",
+        "url": "https://www.the-numbers.com/movie/Elf-(2003)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 7th, 2003."
       }
     ]
   },
@@ -236,7 +236,7 @@
       {
         "event": "nobel-physiology-or-medicine-1979",
         "topic": "science",
-        "text": "The Nobel Prize in Medicine honors the development of CT scans.",
+        "text": "CT scanning earns Allan Cormack a share of the medicine Nobel.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The 1979-10-11 prize citation for Physiology or Medicine credits the development of CT scans."
       }
@@ -276,9 +276,9 @@
       {
         "event": "theatrical-steel-magnolias",
         "topic": "film",
-        "text": "The comedy Steel Magnolias opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Nov 15, 1989 as the domestic release date for Steel Magnolias."
+        "text": "Julia Roberts plays Shelby in Steel Magnolias, out in North America in November.",
+        "url": "https://www.the-numbers.com/movie/Steel-Magnolias-(1989)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 15th, 1989."
       },
       {
         "event": "albums-simply-red-a-new-flame",
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-shrek-2",
         "topic": "film",
-        "text": "May brings Shrek 2 to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
-        "note": "The Numbers gives May 19, 2004 as the domestic release date for Shrek 2."
+        "text": "Mike Myers and Eddie Murphy return for Shrek 2’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Shrek-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2004."
       }
     ]
   },
@@ -344,7 +344,7 @@
       {
         "event": "ucl-manchester-united-1968",
         "topic": "sports",
-        "text": "Manchester United lifts the European Cup trophy with a 4–1 win over Benfica.",
+        "text": "Manchester United puts four past Benfica to win the European Cup 4–1.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1967–68 row lists Manchester United as champion over Benfica, score 4–1."
       }
@@ -364,9 +364,9 @@
       {
         "event": "theatrical-onward",
         "topic": "film",
-        "text": "Onward joins the March lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
-        "note": "The Numbers gives Mar 6, 2020 as the domestic release date for Onward."
+        "text": "Tom Holland voices Ian Lightfoot when Onward opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Onward-(2020)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 6th, 2020."
       },
       {
         "event": "steam-half-life-alyx",
@@ -418,9 +418,9 @@
       {
         "event": "theatrical-notting-hill",
         "topic": "film",
-        "text": "The romantic comedy Notting Hill opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives May 28, 1999 as the domestic release date for Notting Hill."
+        "text": "Julia Roberts and Hugh Grant share the screen as Notting Hill opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Notting-Hill-(1999)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 28th, 1999."
       },
       {
         "event": "event-the-us-hands-control-of-the-panama-canal-to-panama",
@@ -445,16 +445,16 @@
       {
         "event": "cricket-sri-lanka-1996",
         "topic": "sports",
-        "text": "Sri Lanka wins the men’s Cricket World Cup with Australia as runner-up.",
+        "text": "Sri Lanka takes the men’s cricket world title ahead of Australia.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1996 standings name Sri Lanka as champion and Australia as runner-up."
       },
       {
         "event": "theatrical-the-rock",
         "topic": "film",
-        "text": "The action film The Rock opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Jun 7, 1996 as the domestic release date for The Rock."
+        "text": "The Rock teams Sean Connery with Nicolas Cage in its North American debut.",
+        "url": "https://www.the-numbers.com/movie/Rock-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 7th, 1996."
       }
     ]
   },
@@ -472,7 +472,7 @@
       {
         "event": "f1-phil-hill-1961",
         "topic": "sports",
-        "text": "Phil Hill tops Formula One’s final drivers’ standings on 34 points.",
+        "text": "Phil Hill gives Ferrari a Formula One drivers’ champion with 34 points.",
         "url": "https://www.formula1.com/en/results/1961/drivers",
         "note": "Formula 1 ranks Phil Hill first with 34 points in the 1961 drivers’ table."
       },
@@ -580,16 +580,16 @@
       {
         "event": "fifa-kaka-2007",
         "topic": "sports",
-        "text": "Soccer’s men’s Ballon d’Or goes to Kaká.",
+        "text": "Milan’s Brazilian star Kaká claims the Ballon d’Or.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
         "note": "The men’s winners table credits Kaká with the 2007 award."
       },
       {
         "event": "theatrical-300",
         "topic": "film",
-        "text": "The action film 300 opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Mar 9, 2007 as the domestic release date for 300."
+        "text": "Gerard Butler plays King Leonidas in 300, out in North America in March.",
+        "url": "https://www.the-numbers.com/movie/300-(2007)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 9th, 2007."
       }
     ]
   },
@@ -614,9 +614,9 @@
       {
         "event": "oscar-animation-wall-e",
         "topic": "film",
-        "text": "The Best Animated Feature Oscar goes to WALL-E.",
+        "text": "Andrew Stanton’s WALL-E beats Bolt to the animation Oscar.",
         "url": "https://www.oscars.org/oscars/ceremonies/2009",
-        "note": "The Academy names WALL-E in its Best Animated Feature winning entry for the 2009 ceremony."
+        "note": "The Academy names WALL-E in its Best Animated Feature winning entry for the 2009 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -668,7 +668,7 @@
       {
         "event": "cricket-the-west-indies-1975",
         "topic": "sports",
-        "text": "The West Indies win the men’s Cricket World Cup ahead of Australia.",
+        "text": "Australia finishes second as the West Indies lift the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1975 standings name The West Indies as champion and Australia as runner-up."
       }
@@ -688,7 +688,7 @@
       {
         "event": "f1-jack-brabham-1966",
         "topic": "sports",
-        "text": "42 points give Jack Brabham the Formula One drivers’ crown.",
+        "text": "Jack Brabham scores 42 points to win the Formula One title in a Brabham.",
         "url": "https://www.formula1.com/en/results/1966/drivers",
         "note": "Formula 1 ranks Jack Brabham first with 42 points in the 1966 drivers’ table."
       },

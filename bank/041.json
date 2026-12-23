@@ -20,7 +20,7 @@
       {
         "event": "theatrical-boyz-n-the-hood",
         "topic": "film",
-        "text": "Boyz n the Hood makes its North American theatrical debut in July.",
+        "text": "The drama Boyz n the Hood reaches North American audiences on July 12.",
         "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
         "note": "The Numbers gives Jul 12, 1991 as the domestic release date for Boyz n the Hood."
       }
@@ -182,7 +182,7 @@
       {
         "event": "theatrical-oceans-thirteen",
         "topic": "film",
-        "text": "North American moviegoers get to see Ocean’s Thirteen in June.",
+        "text": "Warner Bros. opens Ocean’s Thirteen in North America in early June.",
         "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
         "note": "The Numbers gives Jun 8, 2007 as the domestic release date for Ocean’s Thirteen."
       }
@@ -249,7 +249,7 @@
       {
         "event": "nobel-physiology-or-medicine-2003",
         "topic": "science",
-        "text": "The Nobel Prize in Medicine honors the development of MRI.",
+        "text": "Paul Lauterbur shares the Nobel Prize in Medicine for advances in MRI.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The 2003-10-06 prize citation for Physiology or Medicine credits the development of MRI."
       },
@@ -290,7 +290,7 @@
       {
         "event": "theatrical-kung-fu-panda-2",
         "topic": "film",
-        "text": "The adventure film Kung Fu Panda 2 opens in North American theaters in May.",
+        "text": "Paramount brings Kung Fu Panda 2 to North American screens on May 26.",
         "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
         "note": "The Numbers gives May 26, 2011 as the domestic release date for Kung Fu Panda 2."
       }
@@ -317,7 +317,7 @@
       {
         "event": "theatrical-x-men-apocalypse",
         "topic": "film",
-        "text": "The action film X-Men: Apocalypse opens in North American theaters in May.",
+        "text": "X-Men: Apocalypse lands in North American theaters on May 27 through Fox.",
         "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
         "note": "The Numbers gives May 27, 2016 as the domestic release date for X-Men: Apocalypse."
       }
@@ -330,7 +330,7 @@
       {
         "event": "f1-mika-hakkinen-1999",
         "topic": "sports",
-        "text": "76 points give Mika Häkkinen the Formula One drivers’ crown.",
+        "text": "McLaren’s Mika Häkkinen finishes the season as F1 champion with 76 points.",
         "url": "https://www.formula1.com/en/results/1999/drivers",
         "note": "Formula 1 ranks Mika Häkkinen first with 76 points in the 1999 drivers’ table."
       },
@@ -344,7 +344,7 @@
       {
         "event": "theatrical-american-pie",
         "topic": "film",
-        "text": "The comedy American Pie opens in North American theaters in July.",
+        "text": "Universal’s comedy American Pie begins its North American run on July 9.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
         "note": "The Numbers gives Jul 9, 1999 as the domestic release date for American Pie."
       }
@@ -425,7 +425,7 @@
       {
         "event": "theatrical-jumanji",
         "topic": "film",
-        "text": "The adventure film Jumanji opens in North American theaters in December.",
+        "text": "Jumanji starts its North American adventure in theaters on December 15.",
         "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
         "note": "The Numbers gives Dec 15, 1995 as the domestic release date for Jumanji."
       }
@@ -452,7 +452,7 @@
       {
         "event": "theatrical-step-brothers",
         "topic": "film",
-        "text": "Step Brothers hits the big screen in North America in July.",
+        "text": "Sony releases Step Brothers to North American comedy fans in late July.",
         "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
         "note": "The Numbers gives Jul 25, 2008 as the domestic release date for Step Brothers."
       }
@@ -519,7 +519,7 @@
       {
         "event": "theatrical-epic",
         "topic": "film",
-        "text": "The adventure film Epic opens in North American theaters in May.",
+        "text": "Fox opens the adventure film Epic in North America on May 24.",
         "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
         "note": "The Numbers gives May 24, 2013 as the domestic release date for Epic."
       },
@@ -560,7 +560,7 @@
       {
         "event": "theatrical-horrible-bosses",
         "topic": "film",
-        "text": "Horrible Bosses makes its North American theatrical debut in July.",
+        "text": "Horrible Bosses joins the North American summer releases from Warner Bros. on July 8.",
         "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
         "note": "The Numbers gives Jul 8, 2011 as the domestic release date for Horrible Bosses."
       }
@@ -587,7 +587,7 @@
       {
         "event": "theatrical-identity-thief",
         "topic": "film",
-        "text": "Identity Thief makes its North American theatrical debut in February.",
+        "text": "Universal gives Identity Thief a February opening in North America.",
         "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
         "note": "The Numbers gives Feb 8, 2013 as the domestic release date for Identity Thief."
       }
@@ -600,7 +600,7 @@
       {
         "event": "nobel-j-m-coetzee-literature-2003",
         "topic": "books",
-        "text": "J. M. Coetzee wins the Nobel Prize in Literature.",
+        "text": "J. M. Coetzee’s depictions of outsiders earn him the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 2003-10-02 names J. M. Coetzee among its laureates."
       },
@@ -661,14 +661,14 @@
       {
         "event": "steam-bastion",
         "topic": "games",
-        "text": "PC gamers get Bastion on Steam in August.",
+        "text": "Bastion reaches Steam players in mid-August.",
         "url": "https://store.steampowered.com/app/107100/",
         "note": "The Steam store lists Aug 16, 2011 as the release date for Bastion on this platform."
       },
       {
         "event": "theatrical-super-8",
         "topic": "film",
-        "text": "June brings Super 8 to the North American box office.",
+        "text": "Super 8 opens in North America as a June thriller from Paramount.",
         "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
         "note": "The Numbers gives Jun 10, 2011 as the domestic release date for Super 8."
       }
@@ -695,7 +695,7 @@
       {
         "event": "steam-overcooked",
         "topic": "games",
-        "text": "PC gamers get Overcooked on Steam in August.",
+        "text": "Steam players can start cooking in Overcooked on August 3.",
         "url": "https://store.steampowered.com/app/448510/",
         "note": "The Steam store lists Aug 3, 2016 as the release date for Overcooked on this platform."
       }
@@ -715,7 +715,7 @@
       {
         "event": "theatrical-kung-fu-panda-3",
         "topic": "film",
-        "text": "The adventure film Kung Fu Panda 3 opens in North American theaters in January.",
+        "text": "Kung Fu Panda 3 arrives in North America on January 29 through Fox.",
         "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
         "note": "The Numbers gives Jan 29, 2016 as the domestic release date for Kung Fu Panda 3."
       },

@@ -13,7 +13,7 @@
       {
         "event": "theatrical-out-for-justice",
         "topic": "film",
-        "text": "The action film Out for Justice opens in North American theaters in April.",
+        "text": "Warner Bros. brings Out for Justice to North America on April 12.",
         "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
         "note": "The Numbers gives Apr 12, 1991 as the domestic release date for Out for Justice."
       },
@@ -101,7 +101,7 @@
       {
         "event": "theatrical-free-willy",
         "topic": "film",
-        "text": "The adventure film Free Willy opens in North American theaters in July.",
+        "text": "North American audiences get Free Willy, a July adventure from Warner Bros.",
         "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
         "note": "The Numbers gives Jul 16, 1993 as the domestic release date for Free Willy."
       }
@@ -141,7 +141,7 @@
       {
         "event": "f1-keke-rosberg-1982",
         "topic": "sports",
-        "text": "Keke Rosberg wins the Formula One drivers’ title with 44 points.",
+        "text": "A 44-point season makes Williams driver Keke Rosberg the F1 champion.",
         "url": "https://www.formula1.com/en/results/1982/drivers",
         "note": "Formula 1 ranks Keke Rosberg first with 44 points in the 1982 drivers’ table."
       },
@@ -236,9 +236,9 @@
       {
         "event": "oscar-pic-the-english-patient",
         "topic": "film",
-        "text": "The English Patient takes the Oscar for Best Picture.",
+        "text": "The English Patient wins the Academy’s Best Picture vote over Fargo.",
         "url": "https://www.oscars.org/oscars/ceremonies/1997",
-        "note": "The Academy names The English Patient in its Best Picture winning entry for the 1997 ceremony."
+        "note": "The Academy names The English Patient in its Best Picture winning entry for the 1997 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -330,7 +330,7 @@
       {
         "event": "theatrical-stargate",
         "topic": "film",
-        "text": "Stargate hits the big screen in North America in October.",
+        "text": "MGM launches the adventure film Stargate in North America on October 28.",
         "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
         "note": "The Numbers gives Oct 28, 1994 as the domestic release date for Stargate."
       },
@@ -371,7 +371,7 @@
       {
         "event": "theatrical-elemental",
         "topic": "film",
-        "text": "Elemental joins the June lineup at North American movie theaters.",
+        "text": "Disney’s North American summer slate includes the June release of Elemental.",
         "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
         "note": "The Numbers gives Jun 16, 2023 as the domestic release date for Elemental."
       }
@@ -452,7 +452,7 @@
       {
         "event": "f1-ayrton-senna-1988",
         "topic": "sports",
-        "text": "Ayrton Senna wins the Formula One drivers’ title with 90 points.",
+        "text": "Ayrton Senna earns 90 points for McLaren Honda to claim the Formula One title.",
         "url": "https://www.formula1.com/en/results/1988/drivers",
         "note": "Formula 1 ranks Ayrton Senna first with 90 points in the 1988 drivers’ table."
       }
@@ -546,7 +546,7 @@
       {
         "event": "f1-nelson-piquet-1983",
         "topic": "sports",
-        "text": "Nelson Piquet wins the Formula One drivers’ title with 59 points.",
+        "text": "Nelson Piquet pilots a Brabham BMW to the F1 championship with 59 points.",
         "url": "https://www.formula1.com/en/results/1983/drivers",
         "note": "Formula 1 ranks Nelson Piquet first with 59 points in the 1983 drivers’ table."
       },
@@ -634,7 +634,7 @@
       {
         "event": "fifa-rivaldo-1999",
         "topic": "sports",
-        "text": "Rivaldo takes home the men’s Ballon d’Or.",
+        "text": "Brazil’s Rivaldo earns the Ballon d’Or while playing for Barcelona.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
         "note": "The men’s winners table credits Rivaldo with the 1999 award."
       },
@@ -688,7 +688,7 @@
       {
         "event": "rugby-south-africa-2007",
         "topic": "sports",
-        "text": "South Africa beats England 15–6 in the men’s Rugby World Cup final.",
+        "text": "South Africa holds England to six points in a 15–6 men’s Rugby World Cup triumph.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 2007 final lists South Africa as the winner by 15–6 over England."
       },

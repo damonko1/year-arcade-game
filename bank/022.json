@@ -6,7 +6,7 @@
       {
         "event": "heritage-355",
         "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Iguaçu National Park.",
+        "text": "Brazil’s Iguaçu National Park joins the ranks of UNESCO World Heritage sites.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Iguaçu National Park in 1986 under site number 355."
       },
@@ -101,9 +101,9 @@
       {
         "event": "emmy-murphy-brown",
         "topic": "tv",
-        "text": "Murphy Brown wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Murphy Brown earns its first comedy Emmy in a contest with Designing Women.",
         "url": "https://www.emmys.com/awards/nominees-winners/1990/outstanding-comedy-series",
-        "note": "The Television Academy lists Murphy Brown as the 1990 winner in the comedy series category."
+        "note": "The Television Academy lists Murphy Brown as the 1990 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -114,7 +114,7 @@
       {
         "event": "super-bowl-san-francisco-san-diego-49",
         "topic": "sports",
-        "text": "San Diego falls to San Francisco in the Super Bowl, 49–26.",
+        "text": "San Francisco puts 49 points on the board in a Super Bowl rout of San Diego.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 49–26 title game at Joe Robbie Stadium (Miami) to Jan. 29, 1995."
       },
@@ -128,9 +128,9 @@
       {
         "event": "emmy-nypd-blue",
         "topic": "tv",
-        "text": "NYPD Blue wins the Emmy for Outstanding Drama Series.",
+        "text": "ABC’s NYPD Blue beats ER to take the drama series trophy at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1995/outstanding-drama-series",
-        "note": "The Television Academy lists NYPD Blue as the 1995 winner in the drama series category."
+        "note": "The Television Academy lists NYPD Blue as the 1995 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -148,16 +148,16 @@
       {
         "event": "mlb-orioles-phillies",
         "topic": "sports",
-        "text": "The Orioles win baseball’s World Series 4-1 against the Phillies.",
+        "text": "The Orioles drop just one game to the Phillies en route to a World Series win.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1983 series record lists a 4-1 win for the Orioles."
       },
       {
         "event": "theatrical-risky-business",
         "topic": "film",
-        "text": "Risky Business makes its North American theatrical debut in August.",
-        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Aug 5, 1983 as the domestic release date for Risky Business."
+        "text": "Risky Business hits North American theaters with Tom Cruise as Joel Goodson.",
+        "url": "https://www.the-numbers.com/movie/Risky-Business-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 5th, 1983."
       }
     ]
   },
@@ -182,9 +182,9 @@
       {
         "event": "emmy-will-grace",
         "topic": "tv",
-        "text": "Will & Grace takes the top comedy series prize at the Emmys.",
+        "text": "NBC’s Will & Grace wins the top comedy Emmy over Frasier.",
         "url": "https://www.emmys.com/awards/nominees-winners/2000/outstanding-comedy-series",
-        "note": "The Television Academy lists Will & Grace as the 2000 winner in the comedy series category."
+        "note": "The Television Academy lists Will & Grace as the 2000 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -209,9 +209,9 @@
       {
         "event": "oscar-pic-titanic",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Titanic.",
+        "text": "Titanic earns producers James Cameron and Jon Landau the Best Picture Oscar.",
         "url": "https://www.oscars.org/oscars/ceremonies/1998",
-        "note": "The Academy names Titanic in its Best Picture winning entry for the 1998 ceremony."
+        "note": "The Academy names Titanic in its Best Picture winning entry for the 1998 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -229,9 +229,9 @@
       {
         "event": "emmy-cagney-lacey",
         "topic": "tv",
-        "text": "Cagney & Lacey wins its first Emmy for Outstanding Drama Series.",
+        "text": "Cagney & Lacey takes its first drama series Emmy over Miami Vice.",
         "url": "https://www.emmys.com/awards/nominees-winners/1985/outstanding-drama-series",
-        "note": "The Television Academy lists Cagney & Lacey as the 1985 winner in the drama series category."
+        "note": "The Television Academy lists Cagney & Lacey as the 1985 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-phil-collins-no-jacket-required",
@@ -303,7 +303,7 @@
       {
         "event": "super-bowl-new-england-philadelphia-24",
         "topic": "sports",
-        "text": "New England beats Philadelphia 24–21 in the Super Bowl.",
+        "text": "Jacksonville hosts New England’s 24–21 Super Bowl win over Philadelphia.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 24–21 title game at Alltel Stadium (Jacksonville, Fla.) to Feb. 6, 2005."
       },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-batman-begins",
         "topic": "film",
-        "text": "Batman Begins makes its North American theatrical debut in June.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Jun 15, 2005 as the domestic release date for Batman Begins."
+        "text": "Christian Bale takes on Bruce Wayne in Batman Begins, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Batman-Begins",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 15th, 2005."
       }
     ]
   },
@@ -330,7 +330,7 @@
       {
         "event": "usmen-novak-djokovic-rafael-nadal",
         "topic": "sports",
-        "text": "Novak Djokovic beats Rafael Nadal in the men’s singles final at the US Open.",
+        "text": "Novak Djokovic closes out the US Open final against Rafael Nadal with a 6–1 fourth set.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2011 results list Novak Djokovic as singles champion and Rafael Nadal as runner-up."
       },
@@ -344,9 +344,9 @@
       {
         "event": "theatrical-the-hangover-part-ii",
         "topic": "film",
-        "text": "The Hangover Part II hits the big screen in North America in May.",
-        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives May 26, 2011 as the domestic release date for The Hangover Part II."
+        "text": "Bradley Cooper and Ed Helms return in The Hangover Part II on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Hangover-Part-II-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 26th, 2011."
       }
     ]
   },
@@ -371,9 +371,9 @@
       {
         "event": "theatrical-minions-the-rise-of-gru",
         "topic": "film",
-        "text": "The adventure film Minions: The Rise of Gru opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
-        "note": "The Numbers gives Jul 1, 2022 as the domestic release date for Minions: The Rise of Gru."
+        "text": "Steve Carell voices Gru as Minions: The Rise of Gru opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Minions-The-Rise-of-Gru-(2021)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 2022."
       }
     ]
   },
@@ -411,7 +411,7 @@
       {
         "event": "nobel-patrick-modiano-literature-2014",
         "topic": "books",
-        "text": "Patrick Modiano wins the Nobel Prize in Literature.",
+        "text": "The literature Nobel recognizes Patrick Modiano’s writing on memory.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 2014-10-09 names Patrick Modiano among its laureates."
       },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-dawn-of-the-planet-of-the-apes",
         "topic": "film",
-        "text": "The adventure film Dawn of the Planet of the Apes opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Jul 11, 2014 as the domestic release date for Dawn of the Planet of the Apes."
+        "text": "Andy Serkis plays Caesar as Dawn of the Planet of the Apes opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Dawn-of-the-Planet-of-the-Apes",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 11th, 2014."
       }
     ]
   },
@@ -445,16 +445,16 @@
       {
         "event": "heritage-565",
         "topic": "heritage",
-        "text": "UNESCO puts Kasbah of Algiers on the World Heritage List.",
+        "text": "The Kasbah of Algiers earns a place on UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Kasbah of Algiers in 1992 under site number 565."
       },
       {
         "event": "theatrical-a-league-of-their-own",
         "topic": "film",
-        "text": "A League of Their Own joins the July lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives Jul 1, 1992 as the domestic release date for A League of Their Own."
+        "text": "A League of Their Own brings Geena Davis and Tom Hanks to North American screens.",
+        "url": "https://www.the-numbers.com/movie/League-of-Their-Own-A-(1992)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1992."
       }
     ]
   },
@@ -465,7 +465,7 @@
       {
         "event": "wmen-michael-stich-becker",
         "topic": "sports",
-        "text": "Michael Stich beats Boris Becker in the men’s singles final at Wimbledon.",
+        "text": "Michael Stich wins Wimbledon in straight sets against Boris Becker.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1991 results list Michael Stich as singles champion and Becker as runner-up."
       },
@@ -506,9 +506,9 @@
       {
         "event": "emmy-breaking-bad",
         "topic": "tv",
-        "text": "Breaking Bad wins its first Emmy for Outstanding Drama Series.",
+        "text": "Breaking Bad defeats Game of Thrones for its first Emmy as best drama.",
         "url": "https://www.emmys.com/awards/nominees-winners/2013/outstanding-drama-series",
-        "note": "The Television Academy lists Breaking Bad as the 2013 winner in the drama series category."
+        "note": "The Television Academy lists Breaking Bad as the 2013 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -519,7 +519,7 @@
       {
         "event": "usmen-roger-federer-andy-roddick",
         "topic": "sports",
-        "text": "Roger Federer beats Andy Roddick in the men’s singles final at the US Open.",
+        "text": "Roger Federer gives up only one game in the last set of his US Open win over Andy Roddick.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2006 results list Roger Federer as singles champion and Andy Roddick as runner-up."
       },
@@ -573,7 +573,7 @@
       {
         "event": "usmen-andy-murray-novak-djokovic",
         "topic": "sports",
-        "text": "Andy Murray takes the men’s singles title at the US Open against Novak Djokovic.",
+        "text": "Andy Murray survives five sets against Novak Djokovic to win the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2012 results list Andy Murray as singles champion and Novak Djokovic as runner-up."
       },
@@ -587,9 +587,9 @@
       {
         "event": "oscar-pic-the-artist",
         "topic": "film",
-        "text": "The Artist wins Best Picture at the Oscars.",
+        "text": "The Artist takes Best Picture at the Oscars over The Descendants.",
         "url": "https://www.oscars.org/oscars/ceremonies/2012",
-        "note": "The Academy names The Artist in its Best Picture winning entry for the 2012 ceremony."
+        "note": "The Academy names The Artist in its Best Picture winning entry for the 2012 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -600,7 +600,7 @@
       {
         "event": "mlb-rangers-d-backs",
         "topic": "sports",
-        "text": "The Rangers win baseball’s World Series 4-1 against the D-backs.",
+        "text": "The Rangers beat the Diamondbacks in Game 5 to secure the World Series trophy.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2023 series record lists a 4-1 win for the Rangers."
       },
@@ -661,16 +661,16 @@
       {
         "event": "mlb-nationals-astros",
         "topic": "sports",
-        "text": "The Nationals take the World Series over the Astros, 4 games to 3.",
+        "text": "The Nationals win it all by beating the Astros in the seventh game of the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2019 series record lists a 4-3 win for the Nationals."
       },
       {
         "event": "emmy-fleabag",
         "topic": "tv",
-        "text": "Fleabag wins the Emmy for Outstanding Comedy Series.",
+        "text": "Prime Video’s Fleabag beats Barry and Russian Doll in the comedy Emmy race.",
         "url": "https://www.emmys.com/awards/nominees-winners/2019/outstanding-comedy-series",
-        "note": "The Television Academy lists Fleabag as the 2019 winner in the comedy series category."
+        "note": "The Television Academy lists Fleabag as the 2019 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   }

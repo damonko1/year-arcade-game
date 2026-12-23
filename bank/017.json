@@ -40,7 +40,7 @@
       {
         "event": "world-cup-brazil-1970",
         "topic": "sports",
-        "text": "Brazil beats Italy 4-1 to win the men’s soccer World Cup.",
+        "text": "Italy falls 4–1 to Brazil in the final of the men’s soccer World Cup.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1970 results list Brazil as champion with the score Brazil 4-1 Italy."
       },
@@ -74,9 +74,9 @@
       {
         "event": "emmy-24",
         "topic": "tv",
-        "text": "24 takes the top drama series prize at the Emmys.",
+        "text": "Fox’s 24 defeats Grey’s Anatomy and House for television’s top drama Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2006/outstanding-drama-series",
-        "note": "The Television Academy lists 24 as the 2006 winner in the drama series category."
+        "note": "The Television Academy lists 24 as the 2006 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -114,7 +114,7 @@
       {
         "event": "usmen-roger-federer-andy-murray",
         "topic": "sports",
-        "text": "Roger Federer beats Andy Murray in the men’s singles final at the US Open.",
+        "text": "Andy Murray loses in straight sets to Roger Federer in the US Open tennis final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2008 results list Roger Federer as singles champion and Andy Murray as runner-up."
       },
@@ -182,9 +182,9 @@
       {
         "event": "emmy-the-sopranos",
         "topic": "tv",
-        "text": "The Sopranos wins its first Emmy for Outstanding Drama Series.",
+        "text": "The Sopranos scores its first drama series Emmy against a field that includes CSI.",
         "url": "https://www.emmys.com/awards/nominees-winners/2004/outstanding-drama-series",
-        "note": "The Television Academy lists The Sopranos as the 2004 winner in the drama series category."
+        "note": "The Television Academy lists The Sopranos as the 2004 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -303,14 +303,14 @@
       {
         "event": "mlb-phillies-royals",
         "topic": "sports",
-        "text": "The Phillies win baseball’s World Series 4-2 against the Royals.",
+        "text": "The Phillies clinch the World Series with a sixth-game win over the Royals.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1980 series record lists a 4-2 win for the Phillies."
       },
       {
         "event": "albums-pretenders-pretenders",
         "topic": "music",
-        "text": "“Pretenders” takes Pretenders to the top of Britain’s albums chart in January.",
+        "text": "“Pretenders” gives the band of the same name a British No. 1 album in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists Pretenders at the top of the albums chart on 19 January 1980."
       },
@@ -330,23 +330,23 @@
       {
         "event": "heritage-483",
         "topic": "heritage",
-        "text": "UNESCO puts Chichén Itzá on the World Heritage List.",
+        "text": "UNESCO recognizes Chichén Itzá in Mexico as a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Pre-Hispanic City of Chichen-Itza in 1988 under site number 483."
       },
       {
         "event": "super-bowl-washington-denver-42",
         "topic": "sports",
-        "text": "Washington beats Denver 42–10 at the Super Bowl in San Diego.",
+        "text": "Washington scores 42 points against Denver to win the Super Bowl in San Diego.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 42–10 title game at Jack Murphy Stadium (San Diego) to Jan. 31, 1988."
       },
       {
         "event": "emmy-the-wonder-years",
         "topic": "tv",
-        "text": "The Wonder Years wins the Emmy for Outstanding Comedy Series.",
+        "text": "Cheers loses the comedy series Emmy to ABC’s The Wonder Years.",
         "url": "https://www.emmys.com/awards/nominees-winners/1988/outstanding-comedy-series",
-        "note": "The Television Academy lists The Wonder Years as the 1988 winner in the comedy series category."
+        "note": "The Television Academy lists The Wonder Years as the 1988 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -371,9 +371,9 @@
       {
         "event": "theatrical-ransom",
         "topic": "film",
-        "text": "Ransom opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Nov 8, 1996 as the domestic release date for Ransom."
+        "text": "Ransom arrives in North America with Mel Gibson in the role of Tom Mullen.",
+        "url": "https://www.the-numbers.com/movie/Ransom",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 8th, 1996."
       }
     ]
   },
@@ -384,7 +384,7 @@
       {
         "event": "nobel-saint-john-perse-literature-1960",
         "topic": "books",
-        "text": "Saint-John Perse wins the Nobel Prize in Literature.",
+        "text": "Saint-John Perse earns the literature Nobel for the imagery in his poetry.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1960-10-26 names Saint-John Perse among its laureates."
       },
@@ -438,7 +438,7 @@
       {
         "event": "mlb-dodgers-white-sox",
         "topic": "sports",
-        "text": "The Dodgers win baseball’s World Series 4-2 against the White Sox.",
+        "text": "The White Sox come up two wins short as the Dodgers claim the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1959 series record lists a 4-2 win for the Dodgers."
       },
@@ -479,9 +479,9 @@
       {
         "event": "oscar-pic-coda",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to CODA.",
+        "text": "CODA wins the Oscar for Best Picture in a field that includes Belfast.",
         "url": "https://www.oscars.org/oscars/ceremonies/2022",
-        "note": "The Academy names CODA in its Best Picture winning entry for the 2022 ceremony."
+        "note": "The Academy names CODA in its Best Picture winning entry for the 2022 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -492,7 +492,7 @@
       {
         "event": "heritage-1418",
         "topic": "heritage",
-        "text": "UNESCO puts Mount Fuji on the World Heritage List.",
+        "text": "Japan’s Mount Fuji wins World Heritage status from UNESCO.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Fujisan, sacred place and source of artistic inspiration in 2013 under site number 1418."
       },
@@ -519,7 +519,7 @@
       {
         "event": "mlb-twins-braves",
         "topic": "sports",
-        "text": "The Braves fall to the Twins in a seven-game World Series.",
+        "text": "The Twins outlast the Braves in a World Series that goes the distance.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1991 series record lists a 4-3 win for the Twins."
       },
@@ -546,16 +546,16 @@
       {
         "event": "mlb-tigers-cardinals",
         "topic": "sports",
-        "text": "The Tigers win baseball’s World Series 4-3 against the Cardinals.",
+        "text": "The Tigers take Game 7 from the Cardinals to become World Series champions.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1968 series record lists a 4-3 win for the Tigers."
       },
       {
         "event": "emmy-get-smart",
         "topic": "tv",
-        "text": "Get Smart wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Get Smart claims its first comedy Emmy in a field that includes Bewitched.",
         "url": "https://www.emmys.com/awards/nominees-winners/1968/outstanding-comedy-series",
-        "note": "The Television Academy lists Get Smart as the 1968 winner in the comedy series category."
+        "note": "The Television Academy lists Get Smart as the 1968 winner in the comedy series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-bob-dylan-john-wesley-harding",
@@ -580,9 +580,9 @@
       {
         "event": "emmy-law-order",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Drama Series goes to Law & Order.",
+        "text": "Law & Order tops ER and Chicago Hope for the drama series prize at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1997/outstanding-drama-series",
-        "note": "The Television Academy lists Law & Order as the 1997 winner in the drama series category."
+        "note": "The Television Academy lists Law & Order as the 1997 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-the-prodigy-the-fat-of-the-land",
@@ -614,9 +614,9 @@
       {
         "event": "theatrical-zootopia",
         "topic": "film",
-        "text": "The adventure film Zootopia opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Mar 4, 2016 as the domestic release date for Zootopia."
+        "text": "Jason Bateman voices Nick Wilde in Zootopia, a March release in North America.",
+        "url": "https://www.the-numbers.com/movie/Zootopia-(2016)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 4th, 2016."
       }
     ]
   },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-wedding-crashers",
         "topic": "film",
-        "text": "The comedy Wedding Crashers opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Jul 15, 2005 as the domestic release date for Wedding Crashers."
+        "text": "Wedding Crashers pairs Owen Wilson and Vince Vaughn on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Wedding-Crashers-(2005)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 15th, 2005."
       }
     ]
   },
@@ -661,7 +661,7 @@
       {
         "event": "mlb-dodgers-twins",
         "topic": "sports",
-        "text": "The Dodgers win baseball’s World Series 4-3 against the Twins.",
+        "text": "The Twins push the Dodgers to seven games before losing the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1965 series record lists a 4-3 win for the Dodgers."
       },

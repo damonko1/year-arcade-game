@@ -40,16 +40,16 @@
       {
         "event": "nba2-los-angeles-lakers-detroit-pistons",
         "topic": "sports",
-        "text": "The Los Angeles Lakers seal the NBA title in Game 7 against the Detroit Pistons.",
+        "text": "The Pistons force a deciding seventh game but lose the NBA championship to the Lakers.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-3 victory for the Los Angeles Lakers in the season ending in 1988."
       },
       {
         "event": "theatrical-cocktail",
         "topic": "film",
-        "text": "The drama Cocktail opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
-        "note": "The Numbers gives Jul 29, 1988 as the domestic release date for Cocktail."
+        "text": "North American theaters get Cocktail with Tom Cruise as Brian Flanagan.",
+        "url": "https://www.the-numbers.com/movie/Cocktail-(1988)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 29th, 1988."
       }
     ]
   },
@@ -67,16 +67,16 @@
       {
         "event": "mlb-twins-cardinals",
         "topic": "sports",
-        "text": "The Cardinals fall to the Twins in a seven-game World Series.",
+        "text": "Game 7 of the World Series ends with the Twins on top of the Cardinals.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1987 series record lists a 4-3 win for the Twins."
       },
       {
         "event": "oscar-pic-platoon",
         "topic": "film",
-        "text": "Platoon wins Best Picture at the Oscars.",
+        "text": "Platoon takes top honors at the Oscars over Children of a Lesser God.",
         "url": "https://www.oscars.org/oscars/ceremonies/1987",
-        "note": "The Academy names Platoon in its Best Picture winning entry for the 1987 ceremony."
+        "note": "The Academy names Platoon in its Best Picture winning entry for the 1987 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -94,7 +94,7 @@
       {
         "event": "super-bowl-washington-miami-27",
         "topic": "sports",
-        "text": "Washington wins the Super Bowl with a 27–17 victory over Miami.",
+        "text": "Washington defeats Miami by ten in a Super Bowl played in Pasadena.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 27–17 title game at Rose Bowl (Pasadena, Calif.) to Jan. 30, 1983."
       },
@@ -114,7 +114,7 @@
       {
         "event": "usmen-marat-safin-pete-sampras",
         "topic": "sports",
-        "text": "Pete Sampras loses the men’s singles final to Marat Safin at the US Open.",
+        "text": "Marat Safin sweeps Pete Sampras in three sets for the US Open trophy.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2000 results list Marat Safin as singles champion and Pete Sampras as runner-up."
       },
@@ -168,7 +168,7 @@
       {
         "event": "nobel-v-s-naipaul-literature-2001",
         "topic": "books",
-        "text": "V. S. Naipaul wins the Nobel Prize in Literature.",
+        "text": "V. S. Naipaul receives the Nobel Prize for his storytelling and scrutiny of society.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 2001-10-11 names V. S. Naipaul among its laureates."
       },
@@ -182,9 +182,9 @@
       {
         "event": "oscar-pic-gladiator",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Gladiator.",
+        "text": "Gladiator beats Chocolat in the Oscar race for Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/2001",
-        "note": "The Academy names Gladiator in its Best Picture winning entry for the 2001 ceremony."
+        "note": "The Academy names Gladiator in its Best Picture winning entry for the 2001 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -222,7 +222,7 @@
       {
         "event": "wmen-pete-sampras-becker",
         "topic": "sports",
-        "text": "Pete Sampras beats Boris Becker in the men’s singles final at Wimbledon.",
+        "text": "Pete Sampras loses the first set but takes the next three from Boris Becker to win Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1995 results list Pete Sampras as singles champion and Becker as runner-up."
       },
@@ -290,9 +290,9 @@
       {
         "event": "theatrical-twister",
         "topic": "film",
-        "text": "Twister joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives May 10, 1996 as the domestic release date for Twister."
+        "text": "Twister blows into North American cinemas starring Helen Hunt and Bill Paxton.",
+        "url": "https://www.the-numbers.com/movie/Twister",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 10th, 1996."
       }
     ]
   },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-con-air",
         "topic": "film",
-        "text": "June brings Con Air to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jun 6, 1997 as the domestic release date for Con Air."
+        "text": "Nicolas Cage plays Cameron Poe in Con Air, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Con-Air",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 6th, 1997."
       }
     ]
   },
@@ -364,9 +364,9 @@
       {
         "event": "theatrical-splash",
         "topic": "film",
-        "text": "The romantic comedy Splash opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives Mar 9, 1984 as the domestic release date for Splash."
+        "text": "Splash pairs Tom Hanks with Daryl Hannah in its North American release.",
+        "url": "https://www.the-numbers.com/movie/Splash",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 9th, 1984."
       },
       {
         "event": "singles-lionel-richie-hello",
@@ -384,7 +384,7 @@
       {
         "event": "wmen-boris-becker-lendl",
         "topic": "sports",
-        "text": "Boris Becker beats Ivan Lendl in the Wimbledon men’s singles final.",
+        "text": "Boris Becker holds off Ivan Lendl 7–5 in the final set of his Wimbledon victory.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1986 results list Boris Becker as singles champion and Lendl as runner-up."
       },
@@ -418,16 +418,16 @@
       {
         "event": "wwomen-serena-williams-agnieszka-radwanska",
         "topic": "sports",
-        "text": "Agnieszka Radwańska loses the women’s singles final to Serena Williams at Wimbledon.",
+        "text": "Serena Williams beats Agnieszka Radwańska in three sets to win Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2012 results list Serena Williams as singles champion and Agnieszka Radwańska as runner-up."
       },
       {
         "event": "theatrical-skyfall",
         "topic": "film",
-        "text": "Skyfall joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
-        "note": "The Numbers gives Nov 8, 2012 as the domestic release date for Skyfall."
+        "text": "Daniel Craig’s James Bond faces Javier Bardem’s Silva as Skyfall opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Skyfall",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 8th, 2012."
       }
     ]
   },
@@ -465,7 +465,7 @@
       {
         "event": "wwomen-martina-navratilova-garrison",
         "topic": "sports",
-        "text": "Martina Navratilova takes the women’s singles title at Wimbledon against Zina Garrison.",
+        "text": "Zina Garrison manages just five games against Martina Navratilova in the Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1990 results list Martina Navratilova as singles champion and Garrison as runner-up."
       },
@@ -479,9 +479,9 @@
       {
         "event": "theatrical-days-of-thunder",
         "topic": "film",
-        "text": "June brings Days of Thunder to the North American box office.",
-        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
-        "note": "The Numbers gives Jun 27, 1990 as the domestic release date for Days of Thunder."
+        "text": "Tom Cruise plays Cole Trickle in Days of Thunder’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Days-of-Thunder-(1990)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 27th, 1990."
       }
     ]
   },
@@ -553,7 +553,7 @@
       {
         "event": "mlb-royals-mets",
         "topic": "sports",
-        "text": "The Royals take the World Series over the Mets, 4 games to 1.",
+        "text": "The Mets win only once as the Royals take baseball’s championship.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2015 series record lists a 4-1 win for the Royals."
       },
@@ -580,7 +580,7 @@
       {
         "event": "mlb-yankees-padres",
         "topic": "sports",
-        "text": "The Yankees sweep the Padres in the World Series.",
+        "text": "The Yankees complete a four-game World Series sweep of the Padres.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1998 series record lists a 4-0 win for the Yankees."
       },

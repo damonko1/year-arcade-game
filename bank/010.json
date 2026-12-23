@@ -47,9 +47,9 @@
       {
         "event": "theatrical-men-in-black",
         "topic": "film",
-        "text": "Men in Black hits the big screen in North America in July.",
-        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jul 1, 1997 as the domestic release date for Men in Black."
+        "text": "Will Smith and Tommy Lee Jones suit up as Men in Black opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Men-in-Black",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1997."
       }
     ]
   },
@@ -209,9 +209,9 @@
       {
         "event": "theatrical-finding-nemo",
         "topic": "film",
-        "text": "May brings Finding Nemo to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives May 30, 2003 as the domestic release date for Finding Nemo."
+        "text": "Finding Nemo introduces North American moviegoers to Ellen DeGeneres as Dory.",
+        "url": "https://www.the-numbers.com/movie/Finding-Nemo",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 30th, 2003."
       }
     ]
   },
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-war-of-the-worlds",
         "topic": "film",
-        "text": "June brings War of the Worlds to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Jun 29, 2005 as the domestic release date for War of the Worlds."
+        "text": "Tom Cruise stars in the June release of War of the Worlds in North America.",
+        "url": "https://www.the-numbers.com/movie/War-of-the-Worlds",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 2005."
       }
     ]
   },
@@ -290,7 +290,7 @@
       {
         "event": "world-cup-italy-2006",
         "topic": "sports",
-        "text": "Italy beats France on penalties to win the men’s World Cup.",
+        "text": "Italy takes the men’s World Cup after a shootout with France.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 2006 results list Italy as champion with the score 1-1, then Italy beat France 5-3 in penalties."
       }
@@ -337,9 +337,9 @@
       {
         "event": "theatrical-the-dark-knight",
         "topic": "film",
-        "text": "July brings The Dark Knight to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Jul 18, 2008 as the domestic release date for The Dark Knight."
+        "text": "The Dark Knight brings Christian Bale’s Bruce Wayne to North American screens in July.",
+        "url": "https://www.the-numbers.com/movie/Dark-Knight-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2008."
       },
       {
         "event": "summer-games-beijing",
@@ -364,9 +364,9 @@
       {
         "event": "theatrical-up",
         "topic": "film",
-        "text": "Up hits the big screen in North America in May.",
-        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
-        "note": "The Numbers gives May 29, 2009 as the domestic release date for Up."
+        "text": "Ed Asner voices Carl Fredricksen in Up, out in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Up-(2009)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 29th, 2009."
       },
       {
         "event": "nobel-barack-h-obama-peace-2009",
@@ -472,9 +472,9 @@
       {
         "event": "theatrical-iron-man-3",
         "topic": "film",
-        "text": "Iron Man 3 hits the big screen in North America in May.",
-        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives May 3, 2013 as the domestic release date for Iron Man 3."
+        "text": "Robert Downey Jr. returns as Tony Stark when Iron Man 3 opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Iron-Man-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 3rd, 2013."
       },
       {
         "event": "event-sony-launches-the-playstation-4",
@@ -553,9 +553,9 @@
       {
         "event": "theatrical-finding-dory",
         "topic": "film",
-        "text": "June brings Finding Dory to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Jun 17, 2016 as the domestic release date for Finding Dory."
+        "text": "Ellen DeGeneres voices the title character in Finding Dory’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Finding-Dory",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 17th, 2016."
       },
       {
         "event": "summer-games-rio-de-janeiro",
@@ -627,7 +627,7 @@
       {
         "event": "nba2-toronto-raptors-golden-state-warriors",
         "topic": "sports",
-        "text": "The Toronto Raptors take the NBA Finals over the Golden State Warriors, 4 games to 2.",
+        "text": "The Toronto Raptors beat Golden State in Game 6 of the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Toronto Raptors in the season ending in 2019."
       },
@@ -641,9 +641,9 @@
       {
         "event": "theatrical-frozen-ii",
         "topic": "film",
-        "text": "Frozen II opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
-        "note": "The Numbers gives Nov 22, 2019 as the domestic release date for Frozen II."
+        "text": "Kristen Bell and Idina Menzel voice Anna and Elsa as Frozen II opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Frozen-II-(2019)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 22nd, 2019."
       }
     ]
   },
@@ -708,7 +708,7 @@
       {
         "event": "nba2-golden-state-warriors-boston-celtics",
         "topic": "sports",
-        "text": "The Golden State Warriors take the NBA Finals over the Boston Celtics, 4 games to 2.",
+        "text": "The Warriors finish off the Boston Celtics in six games for the NBA title.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-2 victory for the Golden State Warriors in the season ending in 2022."
       },
@@ -776,9 +776,9 @@
       {
         "event": "theatrical-inside-out-2",
         "topic": "film",
-        "text": "Inside Out 2 hits the big screen in North America in June.",
-        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Jun 14, 2024 as the domestic release date for Inside Out 2."
+        "text": "Amy Poehler returns as Joy in Inside Out 2, a June release in North America.",
+        "url": "https://www.the-numbers.com/movie/Inside-Out-2-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 14th, 2024."
       }
     ]
   },
@@ -789,7 +789,7 @@
       {
         "event": "super-bowl-philadelphia-kansas-city-40",
         "topic": "sports",
-        "text": "Philadelphia wins the Super Bowl with a 40–22 victory over Kansas City.",
+        "text": "Philadelphia puts up 40 points to beat Kansas City in the Super Bowl in New Orleans.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 40–22 title game at Caesars Superdome (New Orleans) to Feb. 9, 2025."
       },

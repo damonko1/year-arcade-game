@@ -290,7 +290,7 @@
       {
         "event": "germany-argentina",
         "topic": "sports",
-        "text": "Germany beats Argentina in extra time to win the men’s World Cup.",
+        "text": "Germany needs extra time to defeat Argentina in the men’s World Cup final.",
         "url": "https://www.uefa.com/european-qualifiers/news/0252-0d041909b876-94c8ce6b802f-1000--gotze-goal-wins-germany-the-world-cup/",
         "note": "UEFA records Götze’s extra-time winner in the July final."
       }
@@ -398,7 +398,7 @@
       {
         "event": "argentina-france",
         "topic": "sports",
-        "text": "Argentina beats France on penalties to win the men’s World Cup in Qatar.",
+        "text": "A penalty shootout in Qatar gives Argentina the men’s World Cup over France.",
         "url": "https://www.uefa.com/european-qualifiers/news/027b-169a7e398f21-87e26fc718e2-1000--france-at-the-2022-world-cup-results-squad-scorers/",
         "note": "UEFA records the shootout result after a draw in Qatar."
       }

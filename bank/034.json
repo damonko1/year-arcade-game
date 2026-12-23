@@ -20,9 +20,9 @@
       {
         "event": "theatrical-the-flintstones",
         "topic": "film",
-        "text": "The Flintstones opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
-        "note": "The Numbers gives May 27, 1994 as the domestic release date for The Flintstones."
+        "text": "John Goodman plays Fred as The Flintstones reaches North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Flintstones-The-(1994)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 27th, 1994."
       }
     ]
   },
@@ -47,7 +47,7 @@
       {
         "event": "cricket-india-1983",
         "topic": "sports",
-        "text": "India wins the men’s Cricket World Cup with the West Indies as runner-up.",
+        "text": "India beats the West Indies to the men’s Cricket World Cup trophy.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1983 standings name India as champion and the West Indies as runner-up."
       }
@@ -101,9 +101,9 @@
       {
         "event": "theatrical-rookie-of-the-year",
         "topic": "film",
-        "text": "The comedy Rookie of the Year opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
-        "note": "The Numbers gives Jul 7, 1993 as the domestic release date for Rookie of the Year."
+        "text": "Thomas Ian Nicholas stars in Rookie of the Year’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Rookie-of-the-Year",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1993."
       }
     ]
   },
@@ -121,9 +121,9 @@
       {
         "event": "theatrical-george-of-the-jungle",
         "topic": "film",
-        "text": "The adventure film George of the Jungle opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jul 16, 1997 as the domestic release date for George Of The Jungle."
+        "text": "Brendan Fraser plays George when George of the Jungle opens in North America.",
+        "url": "https://www.the-numbers.com/movie/George-Of-The-Jungle",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 16th, 1997."
       },
       {
         "event": "event-countries-adopt-the-kyoto-protocol-in-japan",
@@ -148,9 +148,9 @@
       {
         "event": "theatrical-the-natural",
         "topic": "film",
-        "text": "The Natural opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives May 11, 1984 as the domestic release date for The Natural."
+        "text": "Robert Redford plays Roy Hobbs in The Natural, a May release in North America.",
+        "url": "https://www.the-numbers.com/movie/Natural-The-(1984)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 11th, 1984."
       },
       {
         "event": "event-the-baltimore-colts-relocate-to-indianapolis",
@@ -182,9 +182,9 @@
       {
         "event": "theatrical-inglourious-basterds",
         "topic": "film",
-        "text": "Inglourious Basterds makes its North American theatrical debut in August.",
-        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
-        "note": "The Numbers gives Aug 21, 2009 as the domestic release date for Inglourious Basterds."
+        "text": "Brad Pitt plays Lt. Aldo Raine as Inglourious Basterds debuts in North America.",
+        "url": "https://www.the-numbers.com/movie/Inglourious-Basterds-(2009)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 20th, 2009."
       }
     ]
   },
@@ -229,14 +229,14 @@
       {
         "event": "theatrical-flightplan",
         "topic": "film",
-        "text": "North American moviegoers get to see Flightplan in September.",
-        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Sep 23, 2005 as the domestic release date for Flightplan."
+        "text": "Jodie Foster stars in the thriller Flightplan, out in North America in September.",
+        "url": "https://www.the-numbers.com/movie/Flightplan",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on September 23rd, 2005."
       },
       {
         "event": "fifa-ronaldinho-2005",
         "topic": "sports",
-        "text": "Soccer’s men’s Ballon d’Or goes to Ronaldinho.",
+        "text": "Barcelona’s Ronaldinho receives soccer’s Ballon d’Or.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
         "note": "The men’s winners table credits Ronaldinho with the 2005 award."
       }
@@ -249,7 +249,7 @@
       {
         "event": "ucl-benfica-1961",
         "topic": "sports",
-        "text": "Benfica lifts the European Cup trophy with a 3–2 win over Barcelona.",
+        "text": "Benfica edges Barcelona 3–2 for the European Cup.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1960–61 row lists Benfica as champion over Barcelona, score 3–2."
       },
@@ -337,7 +337,7 @@
       {
         "event": "ucl-ac-milan-1969",
         "topic": "sports",
-        "text": "AC Milan lifts the European Cup trophy with a 4–1 win over Ajax.",
+        "text": "AC Milan scores four goals against Ajax in a 4–1 European Cup victory.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1968–69 row lists AC Milan as champion over Ajax, score 4–1."
       },
@@ -452,7 +452,7 @@
       {
         "event": "albums-madonna-true-blue",
         "topic": "music",
-        "text": "“True Blue” by Madonna tops the UK albums chart in July.",
+        "text": "Madonna takes “True Blue” to No. 1 on the British albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists Madonna at the top of the albums chart on 12 July 1986."
       }
@@ -479,7 +479,7 @@
       {
         "event": "theatrical-legally-blonde",
         "topic": "film",
-        "text": "July brings Legally Blonde to the North American box office.",
+        "text": "MGM sends the comedy Legally Blonde to North American cinemas on July 13.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
         "note": "The Numbers gives Jul 13, 2001 as the domestic release date for Legally Blonde."
       }
@@ -553,7 +553,7 @@
       {
         "event": "ucl-manchester-united-1999",
         "topic": "sports",
-        "text": "Bayern Munich loses the Champions League final 2–1 to Manchester United.",
+        "text": "Manchester United gets past Bayern Munich 2–1 to become Champions League winners.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1998–99 row lists Manchester United as champion over Bayern Munich, score 2–1."
       },
@@ -627,7 +627,7 @@
       {
         "event": "albums-the-corrs-in-blue",
         "topic": "music",
-        "text": "“In Blue” by the Corrs tops the UK albums chart in July.",
+        "text": "The Corrs lead Britain’s albums chart with “In Blue” in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists The Corrs at the top of the albums chart on 29 July 2000."
       },
@@ -641,7 +641,7 @@
       {
         "event": "theatrical-meet-the-parents",
         "topic": "film",
-        "text": "Meet the Parents joins the October lineup at North American movie theaters.",
+        "text": "Universal opens Meet the Parents in North America on October 6.",
         "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
         "note": "The Numbers gives Oct 6, 2000 as the domestic release date for Meet the Parents."
       }
@@ -695,7 +695,7 @@
       {
         "event": "theatrical-face-off",
         "topic": "film",
-        "text": "Face/Off makes its North American theatrical debut in June.",
+        "text": "Paramount’s action film Face/Off arrives in North America in late June.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
         "note": "The Numbers gives Jun 27, 1997 as the domestic release date for Face/Off."
       }

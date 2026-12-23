@@ -40,7 +40,7 @@
       {
         "event": "rugby-south-africa-2019",
         "topic": "sports",
-        "text": "South Africa beats England 32–12 in the men’s Rugby World Cup final.",
+        "text": "England loses the men’s Rugby World Cup final to South Africa by 20 points.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 2019 final lists South Africa as the winner by 32–12 over England."
       },
@@ -182,7 +182,7 @@
       {
         "event": "theatrical-the-terminator",
         "topic": "film",
-        "text": "North American moviegoers get to see The Terminator in October.",
+        "text": "Orion Pictures releases The Terminator in North America just before Halloween.",
         "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
         "note": "The Numbers gives Oct 26, 1984 as the domestic release date for The Terminator."
       }
@@ -209,7 +209,7 @@
       {
         "event": "theatrical-pocahontas",
         "topic": "film",
-        "text": "Pocahontas joins the June lineup at North American movie theaters.",
+        "text": "Disney starts the North American theatrical run of Pocahontas on June 10.",
         "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
         "note": "The Numbers gives Jun 10, 1995 as the domestic release date for Pocahontas."
       }
@@ -236,7 +236,7 @@
       {
         "event": "steam-hades",
         "topic": "games",
-        "text": "Hades gets its full release on Steam in September.",
+        "text": "Hades reaches its full Steam release on September 17.",
         "url": "https://store.steampowered.com/app/1145360/",
         "note": "The Steam store lists Sep 17, 2020 as the release date for Hades on this platform."
       }
@@ -256,7 +256,7 @@
       {
         "event": "theatrical-time-bandits",
         "topic": "film",
-        "text": "Time Bandits joins the November lineup at North American movie theaters.",
+        "text": "Time Bandits opens in North America through Avco Embassy in November.",
         "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
         "note": "The Numbers gives Nov 6, 1981 as the domestic release date for Time Bandits."
       },
@@ -290,7 +290,7 @@
       {
         "event": "theatrical-grown-ups",
         "topic": "film",
-        "text": "The comedy Grown Ups opens in North American theaters in June.",
+        "text": "Sony’s comedy Grown Ups reaches North American audiences on June 25.",
         "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
         "note": "The Numbers gives Jun 25, 2010 as the domestic release date for Grown Ups."
       }
@@ -310,7 +310,7 @@
       {
         "event": "f1-jenson-button-2009",
         "topic": "sports",
-        "text": "Jenson Button wins the Formula One drivers’ title with 95 points.",
+        "text": "Jenson Button wins the drivers’ title for Brawn with 95 Formula One points.",
         "url": "https://www.formula1.com/en/results/2009/drivers",
         "note": "Formula 1 ranks Jenson Button first with 95 points in the 2009 drivers’ table."
       },
@@ -425,7 +425,7 @@
       {
         "event": "theatrical-the-client",
         "topic": "film",
-        "text": "The Client hits the big screen in North America in July.",
+        "text": "Warner Bros. releases the thriller The Client in North America on July 20.",
         "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
         "note": "The Numbers gives Jul 20, 1994 as the domestic release date for The Client."
       }
@@ -472,14 +472,14 @@
       {
         "event": "theatrical-g-force",
         "topic": "film",
-        "text": "The adventure film G-Force opens in North American theaters in July.",
+        "text": "Disney brings the adventure G-Force to North American cinemas in July.",
         "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
         "note": "The Numbers gives Jul 24, 2009 as the domestic release date for G-Force."
       },
       {
         "event": "ucl-barcelona-2009",
         "topic": "sports",
-        "text": "Manchester United loses the Champions League final 2–0 to Barcelona.",
+        "text": "Barcelona keeps Manchester United scoreless in a 2–0 Champions League title win.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 2008–09 row lists Barcelona as champion over Manchester United, score 2–0."
       }
@@ -533,7 +533,7 @@
       {
         "event": "steam-terraria",
         "topic": "games",
-        "text": "Steam adds Terraria to its May releases.",
+        "text": "Terraria debuts on Steam in mid-May.",
         "url": "https://store.steampowered.com/app/105600/",
         "note": "The Steam store lists May 16, 2011 as the release date for Terraria on this platform."
       }
@@ -580,7 +580,7 @@
       {
         "event": "theatrical-american-wedding",
         "topic": "film",
-        "text": "American Wedding makes its North American theatrical debut in August.",
+        "text": "American Wedding kicks off August for Universal in North American theaters.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
         "note": "The Numbers gives Aug 1, 2003 as the domestic release date for American Wedding."
       },
@@ -654,7 +654,7 @@
       {
         "event": "theatrical-dr-dolittle-2",
         "topic": "film",
-        "text": "Dr. Dolittle 2 hits the big screen in North America in June.",
+        "text": "Fox opens Dr. Dolittle 2 in North American cinemas on June 22.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
         "note": "The Numbers gives Jun 22, 2001 as the domestic release date for Dr. Dolittle 2."
       },

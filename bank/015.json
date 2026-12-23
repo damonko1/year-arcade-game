@@ -33,16 +33,16 @@
       {
         "event": "mlb-reds-yankees",
         "topic": "sports",
-        "text": "The Reds sweep the Yankees in the World Series.",
+        "text": "The Yankees fail to win a game as the Reds take the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1976 series record lists a 4-0 win for the Reds."
       },
       {
         "event": "emmy-police-story",
         "topic": "tv",
-        "text": "Police Story takes the top drama series prize at the Emmys.",
+        "text": "Police Story brings NBC the drama series crown at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1976/outstanding-drama-series",
-        "note": "The Television Academy lists Police Story as the 1976 winner in the drama series category."
+        "note": "The Television Academy lists Police Story as the 1976 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "event-concorde-begins-commercial-passenger-service-from-londo",
@@ -60,7 +60,7 @@
       {
         "event": "super-bowl-oakland-minnesota-32",
         "topic": "sports",
-        "text": "Oakland beats Minnesota 32–14 in the Super Bowl.",
+        "text": "Oakland downs Minnesota 32–14 as Pasadena hosts the Super Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 32–14 title game at Rose Bowl (Pasadena, Calif.) to Jan. 9, 1977."
       },
@@ -101,9 +101,9 @@
       {
         "event": "oscar-pic-gigi",
         "topic": "film",
-        "text": "Gigi wins Best Picture at the Oscars.",
+        "text": "Producer Arthur Freed collects the Academy’s top honor for Gigi.",
         "url": "https://www.oscars.org/oscars/ceremonies/1959",
-        "note": "The Academy names Gigi in its Best Picture winning entry for the 1959 ceremony."
+        "note": "The Academy names Gigi in its Best Picture winning entry for the 1959 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -141,9 +141,9 @@
       {
         "event": "emmy-lost",
         "topic": "tv",
-        "text": "Lost wins the Emmy for Outstanding Drama Series.",
+        "text": "ABC’s Lost beats 24 in the Emmy contest for best drama series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2005/outstanding-drama-series",
-        "note": "The Television Academy lists Lost as the 2005 winner in the drama series category."
+        "note": "The Television Academy lists Lost as the 2005 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "event-lenovo-buys-ibms-personal-computer-business",
@@ -182,9 +182,9 @@
       {
         "event": "theatrical-the-incredibles",
         "topic": "film",
-        "text": "The Incredibles joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
-        "note": "The Numbers gives Nov 5, 2004 as the domestic release date for The Incredibles."
+        "text": "Craig T. Nelson voices Mr. Incredible in The Incredibles, out in North America in November.",
+        "url": "https://www.the-numbers.com/movie/Incredibles-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 5th, 2004."
       }
     ]
   },
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-moana-2",
         "topic": "film",
-        "text": "Moana 2 joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Nov 27, 2024 as the domestic release date for Moana 2."
+        "text": "Moana 2 brings Dwayne Johnson’s Maui back to North American screens.",
+        "url": "https://www.the-numbers.com/movie/Moana-2-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 27th, 2024."
       }
     ]
   },
@@ -263,7 +263,7 @@
       {
         "event": "albums-the-monkees-the-monkees",
         "topic": "music",
-        "text": "“The Monkees” takes The Monkees to the top of Britain’s albums chart in February.",
+        "text": "The Monkees reach No. 1 in Britain with their self-titled album in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists The Monkees at the top of the albums chart on 04 February 1967."
       }
@@ -290,9 +290,9 @@
       {
         "event": "theatrical-the-firm",
         "topic": "film",
-        "text": "The thriller The Firm opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
-        "note": "The Numbers gives Jun 30, 1993 as the domestic release date for The Firm."
+        "text": "North American moviegoers see Tom Cruise as Mitch McDeere in The Firm.",
+        "url": "https://www.the-numbers.com/movie/Firm-The-(1993)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 30th, 1993."
       }
     ]
   },
@@ -344,9 +344,9 @@
       {
         "event": "theatrical-the-untouchables",
         "topic": "film",
-        "text": "The Untouchables opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Jun 3, 1987 as the domestic release date for The Untouchables."
+        "text": "Robert De Niro plays Al Capone when The Untouchables opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Untouchables-The-(1987)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 3rd, 1987."
       }
     ]
   },
@@ -533,9 +533,9 @@
       {
         "event": "theatrical-dolittle",
         "topic": "film",
-        "text": "Dolittle hits the big screen in North America in January.",
-        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
-        "note": "The Numbers gives Jan 17, 2020 as the domestic release date for Dolittle."
+        "text": "Robert Downey Jr. stars in Dolittle’s January release in North America.",
+        "url": "https://www.the-numbers.com/movie/Dolittle",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on January 17th, 2020."
       }
     ]
   },
@@ -560,7 +560,7 @@
       {
         "event": "summer-games-rome",
         "topic": "sports",
-        "text": "Rome welcomes athletes for the Summer Olympics.",
+        "text": "Rome plays host to the summer Olympic competitions.",
         "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
         "note": "The summer host table pairs Rome with 1960."
       }
@@ -580,9 +580,9 @@
       {
         "event": "emmy-the-waltons",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Drama Series goes to The Waltons.",
+        "text": "The Waltons earns CBS the Emmy for best drama series over Cannon.",
         "url": "https://www.emmys.com/awards/nominees-winners/1973/outstanding-drama-series",
-        "note": "The Television Academy lists The Waltons as the 1973 winner in the drama series category."
+        "note": "The Television Academy lists The Waltons as the 1973 winner in the drama series category alongside the network and fellow nominees."
       },
       {
         "event": "albums-david-bowie-pin-ups",
@@ -654,7 +654,7 @@
       {
         "event": "mlb-astros-dodgers",
         "topic": "sports",
-        "text": "The Astros win baseball’s World Series 4-3 against the Dodgers.",
+        "text": "The Astros defeat the Dodgers in a winner-take-all World Series finale.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2017 series record lists a 4-3 win for the Astros."
       },
@@ -668,9 +668,9 @@
       {
         "event": "theatrical-guardians-of-the-galaxy-vol-2",
         "topic": "film",
-        "text": "Guardians of the Galaxy Vol 2 hits the big screen in North America in May.",
-        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
-        "note": "The Numbers gives May 5, 2017 as the domestic release date for Guardians of the Galaxy Vol 2."
+        "text": "Chris Pratt returns as Star-Lord in Guardians of the Galaxy Vol. 2 in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Guardians-of-the-Galaxy-Vol-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 5th, 2017."
       }
     ]
   }

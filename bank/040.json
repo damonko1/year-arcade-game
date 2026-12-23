@@ -74,7 +74,7 @@
       {
         "event": "theatrical-grown-ups-2",
         "topic": "film",
-        "text": "The comedy Grown Ups 2 opens in North American theaters in July.",
+        "text": "North American audiences get a July 12 sequel with Sony’s Grown Ups 2.",
         "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
         "note": "The Numbers gives Jul 12, 2013 as the domestic release date for Grown Ups 2."
       }
@@ -128,7 +128,7 @@
       {
         "event": "theatrical-monster-in-law",
         "topic": "film",
-        "text": "The romantic comedy Monster-in-Law opens in North American theaters in May.",
+        "text": "New Line’s romantic comedy Monster-in-Law debuts in North America on May 13.",
         "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
         "note": "The Numbers gives May 13, 2005 as the domestic release date for Monster-in-Law."
       }
@@ -148,14 +148,14 @@
       {
         "event": "theatrical-star-trek-beyond",
         "topic": "film",
-        "text": "Star Trek Beyond joins the July lineup at North American movie theaters.",
+        "text": "Paramount releases Star Trek Beyond in North America in late July.",
         "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
         "note": "The Numbers gives Jul 22, 2016 as the domestic release date for Star Trek Beyond."
       },
       {
         "event": "steam-stellaris",
         "topic": "games",
-        "text": "Steam adds Stellaris to its May releases.",
+        "text": "Steam players get Stellaris on May 9.",
         "url": "https://store.steampowered.com/app/281990/",
         "note": "The Steam store lists May 9, 2016 as the release date for Stellaris on this platform."
       }
@@ -182,9 +182,9 @@
       {
         "event": "oscar-pic-crash",
         "topic": "film",
-        "text": "Crash wins Best Picture at the Oscars.",
+        "text": "Crash takes the Best Picture Oscar ahead of Brokeback Mountain.",
         "url": "https://www.oscars.org/oscars/ceremonies/2006",
-        "note": "The Academy names Crash in its Best Picture winning entry for the 2006 ceremony."
+        "note": "The Academy names Crash in its Best Picture winning entry for the 2006 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -202,14 +202,14 @@
       {
         "event": "rugby-england-2003",
         "topic": "sports",
-        "text": "England beats Australia 20–17 in the men’s Rugby World Cup final.",
+        "text": "England edges Australia by three points to win the men’s Rugby World Cup 20–17.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 2003 final lists England as the winner by 20–17 over Australia."
       },
       {
         "event": "theatrical-bad-boys-ii",
         "topic": "film",
-        "text": "The action film Bad Boys II opens in North American theaters in July.",
+        "text": "Bad Boys II arrives as a July action release from Sony in North American theaters.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
         "note": "The Numbers gives Jul 18, 2003 as the domestic release date for Bad Boys II."
       }
@@ -229,7 +229,7 @@
       {
         "event": "rugby-south-africa-1995",
         "topic": "sports",
-        "text": "South Africa beats New Zealand 15–12 in the men’s Rugby World Cup final.",
+        "text": "New Zealand falls 15–12 to South Africa in the men’s Rugby World Cup final.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 1995 final lists South Africa as the winner by 15–12 over New Zealand."
       },
@@ -263,7 +263,7 @@
       {
         "event": "theatrical-48-hrs",
         "topic": "film",
-        "text": "48 Hrs. makes its North American theatrical debut in December.",
+        "text": "Paramount’s action movie 48 Hrs. opens in North America in early December.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
         "note": "The Numbers gives Dec 8, 1982 as the domestic release date for 48 Hrs."
       }
@@ -283,14 +283,14 @@
       {
         "event": "steam-rimworld",
         "topic": "games",
-        "text": "RimWorld gets its full release on Steam in October.",
+        "text": "RimWorld launches in full on October 17 on Steam.",
         "url": "https://store.steampowered.com/app/294100/",
         "note": "The Steam store lists Oct 17, 2018 as the release date for RimWorld on this platform."
       },
       {
         "event": "theatrical-oceans-8",
         "topic": "film",
-        "text": "The comedy Ocean’s 8 opens in North American theaters in June.",
+        "text": "Ocean’s 8 makes its North American debut on June 8 through Warner Bros.",
         "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
         "note": "The Numbers gives Jun 8, 2018 as the domestic release date for Ocean’s 8."
       }
@@ -303,7 +303,7 @@
       {
         "event": "f1-nelson-piquet-1981",
         "topic": "sports",
-        "text": "Nelson Piquet wins the Formula One drivers’ title with 50 points.",
+        "text": "Brabham Ford driver Nelson Piquet wins Formula One’s top prize on 50 points.",
         "url": "https://www.formula1.com/en/results/1981/drivers",
         "note": "Formula 1 ranks Nelson Piquet first with 50 points in the 1981 drivers’ table."
       },
@@ -317,7 +317,7 @@
       {
         "event": "theatrical-bustin-loose",
         "topic": "film",
-        "text": "Bustin’ Loose joins the May lineup at North American movie theaters.",
+        "text": "Universal opens the comedy Bustin’ Loose in North America on May 22.",
         "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
         "note": "The Numbers gives May 22, 1981 as the domestic release date for Bustin’ Loose."
       }
@@ -344,7 +344,7 @@
       {
         "event": "cricket-australia-1999",
         "topic": "sports",
-        "text": "Australia wins the men’s Cricket World Cup with Pakistan as runner-up.",
+        "text": "Pakistan takes second place behind Australia in the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
         "note": "The 1999 standings name Australia as champion and Pakistan as runner-up."
       }
@@ -391,7 +391,7 @@
       {
         "event": "steam-path-of-exile",
         "topic": "games",
-        "text": "Path of Exile gets its full release on Steam in October.",
+        "text": "Path of Exile makes its official Steam debut on October 23.",
         "url": "https://store.steampowered.com/app/238960/",
         "note": "The Steam store lists Oct 23, 2013 as the release date for Path of Exile on this platform."
       },
@@ -411,7 +411,7 @@
       {
         "event": "nobel-camilo-jose-cela-literature-1989",
         "topic": "books",
-        "text": "Camilo José Cela wins the Nobel Prize in Literature.",
+        "text": "The Nobel committee singles out Camilo José Cela’s prose for its literature prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1989-10-09 names Camilo José Cela among its laureates."
       },
@@ -425,7 +425,7 @@
       {
         "event": "theatrical-turner-hooch",
         "topic": "film",
-        "text": "The comedy Turner & Hooch opens in North American theaters in July.",
+        "text": "Turner & Hooch makes its North American box office debut in late July.",
         "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
         "note": "The Numbers gives Jul 28, 1989 as the domestic release date for Turner & Hooch."
       }
@@ -492,7 +492,7 @@
       {
         "event": "wwomen-venus-williams-justine-henin",
         "topic": "sports",
-        "text": "Venus Williams beats Justine Henin in the women’s singles final at Wimbledon.",
+        "text": "Venus Williams takes the deciding set 6–0 against Justine Henin in the Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2001 results list Venus Williams as singles champion and Justine Henin as runner-up."
       },
@@ -533,7 +533,7 @@
       {
         "event": "theatrical-black-adam",
         "topic": "film",
-        "text": "Black Adam joins the October lineup at North American movie theaters.",
+        "text": "Warner Bros. releases Black Adam in North America ten days before Halloween.",
         "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
         "note": "The Numbers gives Oct 21, 2022 as the domestic release date for Black Adam."
       }
@@ -560,7 +560,7 @@
       {
         "event": "ucl-liverpool-2005",
         "topic": "sports",
-        "text": "Liverpool beats AC Milan on penalties in the Champions League final.",
+        "text": "Liverpool wins the Champions League in a penalty shootout against AC Milan.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 2004–05 row lists Liverpool as champion over AC Milan, score 3–3 (3–2)."
       }
@@ -580,7 +580,7 @@
       {
         "event": "nobel-kenzaburo-oe-literature-1994",
         "topic": "books",
-        "text": "Kenzaburo Oe wins the Nobel Prize in Literature.",
+        "text": "Kenzaburō Ōe earns the literature Nobel for writing that brings myth and life together.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1994-10-13 names Kenzaburo Oe among its laureates."
       },
@@ -607,7 +607,7 @@
       {
         "event": "rugby-new-zealand-2011",
         "topic": "sports",
-        "text": "New Zealand beats France 8–7 in the men’s Rugby World Cup final.",
+        "text": "New Zealand squeezes past France 8–7 for the men’s Rugby World Cup title.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
         "note": "The 2011 final lists New Zealand as the winner by 8–7 over France."
       },
@@ -634,7 +634,7 @@
       {
         "event": "theatrical-seabiscuit",
         "topic": "film",
-        "text": "The drama Seabiscuit opens in North American theaters in July.",
+        "text": "Universal sends the drama Seabiscuit to North American theaters on July 25.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
         "note": "The Numbers gives Jul 25, 2003 as the domestic release date for Seabiscuit."
       },
@@ -668,7 +668,7 @@
       {
         "event": "theatrical-cruella",
         "topic": "film",
-        "text": "The comedy Cruella opens in North American theaters in May.",
+        "text": "Disney gives Cruella a late May theatrical opening in North America.",
         "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
         "note": "The Numbers gives May 28, 2021 as the domestic release date for Cruella."
       }
@@ -688,14 +688,14 @@
       {
         "event": "nobel-dario-fo-literature-1997",
         "topic": "books",
-        "text": "Dario Fo wins the Nobel Prize in Literature.",
+        "text": "Dario Fo wins the literature Nobel for challenging authority in the tradition of jesters.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1997-10-09 names Dario Fo among its laureates."
       },
       {
         "event": "theatrical-the-saint",
         "topic": "film",
-        "text": "The action film The Saint opens in North American theaters in April.",
+        "text": "The Saint enters North American theaters as an April action release from Paramount.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
         "note": "The Numbers gives Apr 4, 1997 as the domestic release date for The Saint."
       }

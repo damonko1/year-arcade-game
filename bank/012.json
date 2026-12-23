@@ -229,7 +229,7 @@
       {
         "event": "world-cup-brazil-1962",
         "topic": "sports",
-        "text": "Brazil beats Czechoslovakia 3-1 to win the men’s soccer World Cup.",
+        "text": "Czechoslovakia loses 3–1 to Brazil in the men’s soccer World Cup final.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1962 results list Brazil as champion with the score Brazil 3-1 Czechoslovakia."
       },
@@ -452,7 +452,7 @@
       {
         "event": "world-cup-england-1966",
         "topic": "sports",
-        "text": "England beats West Germany 4-2 to win the men’s soccer World Cup.",
+        "text": "England scores four goals against West Germany in the men’s World Cup final.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1966 results list England as champion with the score England 4-2 West Germany."
       }
@@ -607,9 +607,9 @@
       {
         "event": "oscar-pic-in-the-heat-of-the-night",
         "topic": "film",
-        "text": "In the Heat of the Night takes the Oscar for Best Picture.",
+        "text": "In the Heat of the Night wins Best Picture against a field including Bonnie and Clyde.",
         "url": "https://www.oscars.org/oscars/ceremonies/1968",
-        "note": "The Academy names In the Heat of the Night in its Best Picture winning entry for the 1968 ceremony."
+        "note": "The Academy names In the Heat of the Night in its Best Picture winning entry for the 1968 ceremony, with nominees grouped by category."
       },
       {
         "event": "event-tommie-smith-and-john-carlos-raise-their-fists-on-the-o",

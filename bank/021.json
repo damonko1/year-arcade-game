@@ -13,16 +13,16 @@
       {
         "event": "mlb-braves-astros",
         "topic": "sports",
-        "text": "The Braves take the World Series over the Astros, 4 games to 2.",
+        "text": "The Braves finish off the Astros four games to two for baseball’s title.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2021 series record lists a 4-2 win for the Braves."
       },
       {
         "event": "emmy-the-crown",
         "topic": "tv",
-        "text": "The Crown wins the Emmy for Outstanding Drama Series.",
+        "text": "Netflix’s The Crown prevails over Bridgerton at the Emmys for best drama.",
         "url": "https://www.emmys.com/awards/nominees-winners/2021/outstanding-drama-series",
-        "note": "The Television Academy lists The Crown as the 2021 winner in the drama series category."
+        "note": "The Television Academy lists The Crown as the 2021 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -47,9 +47,9 @@
       {
         "event": "oscar-actor-kramer-vs-kramer",
         "topic": "film",
-        "text": "Dustin Hoffman takes Best Actor at the Oscars for Kramer vs. Kramer.",
+        "text": "Dustin Hoffman earns his Best Actor Oscar for Kramer vs. Kramer.",
         "url": "https://www.oscars.org/oscars/ceremonies/1980",
-        "note": "The Academy names Kramer vs. Kramer in its Best Actor winning entry for the 1980 ceremony."
+        "note": "The Academy names Kramer vs. Kramer in its Best Actor winning entry for the 1980 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -94,7 +94,7 @@
       {
         "event": "super-bowl-chicago-new-england-46",
         "topic": "sports",
-        "text": "Chicago beats New England 46–10 at the Super Bowl in New Orleans.",
+        "text": "Chicago routs New England 46–10 at the Superdome to win the Super Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 46–10 title game at Superdome (New Orleans) to Jan. 26, 1986."
       },
@@ -128,9 +128,9 @@
       {
         "event": "emmy-er",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Drama Series goes to ER.",
+        "text": "ER wins the drama Emmy in a field that includes Chicago Hope.",
         "url": "https://www.emmys.com/awards/nominees-winners/1996/outstanding-drama-series",
-        "note": "The Television Academy lists ER as the 1996 winner in the drama series category."
+        "note": "The Television Academy lists ER as the 1996 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-big-daddy",
         "topic": "film",
-        "text": "Big Daddy joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Jun 25, 1999 as the domestic release date for Big Daddy."
+        "text": "Adam Sandler plays Sonny Koufax in Big Daddy’s June debut in North America.",
+        "url": "https://www.the-numbers.com/movie/Big-Daddy-(1999)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 25th, 1999."
       }
     ]
   },
@@ -263,9 +263,9 @@
       {
         "event": "oscar-animation-frozen",
         "topic": "film",
-        "text": "The Academy names Frozen Best Animated Feature.",
+        "text": "Frozen outshines The Croods in the Oscar race for animated features.",
         "url": "https://www.oscars.org/oscars/ceremonies/2014",
-        "note": "The Academy names Frozen in its Best Animated Feature winning entry for the 2014 ceremony."
+        "note": "The Academy names Frozen in its Best Animated Feature winning entry for the 2014 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -283,16 +283,16 @@
       {
         "event": "super-bowl-green-bay-new-england-35",
         "topic": "sports",
-        "text": "Green Bay wins the Super Bowl with a 35–21 victory over New England.",
+        "text": "Green Bay tops New England by 14 points in a 35–21 Super Bowl win.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 35–21 title game at Superdome (New Orleans) to Jan. 26, 1997."
       },
       {
         "event": "theatrical-my-best-friends-wedding",
         "topic": "film",
-        "text": "My Best Friend’s Wedding joins the June lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jun 20, 1997 as the domestic release date for My Best Friend’s Wedding."
+        "text": "Julia Roberts stars in the North American release of My Best Friend’s Wedding.",
+        "url": "https://www.the-numbers.com/movie/My-Best-Friends-Wedding-(1997)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 20th, 1997."
       }
     ]
   },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-toy-story-3",
         "topic": "film",
-        "text": "Toy Story 3 makes its North American theatrical debut in June.",
-        "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
-        "note": "The Numbers gives Jun 18, 2010 as the domestic release date for Toy Story 3."
+        "text": "North American audiences hear Tom Hanks as Woody again in Toy Story 3.",
+        "url": "https://www.the-numbers.com/movie/Toy-Story-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 18th, 2010."
       }
     ]
   },
@@ -398,9 +398,9 @@
       {
         "event": "oscar-animation-ratatouille",
         "topic": "film",
-        "text": "The Academy names Ratatouille Best Animated Feature.",
+        "text": "Brad Bird earns the animation Oscar for Ratatouille over Persepolis.",
         "url": "https://www.oscars.org/oscars/ceremonies/2008",
-        "note": "The Academy names Ratatouille in its Best Animated Feature winning entry for the 2008 ceremony."
+        "note": "The Academy names Ratatouille in its Best Animated Feature winning entry for the 2008 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -438,7 +438,7 @@
       {
         "event": "wmen-jimmy-connors-mcenroe",
         "topic": "sports",
-        "text": "Jimmy Connors beats John McEnroe in the men’s singles final at Wimbledon.",
+        "text": "Jimmy Connors rallies from two sets to one down to beat John McEnroe at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1982 results list Jimmy Connors as singles champion and McEnroe as runner-up."
       },
@@ -479,9 +479,9 @@
       {
         "event": "theatrical-stripes",
         "topic": "film",
-        "text": "Stripes arrives in North American cinemas in June.",
-        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
-        "note": "The Numbers gives Jun 26, 1981 as the domestic release date for Stripes."
+        "text": "Bill Murray plays John Winger as the comedy Stripes opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Stripes",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1981."
       }
     ]
   },
@@ -506,9 +506,9 @@
       {
         "event": "emmy-frasier",
         "topic": "tv",
-        "text": "Frasier wins its first Emmy for Outstanding Comedy Series.",
+        "text": "Frasier takes its first comedy series Emmy, beating Seinfeld.",
         "url": "https://www.emmys.com/awards/nominees-winners/1994/outstanding-comedy-series",
-        "note": "The Television Academy lists Frasier as the 1994 winner in the comedy series category."
+        "note": "The Television Academy lists Frasier as the 1994 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -526,7 +526,7 @@
       {
         "event": "mlb-dodgers-rays",
         "topic": "sports",
-        "text": "The Dodgers win baseball’s World Series 4-2 against the Rays.",
+        "text": "The Rays fall to the Dodgers in a World Series that lasts six games.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2020 series record lists a 4-2 win for the Dodgers."
       },
@@ -587,9 +587,9 @@
       {
         "event": "theatrical-oliver-company",
         "topic": "film",
-        "text": "Oliver & Company joins the November lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
-        "note": "The Numbers gives Nov 18, 1988 as the domestic release date for Oliver & Company."
+        "text": "Billy Joel voices Dodger in Oliver & Company, out in North America in November.",
+        "url": "https://www.the-numbers.com/movie/Oliver-and-Company",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 18th, 1988."
       }
     ]
   },
@@ -600,7 +600,7 @@
       {
         "event": "wwomen-serena-williams-angelique-kerber",
         "topic": "sports",
-        "text": "Angelique Kerber loses the women’s singles final to Serena Williams at Wimbledon.",
+        "text": "Serena Williams edges Angelique Kerber 7–5, 6–3 to claim Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 2016 results list Serena Williams as singles champion and Angelique Kerber as runner-up."
       },
@@ -614,9 +614,9 @@
       {
         "event": "theatrical-deadpool",
         "topic": "film",
-        "text": "Deadpool makes its North American theatrical debut in February.",
-        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Feb 12, 2016 as the domestic release date for Deadpool."
+        "text": "Ryan Reynolds stars as Deadpool reaches North American cinemas in February.",
+        "url": "https://www.the-numbers.com/movie/Deadpool",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 12th, 2016."
       }
     ]
   },
@@ -668,9 +668,9 @@
       {
         "event": "emmy-game-of-thrones",
         "topic": "tv",
-        "text": "Game of Thrones wins its first Emmy for Outstanding Drama Series.",
+        "text": "Game of Thrones tops Downton Abbey for its first drama series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2015/outstanding-drama-series",
-        "note": "The Television Academy lists Game of Thrones as the 2015 winner in the drama series category."
+        "note": "The Television Academy lists Game of Thrones as the 2015 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   }

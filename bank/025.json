@@ -6,7 +6,7 @@
       {
         "event": "wmen-boris-becker-curren",
         "topic": "sports",
-        "text": "Boris Becker takes the men’s singles title at Wimbledon against Kevin Curren.",
+        "text": "Boris Becker defeats Kevin Curren in a four-set Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1985 results list Boris Becker as singles champion and Curren as runner-up."
       },
@@ -67,7 +67,7 @@
       {
         "event": "nba2-rochester-royals-new-york-knicks",
         "topic": "sports",
-        "text": "The Rochester Royals seal the NBA title in Game 7 against the New York Knicks.",
+        "text": "The Rochester Royals edge the New York Knicks 4–3 in basketball’s NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
         "note": "The NBA records a 4-3 victory for the Rochester Royals in the season ending in 1951."
       },
@@ -87,9 +87,9 @@
       {
         "event": "oscar-pic-marty",
         "topic": "film",
-        "text": "The Best Picture Oscar goes to Marty.",
+        "text": "Producer Harold Hecht wins the Academy’s Best Picture award for Marty.",
         "url": "https://www.oscars.org/oscars/ceremonies/1956",
-        "note": "The Academy names Marty in its Best Picture winning entry for the 1956 ceremony."
+        "note": "The Academy names Marty in its Best Picture winning entry for the 1956 ceremony, with nominees grouped by category."
       },
       {
         "event": "singles-ronnie-hilton-no-other-love",
@@ -128,9 +128,9 @@
       {
         "event": "emmy-lou-grant",
         "topic": "tv",
-        "text": "Lou Grant wins its first Emmy for Outstanding Drama Series.",
+        "text": "Lou Grant beats The Rockford Files for its first top drama Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1979/outstanding-drama-series",
-        "note": "The Television Academy lists Lou Grant as the 1979 winner in the drama series category."
+        "note": "The Television Academy lists Lou Grant as the 1979 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -141,7 +141,7 @@
       {
         "event": "heritage-308",
         "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Yosemite National Park.",
+        "text": "Yosemite National Park joins the US sites on UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Yosemite National Park in 1984 under site number 308."
       },
@@ -168,16 +168,16 @@
       {
         "event": "heritage-715",
         "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Rapa Nui National Park.",
+        "text": "Chile’s Rapa Nui National Park gains World Heritage recognition.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Rapa Nui National Park in 1995 under site number 715."
       },
       {
         "event": "theatrical-se7en",
         "topic": "film",
-        "text": "North American moviegoers get to see Se7en in September.",
-        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
-        "note": "The Numbers gives Sep 15, 1995 as the domestic release date for Se7en."
+        "text": "Brad Pitt and Morgan Freeman star in Se7en’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Se7en-(1995)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on September 15th, 1995."
       },
       {
         "event": "singles-michael-jackson-earth-song",
@@ -209,9 +209,9 @@
       {
         "event": "oscar-pic-the-godfather-part-ii",
         "topic": "film",
-        "text": "The Godfather Part II takes the Oscar for Best Picture.",
+        "text": "The Godfather Part II beats Chinatown for the Academy Award for Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/1975",
-        "note": "The Academy names The Godfather Part II in its Best Picture winning entry for the 1975 ceremony."
+        "note": "The Academy names The Godfather Part II in its Best Picture winning entry for the 1975 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -222,7 +222,7 @@
       {
         "event": "usmen-rafael-nadal-kevin-anderson",
         "topic": "sports",
-        "text": "Rafael Nadal beats Kevin Anderson in the men’s singles final at the US Open.",
+        "text": "Rafael Nadal beats Kevin Anderson 6–3, 6–3, 6–4 to win the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
         "note": "The 2017 results list Rafael Nadal as singles champion and Kevin Anderson as runner-up."
       },
@@ -236,9 +236,9 @@
       {
         "event": "theatrical-logan",
         "topic": "film",
-        "text": "The action film Logan opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
-        "note": "The Numbers gives Mar 3, 2017 as the domestic release date for Logan."
+        "text": "Hugh Jackman plays the title role in Logan, out in North America in March.",
+        "url": "https://www.the-numbers.com/movie/Logan-(2017)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 3rd, 2017."
       }
     ]
   },
@@ -263,9 +263,9 @@
       {
         "event": "theatrical-shrek-the-third",
         "topic": "film",
-        "text": "The adventure film Shrek the Third opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives May 17, 2007 as the domestic release date for Shrek the Third."
+        "text": "Shrek the Third opens in North America with Eddie Murphy voicing Donkey.",
+        "url": "https://www.the-numbers.com/movie/Shrek-the-Third",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 17th, 2007."
       }
     ]
   },
@@ -276,7 +276,7 @@
       {
         "event": "wwomen-lindsay-davenport-graf",
         "topic": "sports",
-        "text": "Lindsay Davenport beats Steffi Graf in the women’s singles final at Wimbledon.",
+        "text": "Lindsay Davenport finishes off Steffi Graf in two sets for the Wimbledon crown.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1999 results list Lindsay Davenport as singles champion and Graf as runner-up."
       },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-doctor-dolittle",
         "topic": "film",
-        "text": "The comedy Doctor Dolittle opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
-        "note": "The Numbers gives Jun 26, 1998 as the domestic release date for Doctor Dolittle."
+        "text": "Eddie Murphy plays Dr. John Dolittle in Doctor Dolittle’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Doctor-Dolittle-(1998)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1998."
       }
     ]
   },
@@ -330,14 +330,14 @@
       {
         "event": "albums-queen-innuendo",
         "topic": "music",
-        "text": "“Innuendo” takes Queen to the top of Britain’s albums chart in February.",
+        "text": "Queen takes the top spot on Britain’s albums chart with “Innuendo” in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
         "note": "Official Charts lists Queen at the top of the albums chart on 16 February 1991."
       },
       {
         "event": "super-bowl-new-york-giants-buffalo-20",
         "topic": "sports",
-        "text": "The New York Giants win the Super Bowl with a 20–19 victory over Buffalo.",
+        "text": "Buffalo falls one point short against the Giants in a 20–19 Super Bowl in Tampa.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 20–19 title game at Tampa (Fla.) Stadium to Jan. 27, 1991."
       },
@@ -398,9 +398,9 @@
       {
         "event": "theatrical-mission-impossible",
         "topic": "film",
-        "text": "Mission: Impossible opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives May 21, 1996 as the domestic release date for Mission: Impossible."
+        "text": "Tom Cruise brings Ethan Hunt to North American screens in Mission: Impossible.",
+        "url": "https://www.the-numbers.com/movie/Mission-Impossible",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 21st, 1996."
       }
     ]
   },
@@ -411,7 +411,7 @@
       {
         "event": "super-bowl-oakland-philadelphia-27",
         "topic": "sports",
-        "text": "Oakland wins the Super Bowl with a 27–10 victory over Philadelphia.",
+        "text": "Oakland takes the Super Bowl in New Orleans, beating Philadelphia by 17 points.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 27–10 title game at Superdome (New Orleans) to Jan. 25, 1981."
       },
@@ -425,9 +425,9 @@
       {
         "event": "emmy-hill-street-blues",
         "topic": "tv",
-        "text": "Hill Street Blues wins its first Emmy for Outstanding Drama Series.",
+        "text": "Hill Street Blues scores its first win for best drama at the Emmys, ahead of Dallas.",
         "url": "https://www.emmys.com/awards/nominees-winners/1981/outstanding-drama-series",
-        "note": "The Television Academy lists Hill Street Blues as the 1981 winner in the drama series category."
+        "note": "The Television Academy lists Hill Street Blues as the 1981 winner in the drama series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -438,7 +438,7 @@
       {
         "event": "wwomen-martina-navratilova-mandlikova",
         "topic": "sports",
-        "text": "Martina Navratilova takes the women’s singles title at Wimbledon against Hana Mandlíková.",
+        "text": "Martina Navratilova takes a first-set tiebreak en route to beating Hana Mandlíková at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
         "note": "The 1986 results list Martina Navratilova as singles champion and Mandlikova as runner-up."
       },
@@ -452,9 +452,9 @@
       {
         "event": "theatrical-aliens",
         "topic": "film",
-        "text": "The action film Aliens opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
-        "note": "The Numbers gives Jul 18, 1986 as the domestic release date for Aliens."
+        "text": "Sigourney Weaver returns as Ellen Ripley when Aliens opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Aliens",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 1986."
       }
     ]
   },
@@ -533,9 +533,9 @@
       {
         "event": "theatrical-lethal-weapon-3",
         "topic": "film",
-        "text": "The action film Lethal Weapon 3 opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives May 15, 1992 as the domestic release date for Lethal Weapon 3."
+        "text": "Danny Glover and Mel Gibson star in Lethal Weapon 3’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Lethal-Weapon-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 15th, 1992."
       }
     ]
   },
@@ -573,7 +573,7 @@
       {
         "event": "wmen-bjorn-borg-mcenroe",
         "topic": "sports",
-        "text": "Björn Borg beats John McEnroe in the men’s singles final at Wimbledon.",
+        "text": "Björn Borg wins Wimbledon after an 8–6 fifth set against John McEnroe.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
         "note": "The 1980 results list Björn Borg as singles champion and McEnroe as runner-up."
       },

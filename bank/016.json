@@ -60,7 +60,7 @@
       {
         "event": "heritage-174",
         "topic": "heritage",
-        "text": "UNESCO puts the historic center of Florence on the World Heritage List.",
+        "text": "Italy’s historic center of Florence earns World Heritage recognition.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Historic Centre of Florence in 1982 under site number 174."
       },
@@ -74,9 +74,9 @@
       {
         "event": "theatrical-porkys",
         "topic": "film",
-        "text": "Porky’s hits the big screen in North America in March.",
-        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Mar 19, 1982 as the domestic release date for Porky’s."
+        "text": "The comedy Porky’s opens in North America with Kim Cattrall as Honeywell.",
+        "url": "https://www.the-numbers.com/movie/Porkys-(1982)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 19th, 1982."
       }
     ]
   },
@@ -101,9 +101,9 @@
       {
         "event": "theatrical-the-hunger-games",
         "topic": "film",
-        "text": "The action film The Hunger Games opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
-        "note": "The Numbers gives Mar 23, 2012 as the domestic release date for The Hunger Games."
+        "text": "Jennifer Lawrence plays Katniss Everdeen as The Hunger Games opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Hunger-Games-The-(2012)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 23rd, 2012."
       }
     ]
   },
@@ -114,7 +114,7 @@
       {
         "event": "mlb-giants-royals",
         "topic": "sports",
-        "text": "The Giants win baseball’s World Series 4-3 against the Royals.",
+        "text": "The Royals lose a seven-game World Series to the Giants.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2014 series record lists a 4-3 win for the Giants."
       },
@@ -128,9 +128,9 @@
       {
         "event": "theatrical-the-lego-movie",
         "topic": "film",
-        "text": "The adventure film The Lego Movie opens in North American theaters in February.",
-        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Feb 7, 2014 as the domestic release date for The Lego Movie."
+        "text": "Chris Pratt lends his voice to Emmet in The Lego Movie’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/LEGO-Movie-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 7th, 2014."
       }
     ]
   },
@@ -155,9 +155,9 @@
       {
         "event": "theatrical-coming-to-america",
         "topic": "film",
-        "text": "The romantic comedy Coming to America opens in North American theaters in June.",
-        "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
-        "note": "The Numbers gives Jun 29, 1988 as the domestic release date for Coming to America."
+        "text": "Eddie Murphy plays Prince Akeem and Clarence in Coming to America’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Coming-to-America-(1988)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 1988."
       }
     ]
   },
@@ -168,7 +168,7 @@
       {
         "event": "heritage-668",
         "topic": "heritage",
-        "text": "UNESCO recognizes Angkor as World Heritage.",
+        "text": "Cambodia’s Angkor becomes a UNESCO World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Angkor in 1992 under site number 668."
       },
@@ -195,7 +195,7 @@
       {
         "event": "heritage-770",
         "topic": "heritage",
-        "text": "UNESCO puts Canal du Midi on the World Heritage List.",
+        "text": "France’s Canal du Midi earns a spot on the World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
         "note": "UNESCO records the inscription of Canal du Midi in 1996 under site number 770."
       },
@@ -209,9 +209,9 @@
       {
         "event": "theatrical-independence-day",
         "topic": "film",
-        "text": "The adventure film Independence Day opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Jul 2, 1996 as the domestic release date for Independence Day."
+        "text": "Independence Day opens in North America with Will Smith as Captain Steven Hiller.",
+        "url": "https://www.the-numbers.com/movie/Independence-Day",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 2nd, 1996."
       }
     ]
   },
@@ -317,9 +317,9 @@
       {
         "event": "theatrical-top-gun",
         "topic": "film",
-        "text": "Top Gun joins the May lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
-        "note": "The Numbers gives May 16, 1986 as the domestic release date for Top Gun."
+        "text": "Tom Cruise plays Maverick opposite Kelly McGillis in Top Gun’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Top-Gun-(1986)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 16th, 1986."
       }
     ]
   },
@@ -344,9 +344,9 @@
       {
         "event": "oscar-actress-gaslight",
         "topic": "film",
-        "text": "Ingrid Bergman wins the Best Actress Oscar for Gaslight.",
+        "text": "Gaslight earns Ingrid Bergman an Oscar for her leading role.",
         "url": "https://www.oscars.org/oscars/ceremonies/1945",
-        "note": "The Academy names Gaslight in its Best Actress winning entry for the 1945 ceremony."
+        "note": "The Academy names Gaslight in its Best Actress winning entry for the 1945 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -506,7 +506,7 @@
       {
         "event": "world-cup-west-germany-1954",
         "topic": "sports",
-        "text": "West Germany beats Hungary 3-2 to win the men’s soccer World Cup.",
+        "text": "West Germany edges Hungary by a goal in a 3–2 men’s World Cup decider.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
         "note": "The 1954 results list West Germany as champion with the score West Germany 3-2 Hungary."
       }
@@ -533,9 +533,9 @@
       {
         "event": "oscar-pic-the-apartment",
         "topic": "film",
-        "text": "The Apartment wins Best Picture at the Oscars.",
+        "text": "Billy Wilder wins the Best Picture Oscar as producer of The Apartment.",
         "url": "https://www.oscars.org/oscars/ceremonies/1961",
-        "note": "The Academy names The Apartment in its Best Picture winning entry for the 1961 ceremony."
+        "note": "The Academy names The Apartment in its Best Picture winning entry for the 1961 ceremony, with nominees grouped by category."
       }
     ]
   },
@@ -580,16 +580,16 @@
       {
         "event": "super-bowl-san-francisco-cincinnati-20",
         "topic": "sports",
-        "text": "Cincinnati falls to San Francisco in the Super Bowl, 20–16.",
+        "text": "San Francisco wins a 20–16 Super Bowl thriller against Cincinnati in Miami.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
         "note": "ESPN dates the 20–16 title game at Joe Robbie Stadium (Miami) to Jan. 22, 1989."
       },
       {
         "event": "theatrical-lethal-weapon-2",
         "topic": "film",
-        "text": "Lethal Weapon 2 joins the July lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Jul 7, 1989 as the domestic release date for Lethal Weapon 2."
+        "text": "Mel Gibson and Danny Glover team up for Lethal Weapon 2 in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Lethal-Weapon-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1989."
       }
     ]
   },
@@ -627,7 +627,7 @@
       {
         "event": "mlb-angels-giants",
         "topic": "sports",
-        "text": "The Angels win baseball’s World Series 4-3 against the Giants.",
+        "text": "The Angels get past the Giants in Game 7 to claim baseball’s crown.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 2002 series record lists a 4-3 win for the Angels."
       },
@@ -641,9 +641,9 @@
       {
         "event": "emmy-friends",
         "topic": "tv",
-        "text": "Friends takes the top comedy series prize at the Emmys.",
+        "text": "Friends wins the comedy series Emmy over Curb Your Enthusiasm and Everybody Loves Raymond.",
         "url": "https://www.emmys.com/awards/nominees-winners/2002/outstanding-comedy-series",
-        "note": "The Television Academy lists Friends as the 2002 winner in the comedy series category."
+        "note": "The Television Academy lists Friends as the 2002 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -661,9 +661,9 @@
       {
         "event": "oscar-actress-anastasia",
         "topic": "film",
-        "text": "Ingrid Bergman wins the Best Actress Oscar for Anastasia.",
+        "text": "The Academy names Ingrid Bergman Best Actress for Anastasia.",
         "url": "https://www.oscars.org/oscars/ceremonies/1957",
-        "note": "The Academy names Anastasia in its Best Actress winning entry for the 1957 ceremony."
+        "note": "The Academy names Anastasia in its Best Actress winning entry for the 1957 ceremony, with nominees grouped by category."
       },
       {
         "event": "singles-paul-anka-diana",

@@ -47,9 +47,9 @@
       {
         "event": "theatrical-the-birdcage",
         "topic": "film",
-        "text": "The comedy The Birdcage opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Mar 8, 1996 as the domestic release date for The Birdcage."
+        "text": "Robin Williams plays Armand Goldman when The Birdcage opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Birdcage-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 8th, 1996."
       }
     ]
   },
@@ -148,9 +148,9 @@
       {
         "event": "theatrical-spider-man-2",
         "topic": "film",
-        "text": "North American moviegoers get to see Spider-Man 2 in June.",
-        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
-        "note": "The Numbers gives Jun 30, 2004 as the domestic release date for Spider-Man 2."
+        "text": "Tobey Maguire returns as Spider-Man in Spider-Man 2 on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Spider-Man-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 30th, 2004."
       },
       {
         "event": "event-a-tsunami-devastates-coastlines-around-the-indian-ocean",
@@ -249,9 +249,9 @@
       {
         "event": "theatrical-marley-me",
         "topic": "film",
-        "text": "Marley & Me opens in North American theaters in December.",
-        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Dec 25, 2008 as the domestic release date for Marley & Me."
+        "text": "Marley & Me pairs Jennifer Aniston and Owen Wilson in North America on Christmas Day.",
+        "url": "https://www.the-numbers.com/movie/Marley-and-Me",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 25th, 2008."
       },
       {
         "event": "event-john-mccain-picks-sarah-palin-as-his-running-mate",
@@ -330,7 +330,7 @@
       {
         "event": "ucl-barcelona-2006",
         "topic": "sports",
-        "text": "Barcelona beats Arsenal 2–1 in the Champions League final.",
+        "text": "Arsenal loses the Champions League title match 2–1 to Barcelona.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 2005–06 row lists Barcelona as champion over Arsenal, score 2–1."
       },
@@ -344,9 +344,9 @@
       {
         "event": "theatrical-ice-age-the-meltdown",
         "topic": "film",
-        "text": "The adventure film Ice Age: The Meltdown opens in North American theaters in March.",
-        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
-        "note": "The Numbers gives Mar 31, 2006 as the domestic release date for Ice Age: The Meltdown."
+        "text": "Ray Romano voices Manny in Ice Age: The Meltdown’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Ice-Age-The-Meltdown",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 31st, 2006."
       }
     ]
   },
@@ -411,7 +411,7 @@
       {
         "event": "fifa-rodri-2024",
         "topic": "sports",
-        "text": "Rodri takes home the men’s Ballon d’Or.",
+        "text": "Manchester City’s Spanish star Rodri wins the men’s Ballon d’Or.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
         "note": "The men’s winners table credits Rodri with the 2024 award."
       },
@@ -425,9 +425,9 @@
       {
         "event": "theatrical-wicked",
         "topic": "film",
-        "text": "The musical Wicked opens in North American theaters in November.",
-        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Nov 22, 2024 as the domestic release date for Wicked."
+        "text": "Wicked opens in North America with Cynthia Erivo as Elphaba and Ariana Grande as Glinda.",
+        "url": "https://www.the-numbers.com/movie/Wicked-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 22nd, 2024."
       }
     ]
   },
@@ -560,9 +560,9 @@
       {
         "event": "emmy-barney-miller",
         "topic": "tv",
-        "text": "The Emmy for Outstanding Comedy Series goes to Barney Miller.",
+        "text": "Barney Miller edges out M*A*S*H for the comedy series award at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1982/outstanding-comedy-series",
-        "note": "The Television Academy lists Barney Miller as the 1982 winner in the comedy series category."
+        "note": "The Television Academy lists Barney Miller as the 1982 winner in the comedy series category alongside the network and fellow nominees."
       }
     ]
   },
@@ -587,9 +587,9 @@
       {
         "event": "theatrical-sinners",
         "topic": "film",
-        "text": "Sinners joins the April lineup at North American movie theaters.",
-        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Apr 18, 2025 as the domestic release date for Sinners."
+        "text": "Michael B. Jordan plays both Smoke and Stack in Sinners, out in North America in April.",
+        "url": "https://www.the-numbers.com/movie/Sinners-(2025)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 18th, 2025."
       }
     ]
   },
@@ -681,7 +681,7 @@
       {
         "event": "ucl-real-madrid-1956",
         "topic": "sports",
-        "text": "Real Madrid lifts the European Cup trophy with a 4–3 win over Stade de Reims.",
+        "text": "Real Madrid wins a seven-goal European Cup final against Stade de Reims.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
         "note": "The 1955–56 row lists Real Madrid as champion over Stade de Reims, score 4–3."
       },

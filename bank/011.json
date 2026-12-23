@@ -121,7 +121,7 @@
       {
         "event": "nobel-t-s-eliot-literature-1948",
         "topic": "books",
-        "text": "T.S. Eliot wins the Nobel Prize in Literature.",
+        "text": "T. S. Eliot earns the literature Nobel for his pioneering poetry.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
         "note": "The Nobel Literature record dated 1948-11-04 names T.S. Eliot among its laureates."
       },
@@ -168,7 +168,7 @@
       {
         "event": "mlb-indians-braves",
         "topic": "sports",
-        "text": "The Braves fall to the Indians in a six-game World Series.",
+        "text": "Cleveland beats the Braves four games to two for baseball’s championship.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1948 series record lists a 4-2 win for the Indians."
       },
@@ -411,7 +411,7 @@
       {
         "event": "mlb-giants-indians",
         "topic": "sports",
-        "text": "The Giants sweep the Indians in the World Series.",
+        "text": "The Giants shut Cleveland out of the win column in the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1954 series record lists a 4-0 win for the Giants."
       },
@@ -546,7 +546,7 @@
       {
         "event": "mlb-braves-yankees",
         "topic": "sports",
-        "text": "The Braves beat the Yankees in seven games to win the World Series.",
+        "text": "The Braves need all seven games to beat the Yankees in the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
         "note": "MLB’s 1957 series record lists a 4-3 win for the Braves."
       },
