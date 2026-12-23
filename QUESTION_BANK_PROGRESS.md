@@ -4,6 +4,8 @@ Through 041 • 1,000 verified sets • 3,000 verified clues • 0 saved drafts 
 
 Clues by topic — art 37, books 167, business 32, exploration 19, film 666, games 102, heritage 89, internet 15, life 105, music 654, radio 2, science 133, sports 513, tech 94, tv 115, world 257. Run `npm run check-bank` for decades.
 
+Practice bank through 001 • 25 verified sets • 75 clues • 20 years (1956–2023).
+
 Next — Keep all 1,000 sets for Daily. Add separate Practice and 1v1 banks and a repeat-free 200-day cycle.
 
 001–002 reviewed all 38 legacy slots. Emma replaces Vienna, Galileo replaces Windows 95, the euro replaces Y2K and Bolt replaces the uncertain Minecraft release. Use the web software release and Shake It Off video for specific milestones. The 3,000 clues cite 726 distinct URLs, including shared yearly archives and results tables. The longest clue is 99 characters. Film, music and sports account for 1,833 clues. UK charts and North American releases feature heavily.
