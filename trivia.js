@@ -13,3 +13,4 @@ function load(directory) {
 
 export const bank = load("./bank/");
 export const practiceBank = load("./bank-practice/");
+export const friendBank = load("./bank-friend/");
