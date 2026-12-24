@@ -1,0 +1,677 @@
+[
+  {
+    "id": "friend-001-01",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "nobel-chemistry-1995",
+        "topic": "science",
+        "text": "The Nobel Prize in Chemistry honors research on how ozone forms and breaks down.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1995-10-11 prize citation for Chemistry credits research on how ozone forms and breaks down."
+      },
+      {
+        "event": "event-the-dvd-format-makes-its-debut-with-more-storage-than-a",
+        "topic": "tech",
+        "text": "The DVD format makes its debut with more storage than a CD.",
+        "url": "https://www.computerhistory.org/timeline/memory-storage/",
+        "note": "In the museum’s 1995 timeline, the new disc format arrives, distinct from the later player launch."
+      },
+      {
+        "event": "theatrical-ace-ventura-when-nature-calls",
+        "topic": "film",
+        "text": "North American moviegoers get to see Ace Ventura: When Nature Calls in November.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Nov 10, 1995 as the domestic release date for Ace Ventura: When Nature Calls."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-02",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "singles-aneka-japanese-boy",
+        "topic": "music",
+        "text": "“Japanese Boy” takes Aneka to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Aneka at the top of the singles chart on 29 August 1981."
+      },
+      {
+        "event": "event-picassos-guernica-goes-on-display-in-spain",
+        "topic": "art",
+        "text": "Picasso’s Guernica goes on display in Spain.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on September 10, 1981, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-for-your-eyes-only",
+        "topic": "film",
+        "text": "For Your Eyes Only arrives in North American cinemas in June.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives Jun 26, 1981 as the domestic release date for For Your Eyes Only."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-03",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "event-newtek-introduces-the-video-toaster-for-editing-video-o",
+        "topic": "tech",
+        "text": "NewTek introduces the Video Toaster for editing video on Amiga computers.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1990 timeline, the Amiga video system debuts."
+      },
+      {
+        "event": "f1-ayrton-senna-1990",
+        "topic": "sports",
+        "text": "Ayrton Senna earns 78 points to win the F1 title for McLaren.",
+        "url": "https://www.formula1.com/en/results/1990/drivers",
+        "note": "Formula 1 ranks Ayrton Senna first with 78 points in the 1990 drivers’ table."
+      },
+      {
+        "event": "theatrical-pretty-woman",
+        "topic": "film",
+        "text": "March brings Pretty Woman to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives Mar 23, 1990 as the domestic release date for Pretty Woman."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-04",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "usmen-jimmy-connors-ken-rosewall",
+        "topic": "sports",
+        "text": "Jimmy Connors beats Ken Rosewall for the US Open tennis title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1974 results list Jimmy Connors as singles champion and Ken Rosewall as runner-up."
+      },
+      {
+        "event": "singles-charles-aznavour-she",
+        "topic": "music",
+        "text": "“She” by Charles Aznavour tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Charles Aznavour at the top of the singles chart on 29 June 1974."
+      },
+      {
+        "event": "oscar-female-paper-moon",
+        "topic": "film",
+        "text": "Paper Moon earns Tatum O’Neal the Oscar for Best Supporting Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1974",
+        "note": "The Academy names Paper Moon in its Best Supporting Actress winning entry for the 1974 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-05",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "ucl-hamburg-1983",
+        "topic": "sports",
+        "text": "Hamburg holds Juventus scoreless to claim the European Cup 1–0.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1982–83 row lists Hamburg as champion over Juventus, score 1–0."
+      },
+      {
+        "event": "singles-ub-40-red-red-wine",
+        "topic": "music",
+        "text": "UB40 takes “Red Red Wine” to the top of the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ub 40 at the top of the singles chart on 03 September 1983."
+      },
+      {
+        "event": "theatrical-mr-mom",
+        "topic": "film",
+        "text": "North American audiences get the comedy Mr. Mom in July.",
+        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
+        "note": "The Numbers gives Jul 22, 1983 as the domestic release date for Mr. Mom."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-06",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "nobel-gunter-grass-literature-1999",
+        "topic": "books",
+        "text": "Günter Grass wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1999-09-30 names Günter Grass among its laureates."
+      },
+      {
+        "event": "theatrical-analyze-this",
+        "topic": "film",
+        "text": "Analyze This joins the March lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
+        "note": "The Numbers gives Mar 5, 1999 as the domestic release date for Analyze This."
+      },
+      {
+        "event": "event-nvidia-releases-its-geforce-256-graphics-chip",
+        "topic": "tech",
+        "text": "Nvidia releases its GeForce 256 graphics chip.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1999 timeline, the graphics section names this chip."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-07",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "singles-mint-royale-singin-in-the-rain",
+        "topic": "music",
+        "text": "“Singin’ in the Rain” by Mint Royale tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Mint Royale at the top of the singles chart on 14 June 2008."
+      },
+      {
+        "event": "theatrical-hancock",
+        "topic": "film",
+        "text": "Hancock makes its North American debut in early July.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Jul 1, 2008 as the domestic release date for Hancock."
+      },
+      {
+        "event": "wmen-rafael-nadal-roger-federer",
+        "topic": "sports",
+        "text": "Rafael Nadal beats Roger Federer to take the Wimbledon men’s singles crown.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2008 results list Rafael Nadal as singles champion and Roger Federer as runner-up."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-08",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "albums-sleep-token-even-in-arcadia",
+        "topic": "music",
+        "text": "“Even in Arcadia” by Sleep Token reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Sleep Token at the top of the albums chart on 22 May 2025."
+      },
+      {
+        "event": "f1-lando-norris-2025",
+        "topic": "sports",
+        "text": "Lando Norris leads Formula One’s drivers’ table with 423 points for McLaren.",
+        "url": "https://www.formula1.com/en/results/2025/drivers",
+        "note": "Formula 1 ranks Lando Norris first with 423 points in the 2025 drivers’ table."
+      },
+      {
+        "event": "theatrical-five-nights-at-freddys-2",
+        "topic": "film",
+        "text": "Five Nights at Freddy’s 2 joins the December lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
+        "note": "The Numbers gives Dec 5, 2025 as the domestic release date for Five Nights at Freddy’s 2."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-09",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "event-sony-launches-the-vaio-computer-line-with-a-desktop-mod",
+        "topic": "tech",
+        "text": "Sony launches the VAIO computer line with a desktop model.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1996 timeline, the desktop is identified as the original VAIO."
+      },
+      {
+        "event": "heritage-775",
+        "topic": "heritage",
+        "text": "Japan’s Hiroshima Peace Memorial earns World Heritage recognition.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Hiroshima Peace Memorial (Genbaku Dome) in 1996 under site number 775."
+      },
+      {
+        "event": "theatrical-eraser",
+        "topic": "film",
+        "text": "Eraser opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
+        "note": "The Numbers gives Jun 21, 1996 as the domestic release date for Eraser."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-10",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "event-tim-berners-lee-builds-the-enquire-hypertext-system-at",
+        "topic": "internet",
+        "text": "Tim Berners-Lee builds the Enquire hypertext system at CERN.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1980 timeline, the lab work on Enquire appears under networking."
+      },
+      {
+        "event": "event-rosie-ruiz-fakes-a-boston-marathon-victory",
+        "topic": "sports",
+        "text": "Rosie Ruiz fakes a Boston Marathon victory.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on April 21, 1980, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-cheech-chongs-next-movie",
+        "topic": "film",
+        "text": "The comedy Cheech & Chong’s Next Movie opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
+        "note": "The Numbers gives Jul 18, 1980 as the domestic release date for Cheech & Chong’s Next Movie."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-11",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "wwomen-chris-evert-cawley",
+        "topic": "sports",
+        "text": "Chris Evert wins Wimbledon against Evonne Goolagong Cawley.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1976 results list Chris Evert as singles champion and Cawley as runner-up."
+      },
+      {
+        "event": "singles-pussycat-mississippi",
+        "topic": "music",
+        "text": "“Mississippi” takes Pussycat to the top of Britain’s singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pussycat at the top of the singles chart on 16 October 1976."
+      },
+      {
+        "event": "oscar-female-shampoo",
+        "topic": "film",
+        "text": "Shampoo earns Lee Grant the Oscar for Best Supporting Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1976",
+        "note": "The Academy names Shampoo in its Best Supporting Actress winning entry for the 1976 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-12",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "event-the-velvet-revolution-begins-in-czechoslovakia",
+        "topic": "world",
+        "text": "The Velvet Revolution begins in Czechoslovakia.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "HISTORY places this event on November 17, 1989, in its calendar for that year."
+      },
+      {
+        "event": "singles-black-box-ride-on-time",
+        "topic": "music",
+        "text": "“Ride on Time” by Black Box tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Black Box at the top of the singles chart on 09 September 1989."
+      },
+      {
+        "event": "theatrical-dead-poets-society",
+        "topic": "film",
+        "text": "Dead Poets Society opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
+        "note": "The Numbers gives Jun 2, 1989 as the domestic release date for Dead Poets Society."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-13",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "singles-shawn-mendes-stitches",
+        "topic": "music",
+        "text": "“Stitches” by Shawn Mendes tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Shawn Mendes at the top of the singles chart on 21 January 2016."
+      },
+      {
+        "event": "nobel-chemistry-2016",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes the design of molecular machines.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2016-10-05 prize citation for Chemistry credits the design of molecular machines."
+      },
+      {
+        "event": "theatrical-the-secret-life-of-pets",
+        "topic": "film",
+        "text": "The adventure film The Secret Life of Pets opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Jul 8, 2016 as the domestic release date for The Secret Life of Pets."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-14",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "albums-faithless-faithless-2-0",
+        "topic": "music",
+        "text": "“Faithless 2.0” by Faithless tops the UK albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Faithless at the top of the albums chart on 22 October 2015."
+      },
+      {
+        "event": "steam-cities-skylines",
+        "topic": "games",
+        "text": "Cities: Skylines opens for business on Steam in March.",
+        "url": "https://store.steampowered.com/app/255710/",
+        "note": "The Steam store lists Mar 10, 2015 as the release date for Cities: Skylines on this platform."
+      },
+      {
+        "event": "theatrical-pitch-perfect-2",
+        "topic": "film",
+        "text": "Pitch Perfect 2 joins the May lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives May 15, 2015 as the domestic release date for Pitch Perfect 2."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-15",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "singles-sugababes-push-the-button",
+        "topic": "music",
+        "text": "“Push the Button” by Sugababes tops the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sugababes at the top of the singles chart on 08 October 2005."
+      },
+      {
+        "event": "event-the-arduino-project-begins-at-a-design-school-in-ivrea",
+        "topic": "tech",
+        "text": "The Arduino project begins at a design school in Ivrea, Italy.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2005 timeline, the museum traces the project to the institute in Ivrea."
+      },
+      {
+        "event": "event-ford-builds-its-final-thunderbird",
+        "topic": "business",
+        "text": "Ford builds its final Thunderbird.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "HISTORY places this event on July 1, 2005, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-16",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "albums-kate-bush-the-whole-story",
+        "topic": "music",
+        "text": "“The Whole Story” by Kate Bush hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Kate Bush at the top of the albums chart on 17 January 1987."
+      },
+      {
+        "event": "ucl-porto-1987",
+        "topic": "sports",
+        "text": "Porto lifts the European Cup trophy with a 2–1 win over Bayern Munich.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1986–87 row lists Porto as champion over Bayern Munich, score 2–1."
+      },
+      {
+        "event": "theatrical-robocop",
+        "topic": "film",
+        "text": "RoboCop hits North American screens in mid-July.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Jul 17, 1987 as the domestic release date for RoboCop."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-17",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "singles-sigma-nobody-to-love",
+        "topic": "music",
+        "text": "“Nobody to Love” by Sigma reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sigma at the top of the singles chart on 19 April 2014."
+      },
+      {
+        "event": "steam-transistor",
+        "topic": "games",
+        "text": "Transistor arrives on Steam in May.",
+        "url": "https://store.steampowered.com/app/237930/",
+        "note": "The Steam store lists May 20, 2014 as the release date for Transistor on this platform."
+      },
+      {
+        "event": "theatrical-gone-girl",
+        "topic": "film",
+        "text": "Gone Girl hits the big screen in North America in October.",
+        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
+        "note": "The Numbers gives Oct 3, 2014 as the domestic release date for Gone Girl."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-18",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "event-stewart-brand-and-larry-brilliant-start-the-online-comm",
+        "topic": "internet",
+        "text": "Stewart Brand and Larry Brilliant start the online community known as the WELL.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1985 timeline, the founders set up a bulletin board for the community."
+      },
+      {
+        "event": "f1-alain-prost-1985",
+        "topic": "sports",
+        "text": "McLaren driver Alain Prost takes the F1 championship with 73 points.",
+        "url": "https://www.formula1.com/en/results/1985/drivers",
+        "note": "Formula 1 ranks Alain Prost first with 73 points in the 1985 drivers’ table."
+      },
+      {
+        "event": "theatrical-the-jewel-of-the-nile",
+        "topic": "film",
+        "text": "The Jewel of the Nile joins the December lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
+        "note": "The Numbers gives Dec 11, 1985 as the domestic release date for The Jewel of the Nile."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-19",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "albums-liam-gallagher-mtv-unplugged",
+        "topic": "music",
+        "text": "“MTV Unplugged” takes Liam Gallagher to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Liam Gallagher at the top of the albums chart on 25 June 2020."
+      },
+      {
+        "event": "steam-deep-rock-galactic",
+        "topic": "games",
+        "text": "Deep Rock Galactic gets its full release on Steam in May.",
+        "url": "https://store.steampowered.com/app/548430/",
+        "note": "The Steam store lists May 13, 2020 as the release date for Deep Rock Galactic on this platform."
+      },
+      {
+        "event": "theatrical-tenet",
+        "topic": "film",
+        "text": "Tenet opens in the US in September.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Sep 3, 2020 as the domestic release date for Tenet."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-20",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "singles-jessie-j-domino",
+        "topic": "music",
+        "text": "“Domino” by Jessie J hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Jessie J at the top of the singles chart on 21 January 2012."
+      },
+      {
+        "event": "steam-crusader-kings-ii",
+        "topic": "games",
+        "text": "PC gamers get Crusader Kings II on Steam in February.",
+        "url": "https://store.steampowered.com/app/203770/",
+        "note": "The Steam store lists Feb 14, 2012 as the release date for Crusader Kings II on this platform."
+      },
+      {
+        "event": "theatrical-ted",
+        "topic": "film",
+        "text": "The comedy Ted starts its North American run in late June.",
+        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
+        "note": "The Numbers gives Jun 29, 2012 as the domestic release date for Ted."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-21",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "albums-bruce-springsteen-tunnel-of-love",
+        "topic": "music",
+        "text": "“Tunnel of Love” by Bruce Springsteen reaches No. 1 on the UK albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Bruce Springsteen at the top of the albums chart on 17 October 1987."
+      },
+      {
+        "event": "theatrical-eddie-murphy-raw",
+        "topic": "film",
+        "text": "Eddie Murphy: Raw hits the big screen in North America in December.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Dec 18, 1987 as the domestic release date for Eddie Murphy: Raw."
+      },
+      {
+        "event": "rugby-new-zealand-1987",
+        "topic": "sports",
+        "text": "New Zealand beats France 29–9 in the men’s Rugby World Cup final.",
+        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
+        "note": "The 1987 final lists New Zealand as the winner by 29–9 over France."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-22",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "heritage-156",
+        "topic": "heritage",
+        "text": "Tanzania’s Serengeti National Park gains UNESCO World Heritage status.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Serengeti National Park in 1981 under site number 156."
+      },
+      {
+        "event": "albums-phil-collins-face-value",
+        "topic": "music",
+        "text": "“Face Value” takes Phil Collins to the top of Britain’s albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Phil Collins at the top of the albums chart on 21 February 1981."
+      },
+      {
+        "event": "theatrical-the-cannonball-run",
+        "topic": "film",
+        "text": "The Cannonball Run races into North America in June.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives Jun 19, 1981 as the domestic release date for The Cannonball Run."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-23",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "f1-nelson-piquet-1987",
+        "topic": "sports",
+        "text": "Nelson Piquet scores 73 points for Williams to become Formula One champion.",
+        "url": "https://www.formula1.com/en/results/1987/drivers",
+        "note": "Formula 1 ranks Nelson Piquet first with 73 points in the 1987 drivers’ table."
+      },
+      {
+        "event": "event-apple-engineer-bill-atkinson-designs-hypercard-around-s",
+        "topic": "tech",
+        "text": "Apple engineer Bill Atkinson designs HyperCard around stacks of information.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1987 timeline, Atkinson’s design uses stacks."
+      },
+      {
+        "event": "theatrical-predator",
+        "topic": "film",
+        "text": "June brings the action thriller Predator to North American cinemas.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Jun 12, 1987 as the domestic release date for Predator."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-24",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "event-researchers-uncover-the-heartbleed-bug-in-openssl",
+        "topic": "internet",
+        "text": "Researchers uncover the Heartbleed bug in OpenSSL.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 2014 timeline, the museum records the flaw’s discovery."
+      },
+      {
+        "event": "steam-dark-souls-ii",
+        "topic": "games",
+        "text": "Dark Souls II launches on Steam in April.",
+        "url": "https://store.steampowered.com/app/236430/",
+        "note": "The Steam store lists Apr 25, 2014 as the release date for Dark Souls II on this platform."
+      },
+      {
+        "event": "theatrical-22-jump-street",
+        "topic": "film",
+        "text": "22 Jump Street hits the big screen in North America in June.",
+        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
+        "note": "The Numbers gives Jun 13, 2014 as the domestic release date for 22 Jump Street."
+      }
+    ]
+  },
+  {
+    "id": "friend-001-25",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "singles-rixton-me-and-my-broken-heart",
+        "topic": "music",
+        "text": "“Me and My Broken Heart” takes Rixton to the top of Britain’s singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Rixton at the top of the singles chart on 26 July 2014."
+      },
+      {
+        "event": "steam-lego-the-hobbit",
+        "topic": "games",
+        "text": "LEGO The Hobbit launches on Steam in April.",
+        "url": "https://store.steampowered.com/app/285160/",
+        "note": "The Steam store lists Apr 8, 2014 as the release date for LEGO The Hobbit on this platform."
+      },
+      {
+        "event": "theatrical-rio-2",
+        "topic": "film",
+        "text": "Rio 2 opens in North America as an April sequel.",
+        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
+        "note": "The Numbers gives Apr 11, 2014 as the domestic release date for Rio 2."
+      }
+    ]
+  }
+]

@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rb-023-01",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "wwomen-barbora-krejcikova-jasmine-paolini",
+        "topic": "sports",
+        "text": "Barbora Krejčíková takes the women’s singles title at Wimbledon against Jasmine Paolini.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2024 results list Barbora Krejčíková as singles champion and Jasmine Paolini as runner-up."
+      },
+      {
+        "event": "pulitzer-night-watch",
+        "topic": "books",
+        "text": "Night Watch earns Jayne Anne Phillips the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Night Watch as its fiction winner for 2024."
+      },
+      {
+        "event": "oscar-animation-the-boy-and-the-heron",
+        "topic": "film",
+        "text": "The Boy and the Heron takes the Oscar for Best Animated Feature.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2024",
+        "note": "The Academy names The Boy and the Heron in its Best Animated Feature winning entry for the 2024 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-02",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "pulitzer-the-amazing-adventures-of-kavalier-clay",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Michael Chabon for The Amazing Adventures of Kavalier & Clay.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Amazing Adventures of Kavalier & Clay as its fiction winner for 2001."
+      },
+      {
+        "event": "mlb-d-backs-yankees",
+        "topic": "sports",
+        "text": "The Diamondbacks deny the Yankees a championship in a seven-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2001 series record lists a 4-3 win for the D-backs."
+      },
+      {
+        "event": "emmy-sex-and-the-city",
+        "topic": "tv",
+        "text": "Sex and the City wins the Emmy for Outstanding Comedy Series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2001/outstanding-comedy-series",
+        "note": "The Television Academy lists Sex and The City as the 2001 winner in the comedy series category."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-03",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "super-bowl-tampa-bay-kansas-city-31",
+        "topic": "sports",
+        "text": "Tampa Bay holds Kansas City to nine points in a Super Bowl victory in Tampa.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 31–9 title game at Raymond James Stadium (Tampa, Fla.) to Feb. 7, 2021."
+      },
+      {
+        "event": "singles-tion-wayne-russ-millions-body",
+        "topic": "music",
+        "text": "May sees “Body” by Tion Wayne & Russ Millions reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tion Wayne & Russ Millions at the top of the singles chart on 13 May 2021."
+      },
+      {
+        "event": "oscar-animation-soul",
+        "topic": "film",
+        "text": "Soul beats Onward for the Academy’s animated feature prize.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2021",
+        "note": "The Academy names Soul in its Best Animated Feature winning entry for the 2021 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-04",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "pulitzer-less",
+        "topic": "books",
+        "text": "Andrew Sean Greer wins the fiction Pulitzer for Less.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Less as its fiction winner for 2018."
+      },
+      {
+        "event": "mlb-red-sox-dodgers",
+        "topic": "sports",
+        "text": "The Red Sox dispatch the Dodgers 4–1 in the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2018 series record lists a 4-1 win for the Red Sox."
+      },
+      {
+        "event": "emmy-the-marvelous-mrs-maisel",
+        "topic": "tv",
+        "text": "The Marvelous Mrs. Maisel takes the top comedy series prize at the Emmys.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2018/outstanding-comedy-series",
+        "note": "The Television Academy lists The Marvelous Mrs. Maisel as the 2018 winner in the comedy series category."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-05",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "usmen-carlos-alcaraz-casper-ruud",
+        "topic": "sports",
+        "text": "Carlos Alcaraz takes the men’s singles title at the US Open against Casper Ruud.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2022 results list Carlos Alcaraz as singles champion and Casper Ruud as runner-up."
+      },
+      {
+        "event": "albums-beyonce-renaissance",
+        "topic": "music",
+        "text": "“Renaissance” by Beyoncé tops the UK albums chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Beyoncé at the top of the albums chart on 11 August 2022."
+      },
+      {
+        "event": "theatrical-black-panther-wakanda-forever",
+        "topic": "film",
+        "text": "The action film Black Panther: Wakanda Forever opens in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
+        "note": "The Numbers gives Nov 11, 2022 as the domestic release date for Black Panther: Wakanda Forever."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-06",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "usmen-andy-roddick-juan-carlos-ferrero",
+        "topic": "sports",
+        "text": "Juan Carlos Ferrero loses the men’s singles final to Andy Roddick at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2003 results list Andy Roddick as singles champion and Juan Carlos Ferrero as runner-up."
+      },
+      {
+        "event": "pulitzer-middlesex",
+        "topic": "books",
+        "text": "Jeffrey Eugenides wins the fiction Pulitzer for Middlesex.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Middlesex as its fiction winner for 2003."
+      },
+      {
+        "event": "theatrical-the-matrix-reloaded",
+        "topic": "film",
+        "text": "North American moviegoers get to see The Matrix Reloaded in May.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives May 15, 2003 as the domestic release date for The Matrix Reloaded."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-07",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "super-bowl-dallas-buffalo-52",
+        "topic": "sports",
+        "text": "Dallas overwhelms Buffalo 52–17 in the Super Bowl at the Rose Bowl.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 52–17 title game at Rose Bowl (Pasadena, Calif.) to Jan. 31, 1993."
+      },
+      {
+        "event": "emmy-picket-fences",
+        "topic": "tv",
+        "text": "Picket Fences beats Homefront for its first drama series Emmy.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1993/outstanding-drama-series",
+        "note": "The Television Academy lists Picket Fences as the 1993 winner in the drama series category alongside the network and fellow nominees."
+      },
+      {
+        "event": "singles-2-unlimited-no-limit",
+        "topic": "music",
+        "text": "“No Limit” by 2 Unlimited reaches No. 1 on the UK singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists 2 Unlimited at the top of the singles chart on 13 February 1993."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-08",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "albums-david-gray-life-in-slow-motion",
+        "topic": "music",
+        "text": "“Life in Slow Motion” takes David Gray to the top of Britain’s albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists David Gray at the top of the albums chart on 24 September 2005."
+      },
+      {
+        "event": "nba2-san-antonio-spurs-detroit-pistons",
+        "topic": "sports",
+        "text": "The Detroit Pistons fall to the San Antonio Spurs in a seven-game NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the San Antonio Spurs in the season ending in 2005."
+      },
+      {
+        "event": "theatrical-mr-and-mrs-smith",
+        "topic": "film",
+        "text": "The action movie Mr. & Mrs. Smith opens in North America in June.",
+        "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
+        "note": "The Numbers gives Jun 10, 2005 as the domestic release date for Mr. and Mrs. Smith."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-09",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "wmen-novak-djokovic-rafael-nadal",
+        "topic": "sports",
+        "text": "Rafael Nadal loses the Wimbledon men’s title match to Novak Djokovic.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2011 results list Novak Djokovic as singles champion and Rafael Nadal as runner-up."
+      },
+      {
+        "event": "albums-rihanna-loud",
+        "topic": "music",
+        "text": "“Loud” by Rihanna hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Rihanna at the top of the albums chart on 08 January 2011."
+      },
+      {
+        "event": "theatrical-rise-of-the-planet-of-the-apes",
+        "topic": "film",
+        "text": "North America gets Rise of the Planet of the Apes starring James Franco and Andy Serkis.",
+        "url": "https://www.the-numbers.com/movie/Rise-of-the-Planet-of-the-Apes",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 5th, 2011."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-10",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "wwomen-martina-navratilova-jaeger",
+        "topic": "sports",
+        "text": "Andrea Jaeger loses the women’s singles final to Martina Navratilova at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1983 results list Martina Navratilova as singles champion and Jaeger as runner-up."
+      },
+      {
+        "event": "albums-yazoo-you-and-me-both",
+        "topic": "music",
+        "text": "“You and Me Both” takes Yazoo to the top of Britain’s albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Yazoo at the top of the albums chart on 23 July 1983."
+      },
+      {
+        "event": "theatrical-flashdance",
+        "topic": "film",
+        "text": "Jennifer Beals plays Alex Owens in Flashdance’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Flashdance-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 15th, 1983."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-11",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "usmen-daniil-medvedev-novak-djokovic",
+        "topic": "sports",
+        "text": "Daniil Medvedev wins all three sets 6–4 against Novak Djokovic in the US Open final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2021 results list Daniil Medvedev as singles champion and Novak Djokovic as runner-up."
+      },
+      {
+        "event": "singles-olivia-rodrigo-good-4-u",
+        "topic": "music",
+        "text": "“Good 4 U” by Olivia Rodrigo reaches No. 1 on the UK singles chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Olivia Rodrigo at the top of the singles chart on 03 June 2021."
+      },
+      {
+        "event": "theatrical-venom-let-there-be-carnage",
+        "topic": "film",
+        "text": "Venom: Let There be Carnage joins the October lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives Oct 1, 2021 as the domestic release date for Venom: Let There be Carnage."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-12",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "heritage-91",
+        "topic": "heritage",
+        "text": "UNESCO lists the historic center of Rome as a World Heritage site.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Historic Centre of Rome, the Properties of the Holy See in that City Enjoying Extraterritorial Rights and San Paolo Fuori le Mura in 1980 under site number 91."
+      },
+      {
+        "event": "singles-don-mclean-crying",
+        "topic": "music",
+        "text": "“Crying” by Don McLean hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Don McLean at the top of the singles chart on 21 June 1980."
+      },
+      {
+        "event": "theatrical-any-which-way-you-can",
+        "topic": "film",
+        "text": "Any Which Way You Can makes its North American theatrical debut in December.",
+        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
+        "note": "The Numbers gives Dec 17, 1980 as the domestic release date for Any Which Way You Can."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-13",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "nba2-houston-rockets-new-york-knicks",
+        "topic": "sports",
+        "text": "Houston needs all seven games to beat the Knicks for the NBA title.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Houston Rockets in the season ending in 1994."
+      },
+      {
+        "event": "singles-doop-doop",
+        "topic": "music",
+        "text": "“Doop” by Doop tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Doop at the top of the singles chart on 19 March 1994."
+      },
+      {
+        "event": "theatrical-maverick",
+        "topic": "film",
+        "text": "Maverick arrives in North American cinemas in May.",
+        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
+        "note": "The Numbers gives May 20, 1994 as the domestic release date for Maverick."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-14",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "nobel-alice-munro-literature-2013",
+        "topic": "books",
+        "text": "Alice Munro wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2013-10-10 names Alice Munro among its laureates."
+      },
+      {
+        "event": "heritage-1430",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Namib Sand Sea as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Namib Sand Sea in 2013 under site number 1430."
+      },
+      {
+        "event": "theatrical-gravity",
+        "topic": "film",
+        "text": "The thriller Gravity opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives Oct 4, 2013 as the domestic release date for Gravity."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-15",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "albums-jack-johnson-sleep-through-the-static",
+        "topic": "music",
+        "text": "“Sleep Through the Static” takes Jack Johnson to the top of Britain’s albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jack Johnson at the top of the albums chart on 16 February 2008."
+      },
+      {
+        "event": "mlb-phillies-rays",
+        "topic": "sports",
+        "text": "The Phillies clinch baseball’s title in five games against the Rays.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2008 series record lists a 4-1 win for the Phillies."
+      },
+      {
+        "event": "theatrical-mamma-mia",
+        "topic": "film",
+        "text": "Meryl Streep stars as Donna when Mamma Mia! opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Mamma-Mia",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2008."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-16",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "nobel-niels-k-jerne-physiology-or-medicine-1984",
+        "topic": "science",
+        "text": "Niels K. Jerne shares the Nobel Prize in Physiology or Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physiology or Medicine record dated 1984-10-15 names Niels K. Jerne among its laureates."
+      },
+      {
+        "event": "singles-stevie-wonder-i-just-called-to-say-i-love-you",
+        "topic": "music",
+        "text": "“I Just Called to Say I Love You” by Stevie Wonder tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Stevie Wonder at the top of the singles chart on 08 September 1984."
+      },
+      {
+        "event": "theatrical-beverly-hills-cop",
+        "topic": "film",
+        "text": "Eddie Murphy brings Axel Foley to North American theaters in Beverly Hills Cop.",
+        "url": "https://www.the-numbers.com/movie/Beverly-Hills-Cop",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 5th, 1984."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-17",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "heritage-438",
+        "topic": "heritage",
+        "text": "UNESCO recognizes the Great Wall of China as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of The Great Wall in 1987 under site number 438."
+      },
+      {
+        "event": "singles-tpau-china-in-your-hand",
+        "topic": "music",
+        "text": "November sees “China in Your Hand” by T’Pau reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists T’Pau at the top of the singles chart on 14 November 1987."
+      },
+      {
+        "event": "theatrical-stakeout",
+        "topic": "film",
+        "text": "Stakeout opens in North American theaters in August.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Aug 5, 1987 as the domestic release date for Stakeout."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-18",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "heritage-545",
+        "topic": "heritage",
+        "text": "UNESCO adds Moscow’s Kremlin and Red Square to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Kremlin and Red Square, Moscow in 1990 under site number 545."
+      },
+      {
+        "event": "singles-steve-miller-band-the-joker",
+        "topic": "music",
+        "text": "“The Joker” by the Steve Miller Band climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Steve Miller Band at the top of the singles chart on 15 September 1990."
+      },
+      {
+        "event": "theatrical-back-to-the-future-part-iii",
+        "topic": "film",
+        "text": "Back to the Future Part III joins the May lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives May 24, 1990 as the domestic release date for Back to the Future Part III."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-19",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "usmen-novak-djokovic-daniil-medvedev",
+        "topic": "sports",
+        "text": "Novak Djokovic claims the US Open in straight sets over Daniil Medvedev.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2023 results list Novak Djokovic as singles champion and Daniil Medvedev as runner-up."
+      },
+      {
+        "event": "pulitzer-trust",
+        "topic": "books",
+        "text": "Hernan Diaz shares the Pulitzer Prize for Fiction for Trust.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Trust as its fiction winner for 2023."
+      },
+      {
+        "event": "singles-doja-cat-paint-the-town-red",
+        "topic": "music",
+        "text": "“Paint the Town Red” takes Doja Cat to the top of Britain’s singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Doja Cat at the top of the singles chart on 14 September 2023."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-20",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "wmen-andy-murray-milos-raonic",
+        "topic": "sports",
+        "text": "Andy Murray takes the men’s singles title at Wimbledon against Milos Raonic.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2016 results list Andy Murray as singles champion and Milos Raonic as runner-up."
+      },
+      {
+        "event": "albums-michael-ball-alfie-boe-together",
+        "topic": "music",
+        "text": "“Together” by Michael Ball & Alfie Boe reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Michael Ball & Alfie Boe at the top of the albums chart on 22 December 2016."
+      },
+      {
+        "event": "theatrical-moana",
+        "topic": "film",
+        "text": "Auliʻi Cravalho voices Moana opposite Dwayne Johnson in the film’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Moana-(2016)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 23rd, 2016."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-21",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "wwomen-angelique-kerber-serena-williams",
+        "topic": "sports",
+        "text": "Angelique Kerber wins both sets 6–3 against Serena Williams for the Wimbledon title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2018 results list Angelique Kerber as singles champion and Serena Williams as runner-up."
+      },
+      {
+        "event": "singles-lady-gaga-bradley-cooper-shallow",
+        "topic": "music",
+        "text": "“Shallow” by Lady Gaga & Bradley Cooper tops the UK singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lady Gaga & Bradley Cooper at the top of the singles chart on 01 November 2018."
+      },
+      {
+        "event": "theatrical-mission-impossiblefallout",
+        "topic": "film",
+        "text": "Tom Cruise plays Ethan Hunt as Mission: Impossible – Fallout opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Mission-Impossible-Fallout",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 27th, 2018."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-22",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "usmen-andre-agassi-todd-martin",
+        "topic": "sports",
+        "text": "Andre Agassi loses two tiebreaks but beats Todd Martin in a five-set US Open final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1999 results list Andre Agassi as singles champion and Todd Martin as runner-up."
+      },
+      {
+        "event": "albums-boyzone-by-request",
+        "topic": "music",
+        "text": "“By Request” takes Boyzone to the top of Britain’s albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Boyzone at the top of the albums chart on 12 June 1999."
+      },
+      {
+        "event": "oscar-pic-shakespeare-in-love",
+        "topic": "film",
+        "text": "Shakespeare in Love beats Elizabeth to win Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1999",
+        "note": "The Academy names Shakespeare in Love in its Best Picture winning entry for the 1999 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-23",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "albums-keane-strangeland",
+        "topic": "music",
+        "text": "“Strangeland” takes Keane to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Keane at the top of the albums chart on 19 May 2012."
+      },
+      {
+        "event": "nba2-miami-heat-oklahoma-city-thunder",
+        "topic": "sports",
+        "text": "The Miami Heat seal the NBA title in Game 5 against the Oklahoma City Thunder.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Miami Heat in the season ending in 2012."
+      },
+      {
+        "event": "theatrical-brave",
+        "topic": "film",
+        "text": "North American audiences hear Kelly Macdonald as Merida in Brave.",
+        "url": "https://www.the-numbers.com/movie/Brave",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 22nd, 2012."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-24",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "nobel-nadine-gordimer-literature-1991",
+        "topic": "books",
+        "text": "Nadine Gordimer wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1991-10-03 names Nadine Gordimer among its laureates."
+      },
+      {
+        "event": "heritage-600",
+        "topic": "heritage",
+        "text": "UNESCO recognizes the banks of the Seine in Paris as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Paris, Banks of the Seine in 1991 under site number 600."
+      },
+      {
+        "event": "theatrical-city-slickers",
+        "topic": "film",
+        "text": "The comedy City Slickers opens in North America with Billy Crystal as Mitch Robbins.",
+        "url": "https://www.the-numbers.com/movie/City-Slickers",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 7th, 1991."
+      }
+    ]
+  },
+  {
+    "id": "rb-023-25",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "nobel-louise-gluck-literature-2020",
+        "topic": "books",
+        "text": "Louise Glück wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2020-10-08 names Louise Glück among its laureates."
+      },
+      {
+        "event": "nba2-los-angeles-lakers-miami-heat",
+        "topic": "sports",
+        "text": "The Los Angeles Lakers take the NBA Finals over the Miami Heat, 4 games to 2.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Los Angeles Lakers in the season ending in 2020."
+      },
+      {
+        "event": "theatrical-bad-boys-for-life",
+        "topic": "film",
+        "text": "Bad Boys for Life reunites Will Smith and Martin Lawrence in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Bad-Boys-For-Life-(Bad-Boys-3)-(2020)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on January 17th, 2020."
+      }
+    ]
+  }
+]

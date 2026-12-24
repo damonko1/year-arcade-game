@@ -1,0 +1,812 @@
+[
+  {
+    "id": "rb-010-01",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "event-palm-introduces-its-pilot-handheld-organizer",
+        "topic": "tech",
+        "text": "Palm introduces its Pilot handheld organizer.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1996 timeline, the museum dates the original handheld’s launch."
+      },
+      {
+        "event": "singles-spice-girls-wannabe",
+        "topic": "music",
+        "text": "“Wannabe” by Spice Girls tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Spice Girls at the top of the singles chart on 27 July 1996."
+      },
+      {
+        "event": "summer-games-atlanta",
+        "topic": "sports",
+        "text": "Atlanta hosts the Summer Games in Georgia.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Atlanta with 1996."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-02",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "nobel-jody-williams-peace-1997",
+        "topic": "world",
+        "text": "Jody Williams shares the Nobel Peace Prize with the International Campaign to Ban Landmines.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1997-10-10 names Jody Williams among its laureates."
+      },
+      {
+        "event": "event-the-original-grand-theft-auto-introduces-players-to-lib",
+        "topic": "games",
+        "text": "The original Grand Theft Auto introduces players to Liberty City.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1997 timeline, the first game debuts with a fictional US city."
+      },
+      {
+        "event": "theatrical-men-in-black",
+        "topic": "film",
+        "text": "Will Smith and Tommy Lee Jones suit up as Men in Black opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Men-in-Black",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1997."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-03",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "singles-cher-believe",
+        "topic": "music",
+        "text": "“Believe” by Cher reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Cher at the top of the singles chart on 31 October 1998."
+      },
+      {
+        "event": "event-apple-introduces-the-imac-in-bondi-blue",
+        "topic": "tech",
+        "text": "Apple introduces the iMac in Bondi Blue.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1998 timeline, the desktop launches at about $1,300."
+      },
+      {
+        "event": "world-cup-france-1998",
+        "topic": "sports",
+        "text": "France shuts out Brazil 3–0 in the men’s World Cup final.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1998 results list France as champion with the score France 3-0 Brazil."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-04",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "nobel-doctors-without-borders-peace-1999",
+        "topic": "world",
+        "text": "Doctors Without Borders wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1999-10-15 names Doctors Without Borders among its laureates."
+      },
+      {
+        "event": "event-sony-introduces-its-aibo-robotic-pet-dog",
+        "topic": "tech",
+        "text": "Sony introduces its AIBO robotic pet dog.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1999 timeline, the robot dog debuts at $2,000."
+      },
+      {
+        "event": "theatrical-the-sixth-sense",
+        "topic": "film",
+        "text": "The Sixth Sense makes its North American theatrical debut in August.",
+        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
+        "note": "The Numbers gives Aug 6, 1999 as the domestic release date for The Sixth Sense."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-05",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "event-honda-introduces-asimo-a-humanoid-robot-that-can-climb",
+        "topic": "science",
+        "text": "Honda introduces ASIMO, a humanoid robot that can climb stairs.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 2000 timeline, Honda debuts its walking robot."
+      },
+      {
+        "event": "event-sony-releases-the-playstation-2-with-built-in-dvd-playb",
+        "topic": "games",
+        "text": "Sony releases the PlayStation 2 with built-in DVD playback.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2000 timeline, the console doubles as a movie player."
+      },
+      {
+        "event": "summer-games-sydney",
+        "topic": "sports",
+        "text": "The Summer Olympics come to Sydney, Australia.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Sydney with 2000."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-06",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "nobel-kofi-annan-peace-2001",
+        "topic": "world",
+        "text": "Kofi Annan and the United Nations share the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2001-10-12 names Kofi Annan among its laureates."
+      },
+      {
+        "event": "theatrical-monsters-inc",
+        "topic": "film",
+        "text": "Monsters, Inc. arrives in North American cinemas in November.",
+        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
+        "note": "The Numbers gives Nov 2, 2001 as the domestic release date for Monsters, Inc."
+      },
+      {
+        "event": "event-microsoft-releases-windows-xp",
+        "topic": "tech",
+        "text": "Microsoft releases Windows XP.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 2001 timeline, the software timeline identifies the XP launch."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-07",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "event-irobot-introduces-the-roomba-vacuum-cleaner",
+        "topic": "life",
+        "text": "iRobot introduces the Roomba vacuum cleaner.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 2002 timeline, the floor-cleaning robot makes its debut."
+      },
+      {
+        "event": "nobel-jimmy-carter-peace-2002",
+        "topic": "world",
+        "text": "Jimmy Carter wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2002-10-11 names Jimmy Carter among its laureates."
+      },
+      {
+        "event": "world-cup-brazil-2002",
+        "topic": "sports",
+        "text": "Brazil takes the men’s World Cup with a 2–0 victory over Germany.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 2002 results list Brazil as champion with the score Brazil 2-0 Germany."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-08",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "event-eve-online-puts-players-in-command-of-spaceships-at-lau",
+        "topic": "games",
+        "text": "EVE Online puts players in command of spaceships at launch.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2003 timeline, the multiplayer game debuts."
+      },
+      {
+        "event": "singles-black-eyed-peas-where-is-the-love",
+        "topic": "music",
+        "text": "The Black Eyed Peas top the UK singles chart with Where Is the Love?",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Black Eyed Peas at the top of the singles chart on 13 September 2003."
+      },
+      {
+        "event": "theatrical-finding-nemo",
+        "topic": "film",
+        "text": "Finding Nemo introduces North American moviegoers to Ellen DeGeneres as Dory.",
+        "url": "https://www.the-numbers.com/movie/Finding-Nemo",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 30th, 2003."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-09",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "nobel-wangari-maathai-peace-2004",
+        "topic": "world",
+        "text": "Wangari Maathai wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2004-10-08 names Wangari Maathai among its laureates."
+      },
+      {
+        "event": "event-blizzard-launches-its-multiplayer-game-world-of-warcraf",
+        "topic": "games",
+        "text": "Blizzard launches its multiplayer game World of Warcraft.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2004 timeline, the studio launches its multiplayer game."
+      },
+      {
+        "event": "summer-games-athens",
+        "topic": "sports",
+        "text": "The Summer Games return to Athens, Greece.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Athens with 2004."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-10",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "event-stanfords-self-driving-car-stanley-wins-the-darpa-grand",
+        "topic": "science",
+        "text": "Stanford’s self-driving car Stanley wins the DARPA Grand Challenge.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 2005 timeline, the autonomous race takes place near Las Vegas."
+      },
+      {
+        "event": "singles-crazy-frog-axel-f",
+        "topic": "music",
+        "text": "“Axel F” by Crazy Frog climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Crazy Frog at the top of the singles chart on 04 June 2005."
+      },
+      {
+        "event": "theatrical-war-of-the-worlds",
+        "topic": "film",
+        "text": "Tom Cruise stars in the June release of War of the Worlds in North America.",
+        "url": "https://www.the-numbers.com/movie/War-of-the-Worlds",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 2005."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-11",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "nobel-grameen-bank-peace-2006",
+        "topic": "world",
+        "text": "Grameen Bank shares the Nobel Peace Prize with Muhammad Yunus.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2006-10-13 names Grameen Bank among its laureates."
+      },
+      {
+        "event": "singles-gnarls-barkley-crazy",
+        "topic": "music",
+        "text": "“Crazy” takes Gnarls Barkley to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Gnarls Barkley at the top of the singles chart on 08 April 2006."
+      },
+      {
+        "event": "world-cup-italy-2006",
+        "topic": "sports",
+        "text": "Italy takes the men’s World Cup after a shootout with France.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 2006 results list Italy as champion with the score 1-1, then Italy beat France 5-3 in penalties."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-12",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "event-players-meet-the-robot-glados-as-the-puzzle-game-portal",
+        "topic": "games",
+        "text": "Players meet the robot GLaDOS as the puzzle game Portal debuts.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2007 timeline, the science fiction game launches."
+      },
+      {
+        "event": "singles-leona-lewis-bleeding-love",
+        "topic": "music",
+        "text": "“Bleeding Love” by Leona Lewis hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Leona Lewis at the top of the singles chart on 03 November 2007."
+      },
+      {
+        "event": "event-amazon-releases-its-first-kindle-reader",
+        "topic": "books",
+        "text": "Amazon releases its first Kindle reader.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2007 timeline, the museum dates the e-reader’s launch."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-13",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "event-apple-introduces-the-thin-macbook-air-laptop",
+        "topic": "tech",
+        "text": "Apple introduces the thin MacBook Air laptop.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2008 timeline, the Air joins Apple’s notebook lineup."
+      },
+      {
+        "event": "theatrical-the-dark-knight",
+        "topic": "film",
+        "text": "The Dark Knight brings Christian Bale’s Bruce Wayne to North American screens in July.",
+        "url": "https://www.the-numbers.com/movie/Dark-Knight-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2008."
+      },
+      {
+        "event": "summer-games-beijing",
+        "topic": "sports",
+        "text": "Beijing hosts the Summer Olympics in China.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Beijing with 2008."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-14",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "event-plants-vs-zombies-sends-gardeners-into-battle-against-t",
+        "topic": "games",
+        "text": "Plants vs. Zombies sends gardeners into battle against the undead.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2009 timeline, the museum records the game release."
+      },
+      {
+        "event": "theatrical-up",
+        "topic": "film",
+        "text": "Ed Asner voices Carl Fredricksen in Up, out in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Up-(2009)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 29th, 2009."
+      },
+      {
+        "event": "nobel-barack-h-obama-peace-2009",
+        "topic": "world",
+        "text": "Barack H. Obama wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2009-10-09 names Barack H. Obama among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-15",
+    "year": 2010,
+    "clues": [
+      {
+        "event": "nobel-liu-xiaobo-peace-2010",
+        "topic": "world",
+        "text": "Liu Xiaobo wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2010-10-08 names Liu Xiaobo among its laureates."
+      },
+      {
+        "event": "world-cup-spain-2010",
+        "topic": "sports",
+        "text": "Spain wins the men’s World Cup with a single goal against the Netherlands.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 2010 results list Spain as champion with the score Spain 1-0 Netherlands."
+      },
+      {
+        "event": "event-apple-releases-the-original-ipad",
+        "topic": "tech",
+        "text": "Apple releases the original iPad.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2010 timeline, the museum dates the tablet’s launch."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-16",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "nba2-dallas-mavericks-miami-heat",
+        "topic": "sports",
+        "text": "The Miami Heat fall to the Dallas Mavericks in a six-game NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Dallas Mavericks in the season ending in 2011."
+      },
+      {
+        "event": "singles-adele-someone-like-you",
+        "topic": "music",
+        "text": "“Someone Like You” by Adele reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Adele at the top of the singles chart on 26 February 2011."
+      },
+      {
+        "event": "event-apple-introduces-siri-as-a-built-in-feature-of-the-ipho",
+        "topic": "tech",
+        "text": "Apple introduces Siri as a built-in feature of the iPhone 4S.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 2011 timeline, the assistant appears on the phone in October."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-17",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "event-the-credit-card-sized-raspberry-pi-computer-makes-its-d",
+        "topic": "tech",
+        "text": "The credit-card-sized Raspberry Pi computer makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2012 timeline, the British foundation launches its computer."
+      },
+      {
+        "event": "singles-carly-rae-jepsen-call-me-maybe",
+        "topic": "music",
+        "text": "“Call Me Maybe” by Carly Rae Jepsen hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Carly Rae Jepsen at the top of the singles chart on 14 April 2012."
+      },
+      {
+        "event": "event-facebook-buys-the-photo-sharing-app-instagram",
+        "topic": "internet",
+        "text": "Facebook buys the photo-sharing app Instagram.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 2012 timeline, the museum records the acquisition."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-18",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "singles-avicii-wake-me-up",
+        "topic": "music",
+        "text": "“Wake Me Up” takes Avicii to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Avicii at the top of the singles chart on 27 July 2013."
+      },
+      {
+        "event": "theatrical-iron-man-3",
+        "topic": "film",
+        "text": "Robert Downey Jr. returns as Tony Stark when Iron Man 3 opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Iron-Man-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 3rd, 2013."
+      },
+      {
+        "event": "event-sony-launches-the-playstation-4",
+        "topic": "games",
+        "text": "Sony launches the PlayStation 4.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2013 timeline, the timeline records Sony’s console release."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-19",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "event-apple-introduces-its-apple-pay-mobile-payment-service",
+        "topic": "tech",
+        "text": "Apple introduces its Apple Pay mobile payment service.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 2014 timeline, the payments system joins Apple’s products."
+      },
+      {
+        "event": "singles-meghan-trainor-all-about-that-bass",
+        "topic": "music",
+        "text": "“All About That Bass” by Meghan Trainor climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Meghan Trainor at the top of the singles chart on 11 October 2014."
+      },
+      {
+        "event": "nobel-malala-yousafzai-peace-2014",
+        "topic": "world",
+        "text": "Malala Yousafzai and Kailash Satyarthi share the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2014-10-10 names Malala Yousafzai among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-20",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "super-bowl-new-england-seattle-28",
+        "topic": "sports",
+        "text": "Seattle falls to New England in the Super Bowl, 28–24.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 28–24 title game at University of Phoenix Stadium (Glendale, Ariz.) to Feb. 1, 2015."
+      },
+      {
+        "event": "event-the-first-apple-watch-goes-on-sale",
+        "topic": "tech",
+        "text": "The first Apple Watch goes on sale.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2015 timeline, the museum dates the watch release."
+      },
+      {
+        "event": "theatrical-jurassic-world",
+        "topic": "film",
+        "text": "Jurassic World opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives Jun 12, 2015 as the domestic release date for Jurassic World."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-21",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "nobel-juan-manuel-santos-peace-2016",
+        "topic": "world",
+        "text": "Juan Manuel Santos wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2016-10-07 names Juan Manuel Santos among its laureates."
+      },
+      {
+        "event": "theatrical-finding-dory",
+        "topic": "film",
+        "text": "Ellen DeGeneres voices the title character in Finding Dory’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Finding-Dory",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 17th, 2016."
+      },
+      {
+        "event": "summer-games-rio-de-janeiro",
+        "topic": "sports",
+        "text": "Rio de Janeiro hosts the Summer Games in Brazil.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Rio de Janeiro with 2016."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-22",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "pulitzer-the-underground-railroad",
+        "topic": "books",
+        "text": "Colson Whitehead wins the fiction Pulitzer for The Underground Railroad.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Underground Railroad as its fiction winner for 2017."
+      },
+      {
+        "event": "singles-ed-sheeran-shape-of-you",
+        "topic": "music",
+        "text": "“Shape of You” by Ed Sheeran hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ed Sheeran at the top of the singles chart on 19 January 2017."
+      },
+      {
+        "event": "theatrical-wonder-woman",
+        "topic": "film",
+        "text": "Wonder Woman arrives in North American cinemas in June.",
+        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
+        "note": "The Numbers gives Jun 2, 2017 as the domestic release date for Wonder Woman."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-23",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "singles-calvin-harris-dua-lipa-one-kiss",
+        "topic": "music",
+        "text": "“One Kiss” by Calvin Harris & Dua Lipa hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Calvin Harris & Dua Lipa at the top of the singles chart on 26 April 2018."
+      },
+      {
+        "event": "world-cup-france-2018",
+        "topic": "sports",
+        "text": "Croatia loses the men’s World Cup final to France, 4–2.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 2018 results list France as champion with the score France 4-2 Croatia."
+      },
+      {
+        "event": "theatrical-avengers-infinity-war",
+        "topic": "film",
+        "text": "April brings Avengers: Infinity War to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
+        "note": "The Numbers gives Apr 27, 2018 as the domestic release date for Avengers: Infinity War."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-24",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "nba2-toronto-raptors-golden-state-warriors",
+        "topic": "sports",
+        "text": "The Toronto Raptors beat Golden State in Game 6 of the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Toronto Raptors in the season ending in 2019."
+      },
+      {
+        "event": "singles-lewis-capaldi-someone-you-loved",
+        "topic": "music",
+        "text": "“Someone You Loved” by Lewis Capaldi tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lewis Capaldi at the top of the singles chart on 07 March 2019."
+      },
+      {
+        "event": "theatrical-frozen-ii",
+        "topic": "film",
+        "text": "Kristen Bell and Idina Menzel voice Anna and Elsa as Frozen II opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Frozen-II-(2019)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 22nd, 2019."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-25",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "pulitzer-the-nickel-boys",
+        "topic": "books",
+        "text": "The Nickel Boys earns Colson Whitehead the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Nickel Boys as its fiction winner for 2020."
+      },
+      {
+        "event": "singles-ariana-grande-positions",
+        "topic": "music",
+        "text": "“Positions” by Ariana Grande climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ariana Grande at the top of the singles chart on 05 November 2020."
+      },
+      {
+        "event": "theatrical-sonic-the-hedgehog",
+        "topic": "film",
+        "text": "Sonic the Hedgehog speeds into North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Feb 14, 2020 as the domestic release date for Sonic The Hedgehog."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-26",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "nobel-maria-ressa-peace-2021",
+        "topic": "world",
+        "text": "Maria Ressa and Dmitry Muratov share the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2021-10-08 names Maria Ressa among its laureates."
+      },
+      {
+        "event": "singles-olivia-rodrigo-drivers-license",
+        "topic": "music",
+        "text": "“Drivers License” by Olivia Rodrigo reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Olivia Rodrigo at the top of the singles chart on 21 January 2021."
+      },
+      {
+        "event": "theatrical-spider-man-no-way-home",
+        "topic": "film",
+        "text": "Spider-Man: No Way Home makes its North American theatrical debut in December.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives Dec 17, 2021 as the domestic release date for Spider-Man: No Way Home."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-27",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "nba2-golden-state-warriors-boston-celtics",
+        "topic": "sports",
+        "text": "The Warriors finish off the Boston Celtics in six games for the NBA title.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Golden State Warriors in the season ending in 2022."
+      },
+      {
+        "event": "singles-harry-styles-as-it-was",
+        "topic": "music",
+        "text": "“As It Was” by Harry Styles reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Harry Styles at the top of the singles chart on 14 April 2022."
+      },
+      {
+        "event": "theatrical-top-gun-maverick",
+        "topic": "film",
+        "text": "May brings Top Gun: Maverick to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
+        "note": "The Numbers gives May 27, 2022 as the domestic release date for Top Gun: Maverick."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-28",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "nobel-narges-mohammadi-peace-2023",
+        "topic": "world",
+        "text": "Narges Mohammadi wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2023-10-06 names Narges Mohammadi among its laureates."
+      },
+      {
+        "event": "singles-miley-cyrus-flowers",
+        "topic": "music",
+        "text": "“Flowers” by Miley Cyrus tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Miley Cyrus at the top of the singles chart on 26 January 2023."
+      },
+      {
+        "event": "theatrical-the-super-mario-bros-movie",
+        "topic": "film",
+        "text": "The Super Mario Bros. Movie arrives in North American cinemas in April.",
+        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
+        "note": "The Numbers gives Apr 5, 2023 as the domestic release date for The Super Mario Bros. Movie."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-29",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "nba2-boston-celtics-dallas-mavericks",
+        "topic": "sports",
+        "text": "The Boston Celtics beat the Dallas Mavericks in five games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Boston Celtics in the season ending in 2024."
+      },
+      {
+        "event": "singles-sabrina-carpenter-taste",
+        "topic": "music",
+        "text": "“Taste” by Sabrina Carpenter hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sabrina Carpenter at the top of the singles chart on 05 September 2024."
+      },
+      {
+        "event": "theatrical-inside-out-2",
+        "topic": "film",
+        "text": "Amy Poehler returns as Joy in Inside Out 2, a June release in North America.",
+        "url": "https://www.the-numbers.com/movie/Inside-Out-2-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 14th, 2024."
+      }
+    ]
+  },
+  {
+    "id": "rb-010-30",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "super-bowl-philadelphia-kansas-city-40",
+        "topic": "sports",
+        "text": "Philadelphia puts up 40 points to beat Kansas City in the Super Bowl in New Orleans.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 40–22 title game at Caesars Superdome (New Orleans) to Feb. 9, 2025."
+      },
+      {
+        "event": "singles-alex-warren-ordinary",
+        "topic": "music",
+        "text": "“Ordinary” takes Alex Warren to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Alex Warren at the top of the singles chart on 27 March 2025."
+      },
+      {
+        "event": "nobel-maria-corina-machado-peace-2025",
+        "topic": "world",
+        "text": "María Corina Machado wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2025-10-10 names Maria Corina Machado among its laureates."
+      }
+    ]
+  }
+]

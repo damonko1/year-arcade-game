@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rb-022-01",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "heritage-355",
+        "topic": "heritage",
+        "text": "Brazil’s Iguaçu National Park joins the ranks of UNESCO World Heritage sites.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Iguaçu National Park in 1986 under site number 355."
+      },
+      {
+        "event": "singles-george-michael-a-different-corner",
+        "topic": "music",
+        "text": "“A Different Corner” by George Michael tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists George Michael at the top of the singles chart on 19 April 1986."
+      },
+      {
+        "event": "oscar-actor-kiss-of-the-spider-woman",
+        "topic": "film",
+        "text": "William Hurt wins the Best Actor Oscar for Kiss of the Spider Woman.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1986",
+        "note": "The Academy names Kiss of the Spider Woman in its Best Actor winning entry for the 1986 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-02",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "nobel-jaroslav-seifert-literature-1984",
+        "topic": "books",
+        "text": "Jaroslav Seifert wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1984-11-27 names Jaroslav Seifert among its laureates."
+      },
+      {
+        "event": "heritage-307",
+        "topic": "heritage",
+        "text": "UNESCO recognizes the Statue of Liberty as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Statue of Liberty in 1984 under site number 307."
+      },
+      {
+        "event": "theatrical-police-academy",
+        "topic": "film",
+        "text": "March brings Police Academy to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
+        "note": "The Numbers gives Mar 23, 1984 as the domestic release date for Police Academy."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-03",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "heritage-121",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Kathmandu Valley as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Kathmandu Valley in 1979 under site number 121."
+      },
+      {
+        "event": "singles-boomtown-rats-i-dont-like-mondays",
+        "topic": "music",
+        "text": "“I Don’t Like Mondays” by The Boomtown Rats reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Boomtown Rats at the top of the singles chart on 28 July 1979."
+      },
+      {
+        "event": "event-the-soviet-union-invades-afghanistan",
+        "topic": "world",
+        "text": "The Soviet Union invades Afghanistan.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY’s December 24 entry dates the start of the invasion to 1979."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-04",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "albums-paul-simon-the-rhythm-of-the-saints",
+        "topic": "music",
+        "text": "“The Rhythm of the Saints” takes Paul Simon to the top of Britain’s albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Paul Simon at the top of the albums chart on 27 October 1990."
+      },
+      {
+        "event": "nba2-detroit-pistons-portland-trail-blazers",
+        "topic": "sports",
+        "text": "The Detroit Pistons take the NBA Finals over the Portland Trail Blazers, 4 games to 1.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Detroit Pistons in the season ending in 1990."
+      },
+      {
+        "event": "emmy-murphy-brown",
+        "topic": "tv",
+        "text": "Murphy Brown earns its first comedy Emmy in a contest with Designing Women.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1990/outstanding-comedy-series",
+        "note": "The Television Academy lists Murphy Brown as the 1990 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-05",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "super-bowl-san-francisco-san-diego-49",
+        "topic": "sports",
+        "text": "San Francisco puts 49 points on the board in a Super Bowl rout of San Diego.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 49–26 title game at Joe Robbie Stadium (Miami) to Jan. 29, 1995."
+      },
+      {
+        "event": "singles-simply-red-fairground",
+        "topic": "music",
+        "text": "“Fairground” by Simply Red tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Simply Red at the top of the singles chart on 30 September 1995."
+      },
+      {
+        "event": "emmy-nypd-blue",
+        "topic": "tv",
+        "text": "ABC’s NYPD Blue beats ER to take the drama series trophy at the Emmys.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1995/outstanding-drama-series",
+        "note": "The Television Academy lists NYPD Blue as the 1995 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-06",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "pulitzer-the-color-purple",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Alice Walker for The Color Purple.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Color Purple as its fiction winner for 1983."
+      },
+      {
+        "event": "mlb-orioles-phillies",
+        "topic": "sports",
+        "text": "The Orioles drop just one game to the Phillies en route to a World Series win.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1983 series record lists a 4-1 win for the Orioles."
+      },
+      {
+        "event": "theatrical-risky-business",
+        "topic": "film",
+        "text": "Risky Business hits North American theaters with Tom Cruise as Joel Goodson.",
+        "url": "https://www.the-numbers.com/movie/Risky-Business-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 5th, 1983."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-07",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "pulitzer-interpreter-of-maladies",
+        "topic": "books",
+        "text": "Jhumpa Lahiri wins the fiction Pulitzer for Interpreter of Maladies.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Interpreter of Maladies as its fiction winner for 2000."
+      },
+      {
+        "event": "heritage-696",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Kronborg Castle.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Kronborg Castle in 2000 under site number 696."
+      },
+      {
+        "event": "emmy-will-grace",
+        "topic": "tv",
+        "text": "NBC’s Will & Grace wins the top comedy Emmy over Frasier.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2000/outstanding-comedy-series",
+        "note": "The Television Academy lists Will & Grace as the 2000 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-08",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "albums-the-beautiful-south-quench",
+        "topic": "music",
+        "text": "October sees “Quench” by The Beautiful South reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Beautiful South at the top of the albums chart on 24 October 1998."
+      },
+      {
+        "event": "nobel-david-trimble-peace-1998",
+        "topic": "world",
+        "text": "David Trimble shares the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1998-10-16 names David Trimble among its laureates."
+      },
+      {
+        "event": "oscar-pic-titanic",
+        "topic": "film",
+        "text": "Titanic earns producers James Cameron and Jon Landau the Best Picture Oscar.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1998",
+        "note": "The Academy names Titanic in its Best Picture winning entry for the 1998 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-09",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "heritage-331",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Medina of Marrakesh.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Medina of Marrakesh in 1985 under site number 331."
+      },
+      {
+        "event": "emmy-cagney-lacey",
+        "topic": "tv",
+        "text": "Cagney & Lacey takes its first drama series Emmy over Miami Vice.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1985/outstanding-drama-series",
+        "note": "The Television Academy lists Cagney & Lacey as the 1985 winner in the drama series category alongside the network and fellow nominees."
+      },
+      {
+        "event": "albums-phil-collins-no-jacket-required",
+        "topic": "music",
+        "text": "“No Jacket Required” takes Phil Collins to the top of Britain’s albums chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Phil Collins at the top of the albums chart on 02 March 1985."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-10",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "albums-ronan-keating-songs-for-my-mother",
+        "topic": "music",
+        "text": "“Songs for My Mother” by Ronan Keating climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Ronan Keating at the top of the albums chart on 28 March 2009."
+      },
+      {
+        "event": "super-bowl-pittsburgh-arizona-27",
+        "topic": "sports",
+        "text": "Pittsburgh wins the Super Bowl with a 27–23 victory over Arizona.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 27–23 title game at Raymond James Stadium (Tampa, Fla.) to Feb. 1, 2009."
+      },
+      {
+        "event": "theatrical-monsters-vs-aliens",
+        "topic": "film",
+        "text": "March brings Monsters vs. Aliens to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
+        "note": "The Numbers gives Mar 27, 2009 as the domestic release date for Monsters vs. Aliens."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-11",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "nobel-adolfo-perez-esquivel-peace-1980",
+        "topic": "world",
+        "text": "Adolfo Pérez Esquivel wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1980-10-27 names Adolfo Pérez Esquivel among its laureates."
+      },
+      {
+        "event": "theatrical-the-blue-lagoon",
+        "topic": "film",
+        "text": "The Blue Lagoon returns to North American cinemas in a new film from Columbia.",
+        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
+        "note": "The Numbers gives Jun 20, 1980 as the domestic release date for The Blue Lagoon."
+      },
+      {
+        "event": "albums-abba-super-trouper",
+        "topic": "music",
+        "text": "“Super Trouper” by ABBA climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists ABBA at the top of the albums chart on 22 November 1980."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-12",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "super-bowl-new-england-philadelphia-24",
+        "topic": "sports",
+        "text": "Jacksonville hosts New England’s 24–21 Super Bowl win over Philadelphia.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 24–21 title game at Alltel Stadium (Jacksonville, Fla.) to Feb. 6, 2005."
+      },
+      {
+        "event": "singles-shayne-ward-thats-my-goal",
+        "topic": "music",
+        "text": "“That’s My Goal” by Shayne Ward tops the UK singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Shayne Ward at the top of the singles chart on 31 December 2005."
+      },
+      {
+        "event": "theatrical-batman-begins",
+        "topic": "film",
+        "text": "Christian Bale takes on Bruce Wayne in Batman Begins, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Batman-Begins",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 15th, 2005."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-13",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "usmen-novak-djokovic-rafael-nadal",
+        "topic": "sports",
+        "text": "Novak Djokovic closes out the US Open final against Rafael Nadal with a 6–1 fourth set.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2011 results list Novak Djokovic as singles champion and Rafael Nadal as runner-up."
+      },
+      {
+        "event": "pulitzer-a-visit-from-the-goon-squad",
+        "topic": "books",
+        "text": "Jennifer Egan wins the fiction Pulitzer for A Visit from the Goon Squad.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists A Visit from the Goon Squad as its fiction winner for 2011."
+      },
+      {
+        "event": "theatrical-the-hangover-part-ii",
+        "topic": "film",
+        "text": "Bradley Cooper and Ed Helms return in The Hangover Part II on North American screens.",
+        "url": "https://www.the-numbers.com/movie/Hangover-Part-II-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 26th, 2011."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-14",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "wwomen-elena-rybakina-ons-jabeur",
+        "topic": "sports",
+        "text": "Elena Rybakina beats Ons Jabeur in the women’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2022 results list Elena Rybakina as singles champion and Ons Jabeur as runner-up."
+      },
+      {
+        "event": "singles-sam-smith-kim-petras-unholy",
+        "topic": "music",
+        "text": "“Unholy” by Sam Smith & Kim Petras reaches No. 1 on the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sam Smith & Kim Petras at the top of the singles chart on 06 October 2022."
+      },
+      {
+        "event": "theatrical-minions-the-rise-of-gru",
+        "topic": "film",
+        "text": "Steve Carell voices Gru as Minions: The Rise of Gru opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Minions-The-Rise-of-Gru-(2021)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 2022."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-15",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "wmen-roger-federer-marin-cilic",
+        "topic": "sports",
+        "text": "Roger Federer beats Marin Čilić in the men’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2017 results list Roger Federer as singles champion and Marin Čilić as runner-up."
+      },
+      {
+        "event": "oscar-actress-la-la-land",
+        "topic": "film",
+        "text": "Emma Stone takes Best Actress at the Oscars for La La Land.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2017",
+        "note": "The Academy names La La Land in its Best Actress winning entry for the 2017 ceremony."
+      },
+      {
+        "event": "singles-ed-sheeran-perfect",
+        "topic": "music",
+        "text": "“Perfect” by Ed Sheeran tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ed Sheeran at the top of the singles chart on 14 December 2017."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-16",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "nobel-patrick-modiano-literature-2014",
+        "topic": "books",
+        "text": "The literature Nobel recognizes Patrick Modiano’s writing on memory.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2014-10-09 names Patrick Modiano among its laureates."
+      },
+      {
+        "event": "heritage-1443",
+        "topic": "heritage",
+        "text": "UNESCO adds China’s Grand Canal to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of The Grand Canal in 2014 under site number 1443."
+      },
+      {
+        "event": "theatrical-dawn-of-the-planet-of-the-apes",
+        "topic": "film",
+        "text": "Andy Serkis plays Caesar as Dawn of the Planet of the Apes opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Dawn-of-the-Planet-of-the-Apes",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 11th, 2014."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-17",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "nobel-derek-walcott-literature-1992",
+        "topic": "books",
+        "text": "Derek Walcott wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1992-10-08 names Derek Walcott among its laureates."
+      },
+      {
+        "event": "heritage-565",
+        "topic": "heritage",
+        "text": "The Kasbah of Algiers earns a place on UNESCO’s World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Kasbah of Algiers in 1992 under site number 565."
+      },
+      {
+        "event": "theatrical-a-league-of-their-own",
+        "topic": "film",
+        "text": "A League of Their Own brings Geena Davis and Tom Hanks to North American screens.",
+        "url": "https://www.the-numbers.com/movie/League-of-Their-Own-A-(1992)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1992."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-18",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "wmen-michael-stich-becker",
+        "topic": "sports",
+        "text": "Michael Stich wins Wimbledon in straight sets against Boris Becker.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1991 results list Michael Stich as singles champion and Becker as runner-up."
+      },
+      {
+        "event": "singles-simpsons-do-the-bartman",
+        "topic": "music",
+        "text": "February sees “Do the Bartman” by The Simpsons reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Simpsons at the top of the singles chart on 16 February 1991."
+      },
+      {
+        "event": "theatrical-robin-hood-prince-of-thieves",
+        "topic": "film",
+        "text": "The adventure film Robin Hood: Prince of Thieves opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Jun 14, 1991 as the domestic release date for Robin Hood: Prince of Thieves."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-19",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "albums-michael-buble-to-be-loved",
+        "topic": "music",
+        "text": "“To Be Loved” by Michael Bublé climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Michael Buble at the top of the albums chart on 27 April 2013."
+      },
+      {
+        "event": "nba2-miami-heat-san-antonio-spurs",
+        "topic": "sports",
+        "text": "The Miami Heat beat the San Antonio Spurs in seven games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Miami Heat in the season ending in 2013."
+      },
+      {
+        "event": "emmy-breaking-bad",
+        "topic": "tv",
+        "text": "Breaking Bad defeats Game of Thrones for its first Emmy as best drama.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2013/outstanding-drama-series",
+        "note": "The Television Academy lists Breaking Bad as the 2013 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-20",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "usmen-roger-federer-andy-roddick",
+        "topic": "sports",
+        "text": "Roger Federer gives up only one game in the last set of his US Open win over Andy Roddick.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2006 results list Roger Federer as singles champion and Andy Roddick as runner-up."
+      },
+      {
+        "event": "albums-james-morrison-undiscovered",
+        "topic": "music",
+        "text": "“Undiscovered” by James Morrison reaches No. 1 on the UK albums chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists James Morrison at the top of the albums chart on 12 August 2006."
+      },
+      {
+        "event": "theatrical-over-the-hedge",
+        "topic": "film",
+        "text": "Over the Hedge arrives in North American cinemas in May.",
+        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
+        "note": "The Numbers gives May 19, 2006 as the domestic release date for Over the Hedge."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-21",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "pulitzer-a-good-scent-from-a-strange-mountain",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Robert Olen Butler for A Good Scent from a Strange Mountain.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists A Good Scent from a Strange Mountain as its fiction winner for 1993."
+      },
+      {
+        "event": "mlb-blue-jays-phillies",
+        "topic": "sports",
+        "text": "The Phillies fall to the Blue Jays in a six-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1993 series record lists a 4-2 win for the Blue Jays."
+      },
+      {
+        "event": "oscar-actor-scent-of-a-woman",
+        "topic": "film",
+        "text": "Scent of a Woman earns Al Pacino the Oscar for Best Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1993",
+        "note": "The Academy names Scent of a Woman in its Best Actor winning entry for the 1993 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-22",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "usmen-andy-murray-novak-djokovic",
+        "topic": "sports",
+        "text": "Andy Murray survives five sets against Novak Djokovic to win the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2012 results list Andy Murray as singles champion and Novak Djokovic as runner-up."
+      },
+      {
+        "event": "albums-lana-del-rey-born-to-die",
+        "topic": "music",
+        "text": "“Born to Die” takes Lana Del Rey to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Lana Del Rey at the top of the albums chart on 11 February 2012."
+      },
+      {
+        "event": "oscar-pic-the-artist",
+        "topic": "film",
+        "text": "The Artist takes Best Picture at the Oscars over The Descendants.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2012",
+        "note": "The Academy names The Artist in its Best Picture winning entry for the 2012 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-23",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "mlb-rangers-d-backs",
+        "topic": "sports",
+        "text": "The Rangers beat the Diamondbacks in Game 5 to secure the World Series trophy.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2023 series record lists a 4-1 win for the Rangers."
+      },
+      {
+        "event": "singles-jack-harlow-lovin-on-me",
+        "topic": "music",
+        "text": "“Lovin on Me” by Jack Harlow tops the UK singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Jack Harlow at the top of the singles chart on 23 November 2023."
+      },
+      {
+        "event": "theatrical-guardians-of-the-galaxy-vol-3",
+        "topic": "film",
+        "text": "The action film Guardians of the Galaxy Vol 3 opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
+        "note": "The Numbers gives May 5, 2023 as the domestic release date for Guardians of the Galaxy Vol 3."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-24",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "super-bowl-indianapolis-chicago-29",
+        "topic": "sports",
+        "text": "Chicago falls to Indianapolis in the Super Bowl, 29–17.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 29–17 title game at Dolphin Stadium (Miami) to Feb. 4, 2007."
+      },
+      {
+        "event": "singles-beyonce-shakira-beautiful-liar",
+        "topic": "music",
+        "text": "“Beautiful Liar” takes Beyoncé & Shakira to the top of Britain’s singles chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Beyoncé & Shakira at the top of the singles chart on 28 April 2007."
+      },
+      {
+        "event": "oscar-actress-the-queen",
+        "topic": "film",
+        "text": "Helen Mirren wins the Best Actress Oscar for The Queen.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2007",
+        "note": "The Academy names The Queen in its Best Actress winning entry for the 2007 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-022-25",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "pulitzer-the-overstory",
+        "topic": "books",
+        "text": "The Overstory earns Richard Powers the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Overstory as its fiction winner for 2019."
+      },
+      {
+        "event": "mlb-nationals-astros",
+        "topic": "sports",
+        "text": "The Nationals win it all by beating the Astros in the seventh game of the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2019 series record lists a 4-3 win for the Nationals."
+      },
+      {
+        "event": "emmy-fleabag",
+        "topic": "tv",
+        "text": "Prime Video’s Fleabag beats Barry and Russian Doll in the comedy Emmy race.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2019/outstanding-comedy-series",
+        "note": "The Television Academy lists Fleabag as the 2019 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  }
+]

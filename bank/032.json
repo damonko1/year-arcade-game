@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-032-01",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "albums-natalie-imbruglia-counting-down-the-days",
+        "topic": "music",
+        "text": "“Counting Down the Days” by Natalie Imbruglia climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Natalie Imbruglia at the top of the albums chart on 16 April 2005."
+      },
+      {
+        "event": "theatrical-robots",
+        "topic": "film",
+        "text": "Ewan McGregor voices Rodney Copperbottom as Robots opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Robots-(2005)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 11th, 2005."
+      },
+      {
+        "event": "event-angela-merkel-takes-office-as-german-chancellor",
+        "topic": "world",
+        "text": "Angela Merkel takes office as German chancellor.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "HISTORY places this event on November 22, 2005, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-02",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "albums-def-leppard-adrenalize",
+        "topic": "music",
+        "text": "“Adrenalize” by Def Leppard hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Def Leppard at the top of the albums chart on 11 April 1992."
+      },
+      {
+        "event": "theatrical-honey-i-blew-up-the-kid",
+        "topic": "film",
+        "text": "July brings Honey I Blew Up the Kid to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
+        "note": "The Numbers gives Jul 17, 1992 as the domestic release date for Honey I Blew Up the Kid."
+      },
+      {
+        "event": "event-neil-papworth-sends-the-first-sms-text-merry-christmas",
+        "topic": "tech",
+        "text": "Neil Papworth sends the first SMS text, “Merry Christmas”.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "HISTORY places this event on December 3, 1992, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-03",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "albums-jack-savoretti-europiana",
+        "topic": "music",
+        "text": "“Europiana” by Jack Savoretti reaches No. 1 on the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jack Savoretti at the top of the albums chart on 08 July 2021."
+      },
+      {
+        "event": "event-william-shatner-flies-to-space",
+        "topic": "exploration",
+        "text": "William Shatner flies to space.",
+        "url": "https://www.history.com/a-year-in-history/2021",
+        "note": "HISTORY places this event on October 13, 2021, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-a-quiet-place-part-ii",
+        "topic": "film",
+        "text": "A Quiet Place Part II opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives May 28, 2021 as the domestic release date for A Quiet Place: Part II."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-04",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "albums-fleetwood-mac-rumours",
+        "topic": "music",
+        "text": "“Rumours” by Fleetwood Mac reaches No. 1 on the UK albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Fleetwood Mac at the top of the albums chart on 28 January 1978."
+      },
+      {
+        "event": "nobel-physics-1978",
+        "topic": "science",
+        "text": "The Physics Nobel recognizes the discovery of cosmic microwave background radiation.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1978-10-17 prize citation for Physics credits the discovery of cosmic microwave background radiation."
+      },
+      {
+        "event": "f1-mario-andretti-1978",
+        "topic": "sports",
+        "text": "64 points give Mario Andretti the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1978/drivers",
+        "note": "Formula 1 ranks Mario Andretti first with 64 points in the 1978 drivers’ table."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-05",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "oscar-support-the-last-picture-show",
+        "topic": "film",
+        "text": "The Best Supporting Actor Oscar goes to Ben Johnson for The Last Picture Show.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1972",
+        "note": "The Academy names The Last Picture Show in its Best Supporting Actor winning entry for the 1972 ceremony."
+      },
+      {
+        "event": "f1-emerson-fittipaldi-1972",
+        "topic": "sports",
+        "text": "Lotus driver Emerson Fittipaldi claims the Formula One title with 61 points.",
+        "url": "https://www.formula1.com/en/results/1972/drivers",
+        "note": "Formula 1 ranks Emerson Fittipaldi first with 61 points in the 1972 drivers’ table."
+      },
+      {
+        "event": "singles-alice-cooper-schools-out",
+        "topic": "music",
+        "text": "“School’s Out” takes Alice Cooper to the top of Britain’s singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Alice Cooper at the top of the singles chart on 12 August 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-06",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "f1-alan-jones-1980",
+        "topic": "sports",
+        "text": "Alan Jones tops Formula One’s final drivers’ standings on 67 points.",
+        "url": "https://www.formula1.com/en/results/1980/drivers",
+        "note": "Formula 1 ranks Alan Jones first with 67 points in the 1980 drivers’ table."
+      },
+      {
+        "event": "singles-johnny-logan-whats-another-year",
+        "topic": "music",
+        "text": "“What’s Another Year?” by Johnny Logan hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Johnny Logan at the top of the singles chart on 17 May 1980."
+      },
+      {
+        "event": "theatrical-ordinary-people",
+        "topic": "film",
+        "text": "September brings Ordinary People to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
+        "note": "The Numbers gives Sep 19, 1980 as the domestic release date for Ordinary People."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-07",
+    "year": 1953,
+    "clues": [
+      {
+        "event": "singles-david-whitfield-answer-me",
+        "topic": "music",
+        "text": "November sees “Answer Me” by David Whitfield reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists David Whitfield at the top of the singles chart on 06 November 1953."
+      },
+      {
+        "event": "f1-alberto-ascari-1953",
+        "topic": "sports",
+        "text": "Ferrari’s Alberto Ascari takes the F1 championship with 34½ points.",
+        "url": "https://www.formula1.com/en/results/1953/drivers",
+        "note": "Formula 1 ranks Alberto Ascari first with 34.5 points in the 1953 drivers’ table."
+      },
+      {
+        "event": "oscar-actress-come-back-little-sheba",
+        "topic": "film",
+        "text": "Shirley Booth takes Best Actress at the Oscars for Come Back, Little Sheba.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1953",
+        "note": "The Academy names Come Back, Little Sheba in its Best Actress winning entry for the 1953 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-08",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "albums-david-bowie-blackstar",
+        "topic": "music",
+        "text": "“Blackstar” takes David Bowie to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists David Bowie at the top of the albums chart on 21 January 2016."
+      },
+      {
+        "event": "steam-sid-meiers-civilization-vi",
+        "topic": "games",
+        "text": "Steam adds Sid Meier’s Civilization VI to its October releases.",
+        "url": "https://store.steampowered.com/app/289070/",
+        "note": "The Steam store lists Oct 20, 2016 as the release date for Sid Meier’s Civilization VI on this platform."
+      },
+      {
+        "event": "oscar-animation-inside-out",
+        "topic": "film",
+        "text": "Inside Out wins Best Animated Feature at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2016",
+        "note": "The Academy names Inside Out in its Best Animated Feature winning entry for the 2016 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-09",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "nobel-orhan-pamuk-literature-2006",
+        "topic": "books",
+        "text": "Orhan Pamuk wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2006-10-12 names Orhan Pamuk among its laureates."
+      },
+      {
+        "event": "albums-the-killers-sams-town",
+        "topic": "music",
+        "text": "“Sam’s Town” by the Killers reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Killers at the top of the albums chart on 14 October 2006."
+      },
+      {
+        "event": "theatrical-click",
+        "topic": "film",
+        "text": "Click brings Adam Sandler and Kate Beckinsale to North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Click-(2006)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 23rd, 2006."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-10",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "ucl-bayern-munich-2001",
+        "topic": "sports",
+        "text": "Bayern Munich beats Valencia on penalties in the Champions League final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2000–01 row lists Bayern Munich as champion over Valencia, score 1–1 (5–4)."
+      },
+      {
+        "event": "singles-robbie-williams-nicole-kidman-somethin-stupid",
+        "topic": "music",
+        "text": "“Somethin’ Stupid” by Robbie Williams & Nicole Kidman hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Robbie Williams & Nicole Kidman at the top of the singles chart on 22 December 2001."
+      },
+      {
+        "event": "theatrical-the-others",
+        "topic": "film",
+        "text": "August brings The Others to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
+        "note": "The Numbers gives Aug 10, 2001 as the domestic release date for The Others."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-11",
+    "year": 1970,
+    "clues": [
+      {
+        "event": "oscar-female-cactus-flower",
+        "topic": "film",
+        "text": "Goldie Hawn wins the Best Supporting Actress Oscar for Cactus Flower.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1970",
+        "note": "The Academy names Cactus Flower in its Best Supporting Actress winning entry for the 1970 ceremony."
+      },
+      {
+        "event": "singles-dana-all-kinds-of-everything",
+        "topic": "music",
+        "text": "“All Kinds of Everything” takes Dana to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Dana at the top of the singles chart on 18 April 1970."
+      },
+      {
+        "event": "f1-jochen-rindt-1970",
+        "topic": "sports",
+        "text": "45 points give Jochen Rindt the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/1970/drivers",
+        "note": "Formula 1 ranks Jochen Rindt first with 45 points in the 1970 drivers’ table."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-12",
+    "year": 1952,
+    "clues": [
+      {
+        "event": "nobel-francois-mauriac-literature-1952",
+        "topic": "books",
+        "text": "François Mauriac wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1952-11-06 names François Mauriac among its laureates."
+      },
+      {
+        "event": "event-alexander-douglas-designs-a-computerized-game-of-tic-ta",
+        "topic": "games",
+        "text": "Alexander Douglas designs a computerized game of tic-tac-toe at Cambridge.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1952 timeline, the student creates an early computer game."
+      },
+      {
+        "event": "oscar-actress-a-streetcar-named-desire",
+        "topic": "film",
+        "text": "A Streetcar Named Desire earns Vivien Leigh the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1952",
+        "note": "The Academy names A Streetcar Named Desire in its Best Actress winning entry for the 1952 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-13",
+    "year": 1967,
+    "clues": [
+      {
+        "event": "fifa-florian-albert-1967",
+        "topic": "sports",
+        "text": "Flórián Albert takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Flórián Albert with the 1967 award."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1967",
+        "topic": "science",
+        "text": "Research on how the eye processes light wins a Nobel Prize in Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1967-10-18 prize citation for Physiology or Medicine credits the way the eye processes light."
+      },
+      {
+        "event": "singles-the-beatles-hello-goodbye",
+        "topic": "music",
+        "text": "The Beatles top the UK singles chart with “Hello, Goodbye”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Beatles at the top of the singles chart on 06 December 1967."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-14",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "f1-michael-schumacher-2002",
+        "topic": "sports",
+        "text": "Michael Schumacher racks up 144 points on his way to the F1 title for Ferrari.",
+        "url": "https://www.formula1.com/en/results/2002/drivers",
+        "note": "Formula 1 ranks Michael Schumacher first with 144 points in the 2002 drivers’ table."
+      },
+      {
+        "event": "albums-red-hot-chili-peppers-by-the-way",
+        "topic": "music",
+        "text": "“By the Way” by Red Hot Chili Peppers reaches No. 1 on the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Red Hot Chili Peppers at the top of the albums chart on 20 July 2002."
+      },
+      {
+        "event": "theatrical-my-big-fat-greek-wedding",
+        "topic": "film",
+        "text": "My Big Fat Greek Wedding joins the April lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2002/top-grossing-movies",
+        "note": "The Numbers gives Apr 19, 2002 as the domestic release date for My Big Fat Greek Wedding."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-15",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "singles-boy-george-everything-i-own",
+        "topic": "music",
+        "text": "“Everything I Own” by Boy George tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Boy George at the top of the singles chart on 14 March 1987."
+      },
+      {
+        "event": "event-lynne-cox-swims-from-the-us-to-the-soviet-union-across",
+        "topic": "sports",
+        "text": "Lynne Cox swims from the US to the Soviet Union across the Bering Strait.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "HISTORY places this event on August 7, 1987, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actress-children-of-a-lesser-god",
+        "topic": "film",
+        "text": "Marlee Matlin takes Best Actress at the Oscars for Children of a Lesser God.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1987",
+        "note": "The Academy names Children of a Lesser God in its Best Actress winning entry for the 1987 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-16",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "albums-mumford-sons-wilder-mind",
+        "topic": "music",
+        "text": "“Wilder Mind” by Mumford & Sons reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Mumford & Sons at the top of the albums chart on 16 May 2015."
+      },
+      {
+        "event": "theatrical-hotel-transylvania-2",
+        "topic": "film",
+        "text": "Hotel Transylvania 2 hits the big screen in North America in September.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives Sep 25, 2015 as the domestic release date for Hotel Transylvania 2."
+      },
+      {
+        "event": "rugby-new-zealand-2015",
+        "topic": "sports",
+        "text": "New Zealand doubles Australia’s score in a 34–17 men’s Rugby World Cup win.",
+        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
+        "note": "The 2015 final lists New Zealand as the winner by 34–17 over Australia."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-17",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "oscar-support-ryans-daughter",
+        "topic": "film",
+        "text": "John Mills takes Best Supporting Actor at the Oscars for Ryan’s Daughter.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1971",
+        "note": "The Academy names Ryan’s Daughter in its Best Supporting Actor winning entry for the 1971 ceremony."
+      },
+      {
+        "event": "ucl-ajax-1971",
+        "topic": "sports",
+        "text": "Ajax holds Panathinaikos scoreless to take the European Cup 2–0.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1970–71 row lists Ajax as champion over Panathinaikos, score 2–0."
+      },
+      {
+        "event": "albums-rod-stewart-every-picture-tells-a-story",
+        "topic": "music",
+        "text": "“Every Picture Tells a Story” by Rod Stewart reaches No. 1 on the UK albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Rod Stewart at the top of the albums chart on 02 October 1971."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-18",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "singles-maria-mckee-show-me-heaven",
+        "topic": "music",
+        "text": "“Show Me Heaven” by Maria McKee tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Maria McKee at the top of the singles chart on 29 September 1990."
+      },
+      {
+        "event": "event-the-americans-with-disabilities-act-becomes-law",
+        "topic": "world",
+        "text": "The Americans with Disabilities Act becomes law.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on July 26, 1990, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-dick-tracy",
+        "topic": "film",
+        "text": "Warren Beatty plays the title detective in Dick Tracy’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Dick-Tracy",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 15th, 1990."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-19",
+    "year": 1960,
+    "clues": [
+      {
+        "event": "f1-jack-brabham-1960",
+        "topic": "sports",
+        "text": "Jack Brabham tops Formula One’s final drivers’ standings on 43 points.",
+        "url": "https://www.formula1.com/en/results/1960/drivers",
+        "note": "Formula 1 ranks Jack Brabham first with 43 points in the 1960 drivers’ table."
+      },
+      {
+        "event": "nobel-chemistry-1960",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes carbon-14 dating.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1960-11-03 prize citation for Chemistry credits carbon-14 dating."
+      },
+      {
+        "event": "singles-roy-orbison-only-the-lonely",
+        "topic": "music",
+        "text": "“Only the Lonely” by Roy Orbison tops the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Roy Orbison at the top of the singles chart on 20 October 1960."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-20",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "singles-the-specials-ghost-town",
+        "topic": "music",
+        "text": "“Ghost Town” takes The Specials to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Specials at the top of the singles chart on 11 July 1981."
+      },
+      {
+        "event": "theatrical-the-four-seasons",
+        "topic": "film",
+        "text": "Alan Alda stars in the comedy The Four Seasons, out in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Four-Seasons-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 22nd, 1981."
+      },
+      {
+        "event": "event-ronald-reagan-picks-sandra-day-oconnor-for-the-supreme",
+        "topic": "world",
+        "text": "Ronald Reagan picks Sandra Day O’Connor for the Supreme Court.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on July 7, 1981, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-21",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "albums-garbage-version-2-0",
+        "topic": "music",
+        "text": "“Version 2.0” by Garbage tops the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Garbage at the top of the albums chart on 23 May 1998."
+      },
+      {
+        "event": "event-voters-elect-former-wrestler-jesse-ventura-governor-of",
+        "topic": "world",
+        "text": "Voters elect former wrestler Jesse Ventura governor of Minnesota.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "HISTORY places this event on November 3, 1998, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-lethal-weapon-4",
+        "topic": "film",
+        "text": "North American moviegoers get to see Lethal Weapon 4 in July.",
+        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
+        "note": "The Numbers gives Jul 10, 1998 as the domestic release date for Lethal Weapon 4."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-22",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "oscar-support-the-paper-chase",
+        "topic": "film",
+        "text": "The Best Supporting Actor Oscar goes to John Houseman for The Paper Chase.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1974",
+        "note": "The Academy names The Paper Chase in its Best Supporting Actor winning entry for the 1974 ceremony."
+      },
+      {
+        "event": "singles-ken-boothe-everything-i-own",
+        "topic": "music",
+        "text": "“Everything I Own” takes Ken Boothe to the top of Britain’s singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ken Boothe at the top of the singles chart on 26 October 1974."
+      },
+      {
+        "event": "event-nike-gets-a-patent-for-running-shoes-with-waffle-soles",
+        "topic": "tech",
+        "text": "Nike gets a patent for running shoes with waffle soles.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY places this event on February 26, 1974, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-23",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "albums-gabrielle-rise",
+        "topic": "music",
+        "text": "“Rise” by Gabrielle reaches No. 1 on the UK albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Gabrielle at the top of the albums chart on 19 February 2000."
+      },
+      {
+        "event": "nobel-physics-2000",
+        "topic": "science",
+        "text": "Jack Kilby shares the Nobel Prize in Physics for his role in inventing the integrated circuit.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2000-10-10 prize citation for Physics credits the invention of the integrated circuit."
+      },
+      {
+        "event": "theatrical-dinosaur",
+        "topic": "film",
+        "text": "D.B. Sweeney voices Aladar when Dinosaur reaches North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Dinosaur",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2000."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-24",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "pulitzer-foreign-affairs",
+        "topic": "books",
+        "text": "Foreign Affairs earns Alison Lurie the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Foreign Affairs as its fiction winner for 1985."
+      },
+      {
+        "event": "singles-elaine-paige-barbara-dickson-i-know-him-so-well",
+        "topic": "music",
+        "text": "“I Know Him So Well” by Elaine Paige & Barbara Dickson hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Elaine Paige & Barbara Dickson at the top of the singles chart on 09 February 1985."
+      },
+      {
+        "event": "theatrical-fletch",
+        "topic": "film",
+        "text": "Chevy Chase takes the title role as Fletch opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Fletch",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 31st, 1985."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-25",
+    "year": 2010,
+    "clues": [
+      {
+        "event": "albums-eminem-recovery",
+        "topic": "music",
+        "text": "“Recovery” by Eminem climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Eminem at the top of the albums chart on 03 July 2010."
+      },
+      {
+        "event": "f1-sebastian-vettel-2010",
+        "topic": "sports",
+        "text": "Sebastian Vettel leads the final Formula One standings with 256 points.",
+        "url": "https://www.formula1.com/en/results/2010/drivers",
+        "note": "Formula 1 ranks Sebastian Vettel first with 256 points in the 2010 drivers’ table."
+      },
+      {
+        "event": "theatrical-iron-man-2",
+        "topic": "film",
+        "text": "Iron Man 2 arrives in North America with Sam Rockwell as Justin Hammer.",
+        "url": "https://www.the-numbers.com/movie/Iron-Man-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 7th, 2010."
+      }
+    ]
+  },
+  {
+    "id": "rb-032-26",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "singles-calvin-harris-ellie-goulding-miracle",
+        "topic": "music",
+        "text": "“Miracle” by Calvin Harris & Ellie Goulding hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Calvin Harris & Ellie Goulding at the top of the singles chart on 13 April 2023."
+      },
+      {
+        "event": "theatrical-five-nights-at-freddys",
+        "topic": "film",
+        "text": "The horror film Five Nights at Freddy’s opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
+        "note": "The Numbers gives Oct 27, 2023 as the domestic release date for Five Nights at Freddy’s."
+      },
+      {
+        "event": "steam-hogwarts-legacy",
+        "topic": "games",
+        "text": "Steam adds Hogwarts Legacy to its February releases.",
+        "url": "https://store.steampowered.com/app/990080/",
+        "note": "The Steam store lists Feb 10, 2023 as the release date for Hogwarts Legacy on this platform."
+      }
+    ]
+  }
+]

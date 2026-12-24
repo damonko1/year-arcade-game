@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { score, available } from "./public/rules.js";
-import { bank } from "./trivia.js";
+import { bank, practiceBank, friendBank } from "./trivia.js";
 import { deck, draw } from "./deck.js";
 import { spawn } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -53,7 +53,13 @@ test("hybrid timing, distance, minimum and timeout", () => {
   assert.equal(score(2020, 2020, 30000), 0);
   assert.equal(score(2020, null, 0), 0);
 });
+test("editorial checks pass across all three banks", async () => {
+  await import("./check-bank.js");
+});
+
 test("distinct sets with three different clues", () => {
+  assert.ok(bank.length >= 1000);
+  assert.equal(new Set(bank.flatMap(q => q.clues)).size, bank.length * 3);
   assert.equal(
     new Set(bank.map((q) => JSON.stringify([...q.clues].sort()))).size,
     bank.length,
@@ -70,13 +76,41 @@ test("Repeated years are allowed in the bank but never in a game", () => {
   }));
   const years = draw(repeated, () => 0).map((q) => q.year);
   assert.deepEqual(years, [1800, 1801, 1802, 1803, 1804]);
-  for (let i = 0; i < 31; i++) {
-    const now = Date.UTC(2026, 0, i + 1);
-    const daily = deck(true, now);
-    assert.deepEqual(deck(true, now + 3600000), daily);
-    assert.equal(new Set(daily.map((q) => q.year)).size, 5);
-    assert.ok(deck(false, now).every((q) => !daily.includes(q)));
+});
+
+test("every rolling Daily cycle covers the bank exactly once across UTC boundaries", () => {
+  const days = bank.length / 5;
+  assert.equal(days, 200);
+  const start = Date.UTC(2026, 11, 23);
+  const seen = new Set();
+  for (let i = 0; i < days; i++) {
+    const now = start + i * 86400000;
+    const daily = deck("daily", now);
+    assert.deepEqual(deck("daily", now + 86399999), daily);
+    assert.deepEqual(deck("daily", now + days * 86400000), daily);
+    assert.equal(daily.length, 5);
+    assert.equal(new Set(daily.map(q => q.year)).size, 5);
+    for (const q of daily) {
+      assert(!seen.has(q));
+      seen.add(q);
+    }
   }
+  assert.deepEqual(seen, new Set(bank));
+});
+
+test("Practice and friend games use separate banks with no shared clues", () => {
+  const all = [...bank, ...practiceBank, ...friendBank];
+  assert.equal(new Set(all.flatMap(q => q.clues)).size, all.length * 3);
+  for (const [mode, pool] of [["practice", practiceBank], ["friend", friendBank]]) {
+    assert.ok(pool.length >= 50);
+    for (let i = 0; i < 100; i++) {
+      const game = deck(mode);
+      assert.equal(game.length, 5);
+      assert.equal(new Set(game.map(q => q.year)).size, 5);
+      assert.ok(game.every(q => pool.includes(q)));
+    }
+  }
+  assert.throws(() => deck("unknown"), /Unknown game mode/);
 });
 test("daily persistence and private duels", async (t) => {
   const PORT = 32000 + (process.pid % 10000);
@@ -110,6 +144,16 @@ test("daily persistence and private duels", async (t) => {
   const daily = await a("play", "daily");
   assert.deepEqual(daily.clues, (await b("play", "daily")).clues);
   assert.equal(daily.clues.length, 1);
+  assert.deepEqual(daily.history, []);
+  assert.equal(daily.year, undefined);
+  assert.equal(daily.questions, undefined);
+  assert.ok(bank.some(q => q.clues[0] === daily.clues[0]));
+  for (const directory of ["bank", "bank-practice", "bank-friend"]) {
+    const response = await fetch(`http://localhost:${PORT}/${directory}/001.json`);
+    assert.equal(response.status, 404);
+  }
+  for (const question of [...bank, ...practiceBank, ...friendBank])
+    assert.deepEqual(Object.keys(question).sort(), ["clues", "year"]);
   assert.equal((await a("guess", null, 0, 1700)).history.length, 0);
   const skip = (player, clue, round = 0) =>
     player("skip", null, round, null, null, clue);
@@ -163,7 +207,12 @@ test("daily persistence and private duels", async (t) => {
   assert.ok((await c("play", "join", null, null, room.code)).error);
   assert.equal((await a("guess", null, 0, 1912)).locked, undefined);
   await wait(3100);
-  assert.deepEqual((await a("status")).clues, (await b("status")).clues);
+  const duel = await a("status");
+  assert.deepEqual(duel.clues, (await b("status")).clues);
+  assert.ok(friendBank.some(q => q.clues[0] === duel.clues[0]));
+  const practice = await c("play", "practice");
+  assert.ok(practiceBank.some(q => q.clues[0] === practice.clues[0]));
+  await c("leave");
   assert.equal((await skip(a, 1)).clues.length, 2);
   assert.equal((await b("status")).clues.length, 1);
   const first = await a("guess", null, 0, 1995);

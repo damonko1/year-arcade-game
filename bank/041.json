@@ -1,0 +1,731 @@
+[
+  {
+    "id": "rb-041-01",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "wwomen-steffi-graf-sabatini",
+        "topic": "sports",
+        "text": "Steffi Graf beats Gabriela Sabatini to win the Wimbledon women’s singles title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1991 results list Steffi Graf as singles champion and Sabatini as runner-up."
+      },
+      {
+        "event": "singles-the-clash-should-i-stay-or-should-i-go",
+        "topic": "music",
+        "text": "“Should I Stay or Should I Go” by the Clash reaches No. 1 on the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Clash at the top of the singles chart on 09 March 1991."
+      },
+      {
+        "event": "theatrical-boyz-n-the-hood",
+        "topic": "film",
+        "text": "The drama Boyz n the Hood reaches North American audiences on July 12.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Jul 12, 1991 as the domestic release date for Boyz n the Hood."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-02",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "albums-post-malone-hollywoods-bleeding",
+        "topic": "music",
+        "text": "“Hollywood’s Bleeding” by Post Malone hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Post Malone at the top of the albums chart on 19 September 2019."
+      },
+      {
+        "event": "steam-age-of-empires-ii-definitive-edition",
+        "topic": "games",
+        "text": "Steam adds Age of Empires II: Definitive Edition to its November releases.",
+        "url": "https://store.steampowered.com/app/813780/",
+        "note": "The Steam store lists Nov 14, 2019 as the release date for Age of Empires II: Definitive Edition on this platform."
+      },
+      {
+        "event": "theatrical-ford-v-ferrari",
+        "topic": "film",
+        "text": "Ford v Ferrari hits the big screen in North America in November.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives Nov 15, 2019 as the domestic release date for Ford v Ferrari."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-03",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "steam-human-fall-flat",
+        "topic": "games",
+        "text": "Human Fall Flat arrives on Steam in July.",
+        "url": "https://store.steampowered.com/app/477160/",
+        "note": "The Steam store lists Jul 22, 2016 as the release date for Human Fall Flat on this platform."
+      },
+      {
+        "event": "singles-james-arthur-say-you-wont-let-go",
+        "topic": "music",
+        "text": "“Say You Won’t Let Go” by James Arthur tops the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists James Arthur at the top of the singles chart on 06 October 2016."
+      },
+      {
+        "event": "theatrical-suicide-squad",
+        "topic": "film",
+        "text": "Suicide Squad joins the August lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Aug 5, 2016 as the domestic release date for Suicide Squad."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-04",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "albums-the-libertines-the-libertines",
+        "topic": "music",
+        "text": "The Libertines top the UK albums chart with their self-titled record.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Libertines at the top of the albums chart on 11 September 2004."
+      },
+      {
+        "event": "event-jennifer-lopez-and-marc-anthony-get-married",
+        "topic": "life",
+        "text": "Jennifer Lopez and Marc Anthony get married.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY places this event on June 5, 2004, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actress-monster",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Charlize Theron for Monster.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2004",
+        "note": "The Academy names Monster in its Best Actress winning entry for the 2004 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-05",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "nobel-octavio-paz-literature-1990",
+        "topic": "books",
+        "text": "Octavio Paz wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1990-10-11 names Octavio Paz among its laureates."
+      },
+      {
+        "event": "singles-snap-the-power",
+        "topic": "music",
+        "text": "“The Power” by Snap! tops the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Snap at the top of the singles chart on 31 March 1990."
+      },
+      {
+        "event": "theatrical-edward-scissorhands",
+        "topic": "film",
+        "text": "Edward Scissorhands opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives Dec 7, 1990 as the domestic release date for Edward Scissorhands."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-06",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "fifa-ruud-gullit-1987",
+        "topic": "sports",
+        "text": "Ruud Gullit wins the men’s Ballon d’Or in soccer.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Ruud Gullit with the 1987 award."
+      },
+      {
+        "event": "theatrical-throw-momma-from-the-train",
+        "topic": "film",
+        "text": "The dark comedy Throw Momma from the Train opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Dec 11, 1987 as the domestic release date for Throw Momma From the Train."
+      },
+      {
+        "event": "singles-pet-shop-boys-its-a-sin",
+        "topic": "music",
+        "text": "“It’s a Sin” takes Pet Shop Boys to the top of Britain’s singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pet Shop Boys at the top of the singles chart on 04 July 1987."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-07",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "singles-eva-cassidy-katie-melua-what-a-wonderful-world",
+        "topic": "music",
+        "text": "“What a Wonderful World” by Eva Cassidy & Katie Melua climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Eva Cassidy & Katie Melua at the top of the singles chart on 22 December 2007."
+      },
+      {
+        "event": "f1-kimi-raikkonen-2007",
+        "topic": "sports",
+        "text": "Kimi Räikkönen tops Formula One’s final drivers’ standings on 110 points.",
+        "url": "https://www.formula1.com/en/results/2007/drivers",
+        "note": "Formula 1 ranks Kimi Räikkönen first with 110 points in the 2007 drivers’ table."
+      },
+      {
+        "event": "theatrical-oceans-thirteen",
+        "topic": "film",
+        "text": "Warner Bros. opens Ocean’s Thirteen in North America in early June.",
+        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
+        "note": "The Numbers gives Jun 8, 2007 as the domestic release date for Ocean’s Thirteen."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-08",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "singles-jess-glynne-hold-my-hand",
+        "topic": "music",
+        "text": "“Hold My Hand” by Jess Glynne tops the UK singles chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Jess Glynne at the top of the singles chart on 04 April 2015."
+      },
+      {
+        "event": "steam-ori-and-the-blind-forest",
+        "topic": "games",
+        "text": "Ori and the Blind Forest launches on Steam in March.",
+        "url": "https://store.steampowered.com/app/261570/",
+        "note": "The Steam store lists Mar 11, 2015 as the release date for Ori and the Blind Forest on this platform."
+      },
+      {
+        "event": "theatrical-fifty-shades-of-grey",
+        "topic": "film",
+        "text": "The drama Fifty Shades of Grey opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives Feb 13, 2015 as the domestic release date for Fifty Shades of Grey."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-09",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "singles-kid-rock-all-summer-long",
+        "topic": "music",
+        "text": "“All Summer Long” by Kid Rock hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kid Rock at the top of the singles chart on 09 August 2008."
+      },
+      {
+        "event": "theatrical-you-dont-mess-with-the-zohan",
+        "topic": "film",
+        "text": "You Don’t Mess With the Zohan hits the big screen in North America in June.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Jun 6, 2008 as the domestic release date for You Don’t Mess With the Zohan."
+      },
+      {
+        "event": "steam-left-4-dead",
+        "topic": "games",
+        "text": "Left 4 Dead arrives on Steam in November.",
+        "url": "https://store.steampowered.com/app/500/",
+        "note": "The Steam store lists Nov 17, 2008 as the release date for Left 4 Dead on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-10",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "nobel-physiology-or-medicine-2003",
+        "topic": "science",
+        "text": "Paul Lauterbur shares the Nobel Prize in Medicine for advances in MRI.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2003-10-06 prize citation for Physiology or Medicine credits the development of MRI."
+      },
+      {
+        "event": "singles-christina-aguilera-beautiful",
+        "topic": "music",
+        "text": "“Beautiful” by Christina Aguilera hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Christina Aguilera at the top of the singles chart on 08 March 2003."
+      },
+      {
+        "event": "theatrical-how-to-lose-a-guy-in-10-days",
+        "topic": "film",
+        "text": "The romantic comedy How to Lose a Guy in 10 Days opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives Feb 7, 2003 as the domestic release date for How to Lose a Guy in 10 Days."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-11",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "singles-dappy-no-regrets",
+        "topic": "music",
+        "text": "“No Regrets” by Dappy tops the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Dappy at the top of the singles chart on 01 October 2011."
+      },
+      {
+        "event": "nobel-physics-2011",
+        "topic": "science",
+        "text": "The accelerating expansion of the universe earns its discoverers the Physics Nobel.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2011-10-04 prize citation for Physics credits the discovery that the universe’s expansion is speeding up."
+      },
+      {
+        "event": "theatrical-kung-fu-panda-2",
+        "topic": "film",
+        "text": "Paramount brings Kung Fu Panda 2 to North American screens on May 26.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives May 26, 2011 as the domestic release date for Kung Fu Panda 2."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-12",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "steam-dont-starve-together",
+        "topic": "games",
+        "text": "Don’t Starve Together gets its full release on Steam in April.",
+        "url": "https://store.steampowered.com/app/322330/",
+        "note": "The Steam store lists Apr 21, 2016 as the release date for Don’t Starve Together on this platform."
+      },
+      {
+        "event": "singles-little-mix-shout-out-to-my-ex",
+        "topic": "music",
+        "text": "“Shout Out to My Ex” by Little Mix climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Little Mix at the top of the singles chart on 27 October 2016."
+      },
+      {
+        "event": "theatrical-x-men-apocalypse",
+        "topic": "film",
+        "text": "X-Men: Apocalypse lands in North American theaters on May 27 through Fox.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives May 27, 2016 as the domestic release date for X-Men: Apocalypse."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-13",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "f1-mika-hakkinen-1999",
+        "topic": "sports",
+        "text": "McLaren’s Mika Häkkinen finishes the season as F1 champion with 76 points.",
+        "url": "https://www.formula1.com/en/results/1999/drivers",
+        "note": "Formula 1 ranks Mika Häkkinen first with 76 points in the 1999 drivers’ table."
+      },
+      {
+        "event": "singles-shanks-bigfoot-sweet-like-chocolate",
+        "topic": "music",
+        "text": "“Sweet Like Chocolate” by Shanks & Bigfoot hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Shanks & Bigfoot at the top of the singles chart on 29 May 1999."
+      },
+      {
+        "event": "theatrical-american-pie",
+        "topic": "film",
+        "text": "Universal’s comedy American Pie begins its North American run on July 9.",
+        "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
+        "note": "The Numbers gives Jul 9, 1999 as the domestic release date for American Pie."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-14",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "albums-ragnbone-man-life-by-misadventure",
+        "topic": "music",
+        "text": "“Life by Misadventure” by Rag’n’Bone Man reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Rag’n’Bone Man at the top of the albums chart on 20 May 2021."
+      },
+      {
+        "event": "ucl-chelsea-2021",
+        "topic": "sports",
+        "text": "Chelsea lifts the Champions League trophy with a 1–0 win over Manchester City.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2020–21 row lists Chelsea as champion over Manchester City, score 1–0."
+      },
+      {
+        "event": "theatrical-halloween-kills",
+        "topic": "film",
+        "text": "Halloween Kills opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
+        "note": "The Numbers gives Oct 15, 2021 as the domestic release date for Halloween Kills."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-15",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "albums-muse-simulation-theory",
+        "topic": "music",
+        "text": "“Simulation Theory” by Muse tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Muse at the top of the albums chart on 22 November 2018."
+      },
+      {
+        "event": "steam-subnautica",
+        "topic": "games",
+        "text": "Subnautica leaves early access on Steam in January.",
+        "url": "https://store.steampowered.com/app/264710/",
+        "note": "The Steam store lists Jan 23, 2018 as the release date for Subnautica on this platform."
+      },
+      {
+        "event": "theatrical-solo-a-star-wars-story",
+        "topic": "film",
+        "text": "Solo: A Star Wars Story hits the big screen in North America in May.",
+        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
+        "note": "The Numbers gives May 25, 2018 as the domestic release date for Solo: A Star Wars Story."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-16",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "albums-pulp-different-class",
+        "topic": "music",
+        "text": "“Different Class” takes Pulp to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Pulp at the top of the albums chart on 11 November 1995."
+      },
+      {
+        "event": "nobel-seamus-heaney-literature-1995",
+        "topic": "books",
+        "text": "Seamus Heaney wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1995-10-05 names Seamus Heaney among its laureates."
+      },
+      {
+        "event": "theatrical-jumanji",
+        "topic": "film",
+        "text": "Jumanji starts its North American adventure in theaters on December 15.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Dec 15, 1995 as the domestic release date for Jumanji."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-17",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "ucl-manchester-united-2008",
+        "topic": "sports",
+        "text": "Manchester United beats Chelsea on penalties in the Champions League final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2007–08 row lists Manchester United as champion over Chelsea, score 1–1 (6–5)."
+      },
+      {
+        "event": "singles-pink-so-what",
+        "topic": "music",
+        "text": "“So What” takes Pink to the top of Britain’s singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pink at the top of the singles chart on 11 October 2008."
+      },
+      {
+        "event": "theatrical-step-brothers",
+        "topic": "film",
+        "text": "Sony releases Step Brothers to North American comedy fans in late July.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 2008 as the domestic release date for Step Brothers."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-18",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "albums-haim-days-are-gone",
+        "topic": "music",
+        "text": "“Days Are Gone” by HAIM hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Haim at the top of the albums chart on 12 October 2013."
+      },
+      {
+        "event": "ucl-bayern-munich-2013",
+        "topic": "sports",
+        "text": "Bayern Munich lifts the Champions League trophy with a 2–1 win over Borussia Dortmund.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2012–13 row lists Bayern Munich as champion over Borussia Dortmund, score 2–1."
+      },
+      {
+        "event": "theatrical-now-you-see-me",
+        "topic": "film",
+        "text": "The thriller Now You See Me opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives May 31, 2013 as the domestic release date for Now You See Me."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-19",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "albums-the-last-shadow-puppets-everything-youve-come-to-expect",
+        "topic": "music",
+        "text": "“Everything You’ve Come to Expect” by the Last Shadow Puppets tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Last Shadow Puppets at the top of the albums chart on 14 April 2016."
+      },
+      {
+        "event": "steam-hearts-of-iron-iv",
+        "topic": "games",
+        "text": "PC gamers get Hearts of Iron IV on Steam in June.",
+        "url": "https://store.steampowered.com/app/394360/",
+        "note": "The Steam store lists Jun 6, 2016 as the release date for Hearts of Iron IV on this platform."
+      },
+      {
+        "event": "theatrical-sing",
+        "topic": "film",
+        "text": "The animated musical Sing opens in North America in December.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Dec 21, 2016 as the domestic release date for Sing."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-20",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "theatrical-epic",
+        "topic": "film",
+        "text": "Fox opens the adventure film Epic in North America on May 24.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives May 24, 2013 as the domestic release date for Epic."
+      },
+      {
+        "event": "steam-papers-please",
+        "topic": "games",
+        "text": "PC gamers get Papers, Please on Steam in August.",
+        "url": "https://store.steampowered.com/app/239030/",
+        "note": "The Steam store lists Aug 8, 2013 as the release date for Papers, Please on this platform."
+      },
+      {
+        "event": "albums-miley-cyrus-bangerz",
+        "topic": "music",
+        "text": "“Bangerz” takes Miley Cyrus to the top of Britain’s albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Miley Cyrus at the top of the albums chart on 19 October 2013."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-21",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "singles-pixie-lott-all-about-tonight",
+        "topic": "music",
+        "text": "“All About Tonight” by Pixie Lott reaches No. 1 on the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Pixie Lott at the top of the singles chart on 17 September 2011."
+      },
+      {
+        "event": "nobel-tomas-transtromer-literature-2011",
+        "topic": "books",
+        "text": "Tomas Tranströmer wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2011-10-06 names Tomas Tranströmer among its laureates."
+      },
+      {
+        "event": "theatrical-horrible-bosses",
+        "topic": "film",
+        "text": "Horrible Bosses joins the North American summer releases from Warner Bros. on July 8.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives Jul 8, 2011 as the domestic release date for Horrible Bosses."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-22",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "albums-avenged-sevenfold-hail-to-the-king",
+        "topic": "music",
+        "text": "September sees “Hail to the King” by Avenged Sevenfold reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Avenged Sevenfold at the top of the albums chart on 07 September 2013."
+      },
+      {
+        "event": "f1-sebastian-vettel-2013",
+        "topic": "sports",
+        "text": "397 points give Sebastian Vettel the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/2013/drivers",
+        "note": "Formula 1 ranks Sebastian Vettel first with 397 points in the 2013 drivers’ table."
+      },
+      {
+        "event": "theatrical-identity-thief",
+        "topic": "film",
+        "text": "Universal gives Identity Thief a February opening in North America.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives Feb 8, 2013 as the domestic release date for Identity Thief."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-23",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "nobel-j-m-coetzee-literature-2003",
+        "topic": "books",
+        "text": "J. M. Coetzee’s depictions of outsiders earn him the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2003-10-02 names J. M. Coetzee among its laureates."
+      },
+      {
+        "event": "albums-eva-cassidy-american-tune",
+        "topic": "music",
+        "text": "“American Tune” by Eva Cassidy hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Eva Cassidy at the top of the albums chart on 23 August 2003."
+      },
+      {
+        "event": "theatrical-anger-management",
+        "topic": "film",
+        "text": "Anger Management hits the big screen in North America in April.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives Apr 11, 2003 as the domestic release date for Anger Management."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-24",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "albums-ariana-grande-sweetener",
+        "topic": "music",
+        "text": "“Sweetener” takes Ariana Grande to the top of Britain’s albums chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Ariana Grande at the top of the albums chart on 30 August 2018."
+      },
+      {
+        "event": "steam-dead-cells",
+        "topic": "games",
+        "text": "Dead Cells gets its full release on Steam in August.",
+        "url": "https://store.steampowered.com/app/588650/",
+        "note": "The Steam store lists Aug 6, 2018 as the release date for Dead Cells on this platform."
+      },
+      {
+        "event": "theatrical-ready-player-one",
+        "topic": "film",
+        "text": "Ready Player One hits the big screen in North America in March.",
+        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
+        "note": "The Numbers gives Mar 29, 2018 as the domestic release date for Ready Player One."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-25",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "singles-jason-derulo-dont-wanna-go-home",
+        "topic": "music",
+        "text": "“Don’t Wanna Go Home” takes Jason Derulo to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Jason Derulo at the top of the singles chart on 02 July 2011."
+      },
+      {
+        "event": "steam-bastion",
+        "topic": "games",
+        "text": "Bastion reaches Steam players in mid-August.",
+        "url": "https://store.steampowered.com/app/107100/",
+        "note": "The Steam store lists Aug 16, 2011 as the release date for Bastion on this platform."
+      },
+      {
+        "event": "theatrical-super-8",
+        "topic": "film",
+        "text": "Super 8 opens in North America as a June thriller from Paramount.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives Jun 10, 2011 as the domestic release date for Super 8."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-26",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "singles-zayn-pillowtalk",
+        "topic": "music",
+        "text": "“Pillowtalk” by Zayn tops the UK singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Zayn at the top of the singles chart on 11 February 2016."
+      },
+      {
+        "event": "theatrical-central-intelligence",
+        "topic": "film",
+        "text": "Central Intelligence opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Jun 17, 2016 as the domestic release date for Central Intelligence."
+      },
+      {
+        "event": "steam-overcooked",
+        "topic": "games",
+        "text": "Steam players can start cooking in Overcooked on August 3.",
+        "url": "https://store.steampowered.com/app/448510/",
+        "note": "The Steam store lists Aug 3, 2016 as the release date for Overcooked on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-041-27",
+    "year": 2016,
+    "clues": [
+      {
+        "event": "albums-bastille-wild-world",
+        "topic": "music",
+        "text": "“Wild World” by Bastille tops the UK albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Bastille at the top of the albums chart on 22 September 2016."
+      },
+      {
+        "event": "theatrical-kung-fu-panda-3",
+        "topic": "film",
+        "text": "Kung Fu Panda 3 arrives in North America on January 29 through Fox.",
+        "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
+        "note": "The Numbers gives Jan 29, 2016 as the domestic release date for Kung Fu Panda 3."
+      },
+      {
+        "event": "nobel-bob-dylan-literature-2016",
+        "topic": "books",
+        "text": "Bob Dylan wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2016-10-13 names Bob Dylan among its laureates."
+      }
+    ]
+  }
+]

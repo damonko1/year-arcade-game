@@ -1,0 +1,596 @@
+[
+  {
+    "id": "rb-013-01",
+    "year": 1970,
+    "clues": [
+      {
+        "event": "event-abc-introduces-the-partridge-family",
+        "topic": "tv",
+        "text": "ABC introduces The Partridge Family.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY’s September 25 entry dates the Friday premiere to 1970."
+      },
+      {
+        "event": "mlb-orioles-reds",
+        "topic": "sports",
+        "text": "The Reds fall to the Orioles in a five-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1970 series record lists a 4-1 win for the Orioles."
+      },
+      {
+        "event": "event-paul-mccartney-announces-a-break-from-the-beatles",
+        "topic": "music",
+        "text": "Paul McCartney announces a break from the Beatles.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY’s April 10 entry dates the announcement promoting his solo work to 1970."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-02",
+    "year": 1970,
+    "clues": [
+      {
+        "event": "super-bowl-kansas-city-minnesota-23",
+        "topic": "sports",
+        "text": "A 23–7 Super Bowl win over Minnesota gives Kansas City the title at Tulane Stadium.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 23–7 title game at Tulane Stadium (New Orleans) to Jan. 11, 1970."
+      },
+      {
+        "event": "event-the-us-environmental-protection-agency-opens-for-busine",
+        "topic": "science",
+        "text": "The US Environmental Protection Agency opens for business.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY’s December 2 entry dates the agency opening to 1970."
+      },
+      {
+        "event": "event-elvis-presley-meets-president-richard-nixon",
+        "topic": "life",
+        "text": "Elvis Presley meets President Richard Nixon.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY’s December 21 entry dates the meeting with the singer to 1970."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-03",
+    "year": 1970,
+    "clues": [
+      {
+        "event": "singles-mungo-jerry-in-the-summertime",
+        "topic": "music",
+        "text": "“In the Summertime” by Mungo Jerry tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Mungo Jerry at the top of the singles chart on 13 June 1970."
+      },
+      {
+        "event": "oscar-pic-midnight-cowboy",
+        "topic": "film",
+        "text": "The Academy names Midnight Cowboy Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1970",
+        "note": "The Academy names Midnight Cowboy in its Best Picture winning entry for the 1970 ceremony."
+      },
+      {
+        "event": "event-national-guard-troops-kill-four-students-at-kent-state",
+        "topic": "world",
+        "text": "National Guard troops kill four students at Kent State.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY’s May 4 entry dates the campus shooting to 1970."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-04",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "event-koko-the-gorilla-is-born-at-san-francisco-zoo",
+        "topic": "life",
+        "text": "Koko the gorilla is born at San Francisco Zoo.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s July 4 entry dates the Fourth of July birth to 1971."
+      },
+      {
+        "event": "nobel-pablo-neruda-literature-1971",
+        "topic": "books",
+        "text": "Pablo Neruda wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1971-10-21 names Pablo Neruda among its laureates."
+      },
+      {
+        "event": "event-john-lennon-releases-the-single-imagine",
+        "topic": "music",
+        "text": "John Lennon releases the single Imagine.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s October 11 entry dates the single’s release to 1971."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-05",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "nba2-milwaukee-bucks-baltimore-bullets",
+        "topic": "sports",
+        "text": "The Milwaukee Bucks sweep the Baltimore Bullets in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-0 victory for the Milwaukee Bucks in the season ending in 1971."
+      },
+      {
+        "event": "event-the-name-silicon-valley-appears-in-print-for-the-first",
+        "topic": "tech",
+        "text": "The name Silicon Valley makes its print debut.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s January 11 entry dates the printed name to 1971."
+      },
+      {
+        "event": "albums-george-harrison-all-things-must-pass",
+        "topic": "music",
+        "text": "“All Things Must Pass” by George Harrison hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists George Harrison at the top of the albums chart on 06 February 1971."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-06",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "event-milwaukee-ends-the-lakers-33-game-winning-streak",
+        "topic": "sports",
+        "text": "Milwaukee ends the Lakers’ 33-game winning streak.",
+        "url": "https://www.history.com/a-year-in-history/1972",
+        "note": "HISTORY’s January 9 entry dates the record run ending to 1972."
+      },
+      {
+        "event": "oscar-actress-klute",
+        "topic": "film",
+        "text": "Klute earns Jane Fonda the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1972",
+        "note": "The Academy names Klute in its Best Actress winning entry for the 1972 ceremony."
+      },
+      {
+        "event": "event-police-arrest-five-burglars-at-democratic-headquarters",
+        "topic": "world",
+        "text": "Police arrest five burglars at Democratic headquarters in the Watergate complex.",
+        "url": "https://www.history.com/a-year-in-history/1972",
+        "note": "HISTORY’s June 17 entry dates the break-in arrests to 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-07",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "event-dennis-ritchies-team-releases-the-c-programming-languag",
+        "topic": "tech",
+        "text": "Dennis Ritchie’s team releases the C programming language.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1972 timeline, the language succeeds BCPL."
+      },
+      {
+        "event": "event-david-bowie-introduces-concertgoers-to-his-ziggy-stardu",
+        "topic": "music",
+        "text": "David Bowie introduces concertgoers to his Ziggy Stardust character.",
+        "url": "https://www.history.com/a-year-in-history/1972",
+        "note": "HISTORY’s February 10 entry dates the stage debut to 1972."
+      },
+      {
+        "event": "event-richard-nixon-wins-reelection-to-the-white-house",
+        "topic": "world",
+        "text": "Richard Nixon wins reelection to the White House.",
+        "url": "https://www.history.com/a-year-in-history/1972",
+        "note": "HISTORY’s November 7 entry dates the presidential vote to 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-08",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "mlb-athletics-mets",
+        "topic": "sports",
+        "text": "The Athletics deny the Mets a World Series title in Game 7.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1973 series record lists a 4-3 win for the Athletics."
+      },
+      {
+        "event": "oscar-actress-cabaret",
+        "topic": "film",
+        "text": "Liza Minnelli takes Best Actress at the Oscars for Cabaret.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1973",
+        "note": "The Academy names Cabaret in its Best Actress winning entry for the 1973 ceremony."
+      },
+      {
+        "event": "event-the-sydney-opera-house-opens-its-doors",
+        "topic": "art",
+        "text": "The Sydney Opera House opens its doors.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s October 20 entry dates the building’s opening to 1973."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-09",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "event-the-coming-of-age-movie-american-graffiti-opens-in-thea",
+        "topic": "film",
+        "text": "The coming-of-age movie American Graffiti opens in theaters.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s August 11 entry dates the movie opening to 1973."
+      },
+      {
+        "event": "event-dolly-parton-releases-jolene-as-a-single",
+        "topic": "music",
+        "text": "Dolly Parton releases Jolene as a single.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s October 15 entry dates the single release to 1973."
+      },
+      {
+        "event": "event-billie-jean-king-beats-bobby-riggs-in-tenniss-battle-of",
+        "topic": "sports",
+        "text": "Billie Jean King beats Bobby Riggs in tennis’s Battle of the Sexes.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s September 20 entry dates the exhibition match to 1973."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-10",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "event-the-ramones-play-their-first-public-show-in-manhattan",
+        "topic": "music",
+        "text": "The Ramones play their first public show in Manhattan.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s March 30 entry dates the band’s public debut to 1974."
+      },
+      {
+        "event": "event-a-pack-of-juicy-fruit-gum-becomes-the-first-supermarket",
+        "topic": "life",
+        "text": "A pack of Juicy Fruit gum becomes the first supermarket purchase scanned with a UPC barcode.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s June 26 entry dates the scan in Troy, Ohio to 1974."
+      },
+      {
+        "event": "event-gerald-ford-becomes-us-president-when-richard-nixon-res",
+        "topic": "world",
+        "text": "Gerald Ford becomes US president when Richard Nixon resigns.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s August 9 entry dates the presidential handover to 1974."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-11",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "event-dr-heimlich-publishes-his-method-for-saving-a-person-wh",
+        "topic": "science",
+        "text": "Dr. Heimlich publishes his method for saving a person who is choking.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s June 1 entry dates the technique’s publication to 1974."
+      },
+      {
+        "event": "oscar-pic-the-sting",
+        "topic": "film",
+        "text": "The Sting beats American Graffiti for Hollywood’s Best Picture Oscar.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1974",
+        "note": "The Academy names The Sting in its Best Picture winning entry for the 1974 ceremony, with nominees grouped by category."
+      },
+      {
+        "event": "event-muhammad-ali-wins-the-rumble-in-the-jungle",
+        "topic": "sports",
+        "text": "Muhammad Ali wins the Rumble in the Jungle.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s October 30 entry dates the fight result to 1974."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-12",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "event-lee-elder-becomes-the-first-black-golfer-to-play-in-the",
+        "topic": "sports",
+        "text": "Lee Elder becomes the first Black golfer to play in the Masters.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s April 10 entry dates his tournament debut to 1975."
+      },
+      {
+        "event": "event-the-rocky-horror-picture-show-opens-in-us-theaters",
+        "topic": "film",
+        "text": "The Rocky Horror Picture Show opens in US theaters.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s September 26 entry dates the American debut to 1975."
+      },
+      {
+        "event": "event-saigon-falls-as-south-vietnam-surrenders",
+        "topic": "world",
+        "text": "Saigon falls as South Vietnam surrenders.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s April 30 entry dates the city’s fall to 1975."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-13",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "mlb-reds-red-sox",
+        "topic": "sports",
+        "text": "The Reds edge the Red Sox 4–3 in baseball’s championship series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1975 series record lists a 4-3 win for the Reds."
+      },
+      {
+        "event": "singles-rod-stewart-sailing",
+        "topic": "music",
+        "text": "“Sailing” by Rod Stewart hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Rod Stewart at the top of the singles chart on 06 September 1975."
+      },
+      {
+        "event": "event-nbc-launches-the-show-that-becomes-saturday-night-live",
+        "topic": "tv",
+        "text": "The show now known as Saturday Night Live makes its TV debut.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s October 11 entry dates the original premiere to 1975."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-14",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "nobel-saul-bellow-literature-1976",
+        "topic": "books",
+        "text": "Saul Bellow wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1976-10-21 names Saul Bellow among its laureates."
+      },
+      {
+        "event": "oscar-actor-one-flew-over-the-cuckoos-nest",
+        "topic": "film",
+        "text": "Jack Nicholson wins the Best Actor Oscar for One Flew over the Cuckoo’s Nest.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1976",
+        "note": "The Academy names One Flew over the Cuckoo’s Nest in its Best Actor winning entry for the 1976 ceremony."
+      },
+      {
+        "event": "event-steve-wozniak-finishes-the-apple-1-computer-for-hobbyis",
+        "topic": "tech",
+        "text": "Steve Wozniak finishes the Apple-1 computer for hobbyists.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1976 timeline, Wozniak completes the single-board machine."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-15",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "event-the-c-shaped-cray-1-supercomputer-makes-its-debut",
+        "topic": "tech",
+        "text": "The C-shaped Cray-1 supercomputer makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1976 timeline, the museum dates the introduction of the curved machine."
+      },
+      {
+        "event": "super-bowl-pittsburgh-dallas-21",
+        "topic": "sports",
+        "text": "Pittsburgh edges Dallas by four points in Miami’s Orange Bowl to win the Super Bowl.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 21–17 title game at Orange Bowl (Miami) to Jan. 18, 1976."
+      },
+      {
+        "event": "singles-elton-john-kiki-dee-dont-go-breaking-my-heart",
+        "topic": "music",
+        "text": "“Don’t Go Breaking My Heart” by Elton John & Kiki Dee hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Elton John & Kiki Dee at the top of the singles chart on 24 July 1976."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-16",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "wwomen-virginia-wade-stove",
+        "topic": "sports",
+        "text": "Virginia Wade beats Betty Stöve in the Wimbledon women’s final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1977 results list Virginia Wade as singles champion and Stove as runner-up."
+      },
+      {
+        "event": "event-jimmy-carter-pardons-vietnam-war-draft-evaders",
+        "topic": "world",
+        "text": "Jimmy Carter pardons Vietnam War draft evaders.",
+        "url": "https://www.history.com/a-year-in-history/1977",
+        "note": "HISTORY’s January 21 entry dates Carter’s pardon to 1977."
+      },
+      {
+        "event": "event-saturday-night-fever-premieres-in-new-york",
+        "topic": "film",
+        "text": "Saturday Night Fever premieres in New York.",
+        "url": "https://www.history.com/a-year-in-history/1977",
+        "note": "HISTORY’s December 12 entry dates the New York premiere to 1977."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-17",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "nba2-portland-trail-blazers-philadelphia-76ers",
+        "topic": "sports",
+        "text": "Portland’s Trail Blazers claim the NBA crown over Philadelphia in Game 6.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Portland Trail Blazers in the season ending in 1977."
+      },
+      {
+        "event": "singles-abba-knowing-me-knowing-you",
+        "topic": "music",
+        "text": "“Knowing Me Knowing You” by ABBA climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists ABBA at the top of the singles chart on 02 April 1977."
+      },
+      {
+        "event": "event-atari-releases-its-video-computer-system-or-vcs",
+        "topic": "games",
+        "text": "Atari releases its Video Computer System, or VCS.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1977 timeline, the VCS launches under its original name."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-18",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "event-harriet-tubman-becomes-the-first-black-woman-to-appear",
+        "topic": "life",
+        "text": "Harriet Tubman becomes the first Black woman to appear on a US postage stamp.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s February 1 entry dates the stamp issue to 1978."
+      },
+      {
+        "event": "singles-kate-bush-wuthering-heights",
+        "topic": "music",
+        "text": "“Wuthering Heights” takes Kate Bush to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kate Bush at the top of the singles chart on 11 March 1978."
+      },
+      {
+        "event": "event-muhammad-ali-defeats-leon-spinks-to-reclaim-the-heavywe",
+        "topic": "sports",
+        "text": "Muhammad Ali defeats Leon Spinks to reclaim the heavyweight crown.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s September 15 entry dates the rematch in New Orleans to 1978."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-19",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "event-mca-and-philips-introduce-laserdisc-under-the-name-disc",
+        "topic": "tech",
+        "text": "MCA and Philips introduce LaserDisc under the name DiscoVision.",
+        "url": "https://www.computerhistory.org/timeline/memory-storage/",
+        "note": "In the museum’s 1978 timeline, the optical video format makes its debut."
+      },
+      {
+        "event": "nobel-anwar-al-sadat-peace-1978",
+        "topic": "world",
+        "text": "Anwar Sadat and Menachem Begin share the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1978-10-27 names Anwar al-Sadat among its laureates."
+      },
+      {
+        "event": "event-national-lampoons-animal-house-hits-theaters",
+        "topic": "film",
+        "text": "National Lampoon’s Animal House hits theaters.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s July 28 entry dates the release to 1978."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-20",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "nba2-washington-bullets-seattle-supersonics",
+        "topic": "sports",
+        "text": "The Washington Bullets take the NBA Finals over the Seattle SuperSonics, 4 games to 3.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Washington Bullets in the season ending in 1978."
+      },
+      {
+        "event": "oscar-actor-the-goodbye-girl",
+        "topic": "film",
+        "text": "The Best Actor Oscar goes to Richard Dreyfuss for The Goodbye Girl.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1978",
+        "note": "The Academy names The Goodbye Girl in its Best Actor winning entry for the 1978 ceremony."
+      },
+      {
+        "event": "event-the-blues-brothers-make-their-debut-on-saturday-night-l",
+        "topic": "tv",
+        "text": "Saturday Night Live introduces TV viewers to the Blues Brothers.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s April 22 entry dates the duo’s TV performance to 1978."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-21",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "event-the-dukes-of-hazzard-makes-its-tv-debut",
+        "topic": "tv",
+        "text": "The Dukes of Hazzard makes its TV debut.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY’s January 26 entry dates the series premiere to 1979."
+      },
+      {
+        "event": "usmen-john-mcenroe-vitas-gerulaitis",
+        "topic": "sports",
+        "text": "John McEnroe wins the US Open without dropping a set in the final against Vitas Gerulaitis.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1979 results list John McEnroe as singles champion and Vitas Gerulaitis as runner-up."
+      },
+      {
+        "event": "event-students-storm-the-us-embassy-in-tehran-starting-the-ir",
+        "topic": "world",
+        "text": "Students storm the US embassy in Tehran, starting the Iran hostage crisis.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY’s November 4 entry dates the seizure of the embassy to 1979."
+      }
+    ]
+  },
+  {
+    "id": "rb-013-22",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "event-the-stanford-cart-crosses-a-room-on-its-own",
+        "topic": "science",
+        "text": "The Stanford Cart crosses a room on its own.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1979 timeline, the robot completes an autonomous crossing."
+      },
+      {
+        "event": "singles-blondie-heart-of-glass",
+        "topic": "music",
+        "text": "“Heart of Glass” by Blondie reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Blondie at the top of the singles chart on 03 February 1979."
+      },
+      {
+        "event": "oscar-pic-the-deer-hunter",
+        "topic": "film",
+        "text": "The Deer Hunter tops Coming Home in the Academy’s Best Picture vote.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1979",
+        "note": "The Academy names The Deer Hunter in its Best Picture winning entry for the 1979 ceremony, with nominees grouped by category."
+      }
+    ]
+  }
+]

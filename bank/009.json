@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rb-009-01",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "event-computer-space-brings-space-battles-to-the-arcade",
+        "topic": "games",
+        "text": "Computer Space brings space battles to the arcade.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1971 timeline, Bushnell and Dabney’s arcade game debuts."
+      },
+      {
+        "event": "nobel-willy-brandt-peace-1971",
+        "topic": "world",
+        "text": "Willy Brandt wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1971-10-21 names Willy Brandt among its laureates."
+      },
+      {
+        "event": "oscar-pic-patton",
+        "topic": "film",
+        "text": "Patton beats Airport to the Best Picture Oscar.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1971",
+        "note": "The Academy names Patton in its Best Picture winning entry for the 1971 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-02",
+    "year": 1972,
+    "clues": [
+      {
+        "event": "oscar-actor-the-french-connection",
+        "topic": "film",
+        "text": "Gene Hackman takes Best Actor at the Oscars for The French Connection.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1972",
+        "note": "The Academy names The French Connection in its Best Actor winning entry for the 1972 ceremony."
+      },
+      {
+        "event": "event-pong-brings-table-tennis-to-arcades",
+        "topic": "games",
+        "text": "Pong brings table tennis to arcades.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1972 timeline, the game launches after California tests."
+      },
+      {
+        "event": "summer-games-munich",
+        "topic": "sports",
+        "text": "Munich hosts the Summer Games.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Munich with 1972."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-03",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "event-researchers-at-xerox-parc-develop-ethernet-to-connect-o",
+        "topic": "tech",
+        "text": "Researchers at Xerox PARC develop Ethernet to connect office computers.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1973 timeline, the networking project starts at Xerox."
+      },
+      {
+        "event": "super-bowl-miami-washington-14",
+        "topic": "sports",
+        "text": "Washington falls to Miami in the Super Bowl, 14–7.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 14–7 title game at Los Angeles Memorial Coliseum to Jan. 14, 1973."
+      },
+      {
+        "event": "oscar-pic-the-godfather",
+        "topic": "film",
+        "text": "The Godfather takes the Academy’s top prize over Cabaret.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1973",
+        "note": "The Academy names The Godfather in its Best Picture winning entry for the 1973 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-04",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "event-david-silver-designs-a-robot-arm-at-mit-that-senses-tou",
+        "topic": "science",
+        "text": "David Silver designs a robot arm at MIT that senses touch and pressure.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1974 timeline, the Silver Arm project uses tactile feedback."
+      },
+      {
+        "event": "albums-paul-mccartney-wings-band-on-the-run",
+        "topic": "music",
+        "text": "“Band on the Run” by Paul McCartney & Wings tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Paul McCartney & Wings at the top of the albums chart on 27 July 1974."
+      },
+      {
+        "event": "world-cup-west-germany-1974",
+        "topic": "sports",
+        "text": "The Netherlands loses the men’s World Cup final 2–1 to West Germany.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1974 results list West Germany as champion with the score West Germany 2-1 Netherlands."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-05",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "event-popular-electronics-puts-the-altair-computer-kit-on-its",
+        "topic": "tech",
+        "text": "Popular Electronics puts the Altair computer kit on its cover.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1975 timeline, the January issue features the kit."
+      },
+      {
+        "event": "nobel-andrei-sakharov-peace-1975",
+        "topic": "world",
+        "text": "Andrei Sakharov wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1975-10-09 names Andrei Sakharov among its laureates."
+      },
+      {
+        "event": "singles-queen-bohemian-rhapsody",
+        "topic": "music",
+        "text": "“Bohemian Rhapsody” takes Queen to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Queen at the top of the singles chart on 29 November 1975."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-06",
+    "year": 1976,
+    "clues": [
+      {
+        "event": "event-queen-elizabeth-ii-sends-an-email-from-a-research-cente",
+        "topic": "internet",
+        "text": "Queen Elizabeth II sends an email from a research center in Malvern.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1976 timeline, the demonstration takes place on March 26."
+      },
+      {
+        "event": "nba2-boston-celtics-phoenix-suns",
+        "topic": "sports",
+        "text": "Boston clinches the NBA championship in six games against the Phoenix Suns.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Boston Celtics in the season ending in 1976."
+      },
+      {
+        "event": "singles-abba-dancing-queen",
+        "topic": "music",
+        "text": "“Dancing Queen” by ABBA reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists ABBA at the top of the singles chart on 04 September 1976."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-07",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "event-radio-shack-introduces-its-trs-80-desktop-computer",
+        "topic": "tech",
+        "text": "Radio Shack introduces its TRS-80 desktop computer.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1977 timeline, the museum dates the launch of Tandy’s desktop."
+      },
+      {
+        "event": "nobel-amnesty-international-peace-1977",
+        "topic": "world",
+        "text": "Amnesty International wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1977-10-10 names Amnesty International among its laureates."
+      },
+      {
+        "event": "oscar-pic-rocky",
+        "topic": "film",
+        "text": "Rocky knocks out All the President’s Men in the Oscar race for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1977",
+        "note": "The Academy names Rocky in its Best Picture winning entry for the 1977 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-08",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "event-texas-instruments-introduces-the-talking-speak-spell-to",
+        "topic": "life",
+        "text": "Texas Instruments introduces the talking Speak & Spell toy.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1978 timeline, the device debuts as a learning aid."
+      },
+      {
+        "event": "oscar-pic-annie-hall",
+        "topic": "film",
+        "text": "The Academy picks Annie Hall over The Goodbye Girl for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1978",
+        "note": "The Academy names Annie Hall in its Best Picture winning entry for the 1978 ceremony, with nominees grouped by category."
+      },
+      {
+        "event": "world-cup-argentina-1978",
+        "topic": "sports",
+        "text": "Argentina puts three goals past the Netherlands to claim the men’s soccer World Cup.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1978 results list Argentina as champion with the score Argentina 3-1 Netherlands."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-09",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "event-dan-bricklin-and-bob-frankston-develop-the-spreadsheet",
+        "topic": "tech",
+        "text": "Dan Bricklin and Bob Frankston develop the spreadsheet program VisiCalc.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1979 timeline, the museum credits the two developers."
+      },
+      {
+        "event": "nba2-seattle-supersonics-washington-bullets",
+        "topic": "sports",
+        "text": "The Seattle SuperSonics beat the Washington Bullets in five games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Seattle SuperSonics in the season ending in 1979."
+      },
+      {
+        "event": "nobel-mother-teresa-peace-1979",
+        "topic": "world",
+        "text": "Mother Teresa wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1979-10-27 names Mother Teresa among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-10",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "event-sinclair-offers-its-zx80-computer-as-a-79-kit-in-britai",
+        "topic": "tech",
+        "text": "Sinclair offers its ZX80 computer as a £79 kit in Britain.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1980 timeline, the kit and assembled versions reach market."
+      },
+      {
+        "event": "singles-the-police-dont-stand-so-close-to-me",
+        "topic": "music",
+        "text": "“Don’t Stand So Close to Me” by The Police tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Police at the top of the singles chart on 27 September 1980."
+      },
+      {
+        "event": "theatrical-airplane",
+        "topic": "film",
+        "text": "Leslie Nielsen plays Dr. Rumack as Airplane! lands in North American cinemas.",
+        "url": "https://www.the-numbers.com/movie/Airplane",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 4th, 1980."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-11",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "wwomen-chris-evert-lloyd-mandlikova",
+        "topic": "sports",
+        "text": "Chris Evert Lloyd beats Hana Mandlíková in the women’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1981 results list Chris Evert Lloyd as singles champion and Mandlikova as runner-up."
+      },
+      {
+        "event": "singles-the-human-league-dont-you-want-me",
+        "topic": "music",
+        "text": "“Don’t You Want Me” by The Human League tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Human League at the top of the singles chart on 12 December 1981."
+      },
+      {
+        "event": "event-ibm-introduces-its-own-personal-computer",
+        "topic": "tech",
+        "text": "IBM introduces its own Personal Computer.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1981 timeline, the museum dates IBM’s PC announcement."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-12",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "event-commodore-launches-the-c64-home-computer-with-64-kb-of",
+        "topic": "tech",
+        "text": "Commodore launches the C64 home computer with 64 KB of memory.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1982 timeline, the computer debuts at $595."
+      },
+      {
+        "event": "world-cup-italy-1982",
+        "topic": "sports",
+        "text": "Italy defeats West Germany 3–1 in the final of the men’s World Cup.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1982 results list Italy as champion with the score Italy 3-1 West Germany."
+      },
+      {
+        "event": "theatrical-rocky-iii",
+        "topic": "film",
+        "text": "Rocky III brings Sylvester Stallone back as Rocky Balboa in North America in May.",
+        "url": "https://www.the-numbers.com/movie/Rocky-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 28th, 1982."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-13",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "nobel-lech-waesa-peace-1983",
+        "topic": "world",
+        "text": "Lech Wałęsa wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1983-10-05 names Lech Wałęsa among its laureates."
+      },
+      {
+        "event": "singles-culture-club-karma-chameleon",
+        "topic": "music",
+        "text": "“Karma Chameleon” by Culture Club tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Culture Club at the top of the singles chart on 24 September 1983."
+      },
+      {
+        "event": "event-microsoft-announces-the-word-processor-originally-calle",
+        "topic": "tech",
+        "text": "Microsoft announces the word processor originally called Multi-Tool Word.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1983 timeline, Microsoft promotes Word with demonstration disks."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-14",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "event-fujio-masuoka-invents-flash-memory-at-toshiba",
+        "topic": "science",
+        "text": "Fujio Masuoka invents flash memory at Toshiba.",
+        "url": "https://www.computerhistory.org/timeline/memory-storage/",
+        "note": "In the museum’s 1984 timeline, the museum dates Masuoka’s invention."
+      },
+      {
+        "event": "singles-frankie-goes-to-hollywood-two-tribes",
+        "topic": "music",
+        "text": "“Two Tribes” by Frankie Goes to Hollywood tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Frankie Goes to Hollywood at the top of the singles chart on 16 June 1984."
+      },
+      {
+        "event": "theatrical-the-karate-kid",
+        "topic": "film",
+        "text": "North American audiences meet Ralph Macchio’s Daniel LaRusso in The Karate Kid.",
+        "url": "https://www.the-numbers.com/movie/Karate-Kid-The",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 22nd, 1984."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-15",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "mlb-royals-cardinals",
+        "topic": "sports",
+        "text": "The Royals beat the Cardinals in seven games to win the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1985 series record lists a 4-3 win for the Royals."
+      },
+      {
+        "event": "event-nintendo-brings-the-nes-to-the-us",
+        "topic": "games",
+        "text": "Nintendo brings the NES to the US.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1985 timeline, Nintendo’s US launch follows the Japanese Famicom."
+      },
+      {
+        "event": "theatrical-back-to-the-future",
+        "topic": "film",
+        "text": "North American moviegoers get to see Back to the Future in July.",
+        "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
+        "note": "The Numbers gives Jul 3, 1985 as the domestic release date for Back to the Future."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-16",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "nobel-elie-wiesel-peace-1986",
+        "topic": "world",
+        "text": "Elie Wiesel wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1986-10-14 names Elie Wiesel among its laureates."
+      },
+      {
+        "event": "event-steve-jobs-buys-a-computer-graphics-group-from-lucasfil",
+        "topic": "business",
+        "text": "Steve Jobs buys a computer graphics group from Lucasfilm and names it Pixar.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1986 timeline, the purchase costs $10 million."
+      },
+      {
+        "event": "world-cup-argentina-1986",
+        "topic": "sports",
+        "text": "A 3–2 win over West Germany gives Argentina the men’s World Cup title.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1986 results list Argentina as champion with the score Argentina 3-2 West Germany."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-17",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "event-larry-wall-writes-the-perl-programming-language",
+        "topic": "tech",
+        "text": "Larry Wall writes the Perl programming language.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1987 timeline, the language starts as a tool for processing reports."
+      },
+      {
+        "event": "wwomen-martina-navratilova-steffi-graf",
+        "topic": "sports",
+        "text": "Martina Navratilova beats Steffi Graf 7–5, 6–3 for the Wimbledon title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1987 results list Martina Navratilova as singles champion and Steffi Graf as runner-up."
+      },
+      {
+        "event": "singles-rick-astley-never-gonna-give-you-up",
+        "topic": "music",
+        "text": "“Never Gonna Give You Up” by Rick Astley hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Rick Astley at the top of the singles chart on 29 August 1987."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-18",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "event-the-morris-worm-disrupts-computers-across-the-internet",
+        "topic": "internet",
+        "text": "The Morris worm disrupts computers across the internet.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1988 timeline, the museum dates the network disruption."
+      },
+      {
+        "event": "singles-kylie-minogue-i-should-be-so-lucky",
+        "topic": "music",
+        "text": "“I Should Be So Lucky” by Kylie Minogue hits No. 1 in the UK singles rankings.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kylie Minogue at the top of the singles chart on 20 February 1988."
+      },
+      {
+        "event": "summer-games-seoul",
+        "topic": "sports",
+        "text": "The Summer Olympics come to Seoul.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Seoul with 1988."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-19",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "event-apple-unveils-the-16-pound-macintosh-portable",
+        "topic": "tech",
+        "text": "Apple unveils the 16-pound Macintosh Portable.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1989 timeline, the portable Mac arrives at a price of $6,500."
+      },
+      {
+        "event": "theatrical-honey-i-shrunk-the-kids",
+        "topic": "film",
+        "text": "Honey, I Shrunk the Kids hits the big screen in North America in June.",
+        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
+        "note": "The Numbers gives Jun 23, 1989 as the domestic release date for Honey, I Shrunk the Kids."
+      },
+      {
+        "event": "nobel-the-14th-dalai-lama-peace-1989",
+        "topic": "world",
+        "text": "The 14th Dalai Lama wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1989-10-05 names The 14th Dalai Lama among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-20",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "singles-sinead-oconnor-nothing-compares-2-u",
+        "topic": "music",
+        "text": "“Nothing Compares 2 U” by Sinéad O’Connor tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sinéad O’Connor at the top of the singles chart on 03 February 1990."
+      },
+      {
+        "event": "event-the-knoll-brothers-photo-editor-photoshop-makes-its-deb",
+        "topic": "tech",
+        "text": "The Knoll brothers’ photo editor Photoshop makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1990 timeline, the museum dates the release of their program."
+      },
+      {
+        "event": "nobel-mikhail-gorbachev-peace-1990",
+        "topic": "world",
+        "text": "Mikhail Gorbachev wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1990-10-15 names Mikhail Gorbachev among its laureates."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-21",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "event-linus-torvalds-releases-the-linux-kernel-to-usenet-grou",
+        "topic": "tech",
+        "text": "Linus Torvalds releases the Linux kernel to Usenet groups.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1991 timeline, Torvalds shares the code while still a student."
+      },
+      {
+        "event": "nba2-chicago-bulls-los-angeles-lakers",
+        "topic": "sports",
+        "text": "The Chicago Bulls beat the Los Angeles Lakers in five games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Chicago Bulls in the season ending in 1991."
+      },
+      {
+        "event": "theatrical-terminator-2-judgment-day",
+        "topic": "film",
+        "text": "July brings Terminator 2: Judgment Day to the North American box office.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Jul 2, 1991 as the domestic release date for Terminator 2: Judgment Day."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-22",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "event-the-jpeg-image-standard-takes-final-form",
+        "topic": "tech",
+        "text": "The JPEG image standard takes final form.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1992 timeline, the timeline distinguishes finalization from the committee’s formation."
+      },
+      {
+        "event": "singles-snap-rhythm-is-a-dancer",
+        "topic": "music",
+        "text": "“Rhythm Is a Dancer” takes Snap to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Snap at the top of the singles chart on 08 August 1992."
+      },
+      {
+        "event": "theatrical-sister-act",
+        "topic": "film",
+        "text": "Whoopi Goldberg plays Deloris in the North American release of Sister Act.",
+        "url": "https://www.the-numbers.com/movie/Sister-Act",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 29th, 1992."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-23",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "event-the-first-person-shooter-doom-makes-its-debut",
+        "topic": "games",
+        "text": "The first-person shooter Doom makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1993 timeline, the museum dates the game’s release."
+      },
+      {
+        "event": "nobel-nelson-mandela-peace-1993",
+        "topic": "world",
+        "text": "Nelson Mandela shares the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1993-10-15 names Nelson Mandela among its laureates."
+      },
+      {
+        "event": "theatrical-jurassic-park",
+        "topic": "film",
+        "text": "Sam Neill and Laura Dern star as Jurassic Park opens across North America.",
+        "url": "https://www.the-numbers.com/movie/Jurassic-Park-(1993)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 11th, 1993."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-24",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "event-the-video-game-industry-sets-up-the-entertainment-softw",
+        "topic": "games",
+        "text": "The video game industry sets up the Entertainment Software Rating Board.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1994 timeline, the ratings body follows congressional hearings."
+      },
+      {
+        "event": "singles-wet-wet-wet-love-is-all-around",
+        "topic": "music",
+        "text": "“Love Is All Around” by Wet Wet Wet tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Wet Wet Wet at the top of the singles chart on 04 June 1994."
+      },
+      {
+        "event": "world-cup-brazil-1994",
+        "topic": "sports",
+        "text": "Brazil outshoots Italy on penalties for the men’s soccer world championship.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1994 results list Brazil as champion with the score 0-0, then Brazil defeated Italy 3-2 in penalties."
+      }
+    ]
+  },
+  {
+    "id": "rb-009-25",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "event-brendan-eich-develops-javascript-at-netscape",
+        "topic": "tech",
+        "text": "Brendan Eich develops JavaScript at Netscape.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1995 timeline, the scripting language originates at Netscape."
+      },
+      {
+        "event": "mlb-braves-indians",
+        "topic": "sports",
+        "text": "The Braves clinch the World Series in Game 6 against Cleveland.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1995 series record lists a 4-2 win for the Braves."
+      },
+      {
+        "event": "theatrical-batman-forever",
+        "topic": "film",
+        "text": "Val Kilmer wears the cape in Batman Forever’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Batman-Forever-(1995)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 16th, 1995."
+      }
+    ]
+  }
+]

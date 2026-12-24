@@ -1,0 +1,596 @@
+[
+  {
+    "id": "rb-024-01",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "wwomen-venus-williams-serena-williams",
+        "topic": "sports",
+        "text": "Venus defeats Serena 7–5, 6–4 in an all-Williams Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2008 results list Venus Williams as singles champion and Serena Williams as runner-up."
+      },
+      {
+        "event": "singles-duffy-mercy",
+        "topic": "music",
+        "text": "“Mercy” takes Duffy to the top of Britain’s singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Duffy at the top of the singles chart on 23 February 2008."
+      },
+      {
+        "event": "oscar-pic-no-country-for-old-men",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to No Country for Old Men.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2008",
+        "note": "The Academy names No Country for Old Men in its Best Picture winning entry for the 2008 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-02",
+    "year": 1950,
+    "clues": [
+      {
+        "event": "nobel-ralph-bunche-peace-1950",
+        "topic": "world",
+        "text": "Ralph Bunche wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1950-09-22 names Ralph Bunche among its laureates."
+      },
+      {
+        "event": "oscar-pic-all-the-kings-men",
+        "topic": "film",
+        "text": "All the King’s Men wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1950",
+        "note": "The Academy names All the King’s Men in its Best Picture winning entry for the 1950 ceremony."
+      },
+      {
+        "event": "world-cup-uruguay-1950",
+        "topic": "sports",
+        "text": "Uruguay defeats Brazil 2–1 to secure the men’s soccer World Cup.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1950 results list Uruguay as champion with the score Uruguay 2-1 Brazil."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-03",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "nobel-vicente-aleixandre-literature-1977",
+        "topic": "books",
+        "text": "Vicente Aleixandre wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1977-10-06 names Vicente Aleixandre among its laureates."
+      },
+      {
+        "event": "singles-david-soul-dont-give-up-on-us",
+        "topic": "music",
+        "text": "“Don’t Give Up on Us” by David Soul tops the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists David Soul at the top of the singles chart on 15 January 1977."
+      },
+      {
+        "event": "event-france-carries-out-its-last-execution-by-guillotine-in",
+        "topic": "world",
+        "text": "France carries out its last execution by guillotine in Marseille.",
+        "url": "https://www.history.com/a-year-in-history/1977",
+        "note": "HISTORY’s September 10 entry dates the final use of the guillotine to 1977."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-04",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "heritage-1485",
+        "topic": "heritage",
+        "text": "UNESCO adds Scotland’s Forth Bridge to the World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of The Forth Bridge in 2015 under site number 1485."
+      },
+      {
+        "event": "singles-little-mix-black-magic",
+        "topic": "music",
+        "text": "“Black Magic” by Little Mix tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Little Mix at the top of the singles chart on 23 July 2015."
+      },
+      {
+        "event": "theatrical-avengers-age-of-ultron",
+        "topic": "film",
+        "text": "May brings Avengers: Age of Ultron to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives May 1, 2015 as the domestic release date for Avengers: Age of Ultron."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-05",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "heritage-404",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to the Acropolis in Athens.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Acropolis, Athens in 1987 under site number 404."
+      },
+      {
+        "event": "singles-bee-gees-you-win-again",
+        "topic": "music",
+        "text": "“You Win Again” takes Bee Gees to the top of Britain’s singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Bee Gees at the top of the singles chart on 17 October 1987."
+      },
+      {
+        "event": "theatrical-beverly-hills-cop-ii",
+        "topic": "film",
+        "text": "Eddie Murphy stars in the May release of Beverly Hills Cop II in North America.",
+        "url": "https://www.the-numbers.com/movie/Beverly-Hills-Cop-II",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 20th, 1987."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-06",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "singles-ella-henderson-ghost",
+        "topic": "music",
+        "text": "“Ghost” by Ella Henderson reaches No. 1 on the UK singles chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ella Henderson at the top of the singles chart on 21 June 2014."
+      },
+      {
+        "event": "nba2-san-antonio-spurs-miami-heat",
+        "topic": "sports",
+        "text": "The San Antonio Spurs take the NBA Finals over the Miami Heat, 4 games to 1.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the San Antonio Spurs in the season ending in 2014."
+      },
+      {
+        "event": "theatrical-maleficent",
+        "topic": "film",
+        "text": "Angelina Jolie takes the title role in Maleficent’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Maleficent",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 30th, 2014."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-07",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "mlb-cardinals-brewers",
+        "topic": "sports",
+        "text": "The Brewers take the Cardinals to Game 7 but lose the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1982 series record lists a 4-3 win for the Cardinals."
+      },
+      {
+        "event": "singles-tight-fit-the-lion-sleeps-tonight",
+        "topic": "music",
+        "text": "“The Lion Sleeps Tonight” by Tight Fit hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tight Fit at the top of the singles chart on 06 March 1982."
+      },
+      {
+        "event": "theatrical-firefox",
+        "topic": "film",
+        "text": "Clint Eastwood stars in Firefox, a June thriller in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Firefox-(1982)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 18th, 1982."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-08",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "usmen-lleyton-hewitt-pete-sampras",
+        "topic": "sports",
+        "text": "Lleyton Hewitt wins the last two sets 6–1 to beat Pete Sampras for the US Open title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2001 results list Lleyton Hewitt as singles champion and Pete Sampras as runner-up."
+      },
+      {
+        "event": "albums-dido-no-angel",
+        "topic": "music",
+        "text": "“No Angel” by Dido hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Dido at the top of the albums chart on 10 February 2001."
+      },
+      {
+        "event": "theatrical-jurassic-park-iii",
+        "topic": "film",
+        "text": "Jurassic Park III opens in North America with Sam Neill back as Dr. Alan Grant.",
+        "url": "https://www.the-numbers.com/movie/Jurassic-Park-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 2001."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-09",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "nobel-czesaw-miosz-literature-1980",
+        "topic": "books",
+        "text": "Czesław Miłosz wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1980-10-09 names Czesław Miłosz among its laureates."
+      },
+      {
+        "event": "wwomen-evonne-cawley-evert-lloyd",
+        "topic": "sports",
+        "text": "Evonne Goolagong Cawley beats Chris Evert Lloyd in the Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1980 results list Evonne Cawley as singles champion and Evert Lloyd as runner-up."
+      },
+      {
+        "event": "theatrical-private-benjamin",
+        "topic": "film",
+        "text": "The comedy Private Benjamin opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
+        "note": "The Numbers gives Oct 10, 1980 as the domestic release date for Private Benjamin."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-10",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "mlb-giants-tigers",
+        "topic": "sports",
+        "text": "The Giants win the World Series without giving up a game to the Tigers.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2012 series record lists a 4-0 win for the Giants."
+      },
+      {
+        "event": "singles-florence-the-machine-spectrum",
+        "topic": "music",
+        "text": "“Spectrum” by Florence & the Machine climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Florence & the Machine at the top of the singles chart on 04 August 2012."
+      },
+      {
+        "event": "theatrical-the-amazing-spider-man",
+        "topic": "film",
+        "text": "North American moviegoers get to see The Amazing Spider-Man in July.",
+        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
+        "note": "The Numbers gives Jul 3, 2012 as the domestic release date for The Amazing Spider-Man."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-11",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "heritage-1496",
+        "topic": "heritage",
+        "text": "UNESCO recognizes a group of Frank Lloyd Wright buildings as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of The 20th-Century Architecture of Frank Lloyd Wright in 2019 under site number 1496."
+      },
+      {
+        "event": "singles-ava-max-sweet-but-psycho",
+        "topic": "music",
+        "text": "January sees “Sweet but Psycho” by Ava Max reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ava Max at the top of the singles chart on 03 January 2019."
+      },
+      {
+        "event": "theatrical-it-chapter-two",
+        "topic": "film",
+        "text": "It: Chapter Two makes its North American theatrical debut in September.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives Sep 6, 2019 as the domestic release date for It: Chapter Two."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-12",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "usmen-pete-sampras-cedric-pioline",
+        "topic": "sports",
+        "text": "Pete Sampras takes the US Open without losing a set to finalist Cédric Pioline.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1993 results list Pete Sampras as singles champion and Cédric Pioline as runner-up."
+      },
+      {
+        "event": "singles-culture-beat-mr-vain",
+        "topic": "music",
+        "text": "Culture Beat tops the UK singles chart with “Mr. Vain”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Culture Beat at the top of the singles chart on 28 August 1993."
+      },
+      {
+        "event": "theatrical-the-fugitive",
+        "topic": "film",
+        "text": "The Fugitive arrives in North American cinemas in August.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives Aug 6, 1993 as the domestic release date for The Fugitive."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-13",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "heritage-274",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Machu Picchu as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Historic Sanctuary of Machu Picchu in 1983 under site number 274."
+      },
+      {
+        "event": "singles-spandau-ballet-true",
+        "topic": "music",
+        "text": "Spandau Ballet tops the UK singles chart with “True”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Spandau Ballet at the top of the singles chart on 30 April 1983."
+      },
+      {
+        "event": "theatrical-trading-places",
+        "topic": "film",
+        "text": "Trading Places pairs Dan Aykroyd with Eddie Murphy in North American theaters.",
+        "url": "https://www.the-numbers.com/movie/Trading-Places",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 8th, 1983."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-14",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "nobel-peter-higgs-physics-2013",
+        "topic": "science",
+        "text": "Peter Higgs shares the Nobel Prize in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physics record dated 2013-10-08 names Peter Higgs among its laureates."
+      },
+      {
+        "event": "heritage-1427",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Mount Etna in Italy.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Mount Etna in 2013 under site number 1427."
+      },
+      {
+        "event": "theatrical-man-of-steel",
+        "topic": "film",
+        "text": "Henry Cavill plays Clark Kent as Man of Steel arrives in North America.",
+        "url": "https://www.the-numbers.com/movie/Man-of-Steel",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 14th, 2013."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-15",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "super-bowl-miami-minnesota-24",
+        "topic": "sports",
+        "text": "Miami beats Minnesota 24–7 at the Super Bowl in Houston.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 24–7 title game at Rice Stadium (Houston) to Jan. 13, 1974."
+      },
+      {
+        "event": "singles-mud-tiger-feet",
+        "topic": "music",
+        "text": "“Tiger Feet” by Mud reaches No. 1 on the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Mud at the top of the singles chart on 26 January 1974."
+      },
+      {
+        "event": "oscar-actress-a-touch-of-class",
+        "topic": "film",
+        "text": "Glenda Jackson takes Best Actress at the Oscars for A Touch of Class.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1974",
+        "note": "The Academy names A Touch of Class in its Best Actress winning entry for the 1974 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-16",
+    "year": 2005,
+    "clues": [
+      {
+        "event": "wwomen-venus-williams-lindsey-davenport",
+        "topic": "sports",
+        "text": "Venus Williams outlasts Lindsay Davenport 9–7 in the deciding set at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2005 results list Venus Williams as singles champion and Lindsay Davenport as runner-up."
+      },
+      {
+        "event": "singles-madonna-hung-up",
+        "topic": "music",
+        "text": "November sees “Hung Up” by Madonna reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Madonna at the top of the singles chart on 19 November 2005."
+      },
+      {
+        "event": "theatrical-hitch",
+        "topic": "film",
+        "text": "Will Smith stars in the romantic comedy Hitch, out in North America in February.",
+        "url": "https://www.the-numbers.com/movie/Hitch",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 11th, 2005."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-17",
+    "year": 1954,
+    "clues": [
+      {
+        "event": "nobel-linus-pauling-chemistry-1954",
+        "topic": "science",
+        "text": "Linus Pauling wins the Nobel Prize in Chemistry.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Chemistry record dated 1954-11-03 names Linus Pauling among its laureates."
+      },
+      {
+        "event": "singles-stargazers-i-see-the-moon",
+        "topic": "music",
+        "text": "“I See the Moon” by Stargazers tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Stargazers at the top of the singles chart on 12 March 1954."
+      },
+      {
+        "event": "oscar-pic-from-here-to-eternity",
+        "topic": "film",
+        "text": "The Academy names From Here to Eternity Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1954",
+        "note": "The Academy names From Here to Eternity in its Best Picture winning entry for the 1954 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-18",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "super-bowl-san-francisco-denver-55",
+        "topic": "sports",
+        "text": "San Francisco beats Denver 55–10 at the Super Bowl in New Orleans.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 55–10 title game at Superdome (New Orleans) to Jan. 28, 1990."
+      },
+      {
+        "event": "singles-adamski-killer",
+        "topic": "music",
+        "text": "“Killer” by Adamski tops the UK singles chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Adamski at the top of the singles chart on 12 May 1990."
+      },
+      {
+        "event": "theatrical-home-alone",
+        "topic": "film",
+        "text": "North American moviegoers meet Macaulay Culkin’s Kevin in Home Alone.",
+        "url": "https://www.the-numbers.com/movie/Home-Alone",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 16th, 1990."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-19",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "singles-david-sneddon-stop-living-the-lie",
+        "topic": "music",
+        "text": "“Stop Living the Lie” by David Sneddon tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists David Sneddon at the top of the singles chart on 25 January 2003."
+      },
+      {
+        "event": "mlb-marlins-yankees",
+        "topic": "sports",
+        "text": "The Marlins defeat the Yankees in six games to become World Series champions.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2003 series record lists a 4-2 win for the Marlins."
+      },
+      {
+        "event": "oscar-animation-spirited-away",
+        "topic": "film",
+        "text": "Hayao Miyazaki wins the animated feature Oscar for Spirited Away.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2003",
+        "note": "The Academy names Spirited Away in its Best Animated Feature winning entry for the 2003 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-20",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "heritage-797",
+        "topic": "heritage",
+        "text": "UNESCO adds the Italian city of Verona to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of City of Verona in 2000 under site number 797."
+      },
+      {
+        "event": "albums-craig-david-born-to-do-it",
+        "topic": "music",
+        "text": "“Born to Do It” takes Craig David to the top of Britain’s albums chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Craig David at the top of the albums chart on 26 August 2000."
+      },
+      {
+        "event": "emmy-the-west-wing",
+        "topic": "tv",
+        "text": "The West Wing wins its first drama series Emmy, beating ER and Law & Order.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2000/outstanding-drama-series",
+        "note": "The Television Academy lists The West Wing as the 2000 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-21",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "super-bowl-kansas-city-san-francisco-25",
+        "topic": "sports",
+        "text": "Las Vegas hosts a 25–22 Super Bowl win for Kansas City over San Francisco.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 25–22 title game at Allegiant Stadium (Las Vegas) to Feb. 11, 2024."
+      },
+      {
+        "event": "singles-beyonce-texas-hold-em",
+        "topic": "music",
+        "text": "February sees “Texas Hold ’Em” by Beyoncé reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Beyoncé at the top of the singles chart on 29 February 2024."
+      },
+      {
+        "event": "theatrical-despicable-me-4",
+        "topic": "film",
+        "text": "Despicable Me 4 returns Steve Carell’s Gru to North American screens.",
+        "url": "https://www.the-numbers.com/movie/Despicable-Me-4-(2024)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 3rd, 2024."
+      }
+    ]
+  },
+  {
+    "id": "rb-024-22",
+    "year": 1946,
+    "clues": [
+      {
+        "event": "nobel-hermann-hesse-literature-1946",
+        "topic": "books",
+        "text": "Hermann Hesse wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1946-11-14 names Hermann Hesse among its laureates."
+      },
+      {
+        "event": "event-eugene-oneill-brings-the-iceman-cometh-to-broadway",
+        "topic": "art",
+        "text": "Eugene O’Neill brings The Iceman Cometh to Broadway.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "HISTORY’s October 9 entry dates the play’s opening to 1946."
+      },
+      {
+        "event": "oscar-actress-mildred-pierce",
+        "topic": "film",
+        "text": "Joan Crawford wins the Best Actress Oscar for Mildred Pierce.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1946",
+        "note": "The Academy names Mildred Pierce in its Best Actress winning entry for the 1946 ceremony."
+      }
+    ]
+  }
+]

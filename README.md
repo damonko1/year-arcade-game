@@ -18,7 +18,7 @@ npm start
 
 Open [localhost on port 3000](http://localhost:3000). Set `PORT` to change the port and `DB` to change the SQLite file (default `recall.sqlite`).
 
-- **Daily Challenge** uses the same five years for everyone each UTC day. Leaving a round keeps its clock running. Complete consecutive days to build a streak.
+- **Daily Challenge** gives everyone the same five sets each UTC day. Every 200 consecutive days use all 1,000 Daily sets once. Leaving a round keeps its clock running. Complete consecutive days to build a streak.
 - **Practice** draws five distinct years. Practice and private duels exclude today’s Daily sets.
 - **Play a Friend** creates a private six-character code valid for ten minutes. Share the invite link to fill in the code automatically, or send the code. Joining starts a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
 
@@ -32,7 +32,7 @@ Guests use a browser cookie. With no client ID set, Google sign-in stays hidden.
 
 ## Development
 
-See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Edit `trivia.js` to add a set with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
+See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Daily, Practice and Play a Friend have independent banks. Practice and friend games draw randomly from 50 sets each. A set can recur within its own mode. Append numbered JSON batches to `bank/`, `bank-practice/` or `bank-friend/` and run `node check-bank.js` and `npm test`. See [progress](QUESTION_BANK_PROGRESS.md). Give each set a permanent ID and year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
 
 Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for launch checks and ideas.
 

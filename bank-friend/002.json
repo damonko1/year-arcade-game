@@ -1,0 +1,677 @@
+[
+  {
+    "id": "friend-002-01",
+    "year": 1954,
+    "clues": [
+      {
+        "event": "event-hank-aaron-hits-his-first-major-league-home-run",
+        "topic": "sports",
+        "text": "Hank Aaron hits his first major league home run.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "HISTORY’s April 23 entry dates Aaron’s first MLB homer to 1954."
+      },
+      {
+        "event": "event-pittsburgh-schoolchildren-receive-jonas-salks-new-polio",
+        "topic": "science",
+        "text": "Pittsburgh schoolchildren receive Jonas Salk’s new polio vaccine.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "HISTORY’s February 23 entry dates the injections at Arsenal Elementary to 1954."
+      },
+      {
+        "event": "event-marilyn-monroe-films-the-subway-grate-scene-for-the-sev",
+        "topic": "film",
+        "text": "Marilyn Monroe films the subway grate scene for The Seven Year Itch.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "HISTORY’s September 15 entry dates the filming of the skirt scene to 1954."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-02",
+    "year": 1957,
+    "clues": [
+      {
+        "event": "event-noam-chomsky-publishes-syntactic-structures",
+        "topic": "books",
+        "text": "Noam Chomsky publishes Syntactic Structures.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "HISTORY’s February 14 entry dates the book’s publication to 1957."
+      },
+      {
+        "event": "oscar-actor-the-king-and-i",
+        "topic": "film",
+        "text": "The Best Actor Oscar goes to Yul Brynner for The King and I.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1957",
+        "note": "The Academy names The King and I in its Best Actor winning entry for the 1957 ceremony."
+      },
+      {
+        "event": "event-jerry-lee-lewis-records-great-balls-of-fire-in-memphis",
+        "topic": "music",
+        "text": "Jerry Lee Lewis records “Great Balls of Fire” in Memphis.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "HISTORY’s October 8 entry dates the Memphis session to 1957."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-03",
+    "year": 1959,
+    "clues": [
+      {
+        "event": "oscar-actress-i-want-to-live",
+        "topic": "film",
+        "text": "Susan Hayward wins the Best Actress Oscar for I Want to Live!",
+        "url": "https://www.oscars.org/oscars/ceremonies/1959",
+        "note": "The Academy names I Want to Live! in its Best Actress winning entry for the 1959 ceremony."
+      },
+      {
+        "event": "singles-shirley-bassey-as-i-love-you",
+        "topic": "music",
+        "text": "“As I Love You” takes Shirley Bassey to the top of Britain’s singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Shirley Bassey at the top of the singles chart on 20 February 1959."
+      },
+      {
+        "event": "event-buddy-holly-ritchie-valens-and-the-big-bopper-die-in-a",
+        "topic": "music",
+        "text": "Buddy Holly, Ritchie Valens and the Big Bopper die in a plane crash.",
+        "url": "https://www.history.com/a-year-in-history/1959",
+        "note": "HISTORY’s February 3 entry dates the fatal flight to 1959."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-04",
+    "year": 1961,
+    "clues": [
+      {
+        "event": "singles-eden-kane-well-i-ask-you",
+        "topic": "music",
+        "text": "“Well I Ask You” takes Eden Kane to the top of Britain’s singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Eden Kane at the top of the singles chart on 03 August 1961."
+      },
+      {
+        "event": "event-ernie-davis-becomes-the-first-black-player-to-win-the-h",
+        "topic": "sports",
+        "text": "Ernie Davis becomes the first Black player to win the Heisman Trophy.",
+        "url": "https://www.history.com/a-year-in-history/1961",
+        "note": "HISTORY’s December 6 entry dates Davis’s award to 1961."
+      },
+      {
+        "event": "event-john-f-kennedy-asks-congress-to-fund-a-mission-to-put-a",
+        "topic": "exploration",
+        "text": "John F. Kennedy asks Congress to fund a mission to put an American on the Moon.",
+        "url": "https://www.history.com/a-year-in-history/1961",
+        "note": "HISTORY’s May 25 entry dates Kennedy’s appeal to 1961."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-05",
+    "year": 1963,
+    "clues": [
+      {
+        "event": "oscar-pic-lawrence-of-arabia",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Lawrence of Arabia.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1963",
+        "note": "The Academy names Lawrence of Arabia in its Best Picture winning entry for the 1963 ceremony."
+      },
+      {
+        "event": "event-martin-luther-king-jr-writes-his-letter-from-birmingham",
+        "topic": "books",
+        "text": "Martin Luther King Jr. writes his Letter from Birmingham Jail.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s April 16 entry dates the letter to 1963."
+      },
+      {
+        "event": "event-valentina-tereshkova-becomes-the-first-woman-in-space-a",
+        "topic": "exploration",
+        "text": "Valentina Tereshkova becomes the first woman in space aboard Vostok 6.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s June 16 entry dates the cosmonaut’s flight to 1963."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-06",
+    "year": 1965,
+    "clues": [
+      {
+        "event": "event-the-shelby-gt-350-makes-its-debut",
+        "topic": "life",
+        "text": "The Shelby GT 350 makes its debut.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "HISTORY’s January 27 entry dates the model launch to 1965."
+      },
+      {
+        "event": "event-ralph-nader-publishes-unsafe-at-any-speed",
+        "topic": "books",
+        "text": "Ralph Nader publishes Unsafe at Any Speed.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "HISTORY’s November 30 entry dates the book’s release to 1965."
+      },
+      {
+        "event": "event-bob-dylan-records-like-a-rolling-stone",
+        "topic": "music",
+        "text": "Bob Dylan records “Like a Rolling Stone”.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "HISTORY’s June 16 entry dates the recording to 1965."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-07",
+    "year": 1967,
+    "clues": [
+      {
+        "event": "ucl-celtic-1967",
+        "topic": "sports",
+        "text": "Celtic lifts the European Cup trophy with a 2–1 win over Inter Milan.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1966–67 row lists Celtic as champion over Inter Milan, score 2–1."
+      },
+      {
+        "event": "event-the-monterey-pop-festival-wraps-up-with-jimi-hendrix-am",
+        "topic": "music",
+        "text": "The Monterey Pop Festival wraps up with Jimi Hendrix among the performers.",
+        "url": "https://www.history.com/a-year-in-history/1967",
+        "note": "HISTORY’s June 18 entry dates the festival finale to 1967."
+      },
+      {
+        "event": "event-che-guevara-is-executed-in-bolivia",
+        "topic": "world",
+        "text": "Che Guevara is executed in Bolivia.",
+        "url": "https://www.history.com/a-year-in-history/1967",
+        "note": "HISTORY’s October 9 entry dates Guevara’s death to 1967."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-08",
+    "year": 1969,
+    "clues": [
+      {
+        "event": "wwomen-ann-jones-king",
+        "topic": "sports",
+        "text": "Ann Jones takes the women’s singles title at Wimbledon against Billie Jean King.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1969 results list Ann Jones as singles champion and King as runner-up."
+      },
+      {
+        "event": "f1-jackie-stewart-1969",
+        "topic": "sports",
+        "text": "Jackie Stewart wins Formula One’s drivers’ championship in a Matra Ford.",
+        "url": "https://www.formula1.com/en/results/1969/drivers",
+        "note": "Formula 1 ranks Jackie Stewart first with 63 points in the 1969 drivers’ table."
+      },
+      {
+        "event": "event-butch-cassidy-and-the-sundance-kid-premieres-in-new-yor",
+        "topic": "film",
+        "text": "Butch Cassidy and the Sundance Kid premieres in New York.",
+        "url": "https://www.history.com/a-year-in-history/1969",
+        "note": "HISTORY’s September 23 entry dates the premiere to 1969."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-09",
+    "year": 1971,
+    "clues": [
+      {
+        "event": "singles-slade-coz-i-luv-you",
+        "topic": "music",
+        "text": "November sees “Coz I Luv You” by Slade reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Slade at the top of the singles chart on 13 November 1971."
+      },
+      {
+        "event": "event-six-gulf-states-form-the-united-arab-emirates",
+        "topic": "world",
+        "text": "Six Gulf states form the United Arab Emirates.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s December 2 entry dates the federation’s formation to 1971."
+      },
+      {
+        "event": "event-muhammad-ali-faces-joe-frazier-in-the-fight-of-the-cent",
+        "topic": "sports",
+        "text": "Muhammad Ali faces Joe Frazier in the Fight of the Century.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s March 8 entry dates the heavyweight bout to 1971."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-10",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "event-newspapers-report-a-north-dakota-book-burning-involving",
+        "topic": "books",
+        "text": "Newspapers report a North Dakota book burning involving Slaughterhouse-Five.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s November 10 entry dates coverage of the incident to 1973."
+      },
+      {
+        "event": "ucl-ajax-1973",
+        "topic": "sports",
+        "text": "Ajax lifts the European Cup trophy with a 1–0 win over Juventus.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1972–73 row lists Ajax as champion over Juventus, score 1–0."
+      },
+      {
+        "event": "event-jimmy-carter-files-a-report-about-a-ufo-sighting",
+        "topic": "life",
+        "text": "Jimmy Carter files a report about a UFO sighting.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s September 18 entry dates the filing of the report to 1973."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-11",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "f1-niki-lauda-1975",
+        "topic": "sports",
+        "text": "Ferrari’s Niki Lauda earns the Formula One crown with 64½ points.",
+        "url": "https://www.formula1.com/en/results/1975/drivers",
+        "note": "Formula 1 ranks Niki Lauda first with 64.5 points in the 1975 drivers’ table."
+      },
+      {
+        "event": "event-the-freighter-edmund-fitzgerald-sinks-in-lake-superior",
+        "topic": "world",
+        "text": "The freighter Edmund Fitzgerald sinks in Lake Superior.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s November 10 entry dates the shipwreck to 1975."
+      },
+      {
+        "event": "event-labor-leader-jimmy-hoffa-is-reported-missing",
+        "topic": "life",
+        "text": "Labor leader Jimmy Hoffa is reported missing.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY’s July 31 entry dates the missing person report to 1975."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-12",
+    "year": 1978,
+    "clues": [
+      {
+        "event": "event-henry-ford-ii-fires-lee-iacocca",
+        "topic": "business",
+        "text": "Henry Ford II fires Lee Iacocca.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s July 13 entry dates the dismissal to 1978."
+      },
+      {
+        "event": "singles-bee-gees-night-fever",
+        "topic": "music",
+        "text": "The Bee Gees top Britain’s singles chart with “Night Fever”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Bee Gees at the top of the singles chart on 29 April 1978."
+      },
+      {
+        "event": "event-egypt-and-israel-sign-the-camp-david-accords-at-the-whi",
+        "topic": "world",
+        "text": "Egypt and Israel sign the Camp David Accords at the White House.",
+        "url": "https://www.history.com/a-year-in-history/1978",
+        "note": "HISTORY’s September 17 entry dates the signing to 1978."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-13",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "oscar-pic-ordinary-people",
+        "topic": "film",
+        "text": "Ordinary People wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1981",
+        "note": "The Academy names Ordinary People in its Best Picture winning entry for the 1981 ceremony."
+      },
+      {
+        "event": "singles-john-lennon-imagine",
+        "topic": "music",
+        "text": "“Imagine” takes John Lennon to the top of Britain’s singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists John Lennon at the top of the singles chart on 10 January 1981."
+      },
+      {
+        "event": "event-bob-marley-dies-at-age-36",
+        "topic": "music",
+        "text": "Bob Marley dies at age 36.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY’s May 11 entry dates Marley’s death to 1981."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-14",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "event-artificial-heart-recipient-barney-clark-dies",
+        "topic": "science",
+        "text": "Artificial heart recipient Barney Clark dies.",
+        "url": "https://www.history.com/a-year-in-history/1983",
+        "note": "HISTORY’s March 23 entry dates Clark’s death to 1983."
+      },
+      {
+        "event": "theatrical-wargames",
+        "topic": "film",
+        "text": "The thriller WarGames opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
+        "note": "The Numbers gives Jun 3, 1983 as the domestic release date for WarGames."
+      },
+      {
+        "event": "event-the-tv-series-mash-airs-its-final-episode",
+        "topic": "tv",
+        "text": "The TV series M*A*S*H airs its final episode.",
+        "url": "https://www.history.com/a-year-in-history/1983",
+        "note": "HISTORY’s February 28 entry dates the broadcast of the finale to 1983."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-15",
+    "year": 1985,
+    "clues": [
+      {
+        "event": "event-villanova-upsets-georgetown-6664-for-the-ncaa-basketbal",
+        "topic": "sports",
+        "text": "Villanova upsets Georgetown 66–64 for the NCAA basketball title.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "HISTORY’s April 1 entry dates the upset to 1985."
+      },
+      {
+        "event": "event-route-66-loses-its-official-us-highway-designation",
+        "topic": "life",
+        "text": "Route 66 loses its official US highway designation.",
+        "url": "https://www.history.com/a-year-in-history/1985",
+        "note": "HISTORY’s June 27 entry dates the route’s decertification to 1985."
+      },
+      {
+        "event": "singles-madonna-into-the-groove",
+        "topic": "music",
+        "text": "“Into the Groove” by Madonna reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Madonna at the top of the singles chart on 03 August 1985."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-16",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "oscar-female-hannah-and-her-sisters",
+        "topic": "film",
+        "text": "Hannah and Her Sisters earns Dianne Wiest the Oscar for Best Supporting Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1987",
+        "note": "The Academy names Hannah and Her Sisters in its Best Supporting Actress winning entry for the 1987 ceremony."
+      },
+      {
+        "event": "event-george-michael-releases-faith-as-a-single",
+        "topic": "music",
+        "text": "George Michael releases “Faith” as a single.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "HISTORY’s October 12 entry dates the title track’s release to 1987."
+      },
+      {
+        "event": "event-the-dow-suffers-a-record-percentage-plunge-on-black-mon",
+        "topic": "business",
+        "text": "The Dow suffers a record percentage plunge on Black Monday.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "HISTORY’s October 19 entry dates the October stock market crash to 1987."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-17",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "oscar-support-a-fish-called-wanda",
+        "topic": "film",
+        "text": "Kevin Kline wins the Best Supporting Actor Oscar for A Fish Called Wanda.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1989",
+        "note": "The Academy names A Fish Called Wanda in its Best Supporting Actor winning entry for the 1989 ceremony."
+      },
+      {
+        "event": "singles-the-bangles-eternal-flame",
+        "topic": "music",
+        "text": "“Eternal Flame” by the Bangles climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Bangles at the top of the singles chart on 15 April 1989."
+      },
+      {
+        "event": "event-an-estimated-million-people-march-in-beijing-demanding",
+        "topic": "world",
+        "text": "An estimated million people march in Beijing demanding democratic reforms.",
+        "url": "https://www.history.com/a-year-in-history/1989",
+        "note": "HISTORY’s May 17 entry dates the May protest to 1989."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-18",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "oscar-support-good-fellas",
+        "topic": "film",
+        "text": "Joe Pesci wins the supporting actor Oscar for Goodfellas.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1991",
+        "note": "The Academy names Good Fellas in its Best Supporting Actor winning entry for the 1991 ceremony."
+      },
+      {
+        "event": "event-a-bystander-records-los-angeles-police-beating-rodney-k",
+        "topic": "world",
+        "text": "A bystander records Los Angeles police beating Rodney King.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "HISTORY’s March 3 entry dates the videotaped beating to 1991."
+      },
+      {
+        "event": "event-nirvana-releases-smells-like-teen-spirit-as-a-single",
+        "topic": "music",
+        "text": "Nirvana releases “Smells Like Teen Spirit” as a single.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "HISTORY’s September 10 entry dates the single release to 1991."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-19",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "theatrical-cliffhanger",
+        "topic": "film",
+        "text": "North American cinemas start showing Cliffhanger on May 28.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives May 28, 1993 as the domestic release date for Cliffhanger."
+      },
+      {
+        "event": "event-apple-enters-the-handheld-market-with-its-newton-person",
+        "topic": "tech",
+        "text": "Apple enters the handheld market with its Newton personal digital assistant.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1993 timeline, the debut of the Apple handheld is listed."
+      },
+      {
+        "event": "event-the-siege-at-waco-ends-as-the-branch-davidian-compound",
+        "topic": "world",
+        "text": "The siege at Waco ends as the Branch Davidian compound burns.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "HISTORY’s April 19 entry dates the end of the siege to 1993."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-20",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "theatrical-contact",
+        "topic": "film",
+        "text": "Contact opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
+        "note": "The Numbers gives Jul 11, 1997 as the domestic release date for Contact."
+      },
+      {
+        "event": "event-ellen-morgan-comes-out-as-gay-on-the-sitcom-ellen",
+        "topic": "tv",
+        "text": "Ellen Morgan comes out as gay on the sitcom Ellen.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "HISTORY’s April 30 entry dates the broadcast of the episode to 1997."
+      },
+      {
+        "event": "event-tv-audiences-around-the-world-watch-princess-dianas-fun",
+        "topic": "life",
+        "text": "TV audiences around the world watch Princess Diana’s funeral.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "HISTORY’s September 6 entry dates the televised funeral to 1997."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-21",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "singles-eiffel-65-blue-da-ba-dee",
+        "topic": "music",
+        "text": "“Blue (Da Ba Dee)” by Eiffel 65 tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Eiffel 65 at the top of the singles chart on 25 September 1999."
+      },
+      {
+        "event": "event-apple-releases-its-airport-wi-fi-router",
+        "topic": "tech",
+        "text": "Apple releases its AirPort Wi-Fi router.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1999 timeline, the networking timeline puts the router launch alongside wireless Macs."
+      },
+      {
+        "event": "event-michael-jordan-announces-his-second-retirement-from-bas",
+        "topic": "sports",
+        "text": "Michael Jordan announces his second retirement from basketball.",
+        "url": "https://www.history.com/a-year-in-history/1999",
+        "note": "HISTORY’s January 13 entry dates the second retirement to 1999."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-22",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "albums-robbie-williams-escapology",
+        "topic": "music",
+        "text": "“Escapology” takes Robbie Williams to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Robbie Williams at the top of the albums chart on 30 November 2002."
+      },
+      {
+        "event": "event-buzz-aldrin-punches-a-man-who-challenges-the-moon-landi",
+        "topic": "exploration",
+        "text": "Buzz Aldrin punches a man who challenges the Moon landings.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "HISTORY’s September 9 entry dates the confrontation to 2002."
+      },
+      {
+        "event": "theatrical-ice-age",
+        "topic": "film",
+        "text": "Ice Age makes its North American theatrical debut in March.",
+        "url": "https://www.the-numbers.com/market/2002/top-grossing-movies",
+        "note": "The Numbers gives Mar 15, 2002 as the domestic release date for Ice Age."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-23",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "event-howard-dean-lets-out-his-famous-campaign-scream-in-iowa",
+        "topic": "world",
+        "text": "Howard Dean lets out his famous campaign scream at a January rally.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY’s January 19 entry dates Dean’s speech to 2004."
+      },
+      {
+        "event": "event-the-world-war-ii-memorial-opens-to-visitors-in-washingt",
+        "topic": "art",
+        "text": "The World War II Memorial opens to visitors in Washington, DC.",
+        "url": "https://www.history.com/a-year-in-history/2004",
+        "note": "HISTORY’s April 29 entry dates the opening to 2004."
+      },
+      {
+        "event": "theatrical-the-day-after-tomorrow",
+        "topic": "film",
+        "text": "May brings The Day After Tomorrow to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2004/top-grossing-movies",
+        "note": "The Numbers gives May 28, 2004 as the domestic release date for The Day After Tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-24",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "event-mcdonalds-opens-its-first-beijing-drive-through",
+        "topic": "life",
+        "text": "McDonald’s opens its first Beijing drive-through.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "HISTORY’s January 19 entry dates the restaurant opening to 2007."
+      },
+      {
+        "event": "event-drew-houston-and-arash-ferdowsi-start-dropbox",
+        "topic": "internet",
+        "text": "Drew Houston and Arash Ferdowsi start Dropbox.",
+        "url": "https://www.computerhistory.org/timeline/memory-storage/",
+        "note": "In the museum’s 2007 timeline, the founders begin their cloud storage company."
+      },
+      {
+        "event": "theatrical-live-free-or-die-hard",
+        "topic": "film",
+        "text": "Live Free or Die Hard joins the June lineup at North American movie theaters.",
+        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
+        "note": "The Numbers gives Jun 27, 2007 as the domestic release date for Live Free or Die Hard."
+      }
+    ]
+  },
+  {
+    "id": "friend-002-25",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "singles-taio-cruz-break-your-heart",
+        "topic": "music",
+        "text": "“Break Your Heart” takes Taio Cruz to the top of Britain’s singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Taio Cruz at the top of the singles chart on 26 September 2009."
+      },
+      {
+        "event": "event-general-motors-announces-plans-to-discontinue-pontiac",
+        "topic": "business",
+        "text": "General Motors announces plans to discontinue Pontiac.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "HISTORY’s April 27 entry dates GM’s announcement to 2009."
+      },
+      {
+        "event": "theatrical-ice-age-dawn-of-the-dinosaurs",
+        "topic": "film",
+        "text": "The adventure film Ice Age: Dawn of the Dinosaurs opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
+        "note": "The Numbers gives Jul 1, 2009 as the domestic release date for Ice Age: Dawn of the Dinosaurs."
+      }
+    ]
+  }
+]

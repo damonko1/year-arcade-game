@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-036-01",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "singles-george-michael-elton-john-dont-let-the-sun-go-down-on-me",
+        "topic": "music",
+        "text": "“Don’t Let the Sun Go Down on Me” by George Michael & Elton John tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists George Michael & Elton John at the top of the singles chart on 07 December 1991."
+      },
+      {
+        "event": "theatrical-out-for-justice",
+        "topic": "film",
+        "text": "Warner Bros. brings Out for Justice to North America on April 12.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Apr 12, 1991 as the domestic release date for Out for Justice."
+      },
+      {
+        "event": "event-soviet-hardliners-launch-a-coup-attempt-against-mikhail",
+        "topic": "world",
+        "text": "Soviet hardliners launch a coup attempt against Mikhail Gorbachev.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "HISTORY places this event on August 18, 1991, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-02",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "singles-onerepublic-counting-stars",
+        "topic": "music",
+        "text": "October sees “Counting Stars” by OneRepublic reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists OneRepublic at the top of the singles chart on 12 October 2013."
+      },
+      {
+        "event": "pulitzer-the-orphan-masters-son",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Adam Johnson for The Orphan Master’s Son.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Orphan Master’s Son as its fiction winner for 2013."
+      },
+      {
+        "event": "theatrical-lee-daniels-the-butler",
+        "topic": "film",
+        "text": "Lee Daniels’ The Butler opens in North American theaters in August.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives Aug 16, 2013 as the domestic release date for Lee Daniels’ The Butler."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-03",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "f1-alain-prost-1986",
+        "topic": "sports",
+        "text": "Alain Prost finishes first in Formula One with 72 championship points.",
+        "url": "https://www.formula1.com/en/results/1986/drivers",
+        "note": "Formula 1 ranks Alain Prost first with 72 points in the 1986 drivers’ table."
+      },
+      {
+        "event": "singles-spitting-image-the-chicken-song",
+        "topic": "music",
+        "text": "May sees “The Chicken Song” by Spitting Image reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Spitting Image at the top of the singles chart on 17 May 1986."
+      },
+      {
+        "event": "theatrical-ferris-buellers-day-off",
+        "topic": "film",
+        "text": "The comedy Ferris Bueller’s Day Off opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
+        "note": "The Numbers gives Jun 11, 1986 as the domestic release date for Ferris Bueller’s Day Off."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-04",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "albums-lenny-kravitz-are-you-gonna-go-my-way",
+        "topic": "music",
+        "text": "“Are You Gonna Go My Way” takes Lenny Kravitz to the top of Britain’s albums chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Lenny Kravitz at the top of the albums chart on 13 March 1993."
+      },
+      {
+        "event": "nobel-toni-morrison-literature-1993",
+        "topic": "books",
+        "text": "Toni Morrison wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1993-10-07 names Toni Morrison among its laureates."
+      },
+      {
+        "event": "theatrical-free-willy",
+        "topic": "film",
+        "text": "North American audiences get Free Willy, a July adventure from Warner Bros.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives Jul 16, 1993 as the domestic release date for Free Willy."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-05",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "albums-iron-maiden-fear-of-the-dark",
+        "topic": "music",
+        "text": "“Fear of the Dark” by Iron Maiden climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Iron Maiden at the top of the albums chart on 23 May 1992."
+      },
+      {
+        "event": "nobel-physics-1992",
+        "topic": "science",
+        "text": "The Physics Nobel recognizes the invention of new particle detectors.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1992-10-14 prize citation for Physics credits the invention of new particle detectors."
+      },
+      {
+        "event": "f1-nigel-mansell-1992",
+        "topic": "sports",
+        "text": "Nigel Mansell tops Formula One’s final drivers’ standings on 108 points.",
+        "url": "https://www.formula1.com/en/results/1992/drivers",
+        "note": "Formula 1 ranks Nigel Mansell first with 108 points in the 1992 drivers’ table."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-06",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "f1-keke-rosberg-1982",
+        "topic": "sports",
+        "text": "A 44-point season makes Williams driver Keke Rosberg the F1 champion.",
+        "url": "https://www.formula1.com/en/results/1982/drivers",
+        "note": "Formula 1 ranks Keke Rosberg first with 44 points in the 1982 drivers’ table."
+      },
+      {
+        "event": "singles-eddy-grant-i-dont-wanna-dance",
+        "topic": "music",
+        "text": "November sees “I Don’t Wanna Dance” by Eddy Grant reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Eddy Grant at the top of the singles chart on 13 November 1982."
+      },
+      {
+        "event": "oscar-actor-on-golden-pond",
+        "topic": "film",
+        "text": "On Golden Pond earns Henry Fonda the Oscar for Best Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1982",
+        "note": "The Academy names On Golden Pond in its Best Actor winning entry for the 1982 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-07",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "singles-5-seconds-of-summer-she-looks-so-perfect",
+        "topic": "music",
+        "text": "“She Looks So Perfect” by 5 Seconds of Summer hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists 5 Seconds of Summer at the top of the singles chart on 05 April 2014."
+      },
+      {
+        "event": "theatrical-300-rise-of-an-empire",
+        "topic": "film",
+        "text": "300: Rise of an Empire arrives in North American cinemas in March.",
+        "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
+        "note": "The Numbers gives Mar 7, 2014 as the domestic release date for 300: Rise of an Empire."
+      },
+      {
+        "event": "steam-five-nights-at-freddys",
+        "topic": "games",
+        "text": "Five Nights at Freddy’s arrives on Steam in August.",
+        "url": "https://store.steampowered.com/app/319510/",
+        "note": "The Steam store lists Aug 18, 2014 as the release date for Five Nights at Freddy’s on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-08",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "theatrical-bird-on-a-wire",
+        "topic": "film",
+        "text": "North American moviegoers get to see Bird on a Wire in May.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives May 18, 1990 as the domestic release date for Bird on a Wire."
+      },
+      {
+        "event": "singles-partners-in-kryme-turtle-power",
+        "topic": "music",
+        "text": "July sees “Turtle Power” by Partners in Kryme reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Partners in Kryme at the top of the singles chart on 28 July 1990."
+      },
+      {
+        "event": "event-susan-hendrickson-finds-tyrannosaurus-rex-bones-in-sout",
+        "topic": "science",
+        "text": "Susan Hendrickson finds Tyrannosaurus rex bones in South Dakota.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on August 12, 1990, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-09",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "albums-wu-tang-clan-wu-tang-forever",
+        "topic": "music",
+        "text": "“Wu-Tang Forever” by Wu-Tang Clan tops the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Wu-Tang Clan at the top of the albums chart on 14 June 1997."
+      },
+      {
+        "event": "event-major-league-baseball-retires-jackie-robinsons-number",
+        "topic": "sports",
+        "text": "Major League Baseball retires Jackie Robinson’s number.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "HISTORY places this event on April 15, 1997, in its calendar for that year."
+      },
+      {
+        "event": "oscar-pic-the-english-patient",
+        "topic": "film",
+        "text": "The English Patient wins the Academy’s Best Picture vote over Fargo.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1997",
+        "note": "The Academy names The English Patient in its Best Picture winning entry for the 1997 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-10",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "albums-eva-cassidy-songbird",
+        "topic": "music",
+        "text": "“Songbird” takes Eva Cassidy to the top of Britain’s albums chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Eva Cassidy at the top of the albums chart on 24 March 2001."
+      },
+      {
+        "event": "oscar-support-traffic",
+        "topic": "film",
+        "text": "The Best Supporting Actor Oscar goes to Benicio del Toro for Traffic.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2001",
+        "note": "The Academy names Traffic in its Best Supporting Actor winning entry for the 2001 ceremony."
+      },
+      {
+        "event": "event-italy-reopens-the-leaning-tower-of-pisa-after-repairs",
+        "topic": "art",
+        "text": "Italy reopens the Leaning Tower of Pisa after repairs.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "HISTORY places this event on December 15, 2001, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-11",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "albums-imagine-dragons-smoke-mirrors",
+        "topic": "music",
+        "text": "“Smoke & Mirrors” by Imagine Dragons tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Imagine Dragons at the top of the albums chart on 28 February 2015."
+      },
+      {
+        "event": "nobel-chemistry-2015",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes research on how cells repair DNA.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2015-10-07 prize citation for Chemistry credits research on how cells repair DNA."
+      },
+      {
+        "event": "theatrical-the-good-dinosaur",
+        "topic": "film",
+        "text": "North American moviegoers get to see The Good Dinosaur in November.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives Nov 25, 2015 as the domestic release date for The Good Dinosaur."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-12",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-queens-of-the-stone-age-villains",
+        "topic": "music",
+        "text": "September sees “Villains” by Queens of the Stone Age reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Queens of the Stone Age at the top of the albums chart on 07 September 2017."
+      },
+      {
+        "event": "steam-ark-survival-evolved",
+        "topic": "games",
+        "text": "ARK: Survival Evolved gets its full release on Steam in August.",
+        "url": "https://store.steampowered.com/app/346110/",
+        "note": "The Steam store lists Aug 27, 2017 as the release date for ARK: Survival Evolved on this platform."
+      },
+      {
+        "event": "oscar-actor-manchester-by-the-sea",
+        "topic": "film",
+        "text": "Manchester by the Sea earns Casey Affleck the Oscar for Best Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2017",
+        "note": "The Academy names Manchester by the Sea in its Best Actor winning entry for the 2017 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-13",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "theatrical-stargate",
+        "topic": "film",
+        "text": "MGM launches the adventure film Stargate in North America on October 28.",
+        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
+        "note": "The Numbers gives Oct 28, 1994 as the domestic release date for Stargate."
+      },
+      {
+        "event": "singles-mariah-carey-without-you",
+        "topic": "music",
+        "text": "“Without You” by Mariah Carey reaches No. 1 on the UK singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Mariah Carey at the top of the singles chart on 19 February 1994."
+      },
+      {
+        "event": "event-george-foreman-becomes-boxings-oldest-heavyweight-champ",
+        "topic": "sports",
+        "text": "George Foreman becomes boxing’s oldest heavyweight champion.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on November 5, 1994, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-14",
+    "year": 2023,
+    "clues": [
+      {
+        "event": "albums-the-lottery-winners-anxiety-replacement-therapy",
+        "topic": "music",
+        "text": "“Anxiety Replacement Therapy” by the Lottery Winners tops the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Lottery Winners at the top of the albums chart on 11 May 2023."
+      },
+      {
+        "event": "f1-max-verstappen-2023",
+        "topic": "sports",
+        "text": "575 points give Max Verstappen the Formula One drivers’ crown.",
+        "url": "https://www.formula1.com/en/results/2023/drivers",
+        "note": "Formula 1 ranks Max Verstappen first with 575 points in the 2023 drivers’ table."
+      },
+      {
+        "event": "theatrical-elemental",
+        "topic": "film",
+        "text": "Disney’s North American summer slate includes the June release of Elemental.",
+        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
+        "note": "The Numbers gives Jun 16, 2023 as the domestic release date for Elemental."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-15",
+    "year": 2008,
+    "clues": [
+      {
+        "event": "albums-neil-diamond-home-before-dark",
+        "topic": "music",
+        "text": "“Home Before Dark” by Neil Diamond tops the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Neil Diamond at the top of the albums chart on 24 May 2008."
+      },
+      {
+        "event": "event-danica-patrick-becomes-the-first-woman-to-win-an-indyca",
+        "topic": "sports",
+        "text": "Danica Patrick becomes the first woman to win an IndyCar race.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "HISTORY places this event on April 20, 2008, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actor-there-will-be-blood",
+        "topic": "film",
+        "text": "The Best Actor Oscar goes to Daniel Day-Lewis for There Will Be Blood.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2008",
+        "note": "The Academy names There Will Be Blood in its Best Actor winning entry for the 2008 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-16",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "singles-john-newman-love-me-again",
+        "topic": "music",
+        "text": "“Love Me Again” takes John Newman to the top of Britain’s singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists John Newman at the top of the singles chart on 13 July 2013."
+      },
+      {
+        "event": "steam-the-stanley-parable",
+        "topic": "games",
+        "text": "The Stanley Parable debuts on Steam in October.",
+        "url": "https://store.steampowered.com/app/221910/",
+        "note": "The Steam store lists Oct 17, 2013 as the release date for The Stanley Parable on this platform."
+      },
+      {
+        "event": "theatrical-star-trek-into-darkness",
+        "topic": "film",
+        "text": "The adventure film Star Trek Into Darkness opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives May 16, 2013 as the domestic release date for Star Trek Into Darkness."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-17",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "singles-s-express-theme-from-s-express",
+        "topic": "music",
+        "text": "“Theme from S-Express” by S-Express reaches No. 1 on the UK singles chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists S-Express at the top of the singles chart on 30 April 1988."
+      },
+      {
+        "event": "event-the-writers-guild-of-america-begins-a-strike-in-march",
+        "topic": "tv",
+        "text": "The Writers Guild of America begins a strike in March.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "HISTORY places this event on March 7, 1988, in its calendar for that year."
+      },
+      {
+        "event": "f1-ayrton-senna-1988",
+        "topic": "sports",
+        "text": "Ayrton Senna earns 90 points for McLaren Honda to claim the Formula One title.",
+        "url": "https://www.formula1.com/en/results/1988/drivers",
+        "note": "Formula 1 ranks Ayrton Senna first with 90 points in the 1988 drivers’ table."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-18",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "singles-boyzone-all-that-i-need",
+        "topic": "music",
+        "text": "“All That I Need” by Boyzone tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Boyzone at the top of the singles chart on 02 May 1998."
+      },
+      {
+        "event": "theatrical-the-truman-show",
+        "topic": "film",
+        "text": "North American moviegoers get to see The Truman Show in June.",
+        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
+        "note": "The Numbers gives Jun 5, 1998 as the domestic release date for The Truman Show."
+      },
+      {
+        "event": "event-tara-lipinski-wins-olympic-gold-in-figure-skating",
+        "topic": "sports",
+        "text": "Tara Lipinski wins Olympic gold in figure skating.",
+        "url": "https://www.history.com/a-year-in-history/1998",
+        "note": "HISTORY places this event on February 20, 1998, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-19",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "albums-suede-coming-up",
+        "topic": "music",
+        "text": "“Coming Up” by Suede tops the UK albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Suede at the top of the albums chart on 14 September 1996."
+      },
+      {
+        "event": "nobel-chemistry-1996",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes the discovery of fullerenes.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1996-10-09 prize citation for Chemistry credits the discovery of fullerenes."
+      },
+      {
+        "event": "theatrical-tin-cup",
+        "topic": "film",
+        "text": "Tin Cup arrives in North American cinemas in August.",
+        "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
+        "note": "The Numbers gives Aug 16, 1996 as the domestic release date for Tin Cup."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-20",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "singles-my-chemical-romance-welcome-to-the-black-parade",
+        "topic": "music",
+        "text": "“Welcome to the Black Parade” by My Chemical Romance hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists My Chemical Romance at the top of the singles chart on 21 October 2006."
+      },
+      {
+        "event": "steam-garrys-mod",
+        "topic": "games",
+        "text": "PC gamers get Garry’s Mod on Steam in November.",
+        "url": "https://store.steampowered.com/app/4000/",
+        "note": "The Steam store lists Nov 29, 2006 as the release date for Garry’s Mod on this platform."
+      },
+      {
+        "event": "oscar-actor-capote",
+        "topic": "film",
+        "text": "The Best Actor Oscar goes to Philip Seymour Hoffman for Capote.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2006",
+        "note": "The Academy names Capote in its Best Actor winning entry for the 2006 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-21",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "f1-nelson-piquet-1983",
+        "topic": "sports",
+        "text": "Nelson Piquet pilots a Brabham BMW to the F1 championship with 59 points.",
+        "url": "https://www.formula1.com/en/results/1983/drivers",
+        "note": "Formula 1 ranks Nelson Piquet first with 59 points in the 1983 drivers’ table."
+      },
+      {
+        "event": "theatrical-sudden-impact",
+        "topic": "film",
+        "text": "The action film Sudden Impact opens in North American theaters in December.",
+        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
+        "note": "The Numbers gives Dec 9, 1983 as the domestic release date for Sudden Impact."
+      },
+      {
+        "event": "singles-men-at-work-down-under",
+        "topic": "music",
+        "text": "“Down Under” takes Men at Work to No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Men at Work at the top of the singles chart on 29 January 1983."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-22",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "albums-johnny-mathis-tears-and-laughter",
+        "topic": "music",
+        "text": "“Tears and Laughter” takes Johnny Mathis to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Johnny Mathis at the top of the albums chart on 22 March 1980."
+      },
+      {
+        "event": "nobel-chemistry-1980",
+        "topic": "science",
+        "text": "Work on sequencing nucleic acids earns Nobel recognition in Chemistry.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1980-10-14 prize citation for Chemistry credits work on sequencing nucleic acids."
+      },
+      {
+        "event": "oscar-actress-norma-rae",
+        "topic": "film",
+        "text": "Norma Rae earns Sally Field the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1980",
+        "note": "The Academy names Norma Rae in its Best Actress winning entry for the 1980 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-23",
+    "year": 1989,
+    "clues": [
+      {
+        "event": "albums-deacon-blue-when-the-world-knows-your-name",
+        "topic": "music",
+        "text": "“When the World Knows Your Name” by Deacon Blue hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Deacon Blue at the top of the albums chart on 15 April 1989."
+      },
+      {
+        "event": "nobel-chemistry-1989",
+        "topic": "science",
+        "text": "The Chemistry Nobel recognizes RNA’s ability to act as a catalyst.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1989-10-12 prize citation for Chemistry credits RNA’s ability to act as a catalyst."
+      },
+      {
+        "event": "theatrical-back-to-the-future-part-ii",
+        "topic": "film",
+        "text": "The adventure film Back to the Future Part II opens in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
+        "note": "The Numbers gives Nov 22, 1989 as the domestic release date for Back to the Future Part II."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-24",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "singles-britney-spears-baby-one-more-time",
+        "topic": "music",
+        "text": "“Baby One More Time” by Britney Spears tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Britney Spears at the top of the singles chart on 27 February 1999."
+      },
+      {
+        "event": "fifa-rivaldo-1999",
+        "topic": "sports",
+        "text": "Brazil’s Rivaldo earns the Ballon d’Or while playing for Barcelona.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Rivaldo with the 1999 award."
+      },
+      {
+        "event": "oscar-actor-life-is-beautiful",
+        "topic": "film",
+        "text": "Roberto Benigni wins the Best Actor Oscar for Life Is Beautiful.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1999",
+        "note": "The Academy names Life Is Beautiful in its Best Actor winning entry for the 1999 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-25",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "albums-olly-murs-in-case-you-didnt-know",
+        "topic": "music",
+        "text": "December sees “In Case You Didn’t Know” by Olly Murs reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Olly Murs at the top of the albums chart on 10 December 2011."
+      },
+      {
+        "event": "oscar-actress-black-swan",
+        "topic": "film",
+        "text": "Natalie Portman wins the Best Actress Oscar for Black Swan.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2011",
+        "note": "The Academy names Black Swan in its Best Actress winning entry for the 2011 ceremony."
+      },
+      {
+        "event": "steam-portal-2",
+        "topic": "games",
+        "text": "Portal 2 debuts on Steam in April.",
+        "url": "https://store.steampowered.com/app/620/",
+        "note": "The Steam store lists Apr 18, 2011 as the release date for Portal 2 on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-036-26",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "albums-hoosiers-the-trick-to-life",
+        "topic": "music",
+        "text": "“The Trick to Life” by the Hoosiers tops the UK albums chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Hoosiers at the top of the albums chart on 03 November 2007."
+      },
+      {
+        "event": "rugby-south-africa-2007",
+        "topic": "sports",
+        "text": "South Africa holds England to six points in a 15–6 men’s Rugby World Cup triumph.",
+        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
+        "note": "The 2007 final lists South Africa as the winner by 15–6 over England."
+      },
+      {
+        "event": "oscar-animation-happy-feet",
+        "topic": "film",
+        "text": "Happy Feet takes the Oscar for Best Animated Feature.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2007",
+        "note": "The Academy names Happy Feet in its Best Animated Feature winning entry for the 2007 ceremony."
+      }
+    ]
+  }
+]

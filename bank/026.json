@@ -1,0 +1,596 @@
+[
+  {
+    "id": "rb-026-01",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "heritage-609",
+        "topic": "heritage",
+        "text": "UNESCO adds Komodo National Park to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Komodo National Park in 1991 under site number 609."
+      },
+      {
+        "event": "singles-color-me-badd-i-wanna-sex-you-up",
+        "topic": "music",
+        "text": "“I Wanna Sex You Up” takes Color Me Badd to the top of Britain’s singles chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Color Me Badd at the top of the singles chart on 08 June 1991."
+      },
+      {
+        "event": "oscar-pic-dances-with-wolves",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Dances With Wolves.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1991",
+        "note": "The Academy names Dances With Wolves in its Best Picture winning entry for the 1991 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-02",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "singles-belinda-carlisle-heaven-is-a-place-on-earth",
+        "topic": "music",
+        "text": "“Heaven Is a Place on Earth” by Belinda Carlisle tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Belinda Carlisle at the top of the singles chart on 16 January 1988."
+      },
+      {
+        "event": "nba2-los-angeles-lakers-detroit-pistons",
+        "topic": "sports",
+        "text": "The Pistons force a deciding seventh game but lose the NBA championship to the Lakers.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Los Angeles Lakers in the season ending in 1988."
+      },
+      {
+        "event": "theatrical-cocktail",
+        "topic": "film",
+        "text": "North American theaters get Cocktail with Tom Cruise as Brian Flanagan.",
+        "url": "https://www.the-numbers.com/movie/Cocktail-(1988)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 29th, 1988."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-03",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "albums-swing-out-sister-its-better-to-travel",
+        "topic": "music",
+        "text": "“It’s Better to Travel” takes Swing Out Sister to the top of Britain’s albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Swing Out Sister at the top of the albums chart on 23 May 1987."
+      },
+      {
+        "event": "mlb-twins-cardinals",
+        "topic": "sports",
+        "text": "Game 7 of the World Series ends with the Twins on top of the Cardinals.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1987 series record lists a 4-3 win for the Twins."
+      },
+      {
+        "event": "oscar-pic-platoon",
+        "topic": "film",
+        "text": "Platoon takes top honors at the Oscars over Children of a Lesser God.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1987",
+        "note": "The Academy names Platoon in its Best Picture winning entry for the 1987 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-04",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "nobel-william-golding-literature-1983",
+        "topic": "books",
+        "text": "William Golding wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1983-10-27 names William Golding among its laureates."
+      },
+      {
+        "event": "super-bowl-washington-miami-27",
+        "topic": "sports",
+        "text": "Washington defeats Miami by ten in a Super Bowl played in Pasadena.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 27–17 title game at Rose Bowl (Pasadena, Calif.) to Jan. 30, 1983."
+      },
+      {
+        "event": "theatrical-never-say-never-again",
+        "topic": "film",
+        "text": "Never Say Never Again opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
+        "note": "The Numbers gives Oct 7, 1983 as the domestic release date for Never Say Never Again."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-05",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "usmen-marat-safin-pete-sampras",
+        "topic": "sports",
+        "text": "Marat Safin sweeps Pete Sampras in three sets for the US Open trophy.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2000 results list Marat Safin as singles champion and Pete Sampras as runner-up."
+      },
+      {
+        "event": "albums-santana-supernatural",
+        "topic": "music",
+        "text": "“Supernatural” by Santana climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Santana at the top of the albums chart on 01 April 2000."
+      },
+      {
+        "event": "theatrical-scary-movie",
+        "topic": "film",
+        "text": "Scary Movie arrives in North American cinemas in July.",
+        "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
+        "note": "The Numbers gives Jul 7, 2000 as the domestic release date for Scary Movie."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-06",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "wmen-andy-murray-novak-djokovic",
+        "topic": "sports",
+        "text": "Andy Murray beats Novak Djokovic in the men’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2013 results list Andy Murray as singles champion and Novak Djokovic as runner-up."
+      },
+      {
+        "event": "singles-ellie-goulding-burn",
+        "topic": "music",
+        "text": "“Burn” by Ellie Goulding tops the UK singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ellie Goulding at the top of the singles chart on 24 August 2013."
+      },
+      {
+        "event": "oscar-pic-argo",
+        "topic": "film",
+        "text": "The Academy names Argo Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2013",
+        "note": "The Academy names Argo in its Best Picture winning entry for the 2013 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-07",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "nobel-v-s-naipaul-literature-2001",
+        "topic": "books",
+        "text": "V. S. Naipaul receives the Nobel Prize for his storytelling and scrutiny of society.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2001-10-11 names V. S. Naipaul among its laureates."
+      },
+      {
+        "event": "super-bowl-baltimore-new-york-giants-34",
+        "topic": "sports",
+        "text": "The New York Giants fall to Baltimore in the Super Bowl, 34–7.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 34–7 title game at Raymond James Stadium (Tampa, Fla.) to Jan. 28, 2001."
+      },
+      {
+        "event": "oscar-pic-gladiator",
+        "topic": "film",
+        "text": "Gladiator beats Chocolat in the Oscar race for Best Picture.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2001",
+        "note": "The Academy names Gladiator in its Best Picture winning entry for the 2001 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-08",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "wwomen-steffi-graf-novotna",
+        "topic": "sports",
+        "text": "Jana Novotná loses the women’s singles final to Steffi Graf at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1993 results list Steffi Graf as singles champion and Novotna as runner-up."
+      },
+      {
+        "event": "albums-jamiroquai-emergency-on-planet-earth",
+        "topic": "music",
+        "text": "June sees “Emergency on Planet Earth” by Jamiroquai reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jamiroquai at the top of the albums chart on 26 June 1993."
+      },
+      {
+        "event": "theatrical-the-pelican-brief",
+        "topic": "film",
+        "text": "The Pelican Brief makes its North American theatrical debut in December.",
+        "url": "https://www.the-numbers.com/market/1993/top-grossing-movies",
+        "note": "The Numbers gives Dec 17, 1993 as the domestic release date for The Pelican Brief."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-09",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "wmen-pete-sampras-becker",
+        "topic": "sports",
+        "text": "Pete Sampras loses the first set but takes the next three from Boris Becker to win Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1995 results list Pete Sampras as singles champion and Becker as runner-up."
+      },
+      {
+        "event": "albums-celine-dion-the-colour-of-my-love",
+        "topic": "music",
+        "text": "“The Colour of My Love” takes Céline Dion to the top of Britain’s albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Céline Dion at the top of the albums chart on 28 January 1995."
+      },
+      {
+        "event": "theatrical-crimson-tide",
+        "topic": "film",
+        "text": "The thriller Crimson Tide opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives May 12, 1995 as the domestic release date for Crimson Tide."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-10",
+    "year": 2007,
+    "clues": [
+      {
+        "event": "mlb-red-sox-rockies",
+        "topic": "sports",
+        "text": "The Red Sox sweep the Rockies in the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2007 series record lists a 4-0 win for the Red Sox."
+      },
+      {
+        "event": "singles-sean-kingston-beautiful-girls",
+        "topic": "music",
+        "text": "“Beautiful Girls” takes Sean Kingston to the top of Britain’s singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sean Kingston at the top of the singles chart on 08 September 2007."
+      },
+      {
+        "event": "theatrical-the-bourne-ultimatum",
+        "topic": "film",
+        "text": "The Bourne Ultimatum hits the big screen in North America in August.",
+        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
+        "note": "The Numbers gives Aug 3, 2007 as the domestic release date for The Bourne Ultimatum."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-11",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "wmen-richard-krajicek-washington",
+        "topic": "sports",
+        "text": "Richard Krajicek beats MaliVai Washington in the men’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1996 results list Richard Krajicek as singles champion and Washington as runner-up."
+      },
+      {
+        "event": "nobel-wisawa-szymborska-literature-1996",
+        "topic": "books",
+        "text": "Wisława Szymborska wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1996-10-03 names Wisława Szymborska among its laureates."
+      },
+      {
+        "event": "theatrical-twister",
+        "topic": "film",
+        "text": "Twister blows into North American cinemas starring Helen Hunt and Bill Paxton.",
+        "url": "https://www.the-numbers.com/movie/Twister",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 10th, 1996."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-12",
+    "year": 1997,
+    "clues": [
+      {
+        "event": "usmen-patrick-rafter-greg-rusedski",
+        "topic": "sports",
+        "text": "Greg Rusedski loses the men’s singles final to Patrick Rafter at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1997 results list Patrick Rafter as singles champion and Greg Rusedski as runner-up."
+      },
+      {
+        "event": "albums-oasis-be-here-now",
+        "topic": "music",
+        "text": "“Be Here Now” by Oasis tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Oasis at the top of the albums chart on 30 August 1997."
+      },
+      {
+        "event": "theatrical-con-air",
+        "topic": "film",
+        "text": "Nicolas Cage plays Cameron Poe in Con Air, out in North America in June.",
+        "url": "https://www.the-numbers.com/movie/Con-Air",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 6th, 1997."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-13",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "albums-pink-hurts-2b-human",
+        "topic": "music",
+        "text": "“Hurts 2B Human” takes Pink to the top of Britain’s albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Pink at the top of the albums chart on 09 May 2019."
+      },
+      {
+        "event": "super-bowl-new-england-los-angeles-rams-13",
+        "topic": "sports",
+        "text": "The Los Angeles Rams fall to New England in the Super Bowl, 13–3.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 13–3 title game at Mercedes-Benz Stadium (Atlanta) to Feb. 3, 2019."
+      },
+      {
+        "event": "oscar-animation-spider-man-into-the-spider-verse",
+        "topic": "film",
+        "text": "The Academy names Spider-Man: Into the Spider-Verse Best Animated Feature.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2019",
+        "note": "The Academy names Spider-Man: Into the Spider-Verse in its Best Animated Feature winning entry for the 2019 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-14",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "usmen-john-mcenroe-ivan-lendl",
+        "topic": "sports",
+        "text": "Ivan Lendl loses the men’s singles final to John McEnroe at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1984 results list John McEnroe as singles champion and Ivan Lendl as runner-up."
+      },
+      {
+        "event": "theatrical-splash",
+        "topic": "film",
+        "text": "Splash pairs Tom Hanks with Daryl Hannah in its North American release.",
+        "url": "https://www.the-numbers.com/movie/Splash",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 9th, 1984."
+      },
+      {
+        "event": "singles-lionel-richie-hello",
+        "topic": "music",
+        "text": "“Hello” takes Lionel Richie to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lionel Richie at the top of the singles chart on 24 March 1984."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-15",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "wmen-boris-becker-lendl",
+        "topic": "sports",
+        "text": "Boris Becker holds off Ivan Lendl 7–5 in the final set of his Wimbledon victory.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1986 results list Boris Becker as singles champion and Lendl as runner-up."
+      },
+      {
+        "event": "singles-nick-berry-every-loser-wins",
+        "topic": "music",
+        "text": "“Every Loser Wins” by Nick Berry tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Nick Berry at the top of the singles chart on 18 October 1986."
+      },
+      {
+        "event": "theatrical-the-karate-kid-part-ii",
+        "topic": "film",
+        "text": "North American moviegoers get to see The Karate Kid, Part II in June.",
+        "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
+        "note": "The Numbers gives Jun 20, 1986 as the domestic release date for The Karate Kid, Part II."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-16",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "albums-olly-murs-right-place-right-time",
+        "topic": "music",
+        "text": "“Right Place Right Time” by Olly Murs tops the UK albums chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Olly Murs at the top of the albums chart on 08 December 2012."
+      },
+      {
+        "event": "wwomen-serena-williams-agnieszka-radwanska",
+        "topic": "sports",
+        "text": "Serena Williams beats Agnieszka Radwańska in three sets to win Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2012 results list Serena Williams as singles champion and Agnieszka Radwańska as runner-up."
+      },
+      {
+        "event": "theatrical-skyfall",
+        "topic": "film",
+        "text": "Daniel Craig’s James Bond faces Javier Bardem’s Silva as Skyfall opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Skyfall",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 8th, 2012."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-17",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "wwomen-chris-evert-morozova",
+        "topic": "sports",
+        "text": "Chris Evert takes the women’s singles title at Wimbledon against Olga Morozova.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1974 results list Chris Evert as singles champion and Morozova as runner-up."
+      },
+      {
+        "event": "nobel-harry-martinson-literature-1974",
+        "topic": "books",
+        "text": "Harry Martinson shares the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1974-10-03 names Harry Martinson among its laureates."
+      },
+      {
+        "event": "singles-terry-jacks-seasons-in-the-sun",
+        "topic": "music",
+        "text": "“Seasons in the Sun” takes Terry Jacks to the top of Britain’s singles chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Terry Jacks at the top of the singles chart on 06 April 1974."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-18",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "wwomen-martina-navratilova-garrison",
+        "topic": "sports",
+        "text": "Zina Garrison manages just five games against Martina Navratilova in the Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1990 results list Martina Navratilova as singles champion and Garrison as runner-up."
+      },
+      {
+        "event": "singles-englandneworder-world-in-motion",
+        "topic": "music",
+        "text": "England and New Order top the UK singles chart with “World in Motion”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Englandneworder at the top of the singles chart on 09 June 1990."
+      },
+      {
+        "event": "theatrical-days-of-thunder",
+        "topic": "film",
+        "text": "Tom Cruise plays Cole Trickle in Days of Thunder’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Days-of-Thunder-(1990)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 27th, 1990."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-19",
+    "year": 1992,
+    "clues": [
+      {
+        "event": "singles-charles-eddie-would-i-lie-to-you",
+        "topic": "music",
+        "text": "“Would I Lie to You” takes Charles & Eddie to the top of Britain’s singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Charles & Eddie at the top of the singles chart on 21 November 1992."
+      },
+      {
+        "event": "heritage-492",
+        "topic": "heritage",
+        "text": "UNESCO adds Taos Pueblo to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Taos Pueblo in 1992 under site number 492."
+      },
+      {
+        "event": "theatrical-waynes-world",
+        "topic": "film",
+        "text": "The comedy Wayne’s World opens in North American theaters in February.",
+        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
+        "note": "The Numbers gives Feb 14, 1992 as the domestic release date for Wayne’s World."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-20",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "heritage-148",
+        "topic": "heritage",
+        "text": "UNESCO adds Jerusalem’s Old City and its walls to the World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Old City of Jerusalem and its Walls in 1981 under site number 148."
+      },
+      {
+        "event": "pulitzer-a-confederacy-of-dunces",
+        "topic": "books",
+        "text": "John Kennedy Toole wins the fiction Pulitzer for A Confederacy of Dunces.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists A Confederacy of Dunces as its fiction winner for 1981."
+      },
+      {
+        "event": "theatrical-the-fox-and-the-hound",
+        "topic": "film",
+        "text": "The Fox and the Hound hits the big screen in North America in July.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives Jul 10, 1981 as the domestic release date for The Fox and the Hound."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-21",
+    "year": 2015,
+    "clues": [
+      {
+        "event": "albums-years-years-communion",
+        "topic": "music",
+        "text": "“Communion” by Years & Years tops the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Years & Years at the top of the albums chart on 23 July 2015."
+      },
+      {
+        "event": "mlb-royals-mets",
+        "topic": "sports",
+        "text": "The Mets win only once as the Royals take baseball’s championship.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2015 series record lists a 4-1 win for the Royals."
+      },
+      {
+        "event": "oscar-pic-birdman-or-the-unexpected-virtue-of-ignorance",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Birdman or (The Unexpected Virtue of Ignorance).",
+        "url": "https://www.oscars.org/oscars/ceremonies/2015",
+        "note": "The Academy names Birdman or (The Unexpected Virtue of Ignorance) in its Best Picture winning entry for the 2015 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-026-22",
+    "year": 1998,
+    "clues": [
+      {
+        "event": "singles-spice-girls-viva-forever",
+        "topic": "music",
+        "text": "August sees “Viva Forever” by Spice Girls reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Spice Girls at the top of the singles chart on 01 August 1998."
+      },
+      {
+        "event": "mlb-yankees-padres",
+        "topic": "sports",
+        "text": "The Yankees complete a four-game World Series sweep of the Padres.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1998 series record lists a 4-0 win for the Yankees."
+      },
+      {
+        "event": "theatrical-theres-something-about-mary",
+        "topic": "film",
+        "text": "There’s Something About Mary makes its North American theatrical debut in July.",
+        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
+        "note": "The Numbers gives Jul 15, 1998 as the domestic release date for There’s Something About Mary."
+      }
+    ]
+  }
+]

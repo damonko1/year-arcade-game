@@ -53,7 +53,7 @@ function create(mode, ...ids) {
   const game = {
     mode,
     ids,
-    questions: deck(mode === "daily"),
+    questions: deck(mode),
     round: 0,
     start: Date.now() + (ids.length === 2 ? 3000 : 0),
     history: [],

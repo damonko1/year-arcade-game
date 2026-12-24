@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-029-01",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "nobel-patrick-white-literature-1973",
+        "topic": "books",
+        "text": "Patrick White takes the literature Nobel for his epic storytelling.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1973-10-25 names Patrick White among its laureates."
+      },
+      {
+        "event": "oscar-female-butterflies-are-free",
+        "topic": "film",
+        "text": "Eileen Heckart wins the Best Supporting Actress Oscar for Butterflies Are Free.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1973",
+        "note": "The Academy names Butterflies Are Free in its Best Supporting Actress winning entry for the 1973 ceremony."
+      },
+      {
+        "event": "event-dj-kool-herc-plays-a-historic-back-to-school-party-in-t",
+        "topic": "music",
+        "text": "DJ Kool Herc plays a historic back-to-school party in the Bronx.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY places this event on August 11, 1973, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-02",
+    "year": 2010,
+    "clues": [
+      {
+        "event": "steam-super-meat-boy",
+        "topic": "games",
+        "text": "Super Meat Boy launches on Steam in November.",
+        "url": "https://store.steampowered.com/app/40800/",
+        "note": "The Steam store lists Nov 30, 2010 as the release date for Super Meat Boy on this platform."
+      },
+      {
+        "event": "event-betty-white-hosts-saturday-night-live-at-age-88",
+        "topic": "tv",
+        "text": "Betty White hosts Saturday Night Live at age 88.",
+        "url": "https://www.history.com/a-year-in-history/2010",
+        "note": "HISTORY places this event on May 8, 2010, in its calendar for that year."
+      },
+      {
+        "event": "event-a-devastating-january-earthquake-strikes-haiti",
+        "topic": "world",
+        "text": "A devastating January earthquake strikes Haiti.",
+        "url": "https://www.history.com/a-year-in-history/2010",
+        "note": "HISTORY places this event on January 12, 2010, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-03",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "ucl-liverpool-1977",
+        "topic": "sports",
+        "text": "Liverpool lifts the European Cup trophy with a 3–1 win over Borussia Mönchengladbach.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1976–77 row lists Liverpool as champion over Borussia Mönchengladbach, score 3–1."
+      },
+      {
+        "event": "singles-manhattan-transfer-chanson-damour",
+        "topic": "music",
+        "text": "The Manhattan Transfer tops the UK singles chart with “Chanson d’Amour”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Manhattan Transfer at the top of the singles chart on 12 March 1977."
+      },
+      {
+        "event": "oscar-support-all-the-presidents-men",
+        "topic": "film",
+        "text": "Jason Robards wins the Best Supporting Actor Oscar for All the President’s Men.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1977",
+        "note": "The Academy names All the President’s Men in its Best Supporting Actor winning entry for the 1977 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-04",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "nobel-physics-2002",
+        "topic": "science",
+        "text": "The discovery of cosmic X-ray sources earns Nobel recognition in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2002-10-08 prize citation for Physics credits the discovery of cosmic X-ray sources."
+      },
+      {
+        "event": "event-the-ioc-awards-a-second-gold-medal-in-the-olympic-pairs",
+        "topic": "sports",
+        "text": "The IOC awards a second gold medal in the Olympic pairs skating controversy.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "HISTORY places this event on February 15, 2002, in its calendar for that year."
+      },
+      {
+        "event": "event-kelly-clarkson-wins-the-first-season-of-american-idol",
+        "topic": "tv",
+        "text": "Kelly Clarkson wins the first season of American Idol.",
+        "url": "https://www.history.com/a-year-in-history/2002",
+        "note": "HISTORY places this event on September 4, 2002, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-05",
+    "year": 2013,
+    "clues": [
+      {
+        "event": "singles-storm-queen-look-right-through",
+        "topic": "music",
+        "text": "“Look Right Through” takes Storm Queen to the top of Britain’s singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Storm Queen at the top of the singles chart on 16 November 2013."
+      },
+      {
+        "event": "event-prince-william-and-kate-middleton-welcome-their-first-c",
+        "topic": "life",
+        "text": "Prince William and Kate Middleton welcome their first child, George.",
+        "url": "https://www.history.com/a-year-in-history/2013",
+        "note": "HISTORY places this event on July 22, 2013, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-fast-and-furious-6",
+        "topic": "film",
+        "text": "Fast & Furious 6 opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
+        "note": "The Numbers gives May 24, 2013 as the domestic release date for Fast and Furious 6."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-06",
+    "year": 1960,
+    "clues": [
+      {
+        "event": "event-cbs-premieres-the-tv-series-route-66",
+        "topic": "tv",
+        "text": "CBS premieres the TV series Route 66.",
+        "url": "https://www.history.com/a-year-in-history/1960",
+        "note": "HISTORY places this event on October 7, 1960, in its calendar for that year."
+      },
+      {
+        "event": "singles-lonnie-donegan-my-old-mans-a-dustman",
+        "topic": "music",
+        "text": "“My Old Man’s a Dustman” takes Lonnie Donegan to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lonnie Donegan at the top of the singles chart on 31 March 1960."
+      },
+      {
+        "event": "event-project-ozma-begins-listening-for-signs-of-extraterrest",
+        "topic": "science",
+        "text": "Project Ozma begins listening for signs of extraterrestrial life.",
+        "url": "https://www.history.com/a-year-in-history/1960",
+        "note": "HISTORY places this event on April 12, 1960, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-07",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "theatrical-jaws-3-d",
+        "topic": "film",
+        "text": "Jaws 3-D comes to North American theaters with Dennis Quaid playing Mike Brody.",
+        "url": "https://www.the-numbers.com/movie/Jaws-3-D-(1983)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 22nd, 1983."
+      },
+      {
+        "event": "singles-k-c-the-sunshine-band-give-it-up",
+        "topic": "music",
+        "text": "“Give It Up” by KC & the Sunshine Band tops the UK singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists KC & the Sunshine Band at the top of the singles chart on 13 August 1983."
+      },
+      {
+        "event": "event-vanessa-williams-becomes-the-first-black-woman-to-win-m",
+        "topic": "life",
+        "text": "Vanessa Williams becomes the first Black woman to win Miss America.",
+        "url": "https://www.history.com/a-year-in-history/1983",
+        "note": "HISTORY places this event on September 17, 1983, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-08",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "singles-10-c-c-im-not-in-love",
+        "topic": "music",
+        "text": "10cc tops the UK singles chart with “I’m Not in Love”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists 10 C.C. at the top of the singles chart on 28 June 1975."
+      },
+      {
+        "event": "event-sonny-and-cher-finalize-their-divorce",
+        "topic": "life",
+        "text": "Sonny and Cher finalize their divorce.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "HISTORY places this event on June 26, 1975, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actress-alice-doesnt-live-here-anymore",
+        "topic": "film",
+        "text": "Ellen Burstyn wins the Best Actress Oscar for Alice Doesn’t Live Here Anymore.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1975",
+        "note": "The Academy names Alice Doesn’t Live Here Anymore in its Best Actress winning entry for the 1975 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-09",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "event-jeff-bezos-founds-amazon",
+        "topic": "business",
+        "text": "Jeff Bezos founds Amazon.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on July 5, 1994, in its calendar for that year."
+      },
+      {
+        "event": "event-o-j-simpson-leads-police-on-a-slow-chase-through-the-lo",
+        "topic": "life",
+        "text": "O. J. Simpson leads police on a slow chase through the Los Angeles area.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on June 17, 1994, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-the-santa-clause",
+        "topic": "film",
+        "text": "Tim Allen plays Scott Calvin when The Santa Clause opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Santa-Clause-The-(1994)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on November 11th, 1994."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-10",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "singles-ariana-grande-7-rings",
+        "topic": "music",
+        "text": "“7 Rings” by Ariana Grande reaches No. 1 on the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ariana Grande at the top of the singles chart on 31 January 2019."
+      },
+      {
+        "event": "steam-destiny-2",
+        "topic": "games",
+        "text": "Steam adds Destiny 2 to its October releases.",
+        "url": "https://store.steampowered.com/app/1085660/",
+        "note": "The Steam store lists Oct 1, 2019 as the release date for Destiny 2 on this platform."
+      },
+      {
+        "event": "oscar-pic-green-book",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Green Book.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2019",
+        "note": "The Academy names Green Book in its Best Picture winning entry for the 2019 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-11",
+    "year": 1969,
+    "clues": [
+      {
+        "event": "fifa-gianni-rivera-1969",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Gianni Rivera.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Gianni Rivera with the 1969 award."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-1969",
+        "topic": "science",
+        "text": "The Nobel Prize in Medicine honors research into how viruses replicate.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1969-10-16 prize citation for Physiology or Medicine credits research into how viruses replicate."
+      },
+      {
+        "event": "singles-archies-sugar-sugar",
+        "topic": "music",
+        "text": "The Archies take “Sugar, Sugar” to the top of the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Archies at the top of the singles chart on 25 October 1969."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-12",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-the-xx-i-see-you",
+        "topic": "music",
+        "text": "The xx land a UK No. 1 album with “I See You” in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The xx at the top of the albums chart on 26 January 2017."
+      },
+      {
+        "event": "steam-a-hat-in-time",
+        "topic": "games",
+        "text": "A Hat in Time launches on Steam in October.",
+        "url": "https://store.steampowered.com/app/253230/",
+        "note": "The Steam store lists Oct 5, 2017 as the release date for A Hat in Time on this platform."
+      },
+      {
+        "event": "theatrical-cars-3",
+        "topic": "film",
+        "text": "Owen Wilson voices Lightning McQueen again as Cars 3 opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Cars-3",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 16th, 2017."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-13",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "singles-lena-martell-one-day-at-a-time",
+        "topic": "music",
+        "text": "“One Day at a Time” by Lena Martell reaches No. 1 on the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lena Martell at the top of the singles chart on 27 October 1979."
+      },
+      {
+        "event": "cricket-the-west-indies-1979",
+        "topic": "sports",
+        "text": "England finishes runner-up to the West Indies at the men’s Cricket World Cup.",
+        "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
+        "note": "The 1979 standings name The West Indies as champion and England as runner-up."
+      },
+      {
+        "event": "event-judy-chicago-unveils-the-dinner-party-in-san-francisco",
+        "topic": "art",
+        "text": "Judy Chicago unveils The Dinner Party in San Francisco.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY places this event on March 14, 1979, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-14",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "theatrical-full-metal-jacket",
+        "topic": "film",
+        "text": "North American moviegoers get to see Full Metal Jacket in June.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Jun 26, 1987 as the domestic release date for Full Metal Jacket."
+      },
+      {
+        "event": "singles-ferry-aid-let-it-be",
+        "topic": "music",
+        "text": "April sees “Let It Be” by Ferry Aid reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ferry Aid at the top of the singles chart on 04 April 1987."
+      },
+      {
+        "event": "event-rescuers-pull-baby-jessica-from-a-well",
+        "topic": "life",
+        "text": "Rescuers pull Baby Jessica from a well.",
+        "url": "https://www.history.com/a-year-in-history/1987",
+        "note": "HISTORY places this event on October 16, 1987, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-15",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "singles-joe-dolce-music-theatre-shaddap-you-face",
+        "topic": "music",
+        "text": "“Shaddap You Face” by Joe Dolce Music Theatre reaches No. 1 on the UK singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Joe Dolce Music Theatre at the top of the singles chart on 21 February 1981."
+      },
+      {
+        "event": "event-walter-cronkite-leaves-the-anchor-desk-at-cbs-evening-n",
+        "topic": "tv",
+        "text": "Walter Cronkite leaves the anchor desk at CBS Evening News.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on March 6, 1981, in its calendar for that year."
+      },
+      {
+        "event": "event-iran-releases-52-american-hostages-as-reagan-takes-offi",
+        "topic": "world",
+        "text": "Iran releases 52 American hostages as Reagan takes office.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on January 20, 1981, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-16",
+    "year": 1991,
+    "clues": [
+      {
+        "event": "singles-vic-reeves-the-wonder-stuff-dizzy",
+        "topic": "music",
+        "text": "“Dizzy” by Vic Reeves & the Wonder Stuff tops the UK singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Vic Reeves & the Wonder Stuff at the top of the singles chart on 09 November 1991."
+      },
+      {
+        "event": "theatrical-the-fisher-king",
+        "topic": "film",
+        "text": "The Fisher King hits the big screen in North America in September.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Sep 20, 1991 as the domestic release date for The Fisher King."
+      },
+      {
+        "event": "event-magic-johnson-announces-he-has-hiv",
+        "topic": "sports",
+        "text": "Magic Johnson announces he has HIV.",
+        "url": "https://www.history.com/a-year-in-history/1991",
+        "note": "HISTORY places this event on November 7, 1991, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-17",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "event-oprah-winfreys-talk-show-goes-national-in-the-us",
+        "topic": "tv",
+        "text": "Oprah Winfrey’s talk show goes national in the US.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY places this event on September 8, 1986, in its calendar for that year."
+      },
+      {
+        "event": "event-mike-tyson-becomes-boxings-youngest-heavyweight-champio",
+        "topic": "sports",
+        "text": "Mike Tyson becomes boxing’s youngest heavyweight champion.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY places this event on November 22, 1986, in its calendar for that year."
+      },
+      {
+        "event": "event-the-space-shuttle-challenger-breaks-apart-shortly-after",
+        "topic": "exploration",
+        "text": "The space shuttle Challenger breaks apart shortly after launch.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY places this event on January 28, 1986, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-18",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "event-hillary-clinton-wins-her-first-us-senate-election",
+        "topic": "world",
+        "text": "Hillary Clinton wins her first US Senate election.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "HISTORY places this event on November 7, 2000, in its calendar for that year."
+      },
+      {
+        "event": "event-the-international-space-station-welcomes-its-first-resi",
+        "topic": "exploration",
+        "text": "The International Space Station welcomes its first resident crew.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "HISTORY places this event on November 2, 2000, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-the-perfect-storm",
+        "topic": "film",
+        "text": "The Perfect Storm makes its North American theatrical debut in June.",
+        "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
+        "note": "The Numbers gives Jun 30, 2000 as the domestic release date for The Perfect Storm."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-19",
+    "year": 1980,
+    "clues": [
+      {
+        "event": "event-polands-government-signs-an-accord-with-gdansk-shipyard",
+        "topic": "world",
+        "text": "Poland’s government signs an accord with Gdańsk shipyard workers.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on August 31, 1980, in its calendar for that year."
+      },
+      {
+        "event": "event-3m-starts-selling-post-it-notes",
+        "topic": "life",
+        "text": "3M starts selling Post-it Notes.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on April 6, 1980, in its calendar for that year."
+      },
+      {
+        "event": "event-cnn-goes-on-the-air",
+        "topic": "tv",
+        "text": "CNN goes on the air.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on June 1, 1980, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-20",
+    "year": 1988,
+    "clues": [
+      {
+        "event": "emmy-thirtysomething",
+        "topic": "tv",
+        "text": "L.A. Law loses the Emmy for outstanding drama series to thirtysomething.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1988/outstanding-drama-series",
+        "note": "The Television Academy lists Thirtysomething as the 1988 winner in the drama series category alongside the network and fellow nominees."
+      },
+      {
+        "event": "event-greg-louganis-wins-olympic-gold-a-day-after-injuring-hi",
+        "topic": "sports",
+        "text": "Greg Louganis wins Olympic gold a day after injuring his head.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "HISTORY places this event on September 20, 1988, in its calendar for that year."
+      },
+      {
+        "event": "event-pan-am-flight-103-explodes-over-scotland",
+        "topic": "world",
+        "text": "Pan Am Flight 103 explodes over Scotland.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "HISTORY places this event on December 21, 1988, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-21",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "singles-kesha-we-r-who-we-r",
+        "topic": "music",
+        "text": "February sees “We R Who We R” by Kesha reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kesha at the top of the singles chart on 05 February 2011."
+      },
+      {
+        "event": "event-occupy-wall-street-begins-in-new-york",
+        "topic": "world",
+        "text": "Occupy Wall Street begins in New York.",
+        "url": "https://www.history.com/a-year-in-history/2011",
+        "note": "HISTORY places this event on September 17, 2011, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-cars-2",
+        "topic": "film",
+        "text": "Cars 2 races into North American theaters with Owen Wilson as Lightning McQueen.",
+        "url": "https://www.the-numbers.com/movie/Cars-2",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 24th, 2011."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-22",
+    "year": 1970,
+    "clues": [
+      {
+        "event": "singles-matthews-southern-comfort-woodstock",
+        "topic": "music",
+        "text": "“Woodstock” by Matthew’s Southern Comfort climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Matthew’s Southern Comfort at the top of the singles chart on 31 October 1970."
+      },
+      {
+        "event": "fifa-gerd-muller-1970",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Gerd Müller.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Gerd Müller with the 1970 award."
+      },
+      {
+        "event": "event-richard-nixon-meets-antiwar-protesters-at-the-lincoln-m",
+        "topic": "world",
+        "text": "Richard Nixon meets antiwar protesters at the Lincoln Memorial.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "HISTORY places this event on May 9, 1970, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-23",
+    "year": 1962,
+    "clues": [
+      {
+        "event": "nobel-john-steinbeck-literature-1962",
+        "topic": "books",
+        "text": "The Nobel Prize in Literature honors John Steinbeck’s blend of humor and social insight.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1962-10-05 names John Steinbeck among its laureates."
+      },
+      {
+        "event": "fifa-josef-masopust-1962",
+        "topic": "sports",
+        "text": "Josef Masopust takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Josef Masopust with the 1962 award."
+      },
+      {
+        "event": "singles-tornados-telstar",
+        "topic": "music",
+        "text": "The Tornados reach No. 1 in Britain with the single “Telstar”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tornados at the top of the singles chart on 04 October 1962."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-24",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "theatrical-malice",
+        "topic": "film",
+        "text": "Alec Baldwin and Nicole Kidman star in Malice, out in North America in October.",
+        "url": "https://www.the-numbers.com/movie/Malice-(1993)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on October 1st, 1993."
+      },
+      {
+        "event": "event-fleetwood-mac-reunites-to-play-dont-stop-for-bill-clint",
+        "topic": "music",
+        "text": "Fleetwood Mac reunites to play “Don’t Stop” for Bill Clinton’s inauguration.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "HISTORY places this event on January 19, 1993, in its calendar for that year."
+      },
+      {
+        "event": "event-the-european-union-officially-comes-into-being",
+        "topic": "world",
+        "text": "The European Union officially comes into being.",
+        "url": "https://www.history.com/a-year-in-history/1993",
+        "note": "HISTORY places this event on November 1, 1993, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-25",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "event-channel-tunnel-crews-break-through-the-rock-beneath-the",
+        "topic": "tech",
+        "text": "Channel Tunnel crews break through the rock beneath the English Channel.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on December 1, 1990, in its calendar for that year."
+      },
+      {
+        "event": "event-law-order-makes-its-tv-debut",
+        "topic": "tv",
+        "text": "Law & Order makes its TV debut.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on September 13, 1990, in its calendar for that year."
+      },
+      {
+        "event": "event-iraq-invades-kuwait",
+        "topic": "world",
+        "text": "Iraq invades Kuwait.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on August 2, 1990, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-029-26",
+    "year": 1963,
+    "clues": [
+      {
+        "event": "ucl-ac-milan-1963",
+        "topic": "sports",
+        "text": "AC Milan edges Benfica by a goal to win the European Cup 2–1.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1962–63 row lists AC Milan as champion over Benfica, score 2–1."
+      },
+      {
+        "event": "singles-billy-j-kramer-the-dakotas-bad-to-me",
+        "topic": "music",
+        "text": "“Bad to Me” takes Billy J. Kramer & the Dakotas to the top of Britain’s singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Billy J. Kramer & the Dakotas at the top of the singles chart on 22 August 1963."
+      },
+      {
+        "event": "event-the-original-us-clean-air-act-becomes-law",
+        "topic": "world",
+        "text": "The original US Clean Air Act becomes law.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY places this event on December 17, 1963, in its calendar for that year."
+      }
+    ]
+  }
+]

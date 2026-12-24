@@ -1,0 +1,704 @@
+[
+  {
+    "id": "rb-037-01",
+    "year": 2024,
+    "clues": [
+      {
+        "event": "albums-the-cure-songs-of-a-lost-world",
+        "topic": "music",
+        "text": "“Songs of a Lost World” takes The Cure to the top of Britain’s albums chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Cure at the top of the albums chart on 14 November 2024."
+      },
+      {
+        "event": "nobel-chemistry-2024",
+        "topic": "science",
+        "text": "The Chemistry Nobel honors work on predicting protein structures.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2024-10-09 prize citation for Chemistry credits predicting protein structures."
+      },
+      {
+        "event": "theatrical-dune-part-two",
+        "topic": "film",
+        "text": "North American moviegoers get to see Dune: Part Two in March.",
+        "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
+        "note": "The Numbers gives Mar 1, 2024 as the domestic release date for Dune: Part Two."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-02",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "albums-stereophonics-kind",
+        "topic": "music",
+        "text": "“Kind” takes Stereophonics to the top of Britain’s albums chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Stereophonics at the top of the albums chart on 07 November 2019."
+      },
+      {
+        "event": "rugby-south-africa-2019",
+        "topic": "sports",
+        "text": "England loses the men’s Rugby World Cup final to South Africa by 20 points.",
+        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
+        "note": "The 2019 final lists South Africa as the winner by 32–12 over England."
+      },
+      {
+        "event": "oscar-actress-the-favourite",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Olivia Colman for The Favourite.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2019",
+        "note": "The Academy names The Favourite in its Best Actress winning entry for the 2019 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-03",
+    "year": 2004,
+    "clues": [
+      {
+        "event": "singles-brian-mcfadden-real-to-me",
+        "topic": "music",
+        "text": "“Real to Me” by Brian McFadden tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Brian McFadden at the top of the singles chart on 18 September 2004."
+      },
+      {
+        "event": "fifa-andriy-shevchenko-2004",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Andriy Shevchenko.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Andriy Shevchenko with the 2004 award."
+      },
+      {
+        "event": "oscar-pic-the-lord-of-the-rings-the-return-of-the-king",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to The Lord of the Rings: The Return of the King.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2004",
+        "note": "The Academy names The Lord of the Rings: The Return of the King in its Best Picture winning entry for the 2004 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-04",
+    "year": 2022,
+    "clues": [
+      {
+        "event": "albums-jamie-t-the-theory-of-whatever",
+        "topic": "music",
+        "text": "“The Theory of Whatever” by Jamie T tops the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jamie T at the top of the albums chart on 04 August 2022."
+      },
+      {
+        "event": "nobel-physics-2022",
+        "topic": "science",
+        "text": "The Nobel Prize in Physics honors experiments with entangled photons.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2022-10-04 prize citation for Physics credits experiments with entangled photons."
+      },
+      {
+        "event": "oscar-actress-the-eyes-of-tammy-faye",
+        "topic": "film",
+        "text": "The Eyes of Tammy Faye earns Jessica Chastain the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2022",
+        "note": "The Academy names The Eyes of Tammy Faye in its Best Actress winning entry for the 2022 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-05",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "event-jennifer-aniston-marries-brad-pitt",
+        "topic": "life",
+        "text": "Jennifer Aniston marries Brad Pitt.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "HISTORY places this event on July 29, 2000, in its calendar for that year."
+      },
+      {
+        "event": "singles-bob-the-builder-can-we-fix-it",
+        "topic": "music",
+        "text": "“Can We Fix It?” takes Bob the Builder to the top of Britain’s singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Bob the Builder at the top of the singles chart on 23 December 2000."
+      },
+      {
+        "event": "oscar-actress-boys-dont-cry",
+        "topic": "film",
+        "text": "Hilary Swank takes Best Actress at the Oscars for Boys Don’t Cry.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2000",
+        "note": "The Academy names Boys Don’t Cry in its Best Actress winning entry for the 2000 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-06",
+    "year": 2018,
+    "clues": [
+      {
+        "event": "albums-jess-glynne-always-in-between",
+        "topic": "music",
+        "text": "“Always in Between” by Jess Glynne reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Jess Glynne at the top of the albums chart on 25 October 2018."
+      },
+      {
+        "event": "fifa-luka-modric-2018",
+        "topic": "sports",
+        "text": "Luka Modrić takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Luka Modrić with the 2018 award."
+      },
+      {
+        "event": "theatrical-mamma-mia-here-we-go-again",
+        "topic": "film",
+        "text": "The musical Mamma Mia! Here We Go Again opens in North America in July.",
+        "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
+        "note": "The Numbers gives Jul 20, 2018 as the domestic release date for Mamma Mia: Here We Go Again!."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-07",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "singles-chaka-khan-i-feel-for-you",
+        "topic": "music",
+        "text": "November sees “I Feel for You” by Chaka Khan reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Chaka Khan at the top of the singles chart on 10 November 1984."
+      },
+      {
+        "event": "ucl-liverpool-1984",
+        "topic": "sports",
+        "text": "Liverpool beats Roma on penalties in the European Cup final.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1983–84 row lists Liverpool as champion over Roma, score 1–1 (4–2)."
+      },
+      {
+        "event": "theatrical-the-terminator",
+        "topic": "film",
+        "text": "Orion Pictures releases The Terminator in North America just before Halloween.",
+        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
+        "note": "The Numbers gives Oct 26, 1984 as the domestic release date for The Terminator."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-08",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "singles-take-that-never-forget",
+        "topic": "music",
+        "text": "“Never Forget” takes Take That to the top of Britain’s singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Take That at the top of the singles chart on 05 August 1995."
+      },
+      {
+        "event": "event-a-us-space-shuttle-docks-with-a-russian-space-station",
+        "topic": "exploration",
+        "text": "A US space shuttle docks with a Russian space station.",
+        "url": "https://www.history.com/a-year-in-history/1995",
+        "note": "HISTORY places this event on June 29, 1995, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-pocahontas",
+        "topic": "film",
+        "text": "Disney starts the North American theatrical run of Pocahontas on June 10.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Jun 10, 1995 as the domestic release date for Pocahontas."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-09",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "singles-michael-ball-captain-tom-moore-youll-never-walk-alone",
+        "topic": "music",
+        "text": "Michael Ball and Captain Tom Moore top the UK chart with “You’ll Never Walk Alone”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Michael Ball & Captain Tom Moore at the top of the singles chart on 30 April 2020."
+      },
+      {
+        "event": "theatrical-the-gentlemen",
+        "topic": "film",
+        "text": "The Gentlemen arrives in North American cinemas in January.",
+        "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
+        "note": "The Numbers gives Jan 24, 2020 as the domestic release date for The Gentlemen."
+      },
+      {
+        "event": "steam-hades",
+        "topic": "games",
+        "text": "Hades reaches its full Steam release on September 17.",
+        "url": "https://store.steampowered.com/app/1145360/",
+        "note": "The Steam store lists Sep 17, 2020 as the release date for Hades on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-10",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "singles-queen-david-bowie-under-pressure",
+        "topic": "music",
+        "text": "“Under Pressure” by Queen & David Bowie tops the UK singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Queen & David Bowie at the top of the singles chart on 21 November 1981."
+      },
+      {
+        "event": "theatrical-time-bandits",
+        "topic": "film",
+        "text": "Time Bandits opens in North America through Avco Embassy in November.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives Nov 6, 1981 as the domestic release date for Time Bandits."
+      },
+      {
+        "event": "event-the-first-us-baby-conceived-through-ivf-is-born",
+        "topic": "science",
+        "text": "The first US baby conceived through IVF is born.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on December 28, 1981, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-11",
+    "year": 2010,
+    "clues": [
+      {
+        "event": "singles-scouting-for-girls-this-aint-a-love-song",
+        "topic": "music",
+        "text": "“This Ain’t a Love Song” takes Scouting for Girls to the top of Britain’s singles chart in April.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Scouting for Girls at the top of the singles chart on 10 April 2010."
+      },
+      {
+        "event": "ucl-inter-milan-2010",
+        "topic": "sports",
+        "text": "Bayern Munich loses the Champions League final 2–0 to Inter Milan.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2009–10 row lists Inter Milan as champion over Bayern Munich, score 2–0."
+      },
+      {
+        "event": "theatrical-grown-ups",
+        "topic": "film",
+        "text": "Sony’s comedy Grown Ups reaches North American audiences on June 25.",
+        "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
+        "note": "The Numbers gives Jun 25, 2010 as the domestic release date for Grown Ups."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-12",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "singles-lady-gaga-poker-face",
+        "topic": "music",
+        "text": "“Poker Face” takes Lady Gaga to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Lady Gaga at the top of the singles chart on 28 March 2009."
+      },
+      {
+        "event": "f1-jenson-button-2009",
+        "topic": "sports",
+        "text": "Jenson Button wins the drivers’ title for Brawn with 95 Formula One points.",
+        "url": "https://www.formula1.com/en/results/2009/drivers",
+        "note": "Formula 1 ranks Jenson Button first with 95 points in the 2009 drivers’ table."
+      },
+      {
+        "event": "oscar-actress-the-reader",
+        "topic": "film",
+        "text": "Kate Winslet wins the Best Actress Oscar for The Reader.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2009",
+        "note": "The Academy names The Reader in its Best Actress winning entry for the 2009 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-13",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "albums-beyonce-dangerously-in-love",
+        "topic": "music",
+        "text": "“Dangerously in Love” by Beyoncé reaches No. 1 on the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Beyoncé at the top of the albums chart on 05 July 2003."
+      },
+      {
+        "event": "event-a-massive-august-blackout-hits-the-northeastern-united",
+        "topic": "life",
+        "text": "A massive August blackout hits the northeastern United States.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY places this event on August 14, 2003, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actor-the-pianist",
+        "topic": "film",
+        "text": "Adrien Brody wins the Best Actor Oscar for The Pianist.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2003",
+        "note": "The Academy names The Pianist in its Best Actor winning entry for the 2003 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-14",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "heritage-83",
+        "topic": "heritage",
+        "text": "UNESCO recognizes the palace and park of Versailles as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Palace and Park of Versailles in 1979 under site number 83."
+      },
+      {
+        "event": "f1-jody-scheckter-1979",
+        "topic": "sports",
+        "text": "Jody Scheckter tops Formula One’s final drivers’ standings on 51 points.",
+        "url": "https://www.formula1.com/en/results/1979/drivers",
+        "note": "Formula 1 ranks Jody Scheckter first with 51 points in the 1979 drivers’ table."
+      },
+      {
+        "event": "albums-blondie-parallel-lines",
+        "topic": "music",
+        "text": "“Parallel Lines” takes Blondie to the top of Britain’s albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Blondie at the top of the albums chart on 17 February 1979."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-15",
+    "year": 1996,
+    "clues": [
+      {
+        "event": "singles-gary-barlow-forever-love",
+        "topic": "music",
+        "text": "“Forever Love” by Gary Barlow reaches No. 1 on the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Gary Barlow at the top of the singles chart on 20 July 1996."
+      },
+      {
+        "event": "event-oprah-winfrey-launches-her-book-club",
+        "topic": "books",
+        "text": "Oprah Winfrey launches her book club.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "HISTORY places this event on September 17, 1996, in its calendar for that year."
+      },
+      {
+        "event": "oscar-actor-leaving-las-vegas",
+        "topic": "film",
+        "text": "Leaving Las Vegas earns Nicolas Cage the Oscar for Best Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1996",
+        "note": "The Academy names Leaving Las Vegas in its Best Actor winning entry for the 1996 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-16",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "singles-prince-the-most-beautiful-girl-in-the-world",
+        "topic": "music",
+        "text": "“The Most Beautiful Girl in the World” by Prince climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Prince at the top of the singles chart on 23 April 1994."
+      },
+      {
+        "event": "fifa-hristo-stoichkov-1994",
+        "topic": "sports",
+        "text": "Hristo Stoichkov takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Hristo Stoichkov with the 1994 award."
+      },
+      {
+        "event": "theatrical-the-client",
+        "topic": "film",
+        "text": "Warner Bros. releases the thriller The Client in North America on July 20.",
+        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
+        "note": "The Numbers gives Jul 20, 1994 as the domestic release date for The Client."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-17",
+    "year": 1984,
+    "clues": [
+      {
+        "event": "oscar-female-the-year-of-living-dangerously",
+        "topic": "film",
+        "text": "Linda Hunt takes Best Supporting Actress at the Oscars for The Year of Living Dangerously.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1984",
+        "note": "The Academy names The Year of Living Dangerously in its Best Supporting Actress winning entry for the 1984 ceremony."
+      },
+      {
+        "event": "event-the-makers-of-hot-pockets-register-the-sandwich-tradema",
+        "topic": "business",
+        "text": "The makers of Hot Pockets register the sandwich trademark.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on March 27, 1984, in its calendar for that year."
+      },
+      {
+        "event": "singles-nena-99-red-balloons",
+        "topic": "music",
+        "text": "“99 Red Balloons” by Nena hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Nena at the top of the singles chart on 03 March 1984."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-18",
+    "year": 2009,
+    "clues": [
+      {
+        "event": "albums-arctic-monkeys-humbug",
+        "topic": "music",
+        "text": "September sees “Humbug” by Arctic Monkeys reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Arctic Monkeys at the top of the albums chart on 05 September 2009."
+      },
+      {
+        "event": "theatrical-g-force",
+        "topic": "film",
+        "text": "Disney brings the adventure G-Force to North American cinemas in July.",
+        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
+        "note": "The Numbers gives Jul 24, 2009 as the domestic release date for G-Force."
+      },
+      {
+        "event": "ucl-barcelona-2009",
+        "topic": "sports",
+        "text": "Barcelona keeps Manchester United scoreless in a 2–0 Champions League title win.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 2008–09 row lists Barcelona as champion over Manchester United, score 2–0."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-19",
+    "year": 2006,
+    "clues": [
+      {
+        "event": "albums-razorlight-razorlight",
+        "topic": "music",
+        "text": "July sees “Razorlight” by Razorlight reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Razorlight at the top of the albums chart on 29 July 2006."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-2006",
+        "topic": "science",
+        "text": "The discovery of RNA interference earns Nobel recognition in Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2006-10-02 prize citation for Physiology or Medicine credits the discovery of RNA interference."
+      },
+      {
+        "event": "event-katie-couric-takes-over-as-anchor-of-cbs-evening-news",
+        "topic": "tv",
+        "text": "Katie Couric takes over as anchor of CBS Evening News.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "HISTORY places this event on September 5, 2006, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-20",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "singles-nicole-scherzinger-dont-hold-your-breath",
+        "topic": "music",
+        "text": "“Don’t Hold Your Breath” by Nicole Scherzinger tops the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Nicole Scherzinger at the top of the singles chart on 26 March 2011."
+      },
+      {
+        "event": "theatrical-x-men-first-class",
+        "topic": "film",
+        "text": "X-Men: First Class opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
+        "note": "The Numbers gives Jun 3, 2011 as the domestic release date for X-Men: First Class."
+      },
+      {
+        "event": "steam-terraria",
+        "topic": "games",
+        "text": "Terraria debuts on Steam in mid-May.",
+        "url": "https://store.steampowered.com/app/105600/",
+        "note": "The Steam store lists May 16, 2011 as the release date for Terraria on this platform."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-21",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "event-john-mcenroe-gets-disqualified-from-the-australian-open",
+        "topic": "sports",
+        "text": "John McEnroe gets disqualified from the Australian Open.",
+        "url": "https://www.history.com/a-year-in-history/1990",
+        "note": "HISTORY places this event on January 21, 1990, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-kindergarten-cop",
+        "topic": "film",
+        "text": "Kindergarten Cop arrives in North American cinemas in December.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives Dec 21, 1990 as the domestic release date for Kindergarten Cop."
+      },
+      {
+        "event": "singles-vanilla-ice-ice-ice-baby",
+        "topic": "music",
+        "text": "December sees “Ice Ice Baby” by Vanilla Ice reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Vanilla Ice at the top of the singles chart on 01 December 1990."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-22",
+    "year": 2003,
+    "clues": [
+      {
+        "event": "albums-white-stripes-elephant",
+        "topic": "music",
+        "text": "“Elephant” by the White Stripes hits No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists White Stripes at the top of the albums chart on 12 April 2003."
+      },
+      {
+        "event": "theatrical-american-wedding",
+        "topic": "film",
+        "text": "American Wedding kicks off August for Universal in North American theaters.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives Aug 1, 2003 as the domestic release date for American Wedding."
+      },
+      {
+        "event": "event-us-forces-capture-saddam-hussein",
+        "topic": "world",
+        "text": "US forces capture Saddam Hussein.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY places this event on December 13, 2003, in its calendar for that year."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-23",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-elbow-little-fictions",
+        "topic": "music",
+        "text": "“Little Fictions” takes Elbow to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Elbow at the top of the albums chart on 16 February 2017."
+      },
+      {
+        "event": "nobel-physiology-or-medicine-2017",
+        "topic": "science",
+        "text": "The Nobel Prize in Medicine honors the workings of the body clock.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 2017-10-02 prize citation for Physiology or Medicine credits the workings of the body clock."
+      },
+      {
+        "event": "theatrical-justice-league",
+        "topic": "film",
+        "text": "November brings Justice League to the North American box office.",
+        "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
+        "note": "The Numbers gives Nov 17, 2017 as the domestic release date for Justice League."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-24",
+    "year": 2019,
+    "clues": [
+      {
+        "event": "singles-stormzy-vossi-bop",
+        "topic": "music",
+        "text": "May sees “Vossi Bop” by Stormzy reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Stormzy at the top of the singles chart on 09 May 2019."
+      },
+      {
+        "event": "steam-slay-the-spire",
+        "topic": "games",
+        "text": "Slay the Spire gets its full release on Steam in January.",
+        "url": "https://store.steampowered.com/app/646570/",
+        "note": "The Steam store lists Jan 23, 2019 as the release date for Slay the Spire on this platform."
+      },
+      {
+        "event": "theatrical-godzilla-king-of-the-monsters",
+        "topic": "film",
+        "text": "The action film Godzilla: King of the Monsters opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
+        "note": "The Numbers gives May 31, 2019 as the domestic release date for Godzilla: King of the Monsters."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-25",
+    "year": 2001,
+    "clues": [
+      {
+        "event": "theatrical-dr-dolittle-2",
+        "topic": "film",
+        "text": "Fox opens Dr. Dolittle 2 in North American cinemas on June 22.",
+        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
+        "note": "The Numbers gives Jun 22, 2001 as the domestic release date for Dr. Dolittle 2."
+      },
+      {
+        "event": "singles-afroman-because-i-got-high",
+        "topic": "music",
+        "text": "“Because I Got High” by Afroman reaches No. 1 on the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Afroman at the top of the singles chart on 27 October 2001."
+      },
+      {
+        "event": "fifa-michael-owen-2001",
+        "topic": "sports",
+        "text": "Michael Owen takes home the men’s Ballon d’Or.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Michael Owen with the 2001 award."
+      }
+    ]
+  },
+  {
+    "id": "rb-037-26",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "singles-westlife-my-love",
+        "topic": "music",
+        "text": "“My Love” takes Westlife to the top of Britain’s singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Westlife at the top of the singles chart on 11 November 2000."
+      },
+      {
+        "event": "event-russias-kursk-submarine-sinks-with-118-people-aboard",
+        "topic": "world",
+        "text": "Russia’s Kursk submarine sinks with 118 people aboard.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "HISTORY places this event on August 12, 2000, in its calendar for that year."
+      },
+      {
+        "event": "theatrical-what-lies-beneath",
+        "topic": "film",
+        "text": "What Lies Beneath hits the big screen in North America in July.",
+        "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
+        "note": "The Numbers gives Jul 21, 2000 as the domestic release date for What Lies Beneath."
+      }
+    ]
+  }
+]

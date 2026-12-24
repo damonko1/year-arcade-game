@@ -1,0 +1,677 @@
+[
+  {
+    "id": "rb-018-01",
+    "year": 2014,
+    "clues": [
+      {
+        "event": "pulitzer-the-goldfinch",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Donna Tartt for The Goldfinch.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Goldfinch as its fiction winner for 2014."
+      },
+      {
+        "event": "super-bowl-seattle-denver-43",
+        "topic": "sports",
+        "text": "Seattle beats Denver 43–8 at the Super Bowl in East Rutherford, N.J.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 43–8 title game at MetLife Stadium (East Rutherford, N.J.) to Feb. 2, 2014."
+      },
+      {
+        "event": "theatrical-guardians-of-the-galaxy",
+        "topic": "film",
+        "text": "North American audiences meet Chris Pratt’s Peter Quill in Guardians of the Galaxy.",
+        "url": "https://www.the-numbers.com/movie/Guardians-of-the-Galaxy",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 1st, 2014."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-02",
+    "year": 2002,
+    "clues": [
+      {
+        "event": "wmen-lleyton-hewitt-d-nalbandian",
+        "topic": "sports",
+        "text": "David Nalbandian loses the men’s singles final to Lleyton Hewitt at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2002 results list Lleyton Hewitt as singles champion and D Nalbandian as runner-up."
+      },
+      {
+        "event": "pulitzer-empire-falls",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Richard Russo for Empire Falls.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Empire Falls as its fiction winner for 2002."
+      },
+      {
+        "event": "theatrical-signs",
+        "topic": "film",
+        "text": "North American moviegoers get to see Signs in August.",
+        "url": "https://www.the-numbers.com/market/2002/top-grossing-movies",
+        "note": "The Numbers gives Aug 2, 2002 as the domestic release date for Signs."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-03",
+    "year": 1982,
+    "clues": [
+      {
+        "event": "nobel-alfonso-garcia-robles-peace-1982",
+        "topic": "world",
+        "text": "Alfonso García Robles shares the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1982-10-13 names Alfonso García Robles among its laureates."
+      },
+      {
+        "event": "albums-dire-straits-love-over-gold",
+        "topic": "music",
+        "text": "October sees “Love Over Gold” by Dire Straits reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Dire Straits at the top of the albums chart on 02 October 1982."
+      },
+      {
+        "event": "oscar-pic-chariots-of-fire",
+        "topic": "film",
+        "text": "Chariots of Fire wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1982",
+        "note": "The Academy names Chariots of Fire in its Best Picture winning entry for the 1982 ceremony."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-04",
+    "year": 2000,
+    "clues": [
+      {
+        "event": "heritage-173",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Stone Town of Zanzibar as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Stone Town of Zanzibar in 2000 under site number 173."
+      },
+      {
+        "event": "singles-sonique-it-feels-so-good",
+        "topic": "music",
+        "text": "“It Feels So Good” by Sonique climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sonique at the top of the singles chart on 03 June 2000."
+      },
+      {
+        "event": "theatrical-x-men",
+        "topic": "film",
+        "text": "Patrick Stewart plays Xavier opposite Hugh Jackman in X-Men’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/X-Men-(2000)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 14th, 2000."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-05",
+    "year": 1999,
+    "clues": [
+      {
+        "event": "heritage-916",
+        "topic": "heritage",
+        "text": "UNESCO adds Robben Island to its World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Robben Island in 1999 under site number 916."
+      },
+      {
+        "event": "albums-fatboy-slim-youve-come-a-long-way-baby",
+        "topic": "music",
+        "text": "“You’ve Come a Long Way, Baby” takes Fatboy Slim to the top of Britain’s albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Fatboy Slim at the top of the albums chart on 23 January 1999."
+      },
+      {
+        "event": "emmy-ally-mcbeal",
+        "topic": "tv",
+        "text": "Fox wins the Emmy for best comedy series with Ally McBeal.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1999/outstanding-comedy-series",
+        "note": "The Television Academy lists Ally McBeal as the 1999 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-06",
+    "year": 1974,
+    "clues": [
+      {
+        "event": "mlb-athletics-dodgers",
+        "topic": "sports",
+        "text": "The Athletics beat the Dodgers in five games for baseball’s biggest prize.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1974 series record lists a 4-1 win for the Athletics."
+      },
+      {
+        "event": "singles-rubettes-sugar-baby-love",
+        "topic": "music",
+        "text": "“Sugar Baby Love” by The Rubettes reaches No. 1 on the UK singles chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Rubettes at the top of the singles chart on 18 May 1974."
+      },
+      {
+        "event": "event-researchers-discover-the-fossils-nicknamed-lucy-in-ethi",
+        "topic": "science",
+        "text": "Researchers discover the fossils nicknamed Lucy in Ethiopia.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "HISTORY’s November 24 entry dates the find in northeastern Ethiopia to 1974."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-07",
+    "year": 1975,
+    "clues": [
+      {
+        "event": "nba2-golden-state-warriors-washington-bullets",
+        "topic": "sports",
+        "text": "The Golden State Warriors sweep the Washington Bullets in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-0 victory for the Golden State Warriors in the season ending in 1975."
+      },
+      {
+        "event": "singles-david-essex-hold-me-close",
+        "topic": "music",
+        "text": "October sees “Hold Me Close” by David Essex reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists David Essex at the top of the singles chart on 04 October 1975."
+      },
+      {
+        "event": "emmy-the-mary-tyler-moore-show",
+        "topic": "tv",
+        "text": "The Mary Tyler Moore Show wins its first Emmy for Outstanding Comedy Series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1975/outstanding-comedy-series",
+        "note": "The Television Academy lists The Mary Tyler Moore Show as the 1975 winner in the comedy series category."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-08",
+    "year": 1990,
+    "clues": [
+      {
+        "event": "pulitzer-the-mambo-kings-play-songs-of-love",
+        "topic": "books",
+        "text": "Oscar Hijuelos wins the fiction Pulitzer for The Mambo Kings Play Songs of Love.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Mambo Kings Play Songs of Love as its fiction winner for 1990."
+      },
+      {
+        "event": "theatrical-die-hard-2",
+        "topic": "film",
+        "text": "Die Hard 2 arrives in North American cinemas in July.",
+        "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
+        "note": "The Numbers gives Jul 3, 1990 as the domestic release date for Die Hard 2."
+      },
+      {
+        "event": "world-cup-west-germany-1990",
+        "topic": "sports",
+        "text": "West Germany shuts out Argentina 1–0 for the men’s World Cup trophy.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1990 results list West Germany as champion with the score West Germany 1-0 Argentina."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-09",
+    "year": 1983,
+    "clues": [
+      {
+        "event": "nba2-philadelphia-76ers-los-angeles-lakers",
+        "topic": "sports",
+        "text": "The Philadelphia 76ers sweep the Los Angeles Lakers in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-0 victory for the Philadelphia 76ers in the season ending in 1983."
+      },
+      {
+        "event": "emmy-cheers",
+        "topic": "tv",
+        "text": "Cheers picks up its first comedy series Emmy, beating M*A*S*H.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1983/outstanding-comedy-series",
+        "note": "The Television Academy lists Cheers as the 1983 winner in the comedy series category alongside the network and fellow nominees."
+      },
+      {
+        "event": "albums-men-at-work-business-as-usual",
+        "topic": "music",
+        "text": "“Business As Usual” takes Men at Work to the top of Britain’s albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Men at Work at the top of the albums chart on 29 January 1983."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-10",
+    "year": 1979,
+    "clues": [
+      {
+        "event": "heritage-64",
+        "topic": "heritage",
+        "text": "UNESCO puts Tikal National Park on the World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Tikal National Park in 1979 under site number 64."
+      },
+      {
+        "event": "albums-the-police-reggatta-de-blanc",
+        "topic": "music",
+        "text": "October sees “Reggatta De Blanc” by The Police reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Police at the top of the albums chart on 13 October 1979."
+      },
+      {
+        "event": "event-a-nuclear-accident-begins-at-three-mile-island",
+        "topic": "science",
+        "text": "A nuclear accident begins at Three Mile Island.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY’s March 28 entry dates the reactor accident to 1979."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-11",
+    "year": 2020,
+    "clues": [
+      {
+        "event": "albums-lady-gaga-chromatica",
+        "topic": "music",
+        "text": "“Chromatica” by Lady Gaga tops the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Lady Gaga at the top of the albums chart on 11 June 2020."
+      },
+      {
+        "event": "usmen-dominic-thiem-alexander-zverev",
+        "topic": "sports",
+        "text": "Alexander Zverev loses the men’s singles final to Dominic Thiem at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2020 results list Dominic Thiem as singles champion and Alexander Zverev as runner-up."
+      },
+      {
+        "event": "emmy-succession",
+        "topic": "tv",
+        "text": "Succession beats Better Call Saul for its first Emmy as best drama series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2020/outstanding-drama-series",
+        "note": "The Television Academy lists Succession as the 2020 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-12",
+    "year": 2011,
+    "clues": [
+      {
+        "event": "heritage-1369",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Ningaloo Coast.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Ningaloo Coast in 2011 under site number 1369."
+      },
+      {
+        "event": "mlb-cardinals-rangers",
+        "topic": "sports",
+        "text": "The Rangers lose the deciding seventh game of the World Series to the Cardinals.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2011 series record lists a 4-3 win for the Cardinals."
+      },
+      {
+        "event": "theatrical-transformers-dark-of-the-moon",
+        "topic": "film",
+        "text": "Shia LaBeouf stars as Transformers: Dark of the Moon opens in North America.",
+        "url": "https://www.the-numbers.com/movie/Transformers-Dark-of-the-Moon-(2011)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 2011."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-13",
+    "year": 1981,
+    "clues": [
+      {
+        "event": "event-the-24-pound-osborne-1-makes-its-debut-as-a-portable-co",
+        "topic": "tech",
+        "text": "The 24-pound Osborne 1 makes its debut as a portable computer.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1981 timeline, the portable machine launches at $1,795."
+      },
+      {
+        "event": "heritage-151",
+        "topic": "heritage",
+        "text": "Olympic National Park enters the US roster of World Heritage sites.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Olympic National Park in 1981 under site number 151."
+      },
+      {
+        "event": "theatrical-arthur",
+        "topic": "film",
+        "text": "The comedy Arthur opens in North America in July.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives Jul 17, 1981 as the domestic release date for Arthur."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-14",
+    "year": 2021,
+    "clues": [
+      {
+        "event": "wwomen-ash-barty-karolina-pliskova",
+        "topic": "sports",
+        "text": "Ash Barty takes the women’s singles title at Wimbledon against Karolína Plíšková.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2021 results list Ash Barty as singles champion and Karolína Plíšková as runner-up."
+      },
+      {
+        "event": "pulitzer-the-night-watchman",
+        "topic": "books",
+        "text": "The Night Watchman earns Louise Erdrich the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Night Watchman as its fiction winner for 2021."
+      },
+      {
+        "event": "emmy-ted-lasso",
+        "topic": "tv",
+        "text": "Apple TV+ earns the comedy series Emmy with Ted Lasso’s first win in the category.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2021/outstanding-comedy-series",
+        "note": "The Television Academy lists Ted Lasso as the 2021 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-15",
+    "year": 1995,
+    "clues": [
+      {
+        "event": "nba2-houston-rockets-orlando-magic",
+        "topic": "sports",
+        "text": "The Houston Rockets sweep the Orlando Magic in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-0 victory for the Houston Rockets in the season ending in 1995."
+      },
+      {
+        "event": "albums-robson-jerome-robson-jerome",
+        "topic": "music",
+        "text": "November sees “Robson & Jerome” by Robson & Jerome reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Robson & Jerome at the top of the albums chart on 25 November 1995."
+      },
+      {
+        "event": "theatrical-goldeneye",
+        "topic": "film",
+        "text": "GoldenEye arrives in North American theaters in November.",
+        "url": "https://www.the-numbers.com/market/1995/top-grossing-movies",
+        "note": "The Numbers gives Nov 17, 1995 as the domestic release date for Goldeneye."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-16",
+    "year": 2010,
+    "clues": [
+      {
+        "event": "nobel-mario-vargas-llosa-literature-2010",
+        "topic": "books",
+        "text": "Mario Vargas Llosa wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 2010-10-07 names Mario Vargas Llosa among its laureates."
+      },
+      {
+        "event": "wwomen-serena-williams-vera-zvonareva",
+        "topic": "sports",
+        "text": "Serena Williams concedes just five games to Vera Zvonareva in the Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2010 results list Serena Williams as singles champion and Vera Zvonareva as runner-up."
+      },
+      {
+        "event": "oscar-pic-the-hurt-locker",
+        "topic": "film",
+        "text": "The Hurt Locker defeats Avatar in the race for the Academy’s biggest prize.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2010",
+        "note": "The Academy names The Hurt Locker in its Best Picture winning entry for the 2010 ceremony, with nominees grouped by category."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-17",
+    "year": 1986,
+    "clues": [
+      {
+        "event": "pulitzer-lonesome-dove",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Larry McMurtry for Lonesome Dove.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists Lonesome Dove as its fiction winner for 1986."
+      },
+      {
+        "event": "mlb-mets-red-sox",
+        "topic": "sports",
+        "text": "The Mets win baseball’s World Series 4-3 against the Red Sox.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1986 series record lists a 4-3 win for the Mets."
+      },
+      {
+        "event": "emmy-the-golden-girls",
+        "topic": "tv",
+        "text": "The Golden Girls beats Family Ties for its first Emmy as TV’s best comedy.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1986/outstanding-comedy-series",
+        "note": "The Television Academy lists The Golden Girls as the 1986 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-18",
+    "year": 1977,
+    "clues": [
+      {
+        "event": "usmen-guillermo-vilas-jimmy-connors",
+        "topic": "sports",
+        "text": "Guillermo Vilas beats Jimmy Connors in the men’s singles final at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1977 results list Guillermo Vilas as singles champion and Jimmy Connors as runner-up."
+      },
+      {
+        "event": "singles-donna-summer-i-feel-love",
+        "topic": "music",
+        "text": "“I Feel Love” by Donna Summer reaches No. 1 on the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Donna Summer at the top of the singles chart on 23 July 1977."
+      },
+      {
+        "event": "disney-the-rescuers",
+        "topic": "film",
+        "text": "Disney releases The Rescuers.",
+        "url": "https://d23.com/list-of-disney-films/",
+        "note": "Disney’s film archive puts the release of The Rescuers in 1977."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-19",
+    "year": 2017,
+    "clues": [
+      {
+        "event": "albums-ragnbone-man-human",
+        "topic": "music",
+        "text": "“Human” by Rag’n’Bone Man tops the UK albums chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Rag’n’Bone Man at the top of the albums chart on 23 February 2017."
+      },
+      {
+        "event": "super-bowl-new-england-atlanta-34",
+        "topic": "sports",
+        "text": "Atlanta loses the Super Bowl to New England 34–28 in Houston.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 34–28 title game at NRG Stadium (Houston) to Feb. 5, 2017."
+      },
+      {
+        "event": "emmy-the-handmaids-tale",
+        "topic": "tv",
+        "text": "Hulu’s The Handmaid’s Tale beats This Is Us to the top drama Emmy.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2017/outstanding-drama-series",
+        "note": "The Television Academy lists The Handmaid’s Tale as the 2017 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-20",
+    "year": 1973,
+    "clues": [
+      {
+        "event": "usmen-john-newcombe-jan-kodes",
+        "topic": "sports",
+        "text": "Jan Kodeš loses the men’s singles final to John Newcombe at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1973 results list John Newcombe as singles champion and Jan Kodeš as runner-up."
+      },
+      {
+        "event": "singles-wizzard-see-my-baby-jive",
+        "topic": "music",
+        "text": "May sees “See My Baby Jive” by Wizzard reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Wizzard at the top of the singles chart on 19 May 1973."
+      },
+      {
+        "event": "event-the-us-supreme-court-decides-roe-v-wade",
+        "topic": "world",
+        "text": "The US Supreme Court decides Roe v. Wade.",
+        "url": "https://www.history.com/a-year-in-history/1973",
+        "note": "HISTORY’s January 22 entry dates the ruling to 1973."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-21",
+    "year": 1993,
+    "clues": [
+      {
+        "event": "nba2-chicago-bulls-phoenix-suns",
+        "topic": "sports",
+        "text": "Chicago’s Bulls beat the Phoenix Suns 4–2 for the NBA championship.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1993."
+      },
+      {
+        "event": "event-brothers-robyn-and-ryan-miller-release-their-adventure",
+        "topic": "games",
+        "text": "Brothers Robyn and Ryan Miller release their adventure game Myst.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1993 timeline, the brothers’ adventure game launches."
+      },
+      {
+        "event": "emmy-seinfeld",
+        "topic": "tv",
+        "text": "Seinfeld tops Cheers and Home Improvement in the Emmys’ comedy series race.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1993/outstanding-comedy-series",
+        "note": "The Television Academy lists Seinfeld as the 1993 winner in the comedy series category alongside the network and fellow nominees."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-22",
+    "year": 1994,
+    "clues": [
+      {
+        "event": "wwomen-conchita-martinez-martina-navratilova",
+        "topic": "sports",
+        "text": "Conchita Martínez beats Martina Navratilova in the women’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1994 results list Conchita Martínez as singles champion and Martina Navratilova as runner-up."
+      },
+      {
+        "event": "pulitzer-the-shipping-news",
+        "topic": "books",
+        "text": "The Shipping News earns E. Annie Proulx the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Shipping News as its fiction winner for 1994."
+      },
+      {
+        "event": "theatrical-true-lies",
+        "topic": "film",
+        "text": "Arnold Schwarzenegger plays Harry Tasker in True Lies, out in North America in July.",
+        "url": "https://www.the-numbers.com/movie/True-Lies",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 15th, 1994."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-23",
+    "year": 2012,
+    "clues": [
+      {
+        "event": "heritage-1389",
+        "topic": "heritage",
+        "text": "The site of Xanadu in China makes UNESCO’s World Heritage List.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Site of Xanadu in 2012 under site number 1389."
+      },
+      {
+        "event": "super-bowl-new-york-giants-new-england-21",
+        "topic": "sports",
+        "text": "Indianapolis hosts the Giants’ 21–17 Super Bowl victory over New England.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 21–17 title game at Lucas Oil Stadium (Indianapolis) to Feb. 5, 2012."
+      },
+      {
+        "event": "theatrical-the-dark-knight-rises",
+        "topic": "film",
+        "text": "The Dark Knight Rises opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
+        "note": "The Numbers gives Jul 20, 2012 as the domestic release date for The Dark Knight Rises."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-24",
+    "year": 1987,
+    "clues": [
+      {
+        "event": "heritage-445",
+        "topic": "heritage",
+        "text": "Brazil’s Brasília gains UNESCO World Heritage status.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Brasilia in 1987 under site number 445."
+      },
+      {
+        "event": "emmy-l-a-law",
+        "topic": "tv",
+        "text": "L.A. Law wins its first drama Emmy over fellow nominee Moonlighting.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1987/outstanding-drama-series",
+        "note": "The Television Academy lists L.A. Law as the 1987 winner in the drama series category alongside the network and fellow nominees."
+      },
+      {
+        "event": "albums-michael-jackson-bad",
+        "topic": "music",
+        "text": "September sees “Bad” by Michael Jackson reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Michael Jackson at the top of the albums chart on 12 September 1987."
+      }
+    ]
+  },
+  {
+    "id": "rb-018-25",
+    "year": 2025,
+    "clues": [
+      {
+        "event": "wwomen-iga-swiatek-amanda-anisimova",
+        "topic": "sports",
+        "text": "Iga Świątek beats Amanda Anisimova in the women’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2025 results list Iga Świątek as singles champion and Amanda Anisimova as runner-up."
+      },
+      {
+        "event": "pulitzer-james",
+        "topic": "books",
+        "text": "The Pulitzer for fiction goes to Percival Everett for James.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists James as its fiction winner for 2025."
+      },
+      {
+        "event": "emmy-the-pitt",
+        "topic": "tv",
+        "text": "The Pitt edges out Andor for the Emmy honoring television’s best drama series.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2025/outstanding-drama-series",
+        "note": "The Television Academy lists The Pitt as the 2025 winner in the drama series category alongside the network and fellow nominees."
+      }
+    ]
+  }
+]
