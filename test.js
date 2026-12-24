@@ -4,7 +4,41 @@ import { score, available } from "./public/rules.js";
 import { bank } from "./trivia.js";
 import { deck, draw } from "./deck.js";
 import { spawn } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 import { setTimeout as wait } from "node:timers/promises";
+test("results keep real time separate from the clue used to answer", () => {
+  const { answerClue, resultRow } = runInNewContext(
+    readFileSync("public/results.js", "utf8") + "\n({ answerClue, resultRow })",
+    { fmt: String, ico: () => "" },
+  );
+  const row = {
+    year: 1984,
+    guess: 2007,
+    points: 10,
+    ms: 23300,
+    skippedMs: 16500,
+    clues: ["First", "Second", "Third"],
+  };
+  for (const [ms, clue] of [
+    [9999, 1],
+    [10000, 2],
+    [19999, 2],
+    [20000, 3],
+    [29999, 3],
+  ]) {
+    assert.equal(answerClue({ ...row, ms, skippedMs: 0 }), clue);
+  }
+  const html = resultRow(row, 0, 23);
+  assert.match(html, /6\.8s total · <b>Clue 3<\/b>/);
+  assert.match(html, /class="answered"><span>03<\/span>Third/);
+  const timeout = resultRow(
+    { ...row, guess: null, ms: 30000, points: 0 },
+    0,
+    23,
+  );
+  assert.doesNotMatch(timeout, /Clue \d|class="answered"/);
+});
 test("hybrid timing, distance, minimum and timeout", () => {
   assert.deepEqual(
     [0, 9900, 10000, 19900, 20000, 29999].map(available),

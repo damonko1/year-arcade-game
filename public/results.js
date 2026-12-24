@@ -2,6 +2,10 @@
 function answerTime(row) {
   return (row.ms - (row.skippedMs ?? 0)) / 1000;
 }
+// The active clue follows the scoring clock, even when the player advances early.
+function answerClue(row) {
+  return row.guess == null ? null : Math.floor(row.ms / 10000) + 1;
+}
 function stats(rows) {
   return {
     exact: rows.filter((r) => r.year === r.guess).length,
@@ -35,11 +39,11 @@ function shareScore(s) {
     location.origin,
   ].join("\n");
 }
-function review(row) {
+function review(row, highlight = null) {
   return `<div class="review">${row.clues
     .map(
       (c, i) =>
-        `<div class="${i * 10000 > row.ms ? "unseen" : ""}"><span>0${i + 1}</span>${c}</div>`,
+        `<div class="${i + 1 === highlight ? "answered" : i * 10000 > row.ms ? "unseen" : ""}"><span>0${i + 1}</span>${c}</div>`,
     )
     .join("")}</div>`;
 }
@@ -61,22 +65,23 @@ function resultRow(r, i, range) {
         ? "Exact"
         : (delta > 0 ? "+" : "−") + Math.abs(delta) + "y";
   const time = answerTime(r).toFixed(1) + "s";
+  const clue = answerClue(r);
   const offset =
     delta == null ? "" : `<i style="left:${50 + (delta * 45) / range}%"></i>`;
   return `<details name="rounds" class="${delta === 0 ? "hit" : ""}">
     <summary class="result-row" style="--index:${i}">
       <span>${r.year}</span>
       <span class="points-only">${r.guess ?? "—"}</span>
-      <span class="points-only">${time}</span>
+      <span class="points-only timing"><span>${time}</span>${clue ? `<b>Clue ${clue}</b>` : ""}</span>
       <span class="points-only meter"><i style="width:${r.points / 10}%"></i></span>
       <span class="accuracy-only offset">${offset}</span>
       <span class="accuracy-only diff">${diff}</span>
       <strong>+${fmt(r.points)}</strong>
       ${ico("chevron-right")}
     </summary>
-    <div class="round-info">${r.guess == null ? "No guess" : "Your guess " + r.guess} · ${time}
+    <div class="round-info">${r.guess == null ? "No guess" : "Your guess " + r.guess} · ${time} total${clue ? ` · <b>Clue ${clue}</b>` : ""}
     ${r.opponent ? `<br>Friend · ${r.opponent.guess ?? "No guess"} · +${r.opponent.points} pts` : ""}</div>
-    ${review(r)}
+    ${review(r, clue)}
   </details>`;
 }
 function breakdown(rows) {
@@ -92,7 +97,7 @@ function breakdown(rows) {
     </div>
     <div class="breakdown" data-view="points">
       <div class="result-row labels"><span>Year</span>
-      <span class="points-only">Guess</span><span class="points-only">Time</span><span class="points-only"></span>
+      <span class="points-only">Guess</span><span class="points-only timing">Total time</span><span class="points-only"></span>
       <span class="accuracy-only axis">Early <span>Exact</span> Late</span><span class="accuracy-only">Diff</span>
       <span>Pts</span></div>
       ${rows.map((r, i) => resultRow(r, i, range)).join("")}

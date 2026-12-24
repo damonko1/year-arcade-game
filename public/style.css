@@ -1255,8 +1255,8 @@ body:is(.round, .duel, .answer, .results) .back {
 .result-row {
   display: grid;
   align-items: center;
-  grid-template-columns: 1fr 1fr 1fr 2.15fr 1fr 14px;
-  gap: 12px;
+  grid-template-columns: 0.93fr 0.95fr 135px 2fr 1fr 14px;
+  gap: 10px;
   text-align: left;
   font: 16px Mono;
   width: 100%;
@@ -1294,14 +1294,54 @@ summary:hover {
 details[open] svg {
   transform: rotate(90deg);
 }
+.timing {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+.labels .timing {
+  justify-content: center;
+}
+.timing span {
+  min-width: 5ch;
+  text-align: right;
+}
+.timing b {
+  font: 12px Mono;
+  padding: 2px 6px;
+  border: 1px solid #625487;
+  border-radius: 5px;
+  background: #39325f;
+  color: #e2dcff;
+}
+details[open] .timing b {
+  background: #163643;
+  color: var(--aqua);
+  border-color: #448586;
+}
 .round-info {
-  font: 13px Mono;
-  margin: 8px auto;
+  font: 14px Mono;
+  margin: 6px auto 14px;
+  color: #e5def9;
+}
+.round-info b {
+  font-weight: 400;
   color: var(--aqua);
 }
 details .review {
   margin: 12px 0;
   border-bottom: none;
+  color: #c5bfdc;
+}
+details .review .answered {
+  color: white;
+  background: #75efde0d;
+  box-shadow: inset 2px 0 var(--aqua);
+  padding-left: 9px;
+}
+details .review div:not(.answered) span {
+  color: var(--muted);
 }
 .result-row strong {
   color: var(--aqua);
@@ -1474,9 +1514,19 @@ dialog .blue {
     padding: 12px 10px 4px;
   }
   .result-row {
-    grid-template-columns: 44px 44px 46px 1fr 46px 12px;
-    gap: 7px;
+    grid-template-columns: 39px 42px 103px 1fr 46px 11px;
+    gap: 6px;
     font-size: 14px;
+  }
+  .timing {
+    gap: 6px;
+  }
+  .timing b {
+    font-size: 11px;
+    padding: 2px 4px;
+  }
+  .round-info {
+    font-size: 12px;
   }
   .result-row strong {
     font-size: 22px;
@@ -1526,8 +1576,18 @@ dialog .blue {
     display: none;
   }
   .result-row {
+    grid-template-columns: 35px 39px 97px 1fr 42px 11px;
     gap: 4px;
     font-size: 13px;
+  }
+  .timing b {
+    font-size: 10px;
+  }
+  .round-info {
+    font-size: 11px;
+  }
+  .meter {
+    mask: repeating-linear-gradient(to right, black 0 2px, transparent 2px 3px);
   }
   .labels {
     font-size: 9px;

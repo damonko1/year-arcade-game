@@ -111,7 +111,7 @@ function timeline(year, guess) {
 
 function answer(s) {
   const row = s.history.at(-1);
-  const { year, guess, ms, points, opponent } = row;
+  const { year, guess, points, opponent } = row;
   const exact = guess === year,
     missed = guess == null;
   const distance = Math.abs(guess - year);
@@ -122,7 +122,7 @@ function answer(s) {
       : `${distance} ${distance === 1 ? "year" : "years"} ${guess < year ? "early" : "late"}`;
   const subtitle = missed
     ? "No guess this round"
-    : `Clue ${Math.floor(ms / 10000) + 1} · ${answerTime(row).toFixed(1)}s`;
+    : `Clue ${answerClue(row)} · ${answerTime(row).toFixed(1)}s`;
   const digits = `<div class="flaps" role="img" aria-label="Correct year ${year}">
     ${String(year)
       .split("")
