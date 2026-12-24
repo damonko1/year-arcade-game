@@ -4,9 +4,9 @@ Through 041 • 1,000 verified sets • 3,000 verified clues • 0 saved drafts 
 
 Clues by topic — art 37, books 167, business 32, exploration 19, film 666, games 102, heritage 89, internet 15, life 105, music 654, radio 2, science 133, sports 513, tech 94, tv 115, world 257. Run `npm run check-bank` for decades.
 
-Practice bank through 001 • 25 verified sets • 75 clues • 20 years (1956–2023).
-
 1v1 bank through 001 • 25 verified sets • 75 clues • 20 years (1974–2025).
+
+Practice bank through 002 • 50 verified sets • 150 clues • 40 years (1953–2023).
 
 Next — Keep all 1,000 sets for Daily. Add separate Practice and 1v1 banks and a repeat-free 200-day cycle.
 
