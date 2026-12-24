@@ -84,5 +84,5 @@ function check(directory, questions) {
 check("bank", bank);
 check("bank-practice", practiceBank);
 check("bank-friend", friendBank);
-if (similar) console.warn(similar, "similar pairs. Use npm run check-bank -- --verbose to include cross-year matches.");
+if (similar) console.warn(similar, "similar pairs. Use node check-bank.js --verbose to include cross-year matches.");
 console.log({ sets: sets.size, clues: events.size, years: years.size, decades, topics });
