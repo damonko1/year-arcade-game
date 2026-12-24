@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, spawn } from "node:child_process";
-import { mkdtempSync, rmSync } from "node:fs";
+import { runInNewContext } from "node:vm";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { once } from "node:events";
@@ -106,4 +107,37 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
   await api("leave");
   assert.equal((await api("deleteProfile", { confirm: true })).reload, true);
   assert.equal((await api("status")).played, 0);
+});
+
+test("Daily shares show the launch number, accuracy, exact count and streak without spoilers", () => {
+  const share = runInNewContext(
+    readFileSync("public/results.js", "utf8") + "\nshareScore",
+    {
+      fmt: (n) => n.toLocaleString("en-US"),
+      location: { origin: "https://game.example" },
+    },
+  );
+  const game = {
+    mode: "daily",
+    dailyNumber: 1,
+    points: 4327,
+    streak: 1,
+    history: [0, 0, -3, 4, 1].map((delta, i) => ({
+      year: 1900 + i, guess: 1900 + i + delta, ms: 6400,
+    })),
+  };
+  assert.equal(share(game), `RecallBuzzer #001
+🟩 🟩 🟨 🟦 🟨
+4,327 / 5,000
+🎯 2 exact guesses
+🔥 1-day streak
+
+Can you beat me?
+https://game.example`);
+  game.dailyNumber = 42;
+  assert.match(share(game), /^RecallBuzzer #042\n/);
+  game.dailyNumber = null;
+  game.history[0].guess = null;
+  assert.match(share(game), /^RecallBuzzer Daily\n⬜/);
+  assert.match(share(game), /🎯 1 exact guess\n/);
 });

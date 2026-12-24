@@ -57,6 +57,13 @@ async function scorecard(s) {
   const count = s.history.length;
   s.history.forEach((r, i) => {
     const x = 540 + 166 * (i - (count - 1) / 2);
+    if (s.mode === "daily") {
+      ctx.fillStyle = "#170e38";
+      ctx.fillRect(x - 56, 852, 112, 112);
+      ctx.fillStyle = resultTile(r).color;
+      ctx.fillRect(x - 56, 844, 112, 112);
+      return;
+    }
     const color = r.guess === r.year ? gold : r.guess == null ? muted : aqua;
     text("0" + (i + 1), x, 861, "28px Mono", muted);
     text("+" + fmt(r.points), x, 930, "58px Pixel", color);
@@ -66,7 +73,7 @@ async function scorecard(s) {
     }
   });
   text("Can you beat me?", 540, 1094, "74px Pixel");
-  text("recallbuzzer.onrender.com", 540, 1235, "34px Mono");
+  text(location.host, 540, 1235, "34px Mono");
   return new Promise((resolve, reject) =>
     canvas.toBlob(
       (blob) => (blob ? resolve(blob) : reject(new Error("PNG unavailable"))),

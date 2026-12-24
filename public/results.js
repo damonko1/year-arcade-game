@@ -20,14 +20,16 @@ function stats(rows) {
 function dailyLabel(s) {
   return s.dailyNumber ? "#" + String(s.dailyNumber).padStart(3, "0") : "Daily";
 }
+function resultTile({ guess, year }) {
+  if (guess == null) return { emoji: "⬜", color: "#fff9ec" };
+  if (guess === year) return { emoji: "🟩", color: "#59df88" };
+  if (Math.abs(year - guess) <= 3) return { emoji: "🟨", color: "#ffce67" };
+  return { emoji: "🟦", color: "#539aff" };
+}
 function shareScore(s) {
   const daily = s.mode === "daily";
   const { exact } = stats(s.history);
-  const tiles = s.history.map((r) => {
-    if (r.guess == null) return "⬜";
-    if (r.guess === r.year) return "🟩";
-    return Math.abs(r.year - r.guess) <= 3 ? "🟨" : "🟦";
-  });
+  const tiles = s.history.map((r) => resultTile(r).emoji);
   return [
     "RecallBuzzer " + (daily ? dailyLabel(s) : "• " + names[s.mode]),
     tiles.join(" "),
