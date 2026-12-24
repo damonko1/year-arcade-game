@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>RecallBuzzer • Studio preview</title>
+    <link rel="stylesheet" href="studio.css" />
+    <script defer src="icons.js"></script>
+    <script defer src="studio.js"></script>
+  </head>
+  <body>
+    <div id="studio">
+      <header></header>
+      <main></main>
+    </div>
+    <footer aria-label="Preview controls">
+      <div class="variants">
+        <span>Preview</span><button data-act="a">A · Marquee</button
+        ><button data-act="b">B · Broadcast</button>
+      </div>
+      <select aria-label="Preview screen">
+        <option value="home">Lobby</option>
+        <option value="round">Round</option>
+        <option value="reveal">Answer</option>
+        <option value="results">Results</option>
+        <option value="friend">Friend room</option>
+        <option value="duel">Duel</option>
+        <option value="profile">Profile</option>
+      </select>
+    </footer>
+    <dialog></dialog>
+  </body>
+</html>
