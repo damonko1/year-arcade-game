@@ -64,3 +64,7 @@ The first Linux [CI run](https://github.com/damonko1/year-arcade-game/actions/ru
 - [x] Local suite now covers 27 cases, including a confirmation from a different profile, expired invite replacement and 20 consecutive Practice sets with no immediate repeats. The lobby became available in 1.55 seconds in one throttled local Chromium run (390×844, 180 ms latency, 200 KB/s download, 4× CPU slowdown). Practice accepted the guess without a page error.
 - [x] Updated instructions, future work, changelog and rollback plan. Private policy drafts, a data inventory and a clearly labeled synthetic dashboard preview are in the local ignored output/owner-review folder. No live player information or draft legal text is published.
 - The free guest service still loses data on restart. The first verification after release should compare X-Recall-Release with the application commit recorded below.
+
+### Small-screen verification
+- [x] [Hosted checks passed on 6940b47](https://github.com/damonko1/year-arcade-game/actions/runs/51746227314). An extra 320-pixel touch review caught a two-line clue number on exact reveals. Kept each number together and added a regression check.
+- [x] Tested the normal animated reveal, failed clipboard fallback, card preview, feedback set ID and deletion of a synthetic local guest. Verified the four tables in the private sample dashboard.

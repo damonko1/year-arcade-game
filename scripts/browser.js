@@ -47,6 +47,16 @@ async function check(page, stage, engine) {
       .map((el) => el.className || el.tagName);
   });
   if (clipped.length) findings.add(id + " overflows " + clipped.join(","));
+  const splitLabels = await page
+    .locator(".review span")
+    .evaluateAll((labels) =>
+      labels.some(
+        (label) =>
+          label.getBoundingClientRect().height >
+          2 * parseFloat(getComputedStyle(label).fontSize),
+      ),
+    );
+  if (splitLabels) findings.add(id + " split clue number");
   if (
     engine === "chromium" &&
     ["home", "clues", "results", "answer"].includes(stage)

@@ -473,6 +473,8 @@ dialog p {
   gap: 14px;
 }
 .review span {
+  flex: none;
+  white-space: nowrap;
   font: var(--mono);
   color: var(--aqua);
 }
