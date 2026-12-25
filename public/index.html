@@ -36,7 +36,7 @@
   <body class="home">
     <div id="studio">
       <header></header>
-      <main>
+      <main tabindex="-1">
         <section class="startup" aria-live="polite">
           <img class="wordmark" src="/logo.svg" alt="RecallBuzzer">
           <p>Opening the studio…</p>
@@ -45,7 +45,8 @@
         </section>
       </main>
     </div>
-    <dialog></dialog>
+    <div id="announce" class="sr-only" role="status" aria-atomic="true"></div>
+    <dialog aria-labelledby="dialog-title"></dialog>
     <div id="error" role="alert"></div>
   </body>
 </html>

@@ -1710,15 +1710,186 @@ dialog .blue {
   padding: 32px 16px;
   gap: 24px;
 }
-.info .wordmark { width: min(74vw, 360px); }
-.info .panel { width: min(100%, 650px); text-align: left; }
-.info h1 { font: 42px/1 Pixel; color: var(--gold); }
-.info h2 { font: 600 18px/1.35 Inter; margin: 22px 0 6px; }
-.info p { color: #d5cfed; font: 16px/1.55 Inter; margin: 14px 0; }
-.info nav, .help-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; max-width: 620px; }
-.info a:not(.blue), .help-links a, .report-link {
-  color: var(--aqua); font: 14px/1.45 Inter;
-  display: inline-flex; min-height: 40px; align-items: center;
+.info .wordmark {
+  width: min(74vw, 360px);
 }
-.info .blue, .panel a.blue { display: inline-flex; align-items: center; text-decoration:none; margin-top:16px; }
-.info textarea { padding:12px; border:1px solid var(--line); color:white; background:#08051d; font: 16px/1.5 Inter; width:100%; border-radius:8px; margin-top:10px; resize: vertical; }
+.info .panel {
+  width: min(100%, 650px);
+  text-align: left;
+}
+.info h1 {
+  font: 42px/1 Pixel;
+  color: var(--gold);
+}
+.info h2 {
+  font: 600 18px/1.35 Inter;
+  margin: 22px 0 6px;
+}
+.info p {
+  color: #d5cfed;
+  font: 16px/1.55 Inter;
+  margin: 14px 0;
+}
+.info nav,
+.help-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  max-width: 620px;
+}
+.info a:not(.blue),
+.help-links a,
+.report-link {
+  color: var(--aqua);
+  font: 14px/1.45 Inter;
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+}
+.info .blue,
+.panel a.blue {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  margin-top: 16px;
+}
+.info textarea {
+  padding: 12px;
+  border: 1px solid var(--line);
+  color: white;
+  background: #08051d;
+  font: 16px/1.5 Inter;
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+  resize: vertical;
+}
+
+/* Leave room for device cutouts and keep the active form reachable. */
+#studio {
+  grid-template-columns: minmax(0, 1fr);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+main {
+  min-width: 0;
+}
+main:focus {
+  outline: none;
+}
+summary:focus-visible,
+a:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--aqua);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.result-row svg {
+  width: 100%;
+  max-width: 14px;
+  height: auto;
+  aspect-ratio: 1;
+}
+.info,
+dialog,
+.current p,
+.past p,
+.review div {
+  overflow-wrap: anywhere;
+}
+#year {
+  scroll-margin-block: 16px 90px;
+}
+.actions {
+  flex-wrap: wrap;
+}
+.actions button {
+  min-width: 0;
+}
+@media (pointer: coarse) {
+  .help,
+  .switch button,
+  nav button,
+  .back,
+  .report-link,
+  .help-links a {
+    min-height: 44px;
+  }
+  .square,
+  .guest {
+    min-width: 44px;
+  }
+}
+@media (max-width: 385px) {
+  #year {
+    font-size: clamp(30px, 10vw, 38px);
+  }
+  .summary {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+  .scoreboard {
+    flex-wrap: wrap;
+  }
+  .result-row {
+    grid-template-columns: 35px 37px 94px minmax(0, 1fr) 43px 11px;
+  }
+  [data-view="accuracy"] .result-row {
+    grid-template-columns: 36px 1fr 46px 43px 11px;
+  }
+  .actions button {
+    padding-inline: 5px;
+  }
+}
+@media (max-height: 540px) {
+  body:is(.round, .duel) #studio {
+    grid-template-rows: 50px 1fr;
+  }
+  .game .current {
+    margin: 18px 0 12px;
+    padding: 23px 16px;
+  }
+  .game .current p {
+    font-size: 22px;
+  }
+  .game .clock {
+    margin-block: 0 8px;
+  }
+  .game .inputRow {
+    margin-block: 5px;
+  }
+  .game .skip {
+    margin-top: 4px;
+  }
+  .game .scoreboard {
+    margin: 2px auto;
+  }
+  .wordmark {
+    max-width: 85vw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+dialog textarea {
+  width: 100%;
+  min-height: 130px;
+  margin-top: 12px;
+  font: 16px Inter;
+}

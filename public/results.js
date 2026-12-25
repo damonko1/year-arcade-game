@@ -45,7 +45,7 @@ function review(row, highlight = null) {
   return `<div class="review">${row.clues
     .map(
       (c, i) =>
-        `<div class="${i + 1 === highlight ? "answered" : i * 10000 > row.ms ? "unseen" : ""}"><span>0${i + 1}</span>${c}</div>`,
+        `<div class="${i + 1 === highlight ? "answered" : i * 10000 > row.ms ? "unseen" : ""}"><span>0${i + 1}</span>${escapeText(c)}</div>`,
     )
     .join("")}</div>`;
 }
@@ -72,19 +72,19 @@ function resultRow(r, i, range) {
     delta == null ? "" : `<i style="left:${50 + (delta * 45) / range}%"></i>`;
   return `<details name="rounds" class="${delta === 0 ? "hit" : ""}">
     <summary class="result-row" style="--index:${i}">
-      <span>${r.year}</span>
-      <span class="points-only">${r.guess ?? "—"}</span>
+      <span><span class="sr-only">Round ${i + 1}, year </span>${r.year}</span>
+      <span class="points-only"><span class="sr-only">Guess </span>${r.guess ?? "—"}</span>
       <span class="points-only timing"><span>${time}</span>${clue ? `<b>Clue ${clue}</b>` : ""}</span>
       <span class="points-only meter"><i style="width:${r.points / 10}%"></i></span>
       <span class="accuracy-only offset">${offset}</span>
       <span class="accuracy-only diff">${diff}</span>
-      <strong>+${fmt(r.points)}</strong>
+      <strong>+${fmt(r.points)}<span class="sr-only"> points</span></strong>
       ${ico("chevron-right")}
     </summary>
     <div class="round-info">${r.guess == null ? "No guess" : "Your guess " + r.guess} · ${time} total${clue ? ` · <b>Clue ${clue}</b>` : ""}
     ${r.opponent ? `<br>Friend · ${r.opponent.guess ?? "No guess"} · +${r.opponent.points} pts` : ""}</div>
     ${review(r, clue)}
-    ${r.id ? `<a class="report-link" href="/feedback#${state.mode}/${r.id}/${i+1}" target="_blank" rel="noopener">Report a clue</a>` : ""}
+    ${r.id ? `<a class="report-link" href="/feedback#${state.mode}/${r.id}/${i + 1}" target="_blank" rel="noopener">Report a clue</a>` : ""}
   </details>`;
 }
 function breakdown(rows) {

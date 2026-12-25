@@ -4,7 +4,7 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 
 ## Tonight
 
-- [ ] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
+- [x] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
 - [x] Optimize existing artwork and fonts, caching, browser sharing and social previews.
 - [ ] Harden requests, sessions, limits and storage. Test recovery and backups.
 - [x] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
@@ -39,3 +39,8 @@ The existing bank and connection handling were deployed before this pass. The fr
 - [x] Added metadata, icons, manifest, sitemap, ETag revalidation, font preloads, optimized existing WebP backgrounds, launch artwork and Jersey license. Legal drafts excluded from the public repository.
 - [x] Help pages, offline-friendly copyable reports with set references, custom 404, maintenance mode and response headers. 22 tests passed. npm audit reported zero known vulnerabilities. Check actual share previews tomorrow.
 - Previous batches [7161d8c](https://github.com/damonko1/year-arcade-game/commit/7161d8c) and [f7ccf4f](https://github.com/damonko1/year-arcade-game/commit/f7ccf4f).
+
+### Browser and accessibility pass
+- [x] Fixed rotated chevron overflow and announcement labels after the first failed run. Reduced motion, focus, tap targets, device insets, short layouts, clue announcements, visual viewport handling and scorecard text labels are in place.
+- [x] Chromium at seven sizes (320×568 to 1366×768 including landscape and tablet), WebKit and Firefox at phone width. All three finished Daily, switched views, downloaded the card and reopened results. Automated axe checks covered key Chromium screens. Emulation cannot confirm real keyboards or assistive technology.
+- Site and preview commit [ec5d8fd](https://github.com/damonko1/year-arcade-game/commit/ec5d8fd).

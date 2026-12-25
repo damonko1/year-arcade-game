@@ -1,3 +1,9 @@
+const escapeText = (value) =>
+  String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 const $ = (q) => document.querySelector(q);
 const ico = (name) =>
   `<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
@@ -127,10 +133,19 @@ async function request(action = "status", data = {}) {
       }),
     });
     if (inFlight?.controller !== controller) return;
-    if (res.status === 429 || (res.status === 503 && res.headers.has("Retry-After"))) {
+    if (
+      res.status === 429 ||
+      (res.status === 503 && res.headers.has("Retry-After"))
+    ) {
       const seconds = Number(res.headers.get("Retry-After")) || 60;
       cooldown = Date.now() + seconds * 1000;
-      connectionNotice((res.status === 503 ? "Maintenance break." : "Server busy.") + " Retrying in " + seconds + "s.", false);
+      connectionNotice(
+        (res.status === 503 ? "Maintenance break." : "Server busy.") +
+          " Retrying in " +
+          seconds +
+          "s.",
+        false,
+      );
       timer = setTimeout(() => {
         cooldown = 0;
         request();
@@ -220,7 +235,13 @@ function header(home = false) {
 function show(view, content) {
   document.body.className = view;
   header(view === "home");
+  const loaded = !!main.querySelector(".startup");
   main.innerHTML = content;
+  if (!loaded && !modal.open) {
+    main.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+  $('[data-act="sound"]').setAttribute("aria-pressed", String(!muted));
 }
 function lobby() {
   if (invitation) {
@@ -292,7 +313,7 @@ function friend(error = "") {
  ${button("host", ico("users-round") + "Create room", "gold")}
  <form id="join"><label for="code">Already have a code?</label>
  <input id="code" placeholder="ABC123" minlength="6" maxlength="6" required autocomplete="off" autocapitalize="characters">
- <small role="alert">${error}</small>
+ <small role="alert">${escapeText(error)}</small>
  <button class="blue">Join room</button></form></section>`,
   );
   $("#join").onsubmit = (e) => {
@@ -317,7 +338,7 @@ function waiting(s) {
   );
 }
 function message(title, body, buttons = button("close", "Got it", "gold")) {
-  modal.innerHTML = `<h2>${title}</h2><p>${body}</p>${buttons}`;
+  modal.innerHTML = `<h2 id="dialog-title">${title}</h2><p>${body}</p>${buttons}`;
   modal.showModal();
 }
 document.addEventListener("click", async (e) => {
@@ -331,6 +352,7 @@ document.addEventListener("click", async (e) => {
     try {
       localStorage.muted = +muted;
     } catch {}
+    b.setAttribute("aria-pressed", String(!muted));
     b.innerHTML = ico(muted ? "volume-x" : "volume-2");
   }
   beep(520);
@@ -388,7 +410,8 @@ document.addEventListener("click", async (e) => {
     message(
       "How to play",
       `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC. Playtest progress is temporary.`,
-      '<nav aria-label="Information" class="help-links"><a href="/about">About</a><a href="/faq">FAQ</a><a href="/scoring">Scoring</a><a href="/feedback">Feedback</a><a href="/data">Saved data</a><a href="/credits">Credits</a></nav>' + button("close", "Got it", "gold"),
+      '<nav aria-label="Information" class="help-links"><a href="/about">About</a><a href="/faq">FAQ</a><a href="/scoring">Scoring</a><a href="/feedback">Feedback</a><a href="/data">Saved data</a><a href="/credits">Credits</a></nav>' +
+        button("close", "Got it", "gold"),
     );
   if (a === "inviteLink" || a === "invite" || a === "copy") {
     const text =
@@ -401,14 +424,38 @@ document.addEventListener("click", async (e) => {
       await navigator.clipboard.writeText(text);
       b.innerHTML = ico("check") + "Copied";
     } catch {
-      message("Copy", text.replaceAll("\n", "<br>"));
+      message("Copy", "Select the text below to copy it.");
+      const field = document.createElement("textarea");
+      field.value = text;
+      field.readOnly = true;
+      field.setAttribute("aria-label", "Text to copy");
+      modal.querySelector("p").append(field);
+      field.select();
     }
   }
 });
+function keepGuessVisible() {
+  const field = $("#year");
+  if (!field || document.activeElement !== field || !window.visualViewport)
+    return;
+  const box = field.getBoundingClientRect(),
+    viewport = window.visualViewport;
+  if (
+    box.bottom > viewport.height + viewport.offsetTop - 12 ||
+    box.top < viewport.offsetTop
+  )
+    field.scrollIntoView({ block: "center", behavior: "instant" });
+}
+window.visualViewport?.addEventListener("resize", keepGuessVisible);
 function tick() {
   if (!$("#seconds")) return;
   const ms = Math.max(0, state.elapsed + performance.now() - stamp);
-  $("#seconds").textContent = Math.max(0, Math.ceil(30 - ms / 1000)) + "s";
+  const seconds = Math.max(0, Math.ceil(30 - ms / 1000));
+  if ($("#seconds").textContent !== seconds + "s") {
+    $("#seconds").textContent = seconds + "s";
+    if (seconds === 5 && $("#year"))
+      $("#announce").textContent = "Five seconds left";
+  }
   $(".clock i").style.width = Math.max(0, 100 - ms / 300) + "%";
 }
 setInterval(tick, 75);
@@ -426,19 +473,19 @@ function round(s) {
  <span class="versus">VS</span><strong>${fmt(s.rival)}</strong><b>Friend</b></div>`
      : ""
  }
- <div class="clock"><div><i></i></div><span id="seconds"></span></div>
- <div id="clues" aria-live="polite"></div>
+ <div class="clock"><div><i></i></div><span id="seconds" role="timer" aria-label="Time remaining"></span></div>
+ <div id="clues"></div>
  ${
    s.timedOut
      ? "<h2>Time’s up</h2>"
      : s.locked
        ? `<h2>${s.locked} locked in</h2>`
        : `<form><label for="year">Your guess</label>
- <div class="inputRow"><input id="year" aria-describedby="hint" autocomplete="off" inputmode="numeric" placeholder="YYYY" maxlength="4" required><button class="gold">Lock in ${ico("zap")}</button></div>
+ <div class="inputRow"><input id="year" aria-describedby="hint" autocomplete="off" inputmode="numeric" enterkeyhint="done" placeholder="YYYY" maxlength="4" required><button class="gold">Lock in ${ico("zap")}</button></div>
  <small id="hint" role="alert"></small></form>
  <button class="skip" data-act="skip" type="button"></button>`
  }
- ${duel ? '<div id="rival" class="status"></div>' : ""}</section>`,
+ ${duel ? '<div id="rival" role="status" class="status"></div>' : ""}</section>`,
   );
   const input = $("#year");
   if (!input) return;
@@ -496,7 +543,7 @@ function render(s, action) {
     clues.innerHTML = s.clues
       .map(
         (c, i) =>
-          `<div class="${i === s.clues.length - 1 ? "current" : "past"}"><span>${i === s.clues.length - 1 ? "Clue 0" + (i + 1) + " / 03" : "0" + (i + 1)}</span><p>${c}</p></div>`,
+          `<div class="${i === s.clues.length - 1 ? "current" : "past"}"><span>${i === s.clues.length - 1 ? "Clue 0" + (i + 1) + " / 03" : "0" + (i + 1)}</span><p>${escapeText(c)}</p></div>`,
       )
       .join("");
     const skip = $(".skip");
@@ -513,13 +560,25 @@ function render(s, action) {
       }
     }
     clues.dataset.num = s.clues.length;
+    if ($("#year")) {
+      $("#announce").textContent =
+        "Round " +
+        (s.round + 1) +
+        ", clue " +
+        s.clues.length +
+        ". " +
+        s.clues.at(-1);
+      if (action === "skip" && matchMedia("(pointer:fine)").matches)
+        $("#year").focus({ preventScroll: true });
+      keepGuessVisible();
+    }
     if (!s.timedOut && !s.locked) beep(670);
   }
   if ($("#next"))
     $("#next").textContent =
       "Next round in " + Math.ceil((5500 - s.reveal) / 1000) + "s";
-  if ($("#rival"))
-    $("#rival").textContent = s.rivalTimedOut
+  if ($("#rival")) {
+    const text = s.rivalTimedOut
       ? "Friend ran out of time"
       : s.rivalLocked
         ? "✓ Friend locked in"
@@ -528,6 +587,8 @@ function render(s, action) {
           : s.locked || s.timedOut
             ? "Waiting for your friend"
             : "Friend is thinking…";
+    if ($("#rival").textContent !== text) $("#rival").textContent = text;
+  }
   tick();
 }
 request();

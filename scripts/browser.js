@@ -1,0 +1,153 @@
+// Run only against an isolated, in-memory server. No public traffic or player records.
+import assert from "node:assert/strict";
+import { once } from "node:events";
+import { mkdirSync } from "node:fs";
+import { chromium, firefox, webkit } from "playwright";
+import axe from "axe-core";
+process.env.DB = ":memory:";
+process.env.PLAYTEST = "true";
+process.env.NODE_ENV = "test";
+process.env.PORT = "0";
+const { server } = await import("../server.js");
+if (!server.listening) await once(server, "listening");
+const url = "http://127.0.0.1:" + server.address().port;
+mkdirSync("output/playwright", { recursive: true });
+const findings = new Set();
+const sizes = [
+  [320, 568],
+  [375, 667],
+  [390, 844],
+  [430, 932],
+  [844, 390],
+  [768, 1024],
+  [1366, 768],
+];
+const browsers = { chromium, webkit, firefox };
+const button = (page, name) => page.getByRole("button", { name });
+const errors = [];
+async function check(page, stage, engine) {
+  await page.evaluate(() => document.fonts.ready);
+  const id = engine + "-" + stage;
+  const clipped = await page.evaluate(() => {
+    const width = document.documentElement.clientWidth;
+    return Array.from(
+      document.querySelectorAll(
+        "body,main,button,input,summary,section,header,.current p,.timing,.actions,.result-row,.big,.review",
+      ),
+    )
+      .filter((el) => {
+        const r = el.getBoundingClientRect();
+        return (
+          r.width > 0 &&
+          (r.x < -2 ||
+            r.right > width + 2 ||
+            el.scrollWidth > el.clientWidth + 3)
+        );
+      })
+      .map((el) => el.className || el.tagName);
+  });
+  if (clipped.length) findings.add(id + " overflows " + clipped.join(","));
+  if (
+    engine === "chromium" &&
+    ["home", "clues", "results", "answer"].includes(stage)
+  ) {
+    const violations = await page.evaluate(async () => {
+      const result = await window.axe.run({
+        runOnly: {
+          type: "tag",
+          values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"],
+        },
+      });
+      return result.violations.map(
+        (v) =>
+          v.id +
+          " " +
+          v.nodes
+            .slice(0, 3)
+            .map((n) => n.target.join(" "))
+            .join(" "),
+      );
+    });
+    for (const v of violations) findings.add(id + " " + v);
+  }
+  if (engine === "chromium") {
+    for (const [width, height] of sizes) {
+      await page.setViewportSize({ width, height });
+      await check(page, stage, "screen-" + width);
+      if ([320, 390, 1366].includes(width))
+        await page.screenshot({
+          path: "output/playwright/" + stage + "-" + width + ".png",
+          fullPage: true,
+        });
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
+  }
+}
+async function run(name) {
+  const browser = await browsers[name].launch();
+  try {
+    const page = await browser.newPage({
+      viewport: { width: 390, height: 844 },
+      reducedMotion: "reduce",
+    });
+    page.setDefaultTimeout(7000);
+    page.on("pageerror", (e) => errors.push(String(e)));
+    page.on("console", (m) => {
+      if (m.type() === "error") errors.push(m.text().slice(0, 180));
+    });
+    if (name === "chromium") await page.addInitScript({ content: axe.source });
+    await page.goto(url);
+    await button(page, /Daily Challenge/).waitFor();
+    await check(page, "home", name);
+    await button(page, /How to play/).click();
+    await page.keyboard.press("Escape");
+    await button(page, /Your stats/).click();
+    await check(page, "profile", name);
+    await page.locator('main [data-act="home"]').click();
+    await button(page, /Daily Challenge/).click();
+    await button(page, /Next clue/).click();
+    await button(page, /10s left/).click();
+    await page.locator(".past").first().waitFor();
+    await check(page, "clues", name);
+    for (let i = 0; i < 5; i++) {
+      await page.locator("#year").fill("1995");
+      await page.locator("#year").press("Enter");
+      await page.locator(".reveal").waitFor();
+      if (!i) await check(page, "answer", name);
+      await button(page, i < 4 ? /Next round/ : /See results/).click();
+    }
+    await check(page, "results", name);
+    await button(page, "Accuracy").click();
+    await page.locator("summary").first().click();
+    await check(page, "accuracy", name);
+    await button(page, "Share card").click();
+    await page.locator(".card-preview").waitFor();
+    await page.locator(".card-preview").evaluate((el) => el.decode());
+    const download = page.waitForEvent("download");
+    await page.getByText("Save image").click();
+    assert.match((await download).suggestedFilename(), /\.png$/);
+    await page.keyboard.press("Escape");
+    await page.reload();
+    await button(page, "Points").waitFor();
+    await button(page, "Home").click();
+    await button(page, /View results/).waitFor();
+    console.log(name, "completed");
+  } finally {
+    await browser.close();
+  }
+}
+try {
+  for (const name of process.argv.slice(2).length
+    ? process.argv.slice(2)
+    : Object.keys(browsers)) {
+    try {
+      await run(name);
+    } catch (e) {
+      errors.push(name + " " + e.stack);
+    }
+  }
+  console.log([...findings], errors);
+  assert.equal(errors.length + findings.size, 0);
+} finally {
+  server.close();
+}

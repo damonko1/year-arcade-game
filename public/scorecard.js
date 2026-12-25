@@ -62,6 +62,15 @@ async function scorecard(s) {
       ctx.fillRect(x - 56, 852, 112, 112);
       ctx.fillStyle = resultTile(r).color;
       ctx.fillRect(x - 56, 844, 112, 112);
+      const label =
+        r.guess == null
+          ? "PASS"
+          : r.guess === r.year
+            ? "EXACT"
+            : Math.abs(r.year - r.guess) <= 3
+              ? "CLOSE"
+              : "FAR";
+      text(label, x, 909, "bold 25px Mono", "#100b2c");
       return;
     }
     const color = r.guess === r.year ? gold : r.guess == null ? muted : aqua;

@@ -10,7 +10,7 @@ import { setTimeout as wait } from "node:timers/promises";
 test("results keep real time separate from the clue used to answer", () => {
   const { answerClue, resultRow } = runInNewContext(
     readFileSync("public/results.js", "utf8") + "\n({ answerClue, resultRow })",
-    { fmt: String, ico: () => "" },
+    { fmt: String, ico: () => "", escapeText: String },
   );
   const row = {
     year: 1984,

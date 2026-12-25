@@ -136,7 +136,7 @@ function answer(s) {
     <span class="kicker">Round ${s.round + 1} / 5</span>
     <h2>${headline}</h2>
     ${exact || missed ? digits : timeline(year, guess)}
-    <div class="award" aria-label="${points} points earned"><span aria-hidden="true">+<span class="earned">${fmt(points)}</span> pts</span></div>
+    <div class="award" role="img" aria-label="${points} points earned"><span aria-hidden="true">+<span class="earned">${fmt(points)}</span> pts</span></div>
     <div class="guess-summary">${subtitle}</div>
     ${opponent ? `<div class="opponent">Friend · ${opponent.guess ?? "No guess"} · +${opponent.points} pts</div>` : ""}
     ${review(row)}
@@ -149,5 +149,6 @@ function answer(s) {
     }
   </section>`,
   );
+  $("#announce").textContent = headline + ". Year " + year + ". " + points + " points.";
   if (s.reveal < 1200 && !missed) celebrate(row, muted ? null : audio);
 }
