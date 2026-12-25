@@ -1,22 +1,19 @@
-import { DatabaseSync } from "node:sqlite";
+import { db, transaction, playtest } from "./storage.js";
+export { playtest, ready } from "./storage.js";
 import { randomUUID } from "node:crypto";
 import { OAuth2Client } from "google-auth-library";
 
-const db = new DatabaseSync(process.env.DB || "recall.sqlite");
-db.exec(`
-  CREATE TABLE IF NOT EXISTS players(id TEXT PRIMARY KEY, data TEXT);
-  CREATE TABLE IF NOT EXISTS accounts(subject TEXT PRIMARY KEY, player TEXT UNIQUE);
-  CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, player TEXT, expires INTEGER);
-`);
 export const save = (p) =>
   db
-    .prepare("INSERT OR REPLACE INTO players VALUES (?,?)")
-    .run(p.id, JSON.stringify(p));
+    .prepare(
+      "INSERT INTO players(id,data,seen) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data,seen=excluded.seen",
+    )
+    .run(p.id, JSON.stringify(p), Date.now());
 export const get = (id) =>
   JSON.parse(
     db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
   );
-export const playtest = process.env.PLAYTEST === "true";
+
 export const clientId = playtest ? undefined : process.env.GOOGLE_CLIENT_ID;
 const google = new OAuth2Client(clientId);
 const makeGuest = () => ({
@@ -55,6 +52,14 @@ export function identify(req, res) {
     save(player);
     setCookie(res, "rb", player.id, 31536000);
   }
+  if (!newGuest && process.env.GUEST_RETENTION_DAYS) {
+    const now = Date.now();
+    db.prepare("UPDATE players SET seen=? WHERE id=? AND seen<?").run(
+      now,
+      player.id,
+      now - 3600000,
+    );
+  }
   return { player, newGuest };
 }
 export function signOut(res, token) {
@@ -69,43 +74,36 @@ export async function signIn(res, credential, guest) {
   });
   const { sub } = ticket.getPayload();
   if (!sub) throw Error("Missing account");
-  let player = db
-    .prepare("SELECT player FROM accounts WHERE subject=?")
-    .get(sub)?.player;
-  if (!player) {
-    // Separate account IDs cannot be used as guest cookies. Preserve the
-    // guest's own data and copy their record on the first sign-in only.
-    player = "account:" + randomUUID();
-    const profile = JSON.parse(
-      JSON.stringify(get(guest.id)).replaceAll(guest.id, player),
-    );
-    db.prepare("INSERT INTO accounts VALUES (?,?)").run(sub, player);
-    save(profile);
-  }
   const token = randomUUID();
-  db.prepare("DELETE FROM sessions WHERE expires<=?").run(Date.now());
-  db.prepare("INSERT INTO sessions VALUES (?,?,?)").run(
-    token,
-    player,
-    Date.now() + 1000 * lifetime,
-  );
+  transaction(() => {
+    let player = db
+      .prepare("SELECT player FROM accounts WHERE subject=?")
+      .get(sub)?.player;
+    if (!player) {
+      // Separate account IDs cannot be used as guest cookies. Preserve the
+      // guest's own data and copy their record on the first sign-in only.
+      player = "account:" + randomUUID();
+      const profile = JSON.parse(
+        JSON.stringify(get(guest.id)).replaceAll(guest.id, player),
+      );
+      db.prepare("INSERT INTO accounts VALUES (?,?)").run(sub, player);
+      save(profile);
+    }
+    db.prepare("DELETE FROM sessions WHERE expires<=?").run(Date.now());
+    db.prepare("INSERT INTO sessions VALUES (?,?,?)").run(
+      token,
+      player,
+      Date.now() + 1000 * lifetime,
+    );
+  });
   setCookie(res, "rb_login", token, lifetime);
 }
 
-export function ready() {
-  db.prepare("SELECT 1 FROM players LIMIT 1").get();
-}
-
 export function deleteProfile(res, player, token) {
-  db.exec("BEGIN IMMEDIATE");
-  try {
+  transaction(() => {
     db.prepare("DELETE FROM sessions WHERE player=?").run(player.id);
     db.prepare("DELETE FROM accounts WHERE player=?").run(player.id);
     db.prepare("DELETE FROM players WHERE id=?").run(player.id);
-    db.exec("COMMIT");
-  } catch (err) {
-    db.exec("ROLLBACK");
-    throw err;
-  }
+  });
   setCookie(res, token ? "rb_login" : "rb", "", 0);
 }

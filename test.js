@@ -234,6 +234,7 @@ test("daily persistence and private duels", async (t) => {
 });
 
 test("optional Google profile imports guest stats once and signs out", async (t) => {
+  process.env.NODE_ENV = "test";
   process.env.DB = ":memory:";
   process.env.GOOGLE_CLIENT_ID = "test-client";
   process.env.PLAYTEST = "false";

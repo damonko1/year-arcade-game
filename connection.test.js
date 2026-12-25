@@ -117,3 +117,26 @@ test("a returning player sees a timeout, never a false lock-in", async (t) => {
   assert.equal(result.history[0].opponent.points, 0);
   assert.equal(result.history[0].opponent.guess, null);
 });
+
+test("a failed final write can be retried without double counting", async () => {
+  const { db } = await import("./storage.js");
+  const player = guest();
+  const { gameId } = await player("play", { mode: "practice" });
+  for (let round = 0; round < 4; round++) {
+    await player("guess", { gameId, round, guess: 1999 });
+    await player("next", { gameId, round });
+  }
+  db.exec("PRAGMA query_only=ON");
+  try {
+    await assert.rejects(
+      player("guess", { gameId, round: 4, guess: 1999 }),
+      /500/,
+    );
+  } finally {
+    db.exec("PRAGMA query_only=OFF");
+  }
+  const result = await player();
+  assert.equal(result.history.length, 5);
+  assert.equal(result.done, true);
+  assert.equal((await player("leave", { gameId })).played, 1);
+});

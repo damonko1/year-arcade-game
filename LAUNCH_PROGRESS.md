@@ -30,3 +30,7 @@ The existing bank and connection handling were deployed before this pass. The fr
 ### Content rotation
 
 19 tests passed. The 200-day sequence was captured from the previous draw. Generated a separate 1,000-ID candidate and a four-week audit under ignored output. Activation needs editorial review. Look up commits with `git log --oneline -- LAUNCH_PROGRESS.md`.
+
+### Database preparation
+- [x] Versioned migration, startup integrity check, transaction guard, health probe, session cleanup, configurable inactive guest expiry and opt-in verified backup timer.
+- [x] 21 tests passed including restart, backup restoration, simulated read-only failure, duplicate scoring, legacy migration and rollback. Off-site backup delivery and actual disk recovery remain owner work.

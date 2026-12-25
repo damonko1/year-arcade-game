@@ -1,3 +1,4 @@
+import { transaction } from "./storage.js";
 import { createServer } from "node:http";
 import { readFileSync, readdirSync } from "node:fs";
 import { randomInt, randomUUID } from "node:crypto";
@@ -55,7 +56,11 @@ function roomFor(id) {
 
 function create(mode, ...ids) {
   const players = ids.map(get);
-  const questions = deck(mode, Date.now(), players.flatMap(p => p.recent?.[mode] || []));
+  const questions = deck(
+    mode,
+    Date.now(),
+    players.flatMap((p) => p.recent?.[mode] || []),
+  );
   const game = {
     gameId: randomUUID(),
     mode,
@@ -67,21 +72,26 @@ function create(mode, ...ids) {
     answers: {},
     ...(mode === "friend" ? { lastSeen: {} } : {}),
   };
-  if (mode !== "daily") {
-    for (const p of players) {
-      p.recent ??= {};
-      p.recent[mode] = [...(p.recent[mode] || []), ...questions.map(q => q.id)].slice(-15);
+  transaction(() => {
+    if (mode !== "daily") {
+      for (const p of players) {
+        p.recent ??= {};
+        p.recent[mode] = [
+          ...(p.recent[mode] || []),
+          ...questions.map((q) => q.id),
+        ].slice(-15);
+        save(p);
+      }
+    }
+    if (mode === "daily") {
+      const p = players[0];
+      p.daily = { date: day(), game };
       save(p);
     }
-  }
+  });
   for (const id of ids) {
     rooms.delete(roomFor(id));
     active.set(id, game);
-  }
-  if (mode === "daily") {
-    const p = get(ids[0]);
-    p.daily = { date: day(), game };
-    save(p);
   }
   return game;
 }
@@ -89,24 +99,35 @@ function total(g, id) {
   return g.history.reduce((sum, r) => sum + r.answers[id].points, 0);
 }
 function end(g, forfeit) {
-  g.done = true;
-  if (forfeit) g.forfeit = forfeit;
-  for (const p of g.ids.map(get)) {
-    p.exact =
-      (p.exact || 0) +
-      g.history.filter((r) => r.answers[p.id].guess === r.year).length;
-    p.played++;
-    p.best = Math.max(p.best, total(g, p.id));
-    if (g.mode === "daily") {
-      p.streak =
-        p.last ===
-        new Date(Date.parse(p.daily.date) - 86400000).toISOString().slice(0, 10)
-          ? p.streak + 1
-          : 1;
-      p.last = p.daily.date;
-      p.daily.game = g;
-    }
-    save(p);
+  if (g.done) return;
+  try {
+    transaction(() => {
+      g.done = true;
+      if (forfeit) g.forfeit = forfeit;
+      for (const p of g.ids.map(get)) {
+        p.exact =
+          (p.exact || 0) +
+          g.history.filter((r) => r.answers[p.id].guess === r.year).length;
+        p.played++;
+        p.best = Math.max(p.best, total(g, p.id));
+        if (g.mode === "daily") {
+          p.streak =
+            p.last ===
+            new Date(Date.parse(p.daily.date) - 86400000)
+              .toISOString()
+              .slice(0, 10)
+              ? p.streak + 1
+              : 1;
+          p.last = p.daily.date;
+          p.daily.game = g;
+        }
+        save(p);
+      }
+    });
+  } catch (error) {
+    delete g.done;
+    delete g.forfeit;
+    throw error;
   }
 }
 // Only the player who skips gives up time. Both players still start together.
@@ -138,8 +159,15 @@ function advance(g, now) {
   if (g.ids.every((id) => g.answers[id])) {
     g.reveal = now;
     g.history.push({ ...q, answers: g.answers });
-    if (g.round === 4) end(g);
-    else saveDaily(g);
+    try {
+      if (g.round === 4) end(g);
+      else saveDaily(g);
+    } catch (error) {
+      // Keep the locked answers. A later status check can finish the write once.
+      g.history.pop();
+      delete g.reveal;
+      throw error;
+    }
   }
 }
 function next(g, now) {
@@ -317,7 +345,11 @@ setInterval(() => {
       active.delete(id);
       continue;
     }
-    advance(g, now);
+    try {
+      advance(g, now);
+    } catch {
+      console.error(JSON.stringify({ event: "round_save_failed" }));
+    }
     if (now - g.start > 3600000) active.delete(id);
   }
 }, 500).unref();

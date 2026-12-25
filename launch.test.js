@@ -123,21 +123,71 @@ test("Daily shares show the launch number, accuracy, exact count and streak with
     points: 4327,
     streak: 1,
     history: [0, 0, -3, 4, 1].map((delta, i) => ({
-      year: 1900 + i, guess: 1900 + i + delta, ms: 6400,
+      year: 1900 + i,
+      guess: 1900 + i + delta,
+      ms: 6400,
     })),
   };
-  assert.equal(share(game), `RecallBuzzer #001
+  assert.equal(
+    share(game),
+    `RecallBuzzer #001
 🟩 🟩 🟨 🟦 🟨
 4,327 / 5,000
 🎯 2 exact guesses
 🔥 1-day streak
 
 Can you beat me?
-https://game.example`);
+https://game.example`,
+  );
   game.dailyNumber = 42;
   assert.match(share(game), /^RecallBuzzer #042\n/);
   game.dailyNumber = null;
   game.history[0].guess = null;
   assert.match(share(game), /^RecallBuzzer Daily\n⬜/);
   assert.match(share(game), /🎯 1 exact guess\n/);
+});
+
+test("migration preserves old profiles, rejects newer schemas, rolls back and prunes only inactive guests", async (t) => {
+  const { DatabaseSync } = await import("node:sqlite");
+  const dir = mkdtempSync(join(tmpdir(), "rb-schema-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const DB = join(dir, "legacy.sqlite");
+  const db = new DatabaseSync(DB);
+  db.exec(`CREATE TABLE players(id TEXT PRIMARY KEY, data TEXT);
+    INSERT INTO players VALUES ('guest','{"played":7}'),('linked','{}');`);
+  db.close();
+  function run(code, path = DB) {
+    return execFileSync(
+      process.execPath,
+      [
+        "--input-type=module",
+        "-e",
+        'import {db, transaction, cleanup, ready} from "./storage.js";' + code,
+      ],
+      {
+        env: {
+          ...process.env,
+          DB: path,
+          NODE_ENV: "production",
+          PLAYTEST: "false",
+          GUEST_RETENTION_DAYS: "30",
+          BACKUP_INTERVAL_HOURS: "0",
+        },
+        stdio: "pipe",
+        encoding: "utf8",
+      },
+    );
+  }
+  const result = run(`
+    ready();
+    try { transaction(() => { db.exec("DELETE FROM players"); throw Error("stop"); }); } catch {}
+    console.log(db.prepare("SELECT data FROM players WHERE id='guest'").get().data);
+    db.exec("INSERT INTO accounts VALUES('abc','linked'); INSERT INTO sessions VALUES('token','linked',0)");
+    cleanup(Date.now() + 31*86400000);
+    console.log(db.prepare("SELECT id FROM players").all().map(r=>r.id).join(), db.prepare("SELECT count(*) n FROM sessions").get().n);
+    db.exec("PRAGMA user_version=999");
+  `);
+  assert.equal(result.trim(), '{"played":7}\nlinked 0');
+  assert.throws(() => run(""), /newer game release/);
+  assert.throws(() => run("", ":memory:"), /absolute DB/);
 });
