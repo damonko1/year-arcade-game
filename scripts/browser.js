@@ -83,6 +83,46 @@ async function check(page, stage, engine) {
     await page.setViewportSize({ width: 390, height: 844 });
   }
 }
+async function recovery(browser, page) {
+  await button(page, /Practice Unlimited/).click();
+  const input = page.locator("#year");
+  await input.fill("1990");
+  await page.context().setOffline(true);
+  await button(page, "Lock in").click();
+  await page.getByText(/Checking if your guess/).waitFor();
+  await page.context().setOffline(false);
+  await page.getByText(/Guess not received/).waitFor();
+  assert.equal(await input.inputValue(), "1990");
+  await page.route("**/api", async (route) => {
+    if (route.request().postDataJSON().action === "guess") {
+      await route.fetch();
+      await route.abort();
+    } else await route.continue();
+  });
+  await button(page, "Lock in").click();
+  await button(page, /Next round/).waitFor();
+  await page.unroute("**/api");
+  await button(page, "Back to lobby").click();
+  await button(page, "Leave").click();
+  await button(page, /Play a Friend/).click();
+  await button(page, "Create room").click();
+  const code = await page.locator(".ticket h2").innerText();
+  const rival = await browser.newPage({
+    viewport: { width: 375, height: 667 },
+  });
+  rival.setDefaultTimeout(7500);
+  await rival.goto(url + "/#room=" + code);
+  await button(rival, "Join room").click();
+  await input.waitFor();
+  await page.locator("#year").fill("1900");
+  await button(page, "Lock in").click();
+  await rival.getByText(/Friend locked in/).waitFor();
+  assert.equal(await page.locator(".reveal").count(), 0);
+  await rival.locator("#year").fill("1901");
+  await button(rival, "Lock in").click();
+  for (const p of [rival, page]) await p.locator(".reveal").waitFor();
+  await rival.close();
+}
 async function run(name) {
   const browser = await browsers[name].launch();
   try {
@@ -131,6 +171,11 @@ async function run(name) {
     await button(page, "Points").waitFor();
     await button(page, "Home").click();
     await button(page, /View results/).waitFor();
+    if (name === "chromium") {
+      // Expected network errors are isolated from ordinary UI checks.
+      page.removeAllListeners("console");
+      await recovery(browser, page);
+    }
     console.log(name, "completed");
   } finally {
     await browser.close();

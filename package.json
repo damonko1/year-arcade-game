@@ -9,7 +9,9 @@
     "dashboard": "node scripts/dashboard.js",
     "test:browser": "node scripts/browser.js",
     "artwork": "node scripts/artwork.js",
-    "bank": "node check-bank.js && node scripts/content-report.js"
+    "bank": "node check-bank.js && node scripts/content-report.js",
+    "benchmark": "node scripts/benchmark.js",
+    "verify": "node scripts/verify.js"
   },
   "repository": {
     "type": "git",

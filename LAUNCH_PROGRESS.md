@@ -10,7 +10,7 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 - [x] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
 - [x] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
 - [x] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
-- [ ] Automate cross-browser and server checks, local benchmarks, release checks and CI.
+- [x] Automate cross-browser and server checks, local benchmarks, release checks and CI.
 - [ ] Review documentation, verify the release and deploy once.
 
 ## Owner decisions and live checks for tomorrow
@@ -49,3 +49,8 @@ The existing bank and connection handling were deployed before this pass. The fr
 - [x] Optional counters for active and returning players, retention, starts, finishes, forfeits, averages, clues, timeouts, difficulty, drop-off and sharing. No analytics or client error reports by default. Dashboard generation reads a local database with no web endpoint.
 - [x] Client diagnostics send only an allowlisted kind when enabled. Reviewed server errors, guest and shared-IP budgets, dependency audit, secrets exclusions, polling and optional environment settings.
 - [x] 25 tests passed, including synthetic activity and default-off behavior. Browser pass [61fe2cd](https://github.com/damonko1/year-arcade-game/commit/61fe2cd).
+
+### Test automation
+- [x] Added CI for public main and pull requests using the standard GitHub-hosted Ubuntu runner with read-only repository permissions. No automatic Render release.
+- [x] Extended browser coverage to lost responses and private room invites. Local benchmark used 624 requests by 24 guests over 24 Practice games and 12 concurrent duels through the first reveal. Median 5.67 ms, 95th percentile 18.98 ms. Local timings do not predict hosting capacity.
+- [x] Added npm run verify for checking a specific playtest release against two Daily runs, Practice and a full duel. Diagnostics commit [6163a8f](https://github.com/damonko1/year-arcade-game/commit/6163a8f).
