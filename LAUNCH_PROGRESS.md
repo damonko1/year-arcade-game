@@ -54,3 +54,6 @@ The existing bank and connection handling were deployed before this pass. The fr
 - [x] Added CI for public main and pull requests using the standard GitHub-hosted Ubuntu runner with read-only repository permissions. No automatic Render release.
 - [x] Extended browser coverage to lost responses and private room invites. Local benchmark used 624 requests by 24 guests over 24 Practice games and 12 concurrent duels through the first reveal. Median 5.67 ms, 95th percentile 18.98 ms. Local timings do not predict hosting capacity.
 - [x] Added npm run verify for checking a specific playtest release against two Daily runs, Practice and a full duel. Diagnostics commit [6163a8f](https://github.com/damonko1/year-arcade-game/commit/6163a8f).
+
+### Hosted QA correction
+The first Linux [CI run](https://github.com/damonko1/year-arcade-game/actions/runs/51745546975) finished the games but failed on two browser console reports about an unsupported viewport key. Removed the key. The 375×440 touch layout kept Lock in visible after advancing both clues in Chromium and WebKit. Feedback navigation and copy fallback worked. The check still fails on unexpected console errors.
