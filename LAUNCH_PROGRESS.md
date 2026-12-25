@@ -1,0 +1,28 @@
+# RecallBuzzer launch progress
+
+Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/39c0ab8) • Free guest playtest • Manual Render releases
+
+## Tonight
+
+- [ ] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
+- [ ] Optimize existing artwork and fonts, caching, browser sharing and social previews.
+- [ ] Harden requests, sessions, limits and storage. Test recovery and backups.
+- [ ] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
+- [ ] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
+- [ ] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
+- [ ] Automate cross-browser and server checks, local benchmarks, release checks and CI.
+- [ ] Review documentation, verify the release and deploy once.
+
+## Owner decisions and live checks for tomorrow
+
+- [ ] Confirm budget for compute, persistent storage and off-site backups. Test restoration and redeployment on the actual storage before promising saved stats.
+- [ ] Decide domain, public launch date in UTC and support address. Verify DNS, search ownership and link previews in real messaging apps.
+- [ ] Decide whether to offer Google sync. Register the final origins and test a real account across devices.
+- [ ] Review launch regions, audience, privacy and terms, retention, analytics, monitoring and who can see the dashboard. Configure alerts and verify delivery before relying on them.
+- [ ] Verify MFA and recovery access for hosting, GitHub, DNS and email.
+- [ ] Test real iOS and Android keyboards, VoiceOver/TalkBack, phone sharing and friend play across Wi-Fi and cellular. Review a sample of Daily clues with casual and experienced players.
+- [ ] Coordinate additional Practice and Friend writing separately. No bank expansion in this pass.
+
+## Release record
+
+The existing bank and connection handling were deployed before this pass. The free service loses guest progress and active matches when it restarts. Work is tracked in batches below.
