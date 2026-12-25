@@ -1,0 +1,12 @@
+{
+  "name":"RecallBuzzer • Guess the year",
+  "short_name":"RecallBuzzer",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#080523",
+  "theme_color":"#080523",
+  "icons":[
+    {"src":"/assets/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

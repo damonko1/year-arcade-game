@@ -127,6 +127,7 @@ test("daily persistence and private duels", async (t) => {
         headers: { cookie, "Content-Type": "application/json" },
         body: JSON.stringify({ action, mode, round, guess, code, clue }),
       });
+      if (r.status === 400 && mode === "ranked") return { rejected: true };
       cookie ||= r.headers.get("set-cookie").split(";")[0];
       return r.json();
     };
@@ -193,7 +194,7 @@ test("daily persistence and private duels", async (t) => {
   assert.equal((await a("play", "daily")).done, true);
   await b("leave");
   const c = client();
-  assert.equal((await a("play", "ranked")).mode, undefined);
+  assert.equal((await a("play", "ranked")).rejected, true);
   const cancelled = await a("play", "host");
   assert.match(cancelled.code, /^[A-Z0-9]{6}$/);
   await a("leave");

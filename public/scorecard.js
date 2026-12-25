@@ -5,7 +5,7 @@ async function scorecard(s) {
   canvas.height = 1350;
   const ctx = canvas.getContext("2d");
   const stage = new Image();
-  stage.src = "/assets/portrait.png";
+  stage.src = "/assets/portrait.webp";
   const brand = new Image();
   brand.src = "/logo.svg";
   await Promise.all([

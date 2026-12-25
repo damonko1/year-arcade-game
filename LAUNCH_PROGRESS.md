@@ -5,11 +5,11 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 ## Tonight
 
 - [ ] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
-- [ ] Optimize existing artwork and fonts, caching, browser sharing and social previews.
+- [x] Optimize existing artwork and fonts, caching, browser sharing and social previews.
 - [ ] Harden requests, sessions, limits and storage. Test recovery and backups.
 - [x] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
 - [ ] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
-- [ ] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
+- [x] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
 - [ ] Automate cross-browser and server checks, local benchmarks, release checks and CI.
 - [ ] Review documentation, verify the release and deploy once.
 
@@ -34,3 +34,8 @@ The existing bank and connection handling were deployed before this pass. The fr
 ### Database preparation
 - [x] Versioned migration, startup integrity check, transaction guard, health probe, session cleanup, configurable inactive guest expiry and opt-in verified backup timer.
 - [x] 21 tests passed including restart, backup restoration, simulated read-only failure, duplicate scoring, legacy migration and rollback. Off-site backup delivery and actual disk recovery remain owner work.
+
+### Public site
+- [x] Added metadata, icons, manifest, sitemap, ETag revalidation, font preloads, optimized existing WebP backgrounds, launch artwork and Jersey license. Legal drafts excluded from the public repository.
+- [x] Help pages, offline-friendly copyable reports with set references, custom 404, maintenance mode and response headers. 22 tests passed. npm audit reported zero known vulnerabilities. Check actual share previews tomorrow.
+- Previous batches [7161d8c](https://github.com/damonko1/year-arcade-game/commit/7161d8c) and [f7ccf4f](https://github.com/damonko1/year-arcade-game/commit/f7ccf4f).

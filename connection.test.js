@@ -140,3 +140,58 @@ test("a failed final write can be retried without double counting", async () => 
   assert.equal(result.done, true);
   assert.equal((await player("leave", { gameId })).played, 1);
 });
+
+test("static metadata, links, revalidation, fallback pages and request validation", async (t) => {
+  const base = "http://127.0.0.1:" + server.address().port;
+  const home = await fetch(base);
+  assert.match(
+    home.headers.get("content-security-policy"),
+    /frame-ancestors 'none'/,
+  );
+  assert.match(await home.text(), /og:image/);
+  const cached = await fetch(base, {
+    headers: { "If-None-Match": home.headers.get("etag") },
+  });
+  assert.equal(cached.status, 304);
+  for (const path of [
+    "/",
+    "/faq",
+    "/scoring",
+    "/about",
+    "/data",
+    "/feedback",
+    "/credits",
+    "/robots.txt",
+    "/sitemap.xml",
+    "/game.webmanifest",
+  ]) {
+    const response = await fetch(base + path);
+    assert.equal(response.status, 200, path);
+    const body = await response.text();
+    for (const [, href] of body.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+      const resource = await fetch(base + href, { method: "HEAD" });
+      assert.equal(resource.status, 200, href);
+    }
+  }
+  assert.equal((await fetch(base + "/missing")).status, 404);
+  const call = (data, origin = base) =>
+    fetch(base + "/api", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", origin },
+      body: JSON.stringify(data),
+    });
+  assert.equal((await call({ action: "play", mode: "other" })).status, 400);
+  assert.equal(
+    (await call({ action: "status" }, "https://other.example")).status,
+    403,
+  );
+  assert.equal(
+    (await call({ action: "status", unused: "a".repeat(8300) })).status,
+    413,
+  );
+  process.env.MAINTENANCE = "true";
+  t.after(() => delete process.env.MAINTENANCE);
+  assert.equal((await fetch(base)).status, 503);
+  assert.equal((await call({ action: "status" })).status, 503);
+  assert.equal((await fetch(base + "/healthz")).status, 200);
+});

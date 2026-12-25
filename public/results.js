@@ -84,6 +84,7 @@ function resultRow(r, i, range) {
     <div class="round-info">${r.guess == null ? "No guess" : "Your guess " + r.guess} · ${time} total${clue ? ` · <b>Clue ${clue}</b>` : ""}
     ${r.opponent ? `<br>Friend · ${r.opponent.guess ?? "No guess"} · +${r.opponent.points} pts` : ""}</div>
     ${review(r, clue)}
+    ${r.id ? `<a class="report-link" href="/feedback#${state.mode}/${r.id}/${i+1}" target="_blank" rel="noopener">Report a clue</a>` : ""}
   </details>`;
 }
 function breakdown(rows) {

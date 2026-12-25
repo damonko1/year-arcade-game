@@ -1,13 +1,16 @@
 @font-face {
+  font-display: swap;
   font-family: Inter;
   font-weight: 100 900;
   src: url(assets/inter.woff2);
 }
 @font-face {
+  font-display: swap;
   font-family: Pixel;
   src: url(pixel.woff2);
 }
 @font-face {
+  font-display: swap;
   font-family: Mono;
   src: url(assets/space-mono.woff2);
 }
@@ -82,7 +85,7 @@ svg {
   z-index: -2;
   position: absolute;
   inset: 0;
-  background: url(assets/stage.png) center / 100% 100% no-repeat;
+  background: url(assets/stage.webp) center / 100% 100% no-repeat;
 }
 #studio:after {
   z-index: -1;
@@ -513,7 +516,7 @@ dialog::backdrop {
 }
 @media (max-aspect-ratio: 1/1) {
   #studio:before {
-    background-image: url(assets/portrait.png);
+    background-image: url(assets/portrait.webp);
   }
   .lobby {
     margin-top: -8vh;
@@ -1701,3 +1704,21 @@ dialog .blue {
     filter: brightness(1.55);
   }
 }
+
+.info main {
+  background: #080523e6;
+  padding: 32px 16px;
+  gap: 24px;
+}
+.info .wordmark { width: min(74vw, 360px); }
+.info .panel { width: min(100%, 650px); text-align: left; }
+.info h1 { font: 42px/1 Pixel; color: var(--gold); }
+.info h2 { font: 600 18px/1.35 Inter; margin: 22px 0 6px; }
+.info p { color: #d5cfed; font: 16px/1.55 Inter; margin: 14px 0; }
+.info nav, .help-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; max-width: 620px; }
+.info a:not(.blue), .help-links a, .report-link {
+  color: var(--aqua); font: 14px/1.45 Inter;
+  display: inline-flex; min-height: 40px; align-items: center;
+}
+.info .blue, .panel a.blue { display: inline-flex; align-items: center; text-decoration:none; margin-top:16px; }
+.info textarea { padding:12px; border:1px solid var(--line); color:white; background:#08051d; font: 16px/1.5 Inter; width:100%; border-radius:8px; margin-top:10px; resize: vertical; }

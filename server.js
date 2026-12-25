@@ -1,6 +1,6 @@
 import { transaction } from "./storage.js";
 import { createServer } from "node:http";
-import { readFileSync, readdirSync } from "node:fs";
+import { protect, serve, release } from "./http.js";
 import { randomInt, randomUUID } from "node:crypto";
 import { checkTraffic } from "./traffic.js";
 import {
@@ -354,36 +354,10 @@ setInterval(() => {
   }
 }, 500).unref();
 
-const assets = new Map();
-function asset(url, file, type) {
-  assets.set("/" + url, [readFileSync(file), type]);
-}
-const mime = {
-  svg: "image/svg+xml",
-  css: "text/css",
-  html: "text/html",
-  js: "text/javascript",
-  woff2: "font/woff2",
-  png: "image/png",
-  txt: "text/plain",
-};
-for (const dir of ["", "assets/"]) {
-  for (const name of readdirSync("public/" + dir)) {
-    const type = mime[name.split(".").at(-1)];
-    if (type) asset(dir + name, "public/" + dir + name, type);
-  }
-}
-asset(
-  "pixel.woff2",
-  "node_modules/@fontsource/jersey-15/files/jersey-15-latin-400-normal.woff2",
-  "font/woff2",
-);
 export const server = createServer(async (req, res) => {
   try {
     const path = req.url.split("?")[0];
-    res.setHeader("X-Content-Type-Options", "nosniff");
-    res.setHeader("Referrer-Policy", "same-origin");
-    res.setHeader("X-Frame-Options", "DENY");
+    protect(res);
     if (path === "/healthz") {
       try {
         ready();
@@ -397,19 +371,63 @@ export const server = createServer(async (req, res) => {
     if (
       path === "/api" &&
       req.method === "POST" &&
-      req.headers["content-type"] === "application/json"
+      process.env.MAINTENANCE !== "true"
     ) {
+      if (
+        req.headers["content-type"]?.split(";")[0].trim() !== "application/json"
+      ) {
+        res.writeHead(415);
+        return res.end();
+      }
+      if (
+        req.headers.origin &&
+        !["https://" + req.headers.host, "http://" + req.headers.host].includes(
+          req.headers.origin,
+        )
+      ) {
+        res.writeHead(403);
+        return res.end();
+      }
+      req.setEncoding("utf8");
       let body = "";
       for await (const chunk of req) {
         body += chunk;
-        if (body.length > 8192) {
+        if (Buffer.byteLength(body) > 8192) {
           res.writeHead(413);
           return res.end();
         }
       }
-      const data = JSON.parse(body);
-      if (!data || typeof data !== "object" || Array.isArray(data))
-        throw new TypeError("Invalid request");
+      let data;
+      try {
+        data = JSON.parse(body);
+      } catch {
+        res.writeHead(400);
+        return res.end();
+      }
+      if (
+        !data ||
+        ![
+          "status",
+          "play",
+          "guess",
+          "skip",
+          "next",
+          "leave",
+          "login",
+          "logout",
+          "deleteProfile",
+        ].includes(data.action) ||
+        (data.action === "play" &&
+          !["daily", "practice", "host", "join"].includes(data.mode)) ||
+        (data.action === "play" &&
+          data.mode === "join" &&
+          typeof data.code !== "string") ||
+        (data.round != null &&
+          (!Number.isInteger(data.round) || data.round < 0 || data.round > 4))
+      ) {
+        res.writeHead(400);
+        return res.end();
+      }
       const delay = checkTraffic(req, data);
       if (delay) {
         res.writeHead(429, {
@@ -473,17 +491,16 @@ export const server = createServer(async (req, res) => {
       }
       return res.end(JSON.stringify(result));
     }
-    const file = assets.get(path === "/" ? "/index.html" : path);
-    if (!file) {
-      res.writeHead(404);
-      return res.end();
-    }
-    res.setHeader("Content-Type", file[1]);
-    res.end(file[0]);
+    return serve(req, res, path);
   } catch (err) {
-    const malformed = err instanceof SyntaxError || err instanceof TypeError;
-    if (!malformed) console.error("Request failed", err.code || err.name);
-    res.writeHead(malformed ? 400 : 500);
+    console.error(
+      JSON.stringify({
+        event: "request_failed",
+        release,
+        kind: err.code === "ERR_SQLITE_ERROR" ? "storage" : "server",
+      }),
+    );
+    if (!res.headersSent) res.writeHead(500);
     res.end();
   }
 }).listen(process.env.PORT || 3000);
