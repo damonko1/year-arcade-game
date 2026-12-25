@@ -26,7 +26,7 @@ function check(directory, questions) {
       const decade = year - year % 10;
       decades[decade] = (decades[decade] || 0) + 1;
       assert(Array.isArray(clues) && clues.length === 3, id);
-      assert.deepEqual(questions[sets.size - start - 1], { year, clues: clues.map(c => c.text) });
+      assert.deepEqual(questions[sets.size - start - 1], { id, year, clues: clues.map(c => c.text) });
       assert(new Set(clues.map(c => c.topic)).size >= 2, id);
       for (const { event, text, topic, url, note } of clues) {
         unique(events, event);

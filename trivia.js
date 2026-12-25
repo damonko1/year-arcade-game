@@ -8,7 +8,7 @@ function load(directory) {
     .filter(name => /^\d{3}\.json$/.test(name))
     .sort()
     .flatMap(name => JSON.parse(readFileSync(new URL(name, path))))
-    .map(({ year, clues }) => ({ year, clues: clues.map(({ text }) => text) }));
+    .map(({ id, year, clues }) => ({ id, year, clues: clues.map(({ text }) => text) }));
 }
 
 export const bank = load("./bank/");

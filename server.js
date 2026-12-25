@@ -54,17 +54,26 @@ function roomFor(id) {
 }
 
 function create(mode, ...ids) {
+  const players = ids.map(get);
+  const questions = deck(mode, Date.now(), players.flatMap(p => p.recent?.[mode] || []));
   const game = {
     gameId: randomUUID(),
     mode,
     ids,
-    questions: deck(mode),
+    questions,
     round: 0,
     start: Date.now() + (ids.length === 2 ? 3000 : 0),
     history: [],
     answers: {},
     ...(mode === "friend" ? { lastSeen: {} } : {}),
   };
+  if (mode !== "daily") {
+    for (const p of players) {
+      p.recent ??= {};
+      p.recent[mode] = [...(p.recent[mode] || []), ...questions.map(q => q.id)].slice(-15);
+      save(p);
+    }
+  }
   for (const id of ids) {
     rooms.delete(roomFor(id));
     active.set(id, game);
@@ -289,6 +298,7 @@ function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
     ),
     reveal: g.reveal ? now - g.reveal : null,
     history: g.history.map((r) => ({
+      id: r.id,
       year: r.year,
       clues: r.clues,
       ...r.answers[id],

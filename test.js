@@ -153,7 +153,7 @@ test("daily persistence and private duels", async (t) => {
     assert.equal(response.status, 404);
   }
   for (const question of [...bank, ...practiceBank, ...friendBank])
-    assert.deepEqual(Object.keys(question).sort(), ["clues", "year"]);
+    assert.deepEqual(Object.keys(question).sort(), ["clues", "id", "year"]);
   assert.equal((await a("guess", null, 0, 1700)).history.length, 0);
   const skip = (player, clue, round = 0) =>
     player("skip", null, round, null, null, clue);
@@ -268,4 +268,15 @@ test("optional Google profile imports guest stats once and signs out", async (t)
   assert.notEqual(who().player.id, player.id);
   await signIn(res, "sample", guest);
   assert.equal(who().player.played, 5);
+});
+
+test("rotation excludes the last three games for both duel players", () => {
+  for (const [mode, pool] of [["friend", friendBank], ["practice", practiceBank]]) {
+    const history = pool.slice(0, mode === "friend" ? 30 : 15).map(q => q.id);
+    for (let i = 0; i < 25; i++) {
+      const next = deck(mode, Date.now(), history);
+      assert.ok(next.every(q => !history.includes(q.id)));
+      assert.equal(new Set(next.map(q => q.year)).size, 5);
+    }
+  }
 });

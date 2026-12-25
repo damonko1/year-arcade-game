@@ -17,3 +17,7 @@ Next — Owner review and rollout at midnight UTC. The new schedule repeats ever
 Review found a repeated Oscars telecast and replaced it with Cousteau’s memoir. The six remaining shared archive dates describe different events. Rewrote all 544 clues in the 840 flagged pairs from c422cda. No pairs remain at the original threshold. Use `node check-bank.js --verbose` to inspect individual pairs. Automated checks cannot establish source support or independence.
 
 All batches belong on codex/question-bank. Leave merging to the owner. Bank size and order affect the Daily draw. Stage the release ahead of midnight UTC, drain the old process before rollover and switch all traffic at 00:00 UTC before accepting new Daily games. Verify the same five questions across two fresh sessions. Avoid mid-day changes because existing Daily games persist in SQLite.
+
+## Release update
+
+The original 200-day sequence is pinned in daily-calendar.json using permanent set IDs. Keep released IDs stable for corrections. New bank entries do not reshuffle the active game. Run `node scripts/content-report.js` to see pool balance and the next 28 dates. Run `node scripts/next-calendar.js > output/next-calendar.json` to prepare a candidate for review. Verify its coverage, recent overlap and difficulty before replacing the published calendar at a future UTC boundary. Update the cycle assertions if expanding it. Never overwrite today's calendar during a deploy.

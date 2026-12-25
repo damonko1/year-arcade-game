@@ -7,7 +7,7 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 - [ ] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
 - [ ] Optimize existing artwork and fonts, caching, browser sharing and social previews.
 - [ ] Harden requests, sessions, limits and storage. Test recovery and backups.
-- [ ] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
+- [x] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
 - [ ] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
 - [ ] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
 - [ ] Automate cross-browser and server checks, local benchmarks, release checks and CI.
@@ -26,3 +26,7 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 ## Release record
 
 The existing bank and connection handling were deployed before this pass. The free service loses guest progress and active matches when it restarts. Work is tracked in batches below.
+
+### Content rotation
+
+19 tests passed. The 200-day sequence was captured from the previous draw. Generated a separate 1,000-ID candidate and a four-week audit under ignored output. Activation needs editorial review. Look up commits with `git log --oneline -- LAUNCH_PROGRESS.md`.
