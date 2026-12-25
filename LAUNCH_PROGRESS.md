@@ -12,7 +12,7 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 - [x] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
 - [x] Automate cross-browser and server checks, local benchmarks, release checks and CI.
 - [x] Review documentation and rehearse release verification.
-- [ ] Deploy once and verify the running release.
+- [x] Deploy once and verify the running release.
 
 ## Owner decisions and live checks for tomorrow
 
@@ -63,8 +63,15 @@ The first Linux [CI run](https://github.com/damonko1/year-arcade-game/actions/ru
 - [x] [Hosted browser and bank checks passed](https://github.com/damonko1/year-arcade-game/actions/runs/51745828852) after the viewport fix. An isolated production-mode rehearsal completed two Dailies, Practice and a five-round duel.
 - [x] Local suite now covers 27 cases, including a confirmation from a different profile, expired invite replacement and 20 consecutive Practice sets with no immediate repeats. The lobby became available in 1.55 seconds in one throttled local Chromium run (390×844, 180 ms latency, 200 KB/s download, 4× CPU slowdown). Practice accepted the guess without a page error.
 - [x] Updated instructions, future work, changelog and rollback plan. Private policy drafts, a data inventory and a clearly labeled synthetic dashboard preview are in the local ignored output/owner-review folder. No live player information or draft legal text is published.
-- The free guest service still loses data on restart. The first verification after release should compare X-Recall-Release with the application commit recorded below.
+- The free guest service still loses data on restart. Compare X-Recall-Release with the intended application commit on each release.
 
 ### Small-screen verification
 - [x] [Hosted checks passed on 6940b47](https://github.com/damonko1/year-arcade-game/actions/runs/51746227314). An extra 320-pixel touch review caught a two-line clue number on exact reveals. Kept each number together and added a regression check.
 - [x] Tested the normal animated reveal, failed clipboard fallback, card preview, feedback set ID and deletion of a synthetic local guest. Verified the four tables in the private sample dashboard.
+
+### Verified free playtest release
+
+- [x] [Application commit 3c51455](https://github.com/damonko1/year-arcade-game/commit/3c51455bdb6cfeb3bb2d375cb5e76f085cba122e) passed [GitHub Actions](https://github.com/damonko1/year-arcade-game/actions/runs/51746503736), including the bank checks and Chromium, Firefox and WebKit. A clean production-mode install passed 27 tests and a full gameplay rehearsal.
+- [x] Deployed once from main to [RecallBuzzer](https://recallbuzzer.onrender.com) on Render Free. The build passed all 27 tests. The live health response identified release `3c51455bdb6c`. Verified the stylesheet, player script, scorecard script, portrait art and share preview against the tested files. The public canonical and preview links point to the live service.
+- [x] Two fresh guests completed the same five Daily sets. Practice and a private two-player game each completed five rounds from their own pools. Both players saw matching scores after every round. The live check confirmed playtest mode with analytics and browser error reports disabled.
+- The follow-up commit records this verification only. Automatic deployment remains off. The next decision is whether the public launch needs saved progress. The current link is ready for friends to test with temporary guest profiles.
