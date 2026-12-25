@@ -18,6 +18,8 @@ export const clientId = playtest ? undefined : process.env.GOOGLE_CLIENT_ID;
 const google = new OAuth2Client(clientId);
 const makeGuest = () => ({
   id: randomUUID(),
+  // Separate from the login/guest cookie. Bind destructive UI to the profile shown.
+  profileRef: randomUUID(),
   played: 0,
   best: 0,
   streak: 0,
@@ -52,7 +54,7 @@ export function identify(req, res) {
     save(player);
     setCookie(res, "rb", player.id, 31536000);
   }
-  if (!newGuest && process.env.GUEST_RETENTION_DAYS) {
+  if (!newGuest && Number(process.env.GUEST_RETENTION_DAYS) > 0) {
     const now = Date.now();
     db.prepare("UPDATE players SET seen=? WHERE id=? AND seen<?").run(
       now,
@@ -86,6 +88,7 @@ export async function signIn(res, credential, guest) {
       const profile = JSON.parse(
         JSON.stringify(get(guest.id)).replaceAll(guest.id, player),
       );
+      profile.profileRef = randomUUID();
       db.prepare("INSERT INTO accounts VALUES (?,?)").run(sub, player);
       save(profile);
     }

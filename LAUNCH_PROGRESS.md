@@ -11,7 +11,8 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 - [x] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
 - [x] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
 - [x] Automate cross-browser and server checks, local benchmarks, release checks and CI.
-- [ ] Review documentation, verify the release and deploy once.
+- [x] Review documentation and rehearse release verification.
+- [ ] Deploy once and verify the running release.
 
 ## Owner decisions and live checks for tomorrow
 
@@ -57,3 +58,9 @@ The existing bank and connection handling were deployed before this pass. The fr
 
 ### Hosted QA correction
 The first Linux [CI run](https://github.com/damonko1/year-arcade-game/actions/runs/51745546975) finished the games but failed on two browser console reports about an unsupported viewport key. Removed the key. The 375×440 touch layout kept Lock in visible after advancing both clues in Chromium and WebKit. Feedback navigation and copy fallback worked. The check still fails on unexpected console errors.
+
+### Final rehearsal
+- [x] [Hosted browser and bank checks passed](https://github.com/damonko1/year-arcade-game/actions/runs/51745828852) after the viewport fix. An isolated production-mode rehearsal completed two Dailies, Practice and a five-round duel.
+- [x] Local suite now covers 27 cases, including a confirmation from a different profile, expired invite replacement and 20 consecutive Practice sets with no immediate repeats. The lobby became available in 1.55 seconds in one throttled local Chromium run (390×844, 180 ms latency, 200 KB/s download, 4× CPU slowdown). Practice accepted the guess without a page error.
+- [x] Updated instructions, future work, changelog and rollback plan. Private policy drafts, a data inventory and a clearly labeled synthetic dashboard preview are in the local ignored output/owner-review folder. No live player information or draft legal text is published.
+- The free guest service still loses data on restart. The first verification after release should compare X-Recall-Release with the application commit recorded below.

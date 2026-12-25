@@ -4,7 +4,7 @@ Guess the year shared by three events. Each game has five rounds. Clues arrive a
 
 ## Free playtest
 
-[Deploy to Render](https://render.com/deploy?repo=https://github.com/damonko1/year-arcade-game) using the included free guest-only configuration. Progress is temporary. Read [the launch checklist](LAUNCH.md) first.
+[Play RecallBuzzer](https://recallbuzzer.onrender.com) as a guest. Progress is temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
 
 ## Play locally
 
@@ -38,8 +38,17 @@ Guests use a browser cookie. With no client ID set, Google sign-in stays hidden.
 
 ## Development
 
-See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Daily, Practice and Play a Friend have independent banks. Practice and friend games draw randomly from 50 sets each. A set can recur within its own mode. Append numbered JSON batches to `bank/`, `bank-practice/` or `bank-friend/` and run `node check-bank.js` and `npm test`. See [progress](QUESTION_BANK_PROGRESS.md). Give each set a permanent ID and year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
+See [the question bank brief](QUESTION_BANK_PROMPT.md) for the expansion plan. Multiple sets can share a year. Daily, Practice and Play a Friend have independent banks. Practice and friend games draw randomly from 50 sets each. The last 15 sets started in a mode are excluded for each participant when enough distinct years remain. Daily uses the permanent IDs in daily-calendar.json. Append numbered JSON batches to `bank/`, `bank-practice/` or `bank-friend/` and run `node check-bank.js` and `npm test`. See [progress](QUESTION_BANK_PROGRESS.md). Give each set a permanent ID and year with three independent events in increasing order of recognizability. Restart the server after editing assets or code. Scoring lives in `public/rules.js`.
 
-Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for launch checks and ideas.
+Use a single Node process with persistent SQLite storage, HTTPS and `NODE_ENV=production` for secure cookies when hosting. Private rooms, live duels and practice games stay in memory. See [FUTURE.md](FUTURE.md) for ideas. The studio folder preserves the original concept and artwork sources. Only public files and generated information pages are served.
 
 The studio art was created for RecallBuzzer with image generation. The wordmark and mode symbols are original SVGs. The interface uses Jersey 15, Inter, Space Mono and Lucide.
+
+
+## Quality and release tools
+
+- `npm run bank` validates content and lists upcoming set references for editorial review.
+- `npm run benchmark` runs the local load rehearsal. `npm run test:browser` uses Playwright with the three browser engines installed. Screenshots go to ignored output/playwright.
+- `npm run artwork` re-encodes the original studio files and generates icons and the branded preview with Chromium. Generated assets are checked in.
+- `npm run dashboard` needs an explicit DB path. The dashboard is an offline owner file. Measurement and client reports default off.
+- See [example.env](example.env) for local switches and [LAUNCH.md](LAUNCH.md) for release verification, rollback, backup and restore.

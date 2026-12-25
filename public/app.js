@@ -374,7 +374,13 @@ document.addEventListener("click", async (e) => {
   const b = e.target.closest("button"),
     a = b?.dataset.act;
   if (!a) return;
-  if (window.AudioContext) audio ??= new AudioContext();
+  if (!muted && window.AudioContext && !audio) {
+    try {
+      audio = new AudioContext();
+    } catch {
+      /* Sound is optional. */
+    }
+  }
   modal.close();
   if (a === "sound") {
     muted = !muted;
@@ -418,7 +424,8 @@ document.addEventListener("click", async (e) => {
       button("close", "Keep my profile", "gold") +
         button("deleteProfile", "Delete permanently", "purple"),
     );
-  if (a === "deleteProfile") request("deleteProfile", { confirm: true });
+  if (a === "deleteProfile")
+    request("deleteProfile", { confirm: true, profileRef: state.profileRef });
   if (a === "results") results(state);
   if (state.analytics && (a === "copy" || a === "scorecard"))
     countEvent("share", a);

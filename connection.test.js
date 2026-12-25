@@ -210,3 +210,35 @@ test("default playtest records no analytics and has no public dashboard", async 
     404,
   );
 });
+
+test("recent sets stay out of the next three games for a returning player", async () => {
+  const player = guest();
+  const ids = new Set();
+  for (let game = 0; game < 4; game++) {
+    const { gameId } = await player("play", { mode: "practice" });
+    for (let round = 0; round < 5; round++) {
+      const response = await player("guess", { round, gameId, guess: 1900 });
+      const { id } = response.history[round];
+      assert.ok(id && !ids.has(id));
+      ids.add(id);
+      if (round < 4) await player("next", { round, gameId });
+    }
+    await player("leave", { gameId });
+  }
+  assert.equal(ids.size, 20);
+});
+
+test("an expired room cannot start a match and can be replaced", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: Date.now() });
+  const a = guest(),
+    b = guest();
+  const { code } = await a("play", { mode: "host" });
+  t.mock.timers.tick(600001);
+  const result = await b("play", { mode: "join", code });
+  assert.match(result.error, /unavailable/);
+  const fresh = await a("play", { mode: "host" });
+  assert.equal(
+    (await b("play", { mode: "join", code: fresh.code })).mode,
+    "friend",
+  );
+});

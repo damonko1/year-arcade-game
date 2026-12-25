@@ -105,7 +105,21 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
   assert.equal(completed.history.length, 5);
   assert.equal(completed.points, before.best);
   await api("leave");
-  assert.equal((await api("deleteProfile", { confirm: true })).reload, true);
+  const stale = await api("deleteProfile", {
+    confirm: true,
+    profileRef: "previous-tab",
+  });
+  assert.match(stale.error, /changed profiles/);
+  assert.equal((await api("status")).played, 1);
+  assert.equal(
+    (
+      await api("deleteProfile", {
+        confirm: true,
+        profileRef: before.profileRef,
+      })
+    ).reload,
+    true,
+  );
   assert.equal((await api("status")).played, 0);
 });
 

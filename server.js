@@ -497,6 +497,14 @@ export const server = createServer(async (req, res) => {
           res.writeHead(403);
           return res.end("{}");
         }
+        if (!player.profileRef || data.profileRef !== player.profileRef) {
+          return res.end(
+            JSON.stringify({
+              error:
+                "This browser changed profiles. Reload and check your profile before deleting.",
+            }),
+          );
+        }
         const game = active.get(player.id);
         if (game && !game.done)
           return res.end(
@@ -532,6 +540,14 @@ export const server = createServer(async (req, res) => {
       if (metrics.enabled) result.analytics = true;
       if (process.env.CLIENT_ERRORS === "true") result.clientErrors = true;
       if (!result.mode && !result.waiting) {
+        if (!player.profileRef) {
+          // Re-read after the action so older accounts keep any newly saved stats.
+          const current = get(player.id);
+          current.profileRef = randomUUID();
+          save(current);
+          player.profileRef = current.profileRef;
+        }
+        result.profileRef = player.profileRef;
         result.playtest = playtest;
         result.signedIn = !!token;
         if (!token) result.clientId = clientId;

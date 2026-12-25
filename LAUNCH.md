@@ -1,36 +1,49 @@
-# RecallBuzzer playtest
+# RecallBuzzer release guide
 
-## Free friend test
+[Game](https://recallbuzzer.onrender.com) · [Progress and owner review](LAUNCH_PROGRESS.md) · [CI](https://github.com/damonko1/year-arcade-game/actions)
 
-[Open the free Render setup](https://render.com/deploy?repo=https://github.com/damonko1/year-arcade-game)
+## Playtest configuration
 
-1. Sign in or create a Render account. Choose a workspace with free hours available.
-2. Review the configuration from `main`. Confirm one **Free** web service, no persistent disk, no paid database and no other paid resources. Check the workspace billing limits before approving. Cancel if a paid plan is required.
-3. Wait for the health check to pass. Share the resulting HTTPS address ending in `.onrender.com`. A localhost address only works on the computer running the game.
-4. For a duel, open Play a Friend, create a room and copy the invite link. Your friend opens the link and taps Join room. Room codes expire after ten minutes. Use separate browsers or devices.
-5. Invite a small group first. Try two phones on different networks. Ask which clues felt ambiguous, how often players wanted another clue and whether the score felt fair.
+The existing Render service tracks main and deploys manually. Keep one Node 24 process. The [free service](https://render.com/docs/free) can sleep after 15 idle minutes. Progress, streaks, rooms and matches disappear when the process stops. Do not promise permanent scores. Google, analytics and client reports are disabled. A guest cookie can outlast the server data.
 
-[Render's free service](https://render.com/docs/free) sleeps after 15 minutes without traffic. Expect a cold start on the next visit. This configuration uses guest profiles and in-memory SQLite. Stats, rooms and streaks disappear when the process stops. Google sign-in is disabled. The server address is public and room codes only control access to individual duels.
+Use `node --env-file=.env server.js` locally with a private copy of [example.env](example.env). Keep development isolated. For a file-backed rehearsal, use a fresh temporary directory, an absolute DB path, PLAYTEST=false and no Google client. Do not copy live player data to developer machines for testing.
 
-The [deployment configuration](render.yaml) runs the tests before startup. Automatic redeployment is off so code pushes do not interrupt a game. Deploy the latest commit manually between playtests. Use `/healthz` to confirm the service responds.
+## Release checklist
 
-## Local checks completed
+1. Start from a clean checkout of the intended commit. Check `git status -sb` and `git rev-parse HEAD`. Review bank IDs, schema changes, host settings and the last successful release.
+2. Run `npm ci`, `npm test`, `npm run bank`, `npm run benchmark`, then `npx playwright install chromium firefox webkit` and `npm run test:browser`. CI runs functional, content and browser tests on main and pull requests. Benchmark traffic is loopback only.
+3. For durable storage, make and verify a private backup before any schema update. Check a restored copy on the target release. Record the old commit and configuration. Avoid deployments during play. Use a UTC day boundary for schedule changes.
+4. Check that the GitHub run passed. Use Manual Deploy for the selected release on the existing service. Confirm Render reports Live, the expected source and no failed tests. Check /healthz and X-Recall-Release. The release header is the first 12 characters of RENDER_GIT_COMMIT when available.
+5. For the temporary guest service only, run `npm run verify -- https://recallbuzzer.onrender.com FULL_COMMIT_SHA`. This creates test guest profiles, compares two Dailies with the calendar, checks Practice and plays a full duel. It stops before playing if saved mode or tracking is enabled. For a durable release, use a designated test environment and check live static resources without generating player activity.
+6. From a real phone, open an invitation, type a year, test an interruption and send a scorecard with the native share sheet. Check the preview in messaging apps. Record results and regressions.
 
-- [x] Validated the free configuration against Render's Blueprint schema.
-- [x] Tested guest profile deletion, privacy controls, a full Daily and the invite-link flow with separate browser sessions.
-- [x] Tested limits on login and room requests, and the general API limit logic.
-- [x] Tested a file-backed guest streak and Daily results across a restart and backup restore on temporary test data.
+## Incident response and rollback
 
-## Later, for saved stats
+- If a release fails before serving traffic, verify the previous release and its health. Avoid repeating deploys until the cause is known.
+- For a broken release with ephemeral data, use Manual Deploy → Deploy a specific commit and select the last known good commit. Progress will reset. Verify the release header, Daily schedule and room behavior again.
+- For durable data, stop new play and take a fresh incident copy. Use MAINTENANCE=true to show a temporary interruption page and return 503 on the API. Health and help routes remain available. A settings change can restart the instance. For startup failures use the host's traffic controls.
+- When schema versions differ, do not start an older writer on the upgraded database. The first migration adds an explicit activity column. Earlier two-column writers need their pre-upgrade snapshot. Restore to a new path, validate on an isolated instance and reconcile recent completions, deletion requests and expired sessions before switching. Keep the original until recovery is verified. Get approval for any actual data loss.
+- Disable maintenance after a successful check. Notify affected players through the agreed channel. Log incident time, affected modes, release, impact and corrective action without credentials or player data.
 
-- [ ] Get budget approval before switching to paid compute and persistent storage. Configure one Node 24 instance, HTTPS and a persistent volume. Set `DB` to a file on that volume, remove `PLAYTEST` and keep `NODE_ENV=production`. A free playtest has no durable data to migrate.
-- [ ] Run `npm run backup` with the same file-backed `DB`. The command writes a new SQLite copy, checks its integrity and prints its path. Use `BACKUP_DIR` to choose a private destination. Schedule off-host copies, limit retention, and test recovery on a separate instance before switching over. Never commit a backup.
-- [ ] Optional Google sync requires a Google web client ID and registered JavaScript origins. Test sign-in and returning on another device. No client secret belongs in this repository or chat.
-- [ ] Reach 150 verified sets, schedule the first month without repeat sets and keep an active Daily stable during content updates.
-- [ ] Check midnight UTC rollover and interrupted games on real devices. Set up error monitoring and fix the biggest problems from playtesting.
+## Durable storage after approval
 
-See [FUTURE.md](FUTURE.md) and [the question bank brief](QUESTION_BANK_PROMPT.md).
+Use one paid instance with a [persistent disk](https://render.com/docs/disks) mounted outside the source tree. Set DB to an absolute file path on the mount, NODE_ENV=production and PLAYTEST=false. Startup rejects a relative or memory-only production DB. This guard cannot verify the mount is durable. Verify writes across restart and redeploy. Private rooms, duels and Practice remain in memory.
 
-## Daily numbering
+- Set BACKUP_DIR to a private absolute directory outside public/. Run `DB=/path/to/recall.sqlite BACKUP_DIR=/path/to/copies npm run backup`. The script uses the SQLite backup API and verifies the copy with an integrity check.
+- BACKUP_INTERVAL_HOURS accepts 1–168. The timer runs on startup and during process uptime. Leave at 0 until a destination, storage limit, off-host transfer, encryption, expiry and alerts are configured. Files accumulate. No remote provider or automatic deletion is configured.
+- Test recovery with a copy of the snapshot in a separate directory. Use the matching commit and profile settings. Check /healthz, a test guest, Daily results and streak after restarting. Never publish backups or reuse live session tokens for QA. Set recovery time and maximum data loss targets before launch.
+- Sessions expire after 30 days. Hourly cleanup removes expired sessions. GUEST_RETENTION_DAYS=0 leaves guest expiry disabled. A positive value enables irreversible removal of inactive unlinked profiles. Review and back up before changing this setting. Older rows get an activity timestamp at migration.
+- Keep GOOGLE_CLIENT_ID unset until the owner registers the [Google web origin](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) and tests real imports, returning logins, sign-out and account deletion on two devices. No Google client secret belongs here.
 
-Set `DAILY_LAUNCH_DATE` on the server to the public launch date in UTC (`YYYY-MM-DD`). Leave it unset for unnumbered playtests. The launch date is #001 and each midnight UTC adds one, even on days without players. Keep the original date across deployments.
+## Diagnostics and audience measurement
+
+The service logs fixed event names, response status, durations and release IDs. Never include request bodies, invite links, IPs, guesses, sign-in data or stack traces in alerts. Watch for request_failed, round_save_failed, cleanup_failed, slow_or_limited and backup_failed. Confirm alerts reach an owner. A healthy database probe alone does not verify gameplay or persistent storage.
+
+CLIENT_ERRORS=true enables minimal browser error categories after initial API contact. ANALYTICS=true enables aggregate counters plus the last day a player started a game. Both default off. Review disclosures, retention and access before enabling. Run `DB=/path/to/restored-copy.sqlite npm run dashboard` on an authorized local copy to write output/private/dashboard.html. This is a private snapshot, never a public route. Counts represent browser profiles and game starts. Drop-off includes unfinished games and can change. Share clicks do not prove delivery.
+
+## Launch configuration
+
+- PUBLIC_ORIGIN controls canonical, social and sitemap links. Default is https://recallbuzzer.onrender.com. Moving domains changes cookie and local storage access.
+- DAILY_LAUNCH_DATE is optional. Use the intended YYYY-MM-DD in UTC for Daily #001. It only sets numbering. Keep it stable.
+- Keep the published calendar pinned. See [bank progress](QUESTION_BANK_PROGRESS.md) for corrections and preparing the next cycle.
+- Replace the playtest feedback handoff with a monitored contact once chosen. Review private policy drafts and disclosures before publishing or enabling new data collection.
