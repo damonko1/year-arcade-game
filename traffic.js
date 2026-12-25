@@ -21,16 +21,24 @@ export function retryAfter(key, limit, now = Date.now()) {
 export function checkTraffic(req, data) {
   let address = req.socket.remoteAddress;
   if (process.env.RENDER === "true") {
-    const forwarded = req.headers["x-forwarded-for"]?.split(",")[0].trim();
+    const forwarded = req.headers["x-forwarded-for"]?.split(",").at(-1)?.trim();
     if (isIP(forwarded)) address = forwarded;
   }
-  // Allow several simultaneous friend duels on the same Wi-Fi.
-  const general = retryAfter("api:" + address, 2400);
+  // Leave room for classroom Wi-Fi. One session still has a smaller budget.
+  const general = retryAfter("api:" + address, 4800);
   if (general) return general;
+  if (data.action === "clientError" || data.action === "share")
+    return retryAfter("events:" + address, 60);
+  const guest = req.headers.cookie?.match(
+    /(?:^|; )rb=([a-f0-9-]{36})(?:;|$)/,
+  )?.[1];
+  if (guest) {
+    const personal = retryAfter("guest:" + guest, 360);
+    if (personal) return personal;
+  }
   if (data.action === "login") return retryAfter("login:" + address, 10);
   if (data.action === "play" && ["host", "join"].includes(data.mode))
     return retryAfter("rooms:" + address, 30);
-  if (!req.headers.cookie?.includes("rb="))
-    return retryAfter("new:" + address, 90);
+  if (!guest) return retryAfter("new:" + address, 90);
   return 0;
 }

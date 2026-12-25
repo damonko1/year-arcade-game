@@ -47,6 +47,23 @@ try {
 } catch {
   // Some browsers block storage. Sound still works for this page.
 }
+function countEvent(action, kind) {
+  fetch("/api", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ action, kind, gameId: state.gameId }),
+    keepalive: true,
+  }).catch(() => {});
+}
+for (const kind of ["error", "unhandledrejection"]) {
+  window.addEventListener(
+    kind,
+    () => {
+      if (state.clientErrors) countEvent("clientError", kind);
+    },
+    { once: true },
+  );
+}
 function beep(freq) {
   if (muted || !audio) return;
   const o = audio.createOscillator(),
@@ -218,10 +235,22 @@ async function request(action = "status", data = {}) {
         "That game is no longer active. Return to the lobby to play.",
       );
   }
-  if (s.waiting) timer = setTimeout(() => request(), 700);
+  if (s.waiting) timer = setTimeout(() => request(), 1000);
   else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
     const delay =
-      s.mode === "friend" ? 350 : Math.max(70, 10010 - (s.elapsed % 10000));
+      s.mode === "friend"
+        ? Math.min(
+            s.reveal == null ? 500 : 1100,
+            Math.max(
+              60,
+              s.reveal != null
+                ? 5510 - s.reveal
+                : s.elapsed < 0
+                  ? -s.elapsed + 10
+                  : 10010 - (s.elapsed % 10000),
+            ),
+          )
+        : Math.max(70, 10010 - (s.elapsed % 10000));
     timer = setTimeout(() => request(), delay);
   }
 }
@@ -391,6 +420,8 @@ document.addEventListener("click", async (e) => {
     );
   if (a === "deleteProfile") request("deleteProfile", { confirm: true });
   if (a === "results") results(state);
+  if (state.analytics && (a === "copy" || a === "scorecard"))
+    countEvent("share", a);
   if (a === "scorecard") openScorecard(state);
   if (a === "home") {
     if (state.mode && !state.done)

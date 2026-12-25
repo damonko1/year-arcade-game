@@ -1,3 +1,4 @@
+import * as metrics from "./metrics.js";
 import { transaction } from "./storage.js";
 import { createServer } from "node:http";
 import { protect, serve, release } from "./http.js";
@@ -47,6 +48,7 @@ function hostRoom(id) {
       () => alphabet[randomInt(alphabet.length)],
     ).join("");
   } while (rooms.has(code));
+  metrics.roomCreated();
   rooms.set(code, { id, expires: Date.now() + ROOM_TIMEOUT });
   return code;
 }
@@ -73,6 +75,7 @@ function create(mode, ...ids) {
     ...(mode === "friend" ? { lastSeen: {} } : {}),
   };
   transaction(() => {
+    metrics.started(game, players);
     if (mode !== "daily") {
       for (const p of players) {
         p.recent ??= {};
@@ -104,6 +107,10 @@ function end(g, forfeit) {
     transaction(() => {
       g.done = true;
       if (forfeit) g.forfeit = forfeit;
+      metrics.finished(
+        g,
+        g.ids.map((id) => total(g, id)),
+      );
       for (const p of g.ids.map(get)) {
         p.exact =
           (p.exact || 0) +
@@ -162,6 +169,7 @@ function advance(g, now) {
     try {
       if (g.round === 4) end(g);
       else saveDaily(g);
+      metrics.revealed(g);
     } catch (error) {
       // Keep the locked answers. A later status check can finish the write once.
       g.history.pop();
@@ -358,6 +366,19 @@ export const server = createServer(async (req, res) => {
   try {
     const path = req.url.split("?")[0];
     protect(res);
+    const started = performance.now();
+    res.on("finish", () => {
+      const ms = Math.round(performance.now() - started);
+      if (ms >= 2000 || res.statusCode === 429)
+        console.warn(
+          JSON.stringify({
+            event: "slow_or_limited",
+            release,
+            status: res.statusCode,
+            ms,
+          }),
+        );
+    });
     if (path === "/healthz") {
       try {
         ready();
@@ -408,6 +429,8 @@ export const server = createServer(async (req, res) => {
         !data ||
         ![
           "status",
+          "share",
+          "clientError",
           "play",
           "guess",
           "skip",
@@ -436,12 +459,34 @@ export const server = createServer(async (req, res) => {
         });
         return res.end(JSON.stringify({ retryAfter: delay }));
       }
+      if (data.action === "clientError") {
+        if (
+          process.env.CLIENT_ERRORS === "true" &&
+          ["error", "unhandledrejection"].includes(data.kind)
+        )
+          console.error(
+            JSON.stringify({
+              event: "browser_error",
+              kind: data.kind,
+              release,
+            }),
+          );
+        res.writeHead(204);
+        return res.end();
+      }
       const { player, token, newGuest } = identify(req, res);
       res.setHeader("Content-Type", "application/json");
       res.setHeader("Cache-Control", "no-store");
       if (newGuest && data.requireSession) {
         // Do not start a game or apply a stale action to a new profile.
         return res.end(JSON.stringify({ sessionLost: true }));
+      }
+      if (data.action === "share") {
+        const game = active.get(player.id);
+        if (game?.done && game.gameId === data.gameId)
+          metrics.shareClick(game, data.kind);
+        res.writeHead(204);
+        return res.end();
       }
       if (data.action === "deleteProfile") {
         if (
@@ -484,6 +529,8 @@ export const server = createServer(async (req, res) => {
         return res.end(JSON.stringify({ reload: true }));
       }
       const result = api(player, data);
+      if (metrics.enabled) result.analytics = true;
+      if (process.env.CLIENT_ERRORS === "true") result.clientErrors = true;
       if (!result.mode && !result.waiting) {
         result.playtest = playtest;
         result.signedIn = !!token;

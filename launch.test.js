@@ -191,3 +191,17 @@ test("migration preserves old profiles, rejects newer schemas, rolls back and pr
   assert.throws(() => run(""), /newer game release/);
   assert.throws(() => run("", ":memory:"), /absolute DB/);
 });
+
+test("shared Wi-Fi allows simultaneous duels and limits a noisy guest separately", () => {
+  const req = { socket: { remoteAddress: "192.0.2.25" }, headers: {} };
+  for (let i = 0; i < 20; i++) {
+    req.headers.cookie = "rb=" + String(i).padStart(36, "0");
+    for (let poll = 0; poll < 120; poll++)
+      assert.equal(checkTraffic(req, { action: "status" }), 0);
+  }
+  for (let i = 0; i < 240; i++)
+    assert.equal(checkTraffic(req, { action: "status" }), 0);
+  assert.ok(checkTraffic(req, { action: "status" }) > 0);
+  req.headers.cookie = "rb=" + "f".repeat(36);
+  assert.equal(checkTraffic(req, { action: "status" }), 0);
+});

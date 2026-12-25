@@ -31,6 +31,8 @@ const migrations = [
    ALTER TABLE players ADD COLUMN seen INTEGER NOT NULL DEFAULT 0;
    UPDATE players SET seen=unixepoch()*1000;
    CREATE INDEX player_activity ON players(seen);`,
+  `CREATE TABLE counters(day TEXT,mode TEXT,name TEXT,amount INTEGER NOT NULL,
+    PRIMARY KEY(day,mode,name));`,
 ];
 const version = db.prepare("PRAGMA user_version").get().user_version;
 if (version > migrations.length)

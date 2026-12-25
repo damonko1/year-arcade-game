@@ -6,9 +6,9 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 
 - [x] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
 - [x] Optimize existing artwork and fonts, caching, browser sharing and social previews.
-- [ ] Harden requests, sessions, limits and storage. Test recovery and backups.
+- [x] Harden requests, sessions, limits and storage. Test recovery and backups.
 - [x] Rotate Practice and Friend sets, freeze the Daily schedule and prepare content review tools.
-- [ ] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
+- [x] Add operational diagnostics, fallback pages, optional metrics and a private dashboard. Keep tracking off.
 - [x] Add help, scoring, privacy controls, feedback and attribution. Keep legal drafts private.
 - [ ] Automate cross-browser and server checks, local benchmarks, release checks and CI.
 - [ ] Review documentation, verify the release and deploy once.
@@ -44,3 +44,8 @@ The existing bank and connection handling were deployed before this pass. The fr
 - [x] Fixed rotated chevron overflow and announcement labels after the first failed run. Reduced motion, focus, tap targets, device insets, short layouts, clue announcements, visual viewport handling and scorecard text labels are in place.
 - [x] Chromium at seven sizes (320×568 to 1366×768 including landscape and tablet), WebKit and Firefox at phone width. All three finished Daily, switched views, downloaded the card and reopened results. Automated axe checks covered key Chromium screens. Emulation cannot confirm real keyboards or assistive technology.
 - Site and preview commit [ec5d8fd](https://github.com/damonko1/year-arcade-game/commit/ec5d8fd).
+
+### Owner metrics and operations
+- [x] Optional counters for active and returning players, retention, starts, finishes, forfeits, averages, clues, timeouts, difficulty, drop-off and sharing. No analytics or client error reports by default. Dashboard generation reads a local database with no web endpoint.
+- [x] Client diagnostics send only an allowlisted kind when enabled. Reviewed server errors, guest and shared-IP budgets, dependency audit, secrets exclusions, polling and optional environment settings.
+- [x] 25 tests passed, including synthetic activity and default-off behavior. Browser pass [61fe2cd](https://github.com/damonko1/year-arcade-game/commit/61fe2cd).

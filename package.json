@@ -3,9 +3,13 @@
   "version": "1.0.0",
   "description": "A five-round year guessing trivia game with timed clues and live duels",
   "scripts": {
-    "test": "node --test test.js launch.test.js connection.test.js",
+    "test": "node --test test.js launch.test.js connection.test.js metrics.test.js",
     "start": "node server.js",
-    "backup": "node backup.js"
+    "backup": "node backup.js",
+    "dashboard": "node scripts/dashboard.js",
+    "test:browser": "node scripts/browser.js",
+    "artwork": "node scripts/artwork.js",
+    "bank": "node check-bank.js && node scripts/content-report.js"
   },
   "repository": {
     "type": "git",

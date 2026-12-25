@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 
 process.env.PORT = "0";
+process.env.ANALYTICS = "false";
 process.env.DB = ":memory:";
 process.env.PLAYTEST = "true";
 const { server } = await import("./server.js");
@@ -194,4 +195,18 @@ test("static metadata, links, revalidation, fallback pages and request validatio
   assert.equal((await fetch(base)).status, 503);
   assert.equal((await call({ action: "status" })).status, 503);
   assert.equal((await fetch(base + "/healthz")).status, 200);
+});
+
+test("default playtest records no analytics and has no public dashboard", async () => {
+  const player = guest();
+  const game = await player("play", { mode: "practice" });
+  assert.equal(game.analytics, undefined);
+  assert.equal(game.clientErrors, undefined);
+  const { db } = await import("./storage.js");
+  assert.equal(db.prepare("SELECT count(*) n FROM counters").get().n, 0);
+  assert.equal(
+    (await fetch("http://127.0.0.1:" + server.address().port + "/dashboard"))
+      .status,
+    404,
+  );
 });

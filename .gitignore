@@ -6,3 +6,12 @@ output/
 .env
 .env.*
 backups/
+*.db
+*.db-wal
+*.db-shm
+*.pem
+*.key
+!example.env
+coverage/
+playwright-report/
+test-results/
