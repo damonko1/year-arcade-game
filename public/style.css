@@ -731,14 +731,38 @@ dialog {
   max-height: 90svh;
   overflow: auto;
 }
+.startup {
+  text-align: center;
+  color: var(--aqua);
+  font: var(--mono);
+}
+.startup a {
+  display: block;
+  margin-top: 16px;
+  color: var(--light);
+}
 #error:not(:empty) {
   position: fixed;
-  bottom: 10px;
+  z-index: 5;
+  bottom: max(10px, env(safe-area-inset-bottom));
   left: 50%;
   transform: translateX(-50%);
   background: #211d38;
-  padding: 12px 18px;
-  border-radius: 8px;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+#error button {
+  color: var(--gold);
+  font-weight: 700;
+  min-height: 40px;
+  flex-shrink: 0;
 }
 @media (max-width: 700px) {
   .wordmark {

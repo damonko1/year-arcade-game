@@ -22,6 +22,12 @@ Open [localhost on port 3000](http://localhost:3000). Set `PORT` to change the p
 - **Practice** draws five distinct years. Practice and private duels exclude today’s Daily sets.
 - **Play a Friend** creates a private six-character code valid for ten minutes. Share the invite link to fill in the code automatically, or send the code. Joining starts a three-second countdown. Both see the same events. Guesses stay hidden until both submit or time expires. Leaving the match through the menu forfeits the duel. Test locally in a regular and a private window.
 
+## Interruptions
+
+Returning to the tab checks the current game on the server. The clock keeps running while disconnected. If a guess loses its reply, the browser checks whether it was saved. If the same round is open and the guess was not received, the player can submit the typed year again. Refreshing a completed game opens the results.
+
+Friend matches show a reconnecting notice after five seconds without contact. Network loss does not immediately forfeit a match. Leaving through the menu still does. A server restart ends active duels and Practice runs. The free playtest also loses Daily progress and stats on restart.
+
 ## Scoring
 
 Start at 1,000 points. Each second costs 5 points and each new clue costs 100. An exact guess earns all remaining points. Other guesses earn 90% of the remainder times a Gaussian based on year error. The curve widens by one year for every 12 years of historical distance, starting at four years. Round to the nearest point with a minimum of 10 per valid guess. Timeouts score zero.

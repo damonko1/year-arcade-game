@@ -17,7 +17,7 @@ const modeButton = ([id, icon, name, caption]) =>
 const main = $("main"),
   modal = $("dialog"),
   year = new Date().getUTCFullYear();
-const invitation = location.hash
+let invitation = location.hash
   .match(/^#room=([A-HJ-NP-Z2-9]{6})$/i)?.[1]
   .toUpperCase();
 function roomUrl(code) {
@@ -35,8 +35,12 @@ let state = {},
   stamp,
   timer,
   audio,
-  muted = localStorage.muted === "1",
-  pending = Promise.resolve();
+  muted = false;
+try {
+  muted = localStorage.muted === "1";
+} catch {
+  // Some browsers block storage. Sound still works for this page.
+}
 function beep(freq) {
   if (muted || !audio) return;
   const o = audio.createOscillator(),
@@ -48,62 +52,163 @@ function beep(freq) {
   o.start();
   o.stop(audio.currentTime + 0.16);
 }
-function request(action = "status", data = {}) {
+let inFlight,
+  failures = 0,
+  cooldown = 0,
+  unconfirmed;
+const errorBar = $("#error");
+function connectionNotice(text, retry = true) {
+  errorBar.textContent = text;
+  if (retry) {
+    const button = document.createElement("button");
+    button.textContent = "Retry now";
+    button.onclick = () => request();
+    errorBar.append(button);
+  }
+}
+function syncGame() {
+  if (document.hidden || inFlight) return;
+  if (failures || state.waiting || (state.mode && !state.done)) request();
+}
+window.addEventListener("online", syncGame);
+window.addEventListener("offline", () => {
+  if (inFlight || unconfirmed || Date.now() < cooldown) return;
+  if (state.waiting || (state.mode && !state.done)) {
+    connectionNotice(
+      state.mode && state.reveal == null
+        ? "Offline. The clock is still running."
+        : "Offline. Waiting for your connection…",
+    );
+  }
+});
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted) syncGame();
+});
+document.addEventListener("visibilitychange", syncGame);
+
+async function request(action = "status", data = {}) {
+  if (Date.now() < cooldown || (unconfirmed && action !== "status")) return;
+  // A tap takes priority over a background poll. Never replay a write.
+  if (inFlight) {
+    if (action === "status" || inFlight.action !== "status") return;
+    inFlight.controller.abort();
+  }
   clearTimeout(timer);
-  const round = state.round;
-  pending = pending
-    .then(async () => {
-      clearTimeout(timer);
-      const start = performance.now();
-      const res = await fetch("/api", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action, round, ...data }),
-      });
-      if (res.status === 429) {
-        const seconds = Number(res.headers.get("Retry-After")) || 60;
-        $("#error").textContent =
-          "Too many requests. Try again in " + seconds + "s.";
-        timer = setTimeout(() => request(), seconds * 1000);
-        return;
-      }
-      if (!res.ok) throw Error("Could not load game");
-      const s = await res.json();
-      if (s.reload) {
-        location.reload();
-        return;
-      }
-      if (s.error && action === "deleteProfile") {
-        message("Profile unchanged", s.error);
-        return;
-      }
-      if (s.error && action === "login") {
-        message("Google sign-in", s.error);
-        return;
-      }
-      stamp = (performance.now() + start) / 2;
-      $("#error").textContent = "";
-      const lostGame =
-        state.mode && !state.done && !s.mode && action !== "leave";
-      state = s;
-      render(s, action);
-      if (lostGame)
-        message(
-          "Game ended",
-          "That game is no longer active. Start another game from the lobby.",
-        );
-      if (s.waiting) timer = setTimeout(() => request(), 700);
-      else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
-        const delay =
-          s.mode === "friend" ? 350 : Math.max(70, 10010 - (s.elapsed % 10000));
-        timer = setTimeout(() => request(), delay);
-      }
-    })
-    .catch((err) => {
-      console.error(err);
-      $("#error").textContent = "Connection interrupted. Reconnecting…";
-      timer = setTimeout(() => request(), 1500);
+  const controller = new AbortController();
+  inFlight = { controller, action };
+  const start = performance.now();
+  const timeout = setTimeout(
+    () => controller.abort(),
+    state.mode ? 5000 : 12000,
+  );
+  if (action === "skip") {
+    $(".skip").disabled = true;
+    $(".inputRow button").disabled = true;
+  }
+  if (action === "guess") {
+    unconfirmed = { gameId: state.gameId, round: state.round };
+    $("#year").readOnly = true;
+    $(".inputRow button").disabled = true;
+    $(".skip").disabled = true;
+  }
+  let s;
+  try {
+    const res = await fetch("/api", {
+      method: "POST",
+      signal: controller.signal,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action,
+        round: state.round,
+        gameId: state.gameId ?? null,
+        roomCode: state.code ?? null,
+        requireSession: !!screen,
+        ...data,
+      }),
     });
+    if (inFlight?.controller !== controller) return;
+    if (res.status === 429) {
+      const seconds = Number(res.headers.get("Retry-After")) || 60;
+      cooldown = Date.now() + seconds * 1000;
+      connectionNotice("Server busy. Retrying in " + seconds + "s.", false);
+      timer = setTimeout(() => {
+        cooldown = 0;
+        request();
+      }, seconds * 1000);
+      return;
+    }
+    if (!res.ok) throw Error("Game unavailable");
+    s = await res.json();
+    if (inFlight?.controller !== controller) return;
+  } catch {
+    if (inFlight?.controller !== controller) return;
+    const delay = Math.min(8000, 750 * 2 ** failures++);
+    connectionNotice(
+      unconfirmed
+        ? "Checking if your guess went through…"
+        : navigator.onLine
+          ? "Connection interrupted. Reconnecting…"
+          : "Offline. Reconnecting…",
+    );
+    timer = setTimeout(() => request(), delay);
+    return;
+  } finally {
+    clearTimeout(timeout);
+    if (inFlight?.controller === controller) inFlight = null;
+  }
+  failures = 0;
+  errorBar.replaceChildren();
+  const submitted = unconfirmed;
+  unconfirmed = null;
+  if (s.reload) return location.reload();
+  if (s.sessionLost) {
+    state = {};
+    screen = "";
+    modal.close();
+    $("header").replaceChildren();
+    main.innerHTML =
+      '<section class="panel"><h2>Session ended</h2><p>The server may have restarted. Allow cookies for this site, then return to the lobby.</p><a class="blue" href="/">Back to lobby</a></section>';
+    return;
+  }
+  if (s.error && action === "deleteProfile")
+    return message("Profile unchanged", s.error);
+  if (s.error && action === "login") return message("Google sign-in", s.error);
+  stamp = (performance.now() + start) / 2;
+  const previous = state;
+  state = s;
+  if (previous.gameId && previous.gameId !== s.gameId) modal.close();
+  render(s, action);
+  if ($("#year")) {
+    $(".inputRow button").disabled = false;
+    $(".skip").disabled = false;
+  }
+  if (
+    submitted &&
+    s.gameId === submitted.gameId &&
+    s.round === submitted.round &&
+    $("#year")
+  ) {
+    $("#year").readOnly = false;
+    $("#hint").textContent = "Guess not received. Lock in again.";
+  }
+  if (previous.mode && !previous.done && !s.mode && action !== "leave") {
+    if (s.dailyExpired)
+      message(
+        "New Daily available",
+        "The previous game ended at midnight UTC. Today’s five rounds are ready.",
+      );
+    else
+      message(
+        "Game ended",
+        "That game is no longer active. Return to the lobby to play.",
+      );
+  }
+  if (s.waiting) timer = setTimeout(() => request(), 700);
+  else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
+    const delay =
+      s.mode === "friend" ? 350 : Math.max(70, 10010 - (s.elapsed % 10000));
+    timer = setTimeout(() => request(), delay);
+  }
 }
 function header(home = false) {
   $("header").innerHTML =
@@ -118,10 +223,11 @@ function show(view, content) {
   main.innerHTML = content;
 }
 function lobby() {
-  if (!screen && invitation) {
+  if (invitation) {
     history.replaceState(null, "", location.pathname);
     friend();
     $("#code").value = invitation;
+    invitation = null;
     return;
   }
   screen = "home";
@@ -222,7 +328,9 @@ document.addEventListener("click", async (e) => {
   modal.close();
   if (a === "sound") {
     muted = !muted;
-    localStorage.muted = +muted;
+    try {
+      localStorage.muted = +muted;
+    } catch {}
     b.innerHTML = ico(muted ? "volume-x" : "volume-2");
   }
   beep(520);
@@ -230,7 +338,6 @@ document.addEventListener("click", async (e) => {
   if (["leave", "next", "logout"].includes(a)) request(a);
   if (a === "skip") {
     if (b.disabled || state.locked || state.timedOut) return;
-    b.disabled = true;
     request("skip", { clue: state.clues.length });
   }
   if (a === "friend") friend();
@@ -358,9 +465,13 @@ function render(s, action) {
       return friend("Room expired. Create a new one.");
     return lobby();
   }
-  if (s.forfeit || (s.done && action === "play" && s.mode === "daily"))
+  if (
+    s.forfeit ||
+    (s.done && (!screen || (action === "play" && s.mode === "daily")))
+  )
     return results(s);
   const key = [
+    s.gameId,
     s.mode,
     s.round,
     s.reveal != null,
@@ -398,22 +509,24 @@ function render(s, action) {
           "<span>" +
           (30 - count * 10) +
           "s left</span>";
-        skip.disabled = false;
       }
     }
     clues.dataset.num = s.clues.length;
     if (!s.timedOut && !s.locked) beep(670);
   }
-  if ($(".skip") && action === "status") $(".skip").disabled = false;
   if ($("#next"))
     $("#next").textContent =
       "Next round in " + Math.ceil((5500 - s.reveal) / 1000) + "s";
   if ($("#rival"))
-    $("#rival").textContent = s.rivalLocked
-      ? "✓ Friend locked in"
-      : s.locked || s.timedOut
-        ? "Waiting for your friend"
-        : "Friend is thinking…";
+    $("#rival").textContent = s.rivalTimedOut
+      ? "Friend ran out of time"
+      : s.rivalLocked
+        ? "✓ Friend locked in"
+        : s.rivalAway
+          ? "Friend reconnecting · Clock still running"
+          : s.locked || s.timedOut
+            ? "Waiting for your friend"
+            : "Friend is thinking…";
   tick();
 }
 request();

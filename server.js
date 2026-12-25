@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFileSync, readdirSync } from "node:fs";
-import { randomInt } from "node:crypto";
+import { randomInt, randomUUID } from "node:crypto";
 import { checkTraffic } from "./traffic.js";
 import {
   save,
@@ -18,16 +18,20 @@ import { score } from "./public/rules.js";
 
 const day = () => new Date().toISOString().slice(0, 10);
 const launchDate = process.env.DAILY_LAUNCH_DATE;
-if (launchDate && (!/^\d{4}-\d{2}-\d{2}$/.test(launchDate) ||
+if (
+  launchDate &&
+  (!/^\d{4}-\d{2}-\d{2}$/.test(launchDate) ||
     !Number.isFinite(Date.parse(launchDate)) ||
-    new Date(launchDate).toISOString().slice(0, 10) !== launchDate)) {
+    new Date(launchDate).toISOString().slice(0, 10) !== launchDate)
+) {
   throw new Error("DAILY_LAUNCH_DATE must be a valid UTC date (YYYY-MM-DD)");
 }
 function dailyResult(id) {
   const { daily, streak } = get(id);
-  const dailyNumber = launchDate && daily.date >= launchDate
-    ? 1 + (Date.parse(daily.date) - Date.parse(launchDate)) / 86400000
-    : null;
+  const dailyNumber =
+    launchDate && daily.date >= launchDate
+      ? 1 + (Date.parse(daily.date) - Date.parse(launchDate)) / 86400000
+      : null;
   return { dailyNumber, streak };
 }
 const active = new Map(),
@@ -51,6 +55,7 @@ function roomFor(id) {
 
 function create(mode, ...ids) {
   const game = {
+    gameId: randomUUID(),
     mode,
     ids,
     questions: deck(mode),
@@ -58,6 +63,7 @@ function create(mode, ...ids) {
     start: Date.now() + (ids.length === 2 ? 3000 : 0),
     history: [],
     answers: {},
+    ...(mode === "friend" ? { lastSeen: {} } : {}),
   };
   for (const id of ids) {
     rooms.delete(roomFor(id));
@@ -134,16 +140,25 @@ function next(g, now) {
   g.skipped = {};
   delete g.reveal;
 }
-function api(p, { action, mode, guess, round, code, clue }) {
+function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
   const now = Date.now(),
     id = p.id;
   let g = active.get(id);
+  let dailyExpired = false;
   // Yesterday's active Daily must never replace today's progress.
   if (g?.mode === "daily" && p.daily?.date !== day()) {
+    dailyExpired = true;
     active.delete(id);
     g = null;
   }
   if (g) advance(g, now);
+  // A different tab may have started a new game, or a guest may have
+  // joined while the host was cancelling. Return the current state only.
+  if (
+    (gameId !== undefined && gameId !== (g?.gameId ?? null)) ||
+    (roomCode !== undefined && !g && roomCode !== (roomFor(id) ?? null))
+  )
+    action = "status";
   if (action === "leave") {
     rooms.delete(roomFor(id));
     if (g?.mode === "friend" && !g.done) end(g, id);
@@ -158,6 +173,11 @@ function api(p, { action, mode, guess, round, code, clue }) {
     rooms.delete(roomFor(id));
     if (mode === "daily") {
       g = p.daily?.date === day() ? p.daily.game : create(mode, id);
+      // Daily records saved before game IDs were introduced.
+      if (!g.gameId) {
+        g.gameId = randomUUID();
+        saveDaily(g);
+      }
       active.set(id, g);
     } else if (mode === "practice") g = create(mode, id);
     else if (mode === "host") hostRoom(id);
@@ -183,6 +203,10 @@ function api(p, { action, mode, guess, round, code, clue }) {
     const { played, best, exact, streak, last, daily } = get(id);
     return {
       played,
+      ...(dailyExpired ||
+      (daily && daily.date !== day() && daily.game.gameId === gameId)
+        ? { dailyExpired: true }
+        : {}),
       best,
       exact: exact || 0,
       error,
@@ -201,6 +225,7 @@ function api(p, { action, mode, guess, round, code, clue }) {
   advance(g, now);
   const q = g.questions[g.round],
     other = g.ids.find((x) => x !== id);
+  if (other) g.lastSeen[id] = now;
   if (!g.done && round === g.round) {
     const ms = elapsedFor(g, id, now);
     // Bind the request to the visible clue so retries and late clicks are harmless.
@@ -239,6 +264,7 @@ function api(p, { action, mode, guess, round, code, clue }) {
   }
   const elapsed = elapsedFor(g, id, Date.now());
   return {
+    gameId: g.gameId,
     mode: g.mode,
     round: g.round,
     elapsed,
@@ -252,7 +278,9 @@ function api(p, { action, mode, guess, round, code, clue }) {
       : null,
     locked: g.answers[id]?.guess,
     timedOut: g.answers[id]?.guess === null,
-    rivalLocked: !!g.answers[other],
+    rivalLocked: !!g.answers[other]?.guess,
+    rivalTimedOut: g.answers[other]?.guess === null,
+    rivalAway: !!other && now - (g.lastSeen[other] ?? g.start) > 5000,
     points: total(g, id),
     rival: other ? total(g, other) : null,
     clues: g.questions[g.round].clues.slice(
@@ -308,7 +336,7 @@ asset(
   "node_modules/@fontsource/jersey-15/files/jersey-15-latin-400-normal.woff2",
   "font/woff2",
 );
-createServer(async (req, res) => {
+export const server = createServer(async (req, res) => {
   try {
     const path = req.url.split("?")[0];
     res.setHeader("X-Content-Type-Options", "nosniff");
@@ -348,9 +376,13 @@ createServer(async (req, res) => {
         });
         return res.end(JSON.stringify({ retryAfter: delay }));
       }
-      const { player, token } = identify(req, res);
+      const { player, token, newGuest } = identify(req, res);
       res.setHeader("Content-Type", "application/json");
       res.setHeader("Cache-Control", "no-store");
+      if (newGuest && data.requireSession) {
+        // Do not start a game or apply a stale action to a new profile.
+        return res.end(JSON.stringify({ sessionLost: true }));
+      }
       if (data.action === "deleteProfile") {
         if (
           !req.headers.origin ||

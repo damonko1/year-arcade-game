@@ -49,12 +49,13 @@ export function identify(req, res) {
       .get(token, Date.now());
   if (session) return { player: get(session.player), token };
   let player = guestId && get(guestId);
+  const newGuest = !player;
   if (!player) {
     player = makeGuest();
     save(player);
     setCookie(res, "rb", player.id, 31536000);
   }
-  return { player };
+  return { player, newGuest };
 }
 export function signOut(res, token) {
   if (token) db.prepare("DELETE FROM sessions WHERE token=?").run(token);
