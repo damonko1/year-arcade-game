@@ -133,6 +133,24 @@ async function recovery(browser, page) {
   for (const p of [rival, page]) await p.locator(".reveal").waitFor();
   await rival.close();
 }
+// A real pointer can stay on the last pixel while the button reacts to hover.
+// Use the original coordinates throughout so Playwright cannot re-aim the click.
+async function clickRevealEdge(page, target) {
+  await target.scrollIntoViewIfNeeded();
+  const box = await target.boundingBox();
+  const x = Math.floor(box.x + box.width / 2);
+  const y = Math.ceil(box.y + box.height) - 1;
+  await page.mouse.move(x, y);
+  const stable = await target.evaluate(async (el, { x, y }) => {
+    for (let frame = 0; frame < 6; frame++) {
+      await new Promise(requestAnimationFrame);
+      if (!el.contains(document.elementFromPoint(x, y))) return false;
+    }
+    return true;
+  }, { x, y });
+  assert.ok(stable, "Reveal button moved away from its lower edge on hover");
+  await page.mouse.click(x, y);
+}
 async function run(name) {
   const browser = await browsers[name].launch();
   try {
@@ -160,14 +178,14 @@ async function run(name) {
     await page.locator(".past").nth(1).waitFor();
     await check(page, "clues", name);
     for (let i = 0; i < 5; i++) {
-      // The previous click can leave the pointer on the edge of the next
-      // reveal button. Its hover transform can then toggle on every frame.
-      await page.mouse.move(0, 0);
       await page.locator("#year").fill("1995");
       await page.locator("#year").press("Enter");
       await page.locator(".reveal").waitFor();
       if (!i) await check(page, "answer", name);
-      await button(page, i < 4 ? /Next round/ : /See results/).click();
+      const advance = button(page, i < 4 ? /Next round/ : /See results/);
+      if (name === "chromium" && (i === 0 || i === 4))
+        await clickRevealEdge(page, advance);
+      else await advance.click();
     }
     await check(page, "results", name);
     await button(page, "Accuracy").click();

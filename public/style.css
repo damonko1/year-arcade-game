@@ -1144,6 +1144,10 @@ body:is(.round, .duel, .answer, .results) .back {
 .actions {
   width: min(480px, 100%);
 }
+/* Keep the entire Next round and See results hit area under the pointer. */
+.reveal > .gold {
+  transform: none;
+}
 .timeline {
   padding: 65px 0 44px;
   margin: 0 auto;
