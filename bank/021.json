@@ -8,21 +8,24 @@
         "topic": "books",
         "text": "Abdulrazak Gurnah wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2021-10-07 names Abdulrazak Gurnah among its laureates."
-      },
-      {
-        "event": "mlb-braves-astros",
-        "topic": "sports",
-        "text": "The Braves finish off the Astros four games to two for baseball’s title.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2021 series record lists a 4-2 win for the Braves."
+        "note": "The Nobel Literature record dated 2021-10-07 names Abdulrazak Gurnah among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "emmy-the-crown",
         "topic": "tv",
         "text": "Netflix’s The Crown prevails over Bridgerton at the Emmys for best drama.",
         "url": "https://www.emmys.com/awards/nominees-winners/2021/outstanding-drama-series",
-        "note": "The Television Academy lists The Crown as the 2021 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists The Crown as the 2021 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 5
+      },
+      {
+        "event": "albums-billie-eilish-happier-than-ever",
+        "topic": "music",
+        "text": "August sees “Happier Than Ever” by Billie Eilish reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Billie Eilish at the top of the albums chart on 12 August 2021.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1980,
     "clues": [
       {
-        "event": "heritage-134",
-        "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Redwood National and State Parks.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Redwood National and State Parks in 1980 under site number 134."
-      },
-      {
         "event": "pulitzer-the-executioners-song",
         "topic": "books",
         "text": "The Executioner’s Song earns Norman Mailer the Pulitzer Prize for Fiction.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists The Executioner’s Song as its fiction winner for 1980."
+        "note": "The Pulitzer board lists The Executioner’s Song as its fiction winner for 1980.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-kramer-vs-kramer",
         "topic": "film",
         "text": "Dustin Hoffman earns his Best Actor Oscar for Kramer vs. Kramer.",
         "url": "https://www.oscars.org/oscars/ceremonies/1980",
-        "note": "The Academy names Kramer vs. Kramer in its Best Actor winning entry for the 1980 ceremony, with nominees grouped by category."
+        "note": "The Academy names Kramer vs. Kramer in its Best Actor winning entry for the 1980 ceremony, with nominees grouped by category.",
+        "accessibility": 4
+      },
+      {
+        "event": "helens",
+        "topic": "science",
+        "text": "Mount St. Helens erupts in Washington state, killing 57 people.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "The May 18 entry records the deadly eruption.",
+        "accessibility": 7
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1968,
     "clues": [
       {
-        "event": "super-bowl-green-bay-oakland-33",
-        "topic": "sports",
-        "text": "Green Bay beats Oakland 33–14 at the Super Bowl in Miami.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 33–14 title game at Orange Bowl (Miami) to Jan. 14, 1968."
-      },
-      {
         "event": "oscar-actress-guess-whos-coming-to-dinner",
         "topic": "film",
         "text": "Katharine Hepburn takes Best Actress at the Oscars for Guess Who’s Coming to Dinner.",
         "url": "https://www.oscars.org/oscars/ceremonies/1968",
-        "note": "The Academy names Guess Who’s Coming to Dinner in its Best Actress winning entry for the 1968 ceremony."
+        "note": "The Academy names Guess Who’s Coming to Dinner in its Best Actress winning entry for the 1968 ceremony.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "super-bowl-green-bay-oakland-33",
+        "topic": "sports",
+        "text": "Green Bay beats Oakland 33–14 at the Super Bowl in Miami.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 33–14 title game at Orange Bowl (Miami) to Jan. 14, 1968.",
+        "accessibility": 4
       },
       {
         "event": "albums-simon-garfunkel-bookends",
         "topic": "music",
-        "text": "“Bookends” by Simon & Garfunkel tops the UK albums chart.",
+        "text": "Simon & Garfunkel’s “Bookends” replaces Tom Jones’s “Delilah” atop the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Simon & Garfunkel at the top of the albums chart on 17 August 1968."
+        "note": "Official Charts lists Simon & Garfunkel at the top of the albums chart on 17 August 1968. The adjacent chart entry confirms the change at No. 1.",
+        "accessibility": 5.0
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1986,
     "clues": [
       {
+        "event": "heritage-355",
+        "topic": "heritage",
+        "text": "Brazil’s Iguaçu National Park joins the ranks of UNESCO World Heritage sites.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Iguaçu National Park in 1986 under site number 355.",
+        "accessibility": 1
+      },
+      {
         "event": "albums-genesis-invisible-touch",
         "topic": "music",
         "text": "“Invisible Touch” takes Genesis to No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Genesis at the top of the albums chart on 21 June 1986."
-      },
-      {
-        "event": "super-bowl-chicago-new-england-46",
-        "topic": "sports",
-        "text": "Chicago routs New England 46–10 at the Superdome to win the Super Bowl.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 46–10 title game at Superdome (New Orleans) to Jan. 26, 1986."
+        "note": "Official Charts lists Genesis at the top of the albums chart on 21 June 1986.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-crocodile-dundee",
         "topic": "film",
         "text": "The comedy Crocodile Dundee opens in North American theaters in September.",
         "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
-        "note": "The Numbers gives Sep 26, 1986 as the domestic release date for Crocodile Dundee."
+        "note": "The Numbers gives Sep 26, 1986 as the domestic release date for Crocodile Dundee.",
+        "accessibility": 6
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Cologne Cathedral.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Cologne Cathedral in 1996 under site number 292."
-      },
-      {
-        "event": "nba2-chicago-bulls-seattle-supersonics",
-        "topic": "sports",
-        "text": "The Chicago Bulls beat the Seattle SuperSonics in six games to win the NBA Finals.",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1996."
+        "note": "UNESCO records the inscription of Cologne Cathedral in 1996 under site number 292.",
+        "accessibility": 1
       },
       {
         "event": "emmy-er",
         "topic": "tv",
         "text": "ER wins the drama Emmy in a field that includes Chicago Hope.",
         "url": "https://www.emmys.com/awards/nominees-winners/1996/outstanding-drama-series",
-        "note": "The Television Academy lists ER as the 1996 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists ER as the 1996 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 4
+      },
+      {
+        "event": "nba2-chicago-bulls-seattle-supersonics",
+        "topic": "sports",
+        "text": "The Chicago Bulls beat the Seattle SuperSonics in six games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1996.",
+        "accessibility": 5
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "books",
         "text": "John Updike wins the fiction Pulitzer for Rabbit At Rest.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists Rabbit At Rest as its fiction winner for 1991."
+        "note": "The Pulitzer board lists Rabbit At Rest as its fiction winner for 1991.",
+        "accessibility": 3
       },
       {
         "event": "nobel-aung-san-suu-kyi-peace-1991",
         "topic": "world",
         "text": "Aung San Suu Kyi wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1991-10-14 names Aung San Suu Kyi among its laureates."
+        "note": "The Nobel Peace record dated 1991-10-14 names Aung San Suu Kyi among its laureates.",
+        "accessibility": 4
       },
       {
-        "event": "theatrical-hot-shots",
-        "topic": "film",
-        "text": "Hot Shots! opens in North American theaters in July.",
-        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
-        "note": "The Numbers gives Jul 31, 1991 as the domestic release date for Hot Shots!."
+        "event": "nevermind",
+        "topic": "music",
+        "text": "Nirvana releases Nevermind.",
+        "url": "https://www.nirvana.com/timelines/",
+        "note": "The band’s chronology lists the album release before October gold certification.",
+        "accessibility": 7
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "heritage",
         "text": "UNESCO recognizes Tasmanian Wilderness as World Heritage.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Tasmanian Wilderness in 1982 under site number 181."
+        "note": "UNESCO records the inscription of Tasmanian Wilderness in 1982 under site number 181.",
+        "accessibility": 1
       },
       {
         "event": "albums-abc-the-lexicon-of-love",
         "topic": "music",
         "text": "“The Lexicon of Love” by ABC tops the UK albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Abc at the top of the albums chart on 03 July 1982."
+        "note": "Official Charts lists Abc at the top of the albums chart on 03 July 1982.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-poltergeist",
         "topic": "film",
         "text": "The original Poltergeist scares North American moviegoers in June.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Jun 4, 1982 as the domestic release date for Poltergeist."
+        "note": "The Numbers gives Jun 4, 1982 as the domestic release date for Poltergeist.",
+        "accessibility": 6
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1992,
     "clues": [
       {
+        "event": "albums-lionel-richie-back-to-front",
+        "topic": "music",
+        "text": "June sees “Back to Front” by Lionel Richie reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Lionel Richie at the top of the albums chart on 06 June 1992.",
+        "accessibility": 3
+      },
+      {
         "event": "mlb-blue-jays-braves",
         "topic": "sports",
         "text": "The Blue Jays win baseball’s World Series 4-2 against the Braves.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1992 series record lists a 4-2 win for the Blue Jays."
+        "note": "MLB’s 1992 series record lists a 4-2 win for the Blue Jays.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-bram-stokers-dracula",
         "topic": "film",
         "text": "Bram Stoker’s Dracula opens in North American theaters in November.",
         "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives Nov 13, 1992 as the domestic release date for Bram Stoker’s Dracula."
-      },
-      {
-        "event": "albums-lionel-richie-back-to-front",
-        "topic": "music",
-        "text": "June sees “Back to Front” by Lionel Richie reach No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Lionel Richie at the top of the albums chart on 06 June 1992."
+        "note": "The Numbers gives Nov 13, 1992 as the domestic release date for Bram Stoker’s Dracula.",
+        "accessibility": 5
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "music",
         "text": "“Steptacular” by Steps hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Steps at the top of the albums chart on 06 November 1999."
+        "note": "Official Charts lists Steps at the top of the albums chart on 06 November 1999.",
+        "accessibility": 3
       },
       {
         "event": "super-bowl-denver-atlanta-34",
         "topic": "sports",
         "text": "Denver beats Atlanta 34–19 in the Super Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 34–19 title game at Pro Player Stadium (Miami) to Jan. 31, 1999."
+        "note": "ESPN dates the 34–19 title game at Pro Player Stadium (Miami) to Jan. 31, 1999.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-big-daddy",
         "topic": "film",
         "text": "Adam Sandler plays Sonny Koufax in Big Daddy’s June debut in North America.",
         "url": "https://www.the-numbers.com/movie/Big-Daddy-(1999)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 25th, 1999."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 25th, 1999.",
+        "accessibility": 5
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 2014,
     "clues": [
       {
-        "event": "nobel-shuji-nakamura-physics-2014",
-        "topic": "science",
-        "text": "Shuji Nakamura shares the Nobel Prize in Physics.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Physics record dated 2014-10-07 names Shuji Nakamura among its laureates."
-      },
-      {
         "event": "heritage-1432",
         "topic": "heritage",
         "text": "UNESCO adds Okavango Delta to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Okavango Delta in 2014 under site number 1432."
+        "note": "UNESCO records the inscription of Okavango Delta in 2014 under site number 1432.",
+        "accessibility": 1
+      },
+      {
+        "event": "nobel-shuji-nakamura-physics-2014",
+        "topic": "science",
+        "text": "Shuji Nakamura shares the Nobel Prize in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physics record dated 2014-10-07 names Shuji Nakamura among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "oscar-animation-frozen",
         "topic": "film",
         "text": "Frozen outshines The Croods in the Oscar race for animated features.",
         "url": "https://www.oscars.org/oscars/ceremonies/2014",
-        "note": "The Academy names Frozen in its Best Animated Feature winning entry for the 2014 ceremony, with nominees grouped by category."
+        "note": "The Academy names Frozen in its Best Animated Feature winning entry for the 2014 ceremony, with nominees grouped by category.",
+        "accessibility": 6
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "music",
         "text": "“You’re Not Alone” takes Olive to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Olive at the top of the singles chart on 17 May 1997."
+        "note": "Official Charts lists Olive at the top of the singles chart on 17 May 1997.",
+        "accessibility": 3
       },
       {
         "event": "super-bowl-green-bay-new-england-35",
         "topic": "sports",
         "text": "Green Bay tops New England by 14 points in a 35–21 Super Bowl win.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 35–21 title game at Superdome (New Orleans) to Jan. 26, 1997."
+        "note": "ESPN dates the 35–21 title game at Superdome (New Orleans) to Jan. 26, 1997.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-my-best-friends-wedding",
         "topic": "film",
         "text": "Julia Roberts stars in the North American release of My Best Friend’s Wedding.",
         "url": "https://www.the-numbers.com/movie/My-Best-Friends-Wedding-(1997)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 20th, 1997."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 20th, 1997.",
+        "accessibility": 5
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "sports",
         "text": "The Rangers fall to the Giants in a five-game World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2010 series record lists a 4-1 win for the Giants."
+        "note": "MLB’s 2010 series record lists a 4-1 win for the Giants.",
+        "accessibility": 4
       },
       {
         "event": "singles-helping-haiti-everybody-hurts",
         "topic": "music",
         "text": "“Everybody Hurts” by Helping Haiti reaches No. 1 on the UK singles chart in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Helping Haiti at the top of the singles chart on 20 February 2010."
+        "note": "Official Charts lists Helping Haiti at the top of the singles chart on 20 February 2010.",
+        "accessibility": 6
       },
       {
         "event": "theatrical-toy-story-3",
         "topic": "film",
         "text": "North American audiences hear Tom Hanks as Woody again in Toy Story 3.",
         "url": "https://www.the-numbers.com/movie/Toy-Story-3",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 18th, 2010."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 18th, 2010.",
+        "accessibility": 7
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Westminster Abbey and the Palace of Westminster to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Palace of Westminster and Westminster Abbey including Saint Margaret’s Church in 1987 under site number 426."
-      },
-      {
-        "event": "singles-starship-nothings-gonna-stop-us-now",
-        "topic": "music",
-        "text": "“Nothing’s Gonna Stop Us Now” by Starship climbs to the top of Britain’s singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Starship at the top of the singles chart on 09 May 1987."
+        "note": "UNESCO records the inscription of Palace of Westminster and Westminster Abbey including Saint Margaret’s Church in 1987 under site number 426.",
+        "accessibility": 1
       },
       {
         "event": "oscar-actor-the-color-of-money",
         "topic": "film",
         "text": "Paul Newman takes Best Actor at the Oscars for The Color of Money.",
         "url": "https://www.oscars.org/oscars/ceremonies/1987",
-        "note": "The Academy names The Color of Money in its Best Actor winning entry for the 1987 ceremony."
+        "note": "The Academy names The Color of Money in its Best Actor winning entry for the 1987 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-starship-nothings-gonna-stop-us-now",
+        "topic": "music",
+        "text": "“Nothing’s Gonna Stop Us Now” by Starship climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Starship at the top of the singles chart on 09 May 1987.",
+        "accessibility": 5
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1999,
     "clues": [
       {
-        "event": "wmen-pete-sampras-agassi",
-        "topic": "sports",
-        "text": "Andre Agassi loses the men’s singles final to Pete Sampras at Wimbledon.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1999 results list Pete Sampras as singles champion and Agassi as runner-up."
-      },
-      {
         "event": "pulitzer-the-hours",
         "topic": "books",
         "text": "Michael Cunningham wins the fiction Pulitzer for The Hours.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists The Hours as its fiction winner for 1999."
+        "note": "The Pulitzer board lists The Hours as its fiction winner for 1999.",
+        "accessibility": 3
+      },
+      {
+        "event": "wmen-pete-sampras-agassi",
+        "topic": "sports",
+        "text": "Andre Agassi loses the men’s singles final to Pete Sampras at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1999 results list Pete Sampras as singles champion and Agassi as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-the-blair-witch-project",
         "topic": "film",
         "text": "July brings The Blair Witch Project to the North American box office.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Jul 14, 1999 as the domestic release date for The Blair Witch Project."
+        "note": "The Numbers gives Jul 14, 1999 as the domestic release date for The Blair Witch Project.",
+        "accessibility": 7
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Socotra Archipelago to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Socotra Archipelago in 2008 under site number 1263."
+        "note": "UNESCO records the inscription of Socotra Archipelago in 2008 under site number 1263.",
+        "accessibility": 1
       },
       {
         "event": "nobel-jean-marie-gustave-le-clezio-literature-2008",
         "topic": "books",
         "text": "Jean-Marie Gustave Le Clézio wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2008-10-09 names Jean-Marie Gustave Le Clézio among its laureates."
+        "note": "The Nobel Literature record dated 2008-10-09 names Jean-Marie Gustave Le Clézio among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "oscar-animation-ratatouille",
         "topic": "film",
         "text": "Brad Bird earns the animation Oscar for Ratatouille over Persepolis.",
         "url": "https://www.oscars.org/oscars/ceremonies/2008",
-        "note": "The Academy names Ratatouille in its Best Animated Feature winning entry for the 2008 ceremony, with nominees grouped by category."
+        "note": "The Academy names Ratatouille in its Best Animated Feature winning entry for the 2008 ceremony, with nominees grouped by category.",
+        "accessibility": 5
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "books",
         "text": "László Krasznahorkai wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2025-10-09 names László Krasznahorkai among its laureates."
+        "note": "The Nobel Literature record dated 2025-10-09 names László Krasznahorkai among its laureates.",
+        "accessibility": 4
       },
       {
-        "event": "wmen-jannik-sinner-carlos-alcaraz",
-        "topic": "sports",
-        "text": "Jannik Sinner takes the men’s singles title at Wimbledon against Carlos Alcaraz.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 2025 results list Jannik Sinner as singles champion and Carlos Alcaraz as runner-up."
+        "event": "steam-hades-ii",
+        "topic": "games",
+        "text": "The full version of Hades II lands on Steam on September 25.",
+        "url": "https://store.steampowered.com/app/1145350/",
+        "note": "The Steam store lists Sep 25, 2025 as the release date for Hades II on this platform.",
+        "accessibility": 6
       },
       {
         "event": "theatrical-wicked-for-good",
         "topic": "film",
         "text": "Wicked: For Good opens in North American theaters in November.",
         "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Nov 21, 2025 as the domestic release date for Wicked: For Good."
+        "note": "The Numbers gives Nov 21, 2025 as the domestic release date for Wicked: For Good.",
+        "accessibility": 7
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "sports",
         "text": "Jimmy Connors rallies from two sets to one down to beat John McEnroe at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1982 results list Jimmy Connors as singles champion and McEnroe as runner-up."
+        "note": "The 1982 results list Jimmy Connors as singles champion and McEnroe as runner-up.",
+        "accessibility": 3
       },
       {
-        "event": "singles-irene-cara-fame",
+        "event": "singles-adam-ant-goody-two-shoes",
         "topic": "music",
-        "text": "“Fame” by Irene Cara reaches No. 1 on the UK singles chart in July.",
+        "text": "“Goody Two Shoes” by Adam Ant reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Irene Cara at the top of the singles chart on 17 July 1982."
+        "note": "Official Charts lists Adam Ant at the top of the singles chart on 12 June 1982.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-an-officer-and-a-gentleman",
         "topic": "film",
         "text": "An Officer and a Gentleman arrives in North American cinemas in July.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Jul 28, 1982 as the domestic release date for An Officer and a Gentleman."
+        "note": "The Numbers gives Jul 28, 1982 as the domestic release date for An Officer and a Gentleman.",
+        "accessibility": 5
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "nobel-elias-canetti-literature-1981",
-        "topic": "books",
-        "text": "Elias Canetti wins the Nobel Prize in Literature.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1981-10-15 names Elias Canetti among its laureates."
-      },
-      {
-        "event": "heritage-150",
-        "topic": "heritage",
-        "text": "Mammoth Cave National Park joins UNESCO’s World Heritage List.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Mammoth Cave National Park in 1981 under site number 150."
+        "event": "albums-meat-loaf-dead-ringer",
+        "topic": "music",
+        "text": "“Dead Ringer” by Meat Loaf reaches No. 1 on the UK albums chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Meat Loaf at the top of the albums chart on 12 September 1981.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-stripes",
         "topic": "film",
         "text": "Bill Murray plays John Winger as the comedy Stripes opens in North America.",
         "url": "https://www.the-numbers.com/movie/Stripes",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1981."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1981.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-ibm-introduces-its-own-personal-computer",
+        "topic": "tech",
+        "text": "IBM introduces its own Personal Computer.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1981 timeline, the museum dates IBM’s PC announcement.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1994,
     "clues": [
       {
+        "event": "emmy-frasier",
+        "topic": "tv",
+        "text": "Frasier takes its first comedy series Emmy, beating Seinfeld.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1994/outstanding-comedy-series",
+        "note": "The Television Academy lists Frasier as the 1994 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 3
+      },
+      {
         "event": "albums-r-e-m-monster",
         "topic": "music",
         "text": "“Monster” takes R.E.M. to No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists R.E.M. at the top of the albums chart on 08 October 1994."
+        "note": "Official Charts lists R.E.M. at the top of the albums chart on 08 October 1994.",
+        "accessibility": 4
       },
       {
         "event": "nobel-yasser-arafat-peace-1994",
         "topic": "world",
         "text": "Yasser Arafat shares the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1994-10-14 names Yasser Arafat among its laureates."
-      },
-      {
-        "event": "emmy-frasier",
-        "topic": "tv",
-        "text": "Frasier takes its first comedy series Emmy, beating Seinfeld.",
-        "url": "https://www.emmys.com/awards/nominees-winners/1994/outstanding-comedy-series",
-        "note": "The Television Academy lists Frasier as the 1994 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Nobel Peace record dated 1994-10-14 names Yasser Arafat among its laureates.",
+        "accessibility": 5
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "science",
         "text": "Roger Penrose shares the Nobel Prize in Physics.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Physics record dated 2020-10-06 names Roger Penrose among its laureates."
+        "note": "The Nobel Physics record dated 2020-10-06 names Roger Penrose among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "mlb-dodgers-rays",
         "topic": "sports",
         "text": "The Rays fall to the Dodgers in a World Series that lasts six games.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2020 series record lists a 4-2 win for the Dodgers."
+        "note": "MLB’s 2020 series record lists a 4-2 win for the Dodgers.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-the-invisible-man",
         "topic": "film",
         "text": "Universal’s The Invisible Man opens in North American theaters in February.",
         "url": "https://www.the-numbers.com/market/2020/top-grossing-movies",
-        "note": "The Numbers gives Feb 28, 2020 as the domestic release date for The Invisible Man."
+        "note": "The Numbers gives Feb 28, 2020 as the domestic release date for The Invisible Man.",
+        "accessibility": 6
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 1996,
     "clues": [
       {
-        "event": "albums-alanis-morissette-jagged-little-pill",
-        "topic": "music",
-        "text": "“Jagged Little Pill” by Alanis Morissette reaches No. 1 on the UK albums chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Alanis Morissette at the top of the albums chart on 04 May 1996."
-      },
-      {
-        "event": "super-bowl-dallas-pittsburgh-27",
+        "event": "wmen-richard-krajicek-washington",
         "topic": "sports",
-        "text": "Dallas beats Pittsburgh 27–17 at the Super Bowl in Tempe, Ariz.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 27–17 title game at Sun Devil Stadium (Tempe, Ariz.) to Jan. 28, 1996."
+        "text": "Richard Krajicek beats MaliVai Washington in the men’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1996 results list Richard Krajicek as singles champion and Washington as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actress-dead-man-walking",
         "topic": "film",
         "text": "The Best Actress Oscar goes to Susan Sarandon for Dead Man Walking.",
         "url": "https://www.oscars.org/oscars/ceremonies/1996",
-        "note": "The Academy names Dead Man Walking in its Best Actress winning entry for the 1996 ceremony."
+        "note": "The Academy names Dead Man Walking in its Best Actress winning entry for the 1996 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-alanis-morissette-jagged-little-pill",
+        "topic": "music",
+        "text": "“Jagged Little Pill” by Alanis Morissette reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Alanis Morissette at the top of the albums chart on 04 May 1996.",
+        "accessibility": 6
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "heritage",
         "text": "UNESCO recognizes Canterbury Cathedral and nearby religious sites as World Heritage.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church in 1988 under site number 496."
+        "note": "UNESCO records the inscription of Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church in 1988 under site number 496.",
+        "accessibility": 1
       },
       {
         "event": "singles-robin-beck-the-first-time",
         "topic": "music",
         "text": "“The First Time” by Robin Beck reaches No. 1 on the UK singles chart in November.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Robin Beck at the top of the singles chart on 19 November 1988."
+        "note": "Official Charts lists Robin Beck at the top of the singles chart on 19 November 1988.",
+        "accessibility": 3
       },
       {
-        "event": "theatrical-oliver-company",
+        "event": "die-hard",
         "topic": "film",
-        "text": "Billy Joel voices Dodger in Oliver & Company, out in North America in November.",
-        "url": "https://www.the-numbers.com/movie/Oliver-and-Company",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on November 18th, 1988."
+        "text": "Bruce Willis takes the lead as Die Hard hits theaters.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "The Jul 20 entry records the film’s release.",
+        "accessibility": 7
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 2016,
     "clues": [
       {
-        "event": "wwomen-serena-williams-angelique-kerber",
-        "topic": "sports",
-        "text": "Serena Williams edges Angelique Kerber 7–5, 6–3 to claim Wimbledon.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2016 results list Serena Williams as singles champion and Angelique Kerber as runner-up."
-      },
-      {
         "event": "pulitzer-the-sympathizer",
         "topic": "books",
         "text": "The Pulitzer for fiction goes to Viet Thanh Nguyen for The Sympathizer.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists The Sympathizer as its fiction winner for 2016."
+        "note": "The Pulitzer board lists The Sympathizer as its fiction winner for 2016.",
+        "accessibility": 3
+      },
+      {
+        "event": "wwomen-serena-williams-angelique-kerber",
+        "topic": "sports",
+        "text": "Serena Williams edges Angelique Kerber 7–5, 6–3 to claim Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2016 results list Serena Williams as singles champion and Angelique Kerber as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-deadpool",
         "topic": "film",
         "text": "Ryan Reynolds stars as Deadpool reaches North American cinemas in February.",
         "url": "https://www.the-numbers.com/movie/Deadpool",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on February 12th, 2016."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 12th, 2016.",
+        "accessibility": 7
       }
     ]
   },
@@ -625,25 +694,28 @@
     "year": 2003,
     "clues": [
       {
-        "event": "nba2-san-antonio-spurs-new-jersey-nets",
-        "topic": "sports",
-        "text": "The San Antonio Spurs seal the NBA title in Game 6 against the New Jersey Nets.",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-2 victory for the San Antonio Spurs in the season ending in 2003."
-      },
-      {
         "event": "theatrical-bringing-down-the-house",
         "topic": "film",
         "text": "The comedy Bringing Down the House opens in North American theaters in March.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives Mar 7, 2003 as the domestic release date for Bringing Down the House."
+        "note": "The Numbers gives Mar 7, 2003 as the domestic release date for Bringing Down the House.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "nba2-san-antonio-spurs-new-jersey-nets",
+        "topic": "sports",
+        "text": "The San Antonio Spurs seal the NBA title in Game 6 against the New Jersey Nets.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-2 victory for the San Antonio Spurs in the season ending in 2003.",
+        "accessibility": 4
       },
       {
         "event": "singles-t-a-t-u-all-the-things-she-said",
         "topic": "music",
         "text": "All the Things She Said by t.A.T.u. hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists T.a.T.U. at the top of the singles chart on 08 February 2003."
+        "note": "Official Charts lists T.a.T.U. at the top of the singles chart on 08 February 2003.",
+        "accessibility": 5
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "heritage",
         "text": "UNESCO puts San Antonio Missions on the World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of San Antonio Missions in 2015 under site number 1466."
-      },
-      {
-        "event": "singles-adele-hello",
-        "topic": "music",
-        "text": "“Hello” by Adele tops the UK singles chart in November.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Adele at the top of the singles chart on 19 November 2015."
+        "note": "UNESCO records the inscription of San Antonio Missions in 2015 under site number 1466.",
+        "accessibility": 1
       },
       {
         "event": "emmy-game-of-thrones",
         "topic": "tv",
         "text": "Game of Thrones tops Downton Abbey for its first drama series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2015/outstanding-drama-series",
-        "note": "The Television Academy lists Game of Thrones as the 2015 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Game of Thrones as the 2015 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 5
+      },
+      {
+        "event": "singles-adele-hello",
+        "topic": "music",
+        "text": "“Hello” by Adele tops the UK singles chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Adele at the top of the singles chart on 19 November 2015.",
+        "accessibility": 7
       }
     ]
   }

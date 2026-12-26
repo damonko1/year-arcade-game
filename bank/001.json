@@ -4,25 +4,28 @@
     "year": 1804,
     "clues": [
       {
-        "event": "haiti-independence",
-        "topic": "world",
-        "text": "Haiti proclaims its independence from French rule.",
-        "url": "https://www.amrevmuseum.org/the-declaration-around-the-world-haiti",
-        "note": "Generals issue the declaration on January 1."
-      },
-      {
         "event": "lewis-clark-departure",
         "topic": "exploration",
         "text": "Lewis and Clark set out on their expedition.",
         "url": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_108lewisclark.pdf#page=19",
-        "note": "The Corps of Discovery begins its journey in May."
+        "note": "The Corps of Discovery begins its journey in May.",
+        "accessibility": 6.5
+      },
+      {
+        "event": "haiti-independence",
+        "topic": "world",
+        "text": "Haiti proclaims its independence from French rule.",
+        "url": "https://www.amrevmuseum.org/the-declaration-around-the-world-haiti",
+        "note": "Generals issue the declaration on January 1.",
+        "accessibility": 7
       },
       {
         "event": "napoleon-coronation",
         "topic": "world",
         "text": "Napoleon crowns himself emperor in Paris.",
         "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i/",
-        "note": "He places the crown on his own head at Notre-Dame in December."
+        "note": "He places the crown on his own head at Notre-Dame in December.",
+        "accessibility": 7.5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "books",
         "text": "Jane Austen’s Emma appears in print.",
         "url": "https://www.jasna.org/austen/works/emma",
-        "note": "The book appears in December despite the following year on the title page."
+        "note": "The book appears in December despite the following year on the title page.",
+        "accessibility": 4
       },
       {
         "event": "tambora-eruption",
         "topic": "science",
         "text": "Mount Tambora erupts in Indonesia.",
         "url": "https://science.nasa.gov/earth/earth-observatory/mount-tambora-volcano-sumbawa-island-indonesia-39412/",
-        "note": "NASA dates the destructive eruption on Sumbawa to this year."
+        "note": "NASA dates the destructive eruption on Sumbawa to this year.",
+        "accessibility": 5
       },
       {
         "event": "waterloo",
         "topic": "world",
         "text": "Napoleon loses the Battle of Waterloo.",
         "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-        "note": "Wellington and Blücher defeat the French army on June 18."
+        "note": "Wellington and Blücher defeat the French army on June 18.",
+        "accessibility": 9
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1848,
     "clues": [
       {
+        "event": "sutters-mill",
+        "topic": "life",
+        "text": "James Marshall finds gold at Sutter’s Mill in California.",
+        "url": "https://www.conservation.ca.gov/cgs/Pages/Program-Minerals/Gold.aspx",
+        "note": "California records Marshall’s discovery on January 24.",
+        "accessibility": 5
+      },
+      {
         "event": "seneca-falls",
         "topic": "world",
         "text": "Women’s rights activists gather at Seneca Falls in New York.",
         "url": "https://www.nps.gov/wori/learn/historyculture/the-first-womens-rights-convention.htm",
-        "note": "Delegates meet in July at Wesleyan Chapel in New York."
+        "note": "Delegates meet in July at Wesleyan Chapel in New York.",
+        "accessibility": 6
       },
       {
         "event": "communist-manifesto",
         "topic": "books",
         "text": "Marx and Engels publish The Communist Manifesto.",
         "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/",
-        "note": "The archive dates first publication to February."
-      },
-      {
-        "event": "sutters-mill",
-        "topic": "life",
-        "text": "James Marshall finds gold at Sutter’s Mill in California.",
-        "url": "https://www.conservation.ca.gov/cgs/Pages/Program-Minerals/Gold.aspx",
-        "note": "California records Marshall’s discovery on January 24."
+        "note": "The archive dates first publication to February.",
+        "accessibility": 7
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1859,
     "clues": [
       {
-        "event": "tale-two-cities",
-        "topic": "books",
-        "text": "Charles Dickens’s A Tale of Two Cities appears in book form.",
-        "url": "https://www.folger.edu/explore/the-stuart-and-mimi-rose-collection/charles-dickens/",
-        "note": "The Folger dates the first book edition after serialization."
-      },
-      {
         "event": "big-ben-chimes",
         "topic": "life",
         "text": "Big Ben first rings out in London.",
         "url": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/key-dates-/",
-        "note": "Parliament dates the Great Bell’s first strikes to July 11."
+        "note": "Parliament dates the Great Bell’s first strikes to July 11.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "tale-two-cities",
+        "topic": "books",
+        "text": "Charles Dickens’s A Tale of Two Cities appears in book form.",
+        "url": "https://www.folger.edu/explore/the-stuart-and-mimi-rose-collection/charles-dickens/",
+        "note": "The Folger dates the first book edition after serialization.",
+        "accessibility": 4
       },
       {
         "event": "origin-species",
         "topic": "science",
         "text": "Darwin publishes On the Origin of Species.",
         "url": "https://blog.oup.com/2011/11/darwin/",
-        "note": "Oxford dates publication to November 24."
+        "note": "Oxford dates publication to November 24.",
+        "accessibility": 8
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "books",
         "text": "Lewis Carroll’s Alice’s Adventures in Wonderland goes on sale.",
         "url": "https://guides.slv.vic.gov.au/alice",
-        "note": "The withdrawn June printing precedes the November issue dated a year ahead."
+        "note": "The withdrawn June printing precedes the November issue dated a year ahead.",
+        "accessibility": 5
       },
       {
         "event": "thirteenth-amendment",
         "topic": "world",
         "text": "US states ratify the Thirteenth Amendment abolishing slavery.",
         "url": "https://www.archives.gov/milestone-documents/13th-amendment",
-        "note": "The Archives distinguish December ratification from January passage."
+        "note": "The Archives distinguish December ratification from January passage.",
+        "accessibility": 7.5
       },
       {
         "event": "lincoln-assassination",
         "topic": "world",
         "text": "John Wilkes Booth shoots Abraham Lincoln at Ford’s Theatre.",
         "url": "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm",
-        "note": "The Park Service dates the shooting at the theater to April 14."
+        "note": "The Park Service dates the shooting at the theater to April 14.",
+        "accessibility": 8
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "sports",
         "text": "Boston beats Philadelphia in baseball’s first National League game.",
         "url": "https://www.history.com/this-day-in-history/April-22/first-national-league-baseball-game",
-        "note": "Boston wins the April 22 opener by one run."
+        "note": "Boston wins the April 22 opener by one run.",
+        "accessibility": 3
       },
       {
         "event": "colorado-statehood",
         "topic": "world",
         "text": "Colorado becomes the 38th US state.",
         "url": "https://www.csg.org/2026/12/16/colorado-the-centennial-state/",
-        "note": "The proclamation admits Colorado on August 1."
+        "note": "The proclamation admits Colorado on August 1.",
+        "accessibility": 4
       },
       {
         "event": "bell-telephone",
         "topic": "tech",
         "text": "Alexander Graham Bell receives his US telephone patent.",
         "url": "https://guides.loc.gov/chronicling-america-telephone-invention",
-        "note": "The Library of Congress dates the patent award to Bell."
+        "note": "The Library of Congress dates the patent award to Bell.",
+        "accessibility": 5
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 1889,
     "clues": [
       {
-        "event": "nintendo-hanafuda",
-        "topic": "games",
-        "text": "Nintendo’s founder starts making hanafuda playing cards in Kyoto.",
-        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
-        "note": "Nintendo traces its origins to Yamauchi’s Kyoto card business."
-      },
-      {
         "event": "starry-night",
         "topic": "art",
         "text": "Vincent van Gogh paints The Starry Night.",
         "url": "https://www.moma.org/collection/works/79802",
-        "note": "MoMA dates the painting to June in Saint-Rémy."
+        "note": "MoMA dates the painting to June in Saint-Rémy.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "nintendo-hanafuda",
+        "topic": "games",
+        "text": "Nintendo’s founder starts making hanafuda playing cards in Kyoto.",
+        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+        "note": "Nintendo traces its origins to Yamauchi’s Kyoto card business.",
+        "accessibility": 4
       },
       {
         "event": "eiffel-opening",
         "topic": "art",
         "text": "The Eiffel Tower opens to the public.",
         "url": "https://www.toureiffel.paris/en/news/130-years/1889-2019-130-years-amazement",
-        "note": "Visitors climb the stairs in May before lift service begins."
+        "note": "Visitors climb the stairs in May before lift service begins.",
+        "accessibility": 8
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1896,
     "clues": [
       {
-        "event": "becquerel-radioactivity",
-        "topic": "science",
-        "text": "Henri Becquerel discovers radioactivity.",
-        "url": "https://spark.iop.org/henri-becquerel-discovers-radioactivity",
-        "note": "The Institute of Physics dates the discovery using Becquerel’s records."
-      },
-      {
         "event": "dow-index",
         "topic": "business",
         "text": "Charles Dow publishes the Dow Jones Industrial Average for the first time.",
         "url": "https://www.spglobal.com/spdji/en/education/article/130-years-of-stewardship-the-evolution-of-the-dow/",
-        "note": "Dow publishes an average of twelve industrial stocks in May."
+        "note": "Dow publishes an average of twelve industrial stocks in May.",
+        "accessibility": 3
+      },
+      {
+        "event": "becquerel-radioactivity",
+        "topic": "science",
+        "text": "Henri Becquerel discovers radioactivity.",
+        "url": "https://spark.iop.org/henri-becquerel-discovers-radioactivity",
+        "note": "The Institute of Physics dates the discovery using Becquerel’s records.",
+        "accessibility": 4
       },
       {
         "event": "athens-olympics",
         "topic": "sports",
         "text": "Athens hosts the first modern Olympic Games.",
         "url": "https://www.olympics.com.au/games/athens-1896/",
-        "note": "The modern revival opens in Athens on April 6."
+        "note": "The modern revival opens in Athens on April 6.",
+        "accessibility": 9
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "sports",
         "text": "Maurice Garin wins the first Tour de France.",
         "url": "https://netstorage.lequipe.fr/ASO/cycling_tdf/guide-historique-v3.pdf#page=4",
-        "note": "The Tour’s official results list Garin atop the inaugural classification."
+        "note": "The Tour’s official results list Garin atop the inaugural classification.",
+        "accessibility": 5
       },
       {
         "event": "inaugural-world-series",
         "topic": "sports",
         "text": "Boston and Pittsburgh meet in the first modern World Series.",
         "url": "https://baseballhall.org/discover/shortstops/ticket-to-history",
-        "note": "The Hall of Fame identifies the two pennant winners in the October series."
+        "note": "The Hall of Fame identifies the two pennant winners in the October series.",
+        "accessibility": 6
       },
       {
         "event": "wright-flight",
         "topic": "tech",
         "text": "The Wright brothers make their first powered flight.",
         "url": "https://www.nasa.gov/image-article/wright-brothers-first-flight/",
-        "note": "NASA records the brothers’ successful powered flight on December 17."
+        "note": "NASA records the brothers’ successful powered flight on December 17.",
+        "accessibility": 8
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 1912,
     "clues": [
       {
-        "event": "girl-scouts",
-        "topic": "life",
-        "text": "Juliette Gordon Low starts the Girl Scouts in Savannah, Georgia.",
-        "url": "https://www.girlscouts.org/en/discover/about-us/history.html",
-        "note": "Low starts a troop of eighteen in her hometown."
-      },
-      {
         "event": "oreo-sale",
         "topic": "life",
         "text": "A shopkeeper in Hoboken buys the first Oreo cookies.",
         "url": "https://superbrands.s3.amazonaws.com/AAA%20MASTER%202%20PAGE%20PDF%20Case%20Studies/USA/USA%20Edition%2011/USA%20Edition%2011%20Oreo.pdf#page=1",
-        "note": "The brand history records a March 6 sale to a Hoboken shopkeeper."
+        "note": "The brand history records a March 6 sale to a Hoboken shopkeeper.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "girl-scouts",
+        "topic": "life",
+        "text": "Juliette Gordon Low starts the Girl Scouts in Savannah, Georgia.",
+        "url": "https://www.girlscouts.org/en/discover/about-us/history.html",
+        "note": "Low starts a troop of eighteen in her hometown.",
+        "accessibility": 3
       },
       {
         "event": "titanic-sinking",
         "topic": "world",
         "text": "The Titanic sinks on its maiden voyage.",
         "url": "https://guides.loc.gov/titanic",
-        "note": "The Library of Congress dates the loss in the North Atlantic to April 15."
+        "note": "The Library of Congress dates the loss in the North Atlantic to April 15.",
+        "accessibility": 8
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "sports",
         "text": "The league that becomes the NFL is founded in Canton, Ohio.",
         "url": "https://www.profootballhof.com/news/sept-17-1920-the-founding-of-the-nfl",
-        "note": "The Hall of Fame dates the founding meeting in Canton."
+        "note": "The Hall of Fame dates the founding meeting in Canton.",
+        "accessibility": 4
+      },
+      {
+        "event": "league-nations",
+        "topic": "world",
+        "text": "The League of Nations officially comes into existence.",
+        "url": "https://www.history.com/a-year-in-history/1920",
+        "note": "The Jan 10 entry records the formal start.",
+        "accessibility": 6
       },
       {
         "event": "prohibition",
         "topic": "life",
         "text": "Prohibition takes effect nationwide in the US.",
         "url": "https://www.fjc.gov/node/13761870",
-        "note": "The Federal Judicial Center dates enforcement to January 17."
-      },
-      {
-        "event": "nineteenth-amendment",
-        "topic": "world",
-        "text": "US states ratify the 19th Amendment on women’s voting rights.",
-        "url": "https://www.archives.gov/milestone-documents/19th-amendment",
-        "note": "August ratification follows congressional passage the previous year."
+        "note": "The Federal Judicial Center dates enforcement to January 17.",
+        "accessibility": 7
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "books",
         "text": "Virginia Woolf’s Mrs Dalloway appears in print in London.",
         "url": "https://search.worldcat.org/title/1816789",
-        "note": "WorldCat lists the London edition from Hogarth Press."
-      },
-      {
-        "event": "scopes-trial",
-        "topic": "world",
-        "text": "A Tennessee jury finds John Scopes guilty of teaching evolution.",
-        "url": "https://tnmuseum.org/temporary-exhibits/temporaryexhibits/scopes",
-        "note": "The Tennessee museum dates the guilty verdict to July."
+        "note": "WorldCat lists the London edition from Hogarth Press.",
+        "accessibility": 5
       },
       {
         "event": "great-gatsby",
         "topic": "books",
         "text": "F. Scott Fitzgerald publishes The Great Gatsby.",
         "url": "https://www.mpl.org/blog/read/the-great-gatsby-published-90-years-ago-today",
-        "note": "The library dates the novel’s publication to April 10."
+        "note": "The library dates the novel’s publication to April 10.",
+        "accessibility": 6
+      },
+      {
+        "event": "scopes-trial",
+        "topic": "world",
+        "text": "A Tennessee jury finds John Scopes guilty of teaching evolution.",
+        "url": "https://tnmuseum.org/temporary-exhibits/temporaryexhibits/scopes",
+        "note": "The Tennessee museum dates the guilty verdict to July.",
+        "accessibility": 7
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "exploration",
         "text": "Amelia Earhart becomes the first woman to cross the Atlantic by plane, riding as a passenger.",
         "url": "https://www.nasa.gov/image-article/earhart-crosses-atlantic/",
-        "note": "NASA distinguishes this June passenger flight from her later solo crossing."
+        "note": "NASA distinguishes this June passenger flight from her later solo crossing.",
+        "accessibility": 4
       },
       {
         "event": "penicillin",
         "topic": "science",
         "text": "Alexander Fleming discovers penicillin.",
         "url": "https://www.nationalww2museum.org/sites/default/files/2017-07/thanks-to-penicillin-lesson.pdf#page=6",
-        "note": "The museum dates Fleming’s observation at St Mary’s in London."
+        "note": "The museum dates Fleming’s observation at St Mary’s in London.",
+        "accessibility": 5.5
       },
       {
         "event": "steamboat-willie",
         "topic": "film",
         "text": "Mickey Mouse stars in Steamboat Willie at New York’s Colony Theater.",
         "url": "https://d23.com/a-to-z/steamboat-willie-film/",
-        "note": "Disney records a November 18 release at the Colony Theater."
+        "note": "Disney records a November 18 release at the Colony Theater.",
+        "accessibility": 6
       }
     ]
   },
@@ -359,21 +398,24 @@
         "topic": "sports",
         "text": "Williamsport hosts the first Little League baseball game.",
         "url": "https://www.littleleague.org/play-little-league/baseball/about/",
-        "note": "Little League dates the Williamsport opener to June 6."
+        "note": "Little League dates the Williamsport opener to June 6.",
+        "accessibility": 3
       },
       {
         "event": "wizard-oz",
         "topic": "film",
         "text": "The Wizard of Oz opens in US theaters.",
         "url": "https://www.history.com/this-day-in-history/August-25/the-wizard-of-oz-debuts",
-        "note": "The US theatrical rollout takes place on August 25."
+        "note": "The US theatrical rollout takes place on August 25.",
+        "accessibility": 8
       },
       {
         "event": "poland-invasion",
         "topic": "world",
         "text": "Germany invades Poland, starting World War II in Europe.",
         "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1939-1941/german-invasion-of-poland",
-        "note": "The Holocaust Museum dates the invasion to September 1."
+        "note": "The Holocaust Museum dates the invasion to September 1.",
+        "accessibility": 9
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "sports",
         "text": "The Detroit Tigers beat the Chicago Cubs in a seven-game World Series.",
         "url": "https://www.mlb.com/news/1945-world-series-recap",
-        "note": "MLB records a seven-game series won by Detroit."
+        "note": "MLB records a seven-game series won by Detroit.",
+        "accessibility": 4
       },
       {
         "event": "un-founding",
         "topic": "world",
         "text": "The United Nations officially comes into being.",
         "url": "https://www.history.com/this-day-in-history/October-24/the-united-nations-is-born",
-        "note": "The charter takes effect in October, after signing in June."
+        "note": "The charter takes effect in October, after signing in June.",
+        "accessibility": 7.5
       },
       {
         "event": "japan-surrender",
         "topic": "world",
         "text": "Japan formally surrenders, ending World War II.",
         "url": "https://www.nationalww2museum.org/war/topics/end-world-war-ii-1945",
-        "note": "The museum distinguishes the September ceremony from the August announcement."
+        "note": "The museum distinguishes the September ceremony from the August announcement.",
+        "accessibility": 8
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1955,
     "clues": [
       {
-        "event": "kroc-des-plaines",
-        "topic": "business",
-        "text": "Ray Kroc opens his first McDonald’s in Illinois.",
-        "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.htmlMcDonald.html",
-        "note": "Kroc opens the Des Plaines restaurant on April 15."
+        "event": "nobel-halldor-laxness-literature-1955",
+        "topic": "books",
+        "text": "Halldór Laxness wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1955-10-27 names Halldór Laxness among its laureates.",
+        "accessibility": 1.5
       },
       {
-        "event": "disneyland-opening",
-        "topic": "life",
-        "text": "Disneyland opens in California.",
-        "url": "https://disneyexperiences.com/app/uploads/2025/02/DLR-Fact-Sheet-Q1FY25.pdf#page=1",
-        "note": "Disney lists July 17 as the Anaheim opening."
+        "event": "singles-slim-whitman-rose-marie",
+        "topic": "music",
+        "text": "“Rose Marie” by Slim Whitman tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Slim Whitman at the top of the singles chart on 29 July 1955.",
+        "accessibility": 2
       },
       {
         "event": "parks-bus",
         "topic": "world",
         "text": "Rosa Parks refuses to give up her bus seat in Montgomery.",
         "url": "https://www.archives.gov/education/lessons/rosa-parks",
-        "note": "The arrest record documents the December 1 bus protest."
+        "note": "The arrest record documents the December 1 bus protest.",
+        "accessibility": 7
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1957,
     "clues": [
       {
+        "event": "mlb-braves-yankees",
+        "topic": "sports",
+        "text": "The Braves need all seven games to beat the Yankees in the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1957 series record lists a 4-3 win for the Braves.",
+        "accessibility": 3
+      },
+      {
         "event": "cat-hat",
         "topic": "books",
         "text": "Dr. Seuss publishes The Cat in the Hat.",
         "url": "https://www.history.com/this-day-in-history/march-1/the-cat-in-the-hat-dr-seuss-published",
-        "note": "The publication chronology dates the release to March."
-      },
-      {
-        "event": "little-rock-nine",
-        "topic": "world",
-        "text": "The Little Rock Nine enter Central High School.",
-        "url": "https://encyclopediaofarkansas.net/entries/little-rock-nine-723/",
-        "note": "The state encyclopedia dates their entry during the desegregation crisis."
+        "note": "The publication chronology dates the release to March.",
+        "accessibility": 4
       },
       {
         "event": "sputnik",
         "topic": "science",
         "text": "Sputnik becomes the first artificial satellite to orbit Earth.",
         "url": "https://time.com/article/2026/12/17/top-space-news-of-the-year/",
-        "note": "Time identifies Sputnik as the first artificial satellite."
+        "note": "Time identifies Sputnik as the first artificial satellite.",
+        "accessibility": 9
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 1963,
     "clues": [
       {
-        "event": "doctor-who",
-        "topic": "tv",
-        "text": "The BBC premieres Doctor Who.",
-        "url": "https://www.wired.com/2009/11/1123dr-who-debuts/",
-        "note": "Wired dates the BBC debut to November 23."
+        "event": "ucl-ac-milan-1963",
+        "topic": "sports",
+        "text": "AC Milan edges Benfica by a goal to win the European Cup 2–1.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1962–63 row lists AC Milan as champion over Benfica, score 2–1.",
+        "accessibility": 3
       },
       {
-        "event": "dream-speech",
-        "topic": "world",
-        "text": "Martin Luther King Jr. delivers his “I Have a Dream” speech.",
-        "url": "https://www.archives.gov/press/exhibits/mlk.html",
-        "note": "The Archives date the Lincoln Memorial address to August 28."
+        "event": "zip-codes",
+        "topic": "life",
+        "text": "The US Post Office rolls out ZIP codes.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "The Jul 01 entry records the postal change.",
+        "accessibility": 4
       },
       {
         "event": "kennedy-assassination",
         "topic": "world",
         "text": "President John F. Kennedy is assassinated in Dallas.",
         "url": "https://history.state.gov/historicaldocuments/frus1961-63v04/d323",
-        "note": "The State Department records his death in Dallas on November 22."
+        "note": "The State Department records his death in Dallas on November 22.",
+        "accessibility": 9
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1969,
     "clues": [
       {
-        "event": "mets-first-title",
-        "topic": "sports",
-        "text": "The Mets win their first World Series.",
-        "url": "https://www.mlb.com/mets/history/timeline-1960s",
-        "note": "The Mets clinch against Baltimore on October 16."
+        "event": "singles-thunderclap-newman-something-in-the-air",
+        "topic": "music",
+        "text": "“Something in the Air” by Thunderclap Newman tops the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Thunderclap Newman at the top of the singles chart on 02 July 1969.",
+        "accessibility": 3
       },
       {
-        "event": "woodstock",
-        "topic": "music",
-        "text": "Woodstock draws half a million people to a dairy farm in New York.",
-        "url": "https://www.woodstock.com/woodstock-1969/",
-        "note": "The festival history locates the August gathering in Bethel."
+        "event": "brady-bunch",
+        "topic": "tv",
+        "text": "US viewers tune in to the first episode of The Brady Bunch.",
+        "url": "https://www.history.com/a-year-in-history/1969",
+        "note": "The Sep 26 entry records the television premiere.",
+        "accessibility": 5
       },
       {
         "event": "apollo-eleven",
         "topic": "science",
         "text": "Apollo 11 lands on the Moon.",
         "url": "https://time.com/article/2026/12/17/top-space-news-of-the-year/",
-        "note": "Time places the landing a year after Apollo 8’s lunar flight."
+        "note": "Time places the landing a year after Apollo 8’s lunar flight.",
+        "accessibility": 9
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 1977,
     "clues": [
       {
-        "event": "apple-ii",
-        "topic": "tech",
-        "text": "Apple starts shipping complete Apple II computers.",
-        "url": "https://www.computinghistory.org.uk/det/5404/Apple%20releases%20the%20Apple%20II",
-        "note": "The museum dates shipments of complete systems to June 10."
+        "event": "nobel-vicente-aleixandre-literature-1977",
+        "topic": "books",
+        "text": "Vicente Aleixandre wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1977-10-06 names Vicente Aleixandre among its laureates.",
+        "accessibility": 2
+      },
+      {
+        "event": "usmen-guillermo-vilas-jimmy-connors",
+        "topic": "sports",
+        "text": "Guillermo Vilas beats Jimmy Connors in the men’s singles final at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1977 results list Guillermo Vilas as singles champion and Jimmy Connors as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "elvis-death",
         "topic": "music",
         "text": "Elvis Presley dies at Graceland.",
         "url": "https://www.graceland.com/elvis-faq",
-        "note": "Graceland records his death in Memphis on August 16."
-      },
-      {
-        "event": "star-wars",
-        "topic": "film",
-        "text": "The first Star Wars film opens in US theaters.",
-        "url": "https://www.history.com/this-day-in-history/may-25/star-wars-opens",
-        "note": "The original film opens in the US over Memorial Day weekend."
+        "note": "Graceland records his death in Memphis on August 16.",
+        "accessibility": 8
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 1984,
     "clues": [
       {
-        "event": "purple-rain",
-        "topic": "music",
-        "text": "Prince’s Purple Rain begins a 24-week run atop the Billboard 200.",
-        "url": "https://discography.prince.com/albums/purple-rain",
-        "note": "Prince’s discography dates the album’s chart-topping run from August."
+        "event": "heritage-286",
+        "topic": "heritage",
+        "text": "UNESCO recognizes Vatican City as World Heritage.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Vatican City in 1984 under site number 286.",
+        "accessibility": 1
+      },
+      {
+        "event": "theatrical-places-in-the-heart",
+        "topic": "film",
+        "text": "The drama Places in the Heart opens in North American theaters in September.",
+        "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
+        "note": "The Numbers gives Sep 21, 1984 as the domestic release date for Places in the Heart.",
+        "accessibility": 3
       },
       {
         "event": "la-olympics",
         "topic": "sports",
         "text": "Los Angeles hosts the Summer Olympics.",
         "url": "https://www.olympedia.org/editions/21.html",
-        "note": "Olympedia lists Los Angeles as the host city."
-      },
-      {
-        "event": "macintosh",
-        "topic": "tech",
-        "text": "Apple introduces the original Macintosh.",
-        "url": "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html",
-        "note": "Stanford preserves Apple’s January 24 announcement."
+        "note": "Olympedia lists Los Angeles as the host city.",
+        "accessibility": 8
       }
     ]
   }

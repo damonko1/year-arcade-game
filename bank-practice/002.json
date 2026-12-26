@@ -8,21 +8,24 @@
         "topic": "film",
         "text": "The Bad and the Beautiful earns Gloria Grahame the Oscar for Best Supporting Actress.",
         "url": "https://www.oscars.org/oscars/ceremonies/1953",
-        "note": "The Academy names The Bad and the Beautiful in its Best Supporting Actress winning entry for the 1953 ceremony."
+        "note": "The Academy names The Bad and the Beautiful in its Best Supporting Actress winning entry for the 1953 ceremony.",
+        "accessibility": 2
       },
       {
         "event": "event-tenley-albright-becomes-the-first-us-woman-to-win-the-w",
         "topic": "sports",
         "text": "Tenley Albright becomes the first US woman to win the world figure skating title.",
         "url": "https://www.history.com/a-year-in-history/1953",
-        "note": "HISTORY’s February 15 entry dates Albright’s championship to 1953."
+        "note": "HISTORY’s February 15 entry dates Albright’s championship to 1953.",
+        "accessibility": 3
       },
       {
         "event": "event-lucille-ball-gives-birth-on-the-same-day-her-tv-charact",
         "topic": "tv",
-        "text": "Lucille Ball gives birth on the same day her TV character does.",
+        "text": "Lucille Ball has her second baby the night Lucy Ricardo gives birth on I Love Lucy.",
         "url": "https://www.history.com/a-year-in-history/1953",
-        "note": "HISTORY’s January 19 entry dates the real and televised births to 1953."
+        "note": "HISTORY’s January 19 entry dates the real and televised births to 1953.",
+        "accessibility": 5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "music",
         "text": "Gene Vincent records “Be-Bop-A-Lula”.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s May 4 entry dates the recording session to 1956."
+        "note": "HISTORY’s May 4 entry dates the recording session to 1956.",
+        "accessibility": 2.5
       },
       {
         "event": "oscar-support-mister-roberts",
         "topic": "film",
         "text": "Jack Lemmon wins the Best Supporting Actor Oscar for Mister Roberts.",
         "url": "https://www.oscars.org/oscars/ceremonies/1956",
-        "note": "The Academy names Mister Roberts in its Best Supporting Actor winning entry for the 1956 ceremony."
+        "note": "The Academy names Mister Roberts in its Best Supporting Actor winning entry for the 1956 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-a-bomb-hits-the-home-of-martin-luther-king-jr",
         "topic": "world",
-        "text": "A bomb hits the home of Martin Luther King Jr.",
+        "text": "A bomb explodes at Martin Luther King Jr.’s home in Montgomery, Alabama.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s January 30 entry dates the bombing to 1956."
+        "note": "HISTORY’s January 30 entry dates the bombing to 1956.",
+        "accessibility": 4.0
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "science",
         "text": "Charles Keeling starts measuring atmospheric carbon dioxide at Mauna Loa.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s March 29 entry dates the start of measurements in Hawaii to 1958."
+        "note": "HISTORY’s March 29 entry dates the start of measurements in Hawaii to 1958.",
+        "accessibility": 2.5
       },
       {
         "event": "event-the-baltimore-colts-defeat-the-new-york-giants-for-the",
         "topic": "sports",
         "text": "The Baltimore Colts defeat the New York Giants for the NFL title in December.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s December 28 entry dates the title game to 1958."
+        "note": "HISTORY’s December 28 entry dates the title game to 1958.",
+        "accessibility": 3
       },
       {
         "event": "event-paul-newman-marries-joanne-woodward",
         "topic": "life",
-        "text": "Paul Newman marries Joanne Woodward.",
+        "text": "Paul Newman and Joanne Woodward tie the knot in Las Vegas.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s January 29 entry dates the wedding to 1958."
+        "note": "HISTORY’s January 29 entry dates the wedding to 1958.",
+        "accessibility": 3.5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "music",
         "text": "“Tell Laura I Love Her” by Ricky Valance reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ricky Valance at the top of the singles chart on 29 September 1960."
+        "note": "Official Charts lists Ricky Valance at the top of the singles chart on 29 September 1960.",
+        "accessibility": 3
       },
       {
         "event": "ucl-real-madrid-1960",
         "topic": "sports",
         "text": "Real Madrid beats Eintracht Frankfurt 7–3 in the European Cup final.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1959–60 row lists Real Madrid as champion over Eintracht Frankfurt, score 7–3."
+        "note": "The 1959–60 row lists Real Madrid as champion over Eintracht Frankfurt, score 7–3.",
+        "accessibility": 3.5
       },
       {
         "event": "event-penguin-books-wins-the-lady-chatterleys-lover-obscenity",
         "topic": "books",
-        "text": "Penguin Books wins the Lady Chatterley’s Lover obscenity trial.",
+        "text": "Penguin Books wins its obscenity case over D.H. Lawrence’s uncut Lady Chatterley’s Lover.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s November 2 entry dates the publisher’s acquittal to 1960."
+        "note": "HISTORY’s November 2 entry dates the publisher’s acquittal to 1960.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1962,
     "clues": [
       {
-        "event": "singles-cliff-richard-the-shadows-the-young-ones",
-        "topic": "music",
-        "text": "“The Young Ones” by Cliff Richard & the Shadows hits No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Cliff Richard & the Shadows at the top of the singles chart on 11 January 1962."
-      },
-      {
-        "event": "event-the-soviet-union-releases-pilot-francis-gary-powers-in",
-        "topic": "world",
-        "text": "The Soviet Union releases pilot Francis Gary Powers in a spy swap.",
-        "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s February 10 entry dates the prisoner exchange to 1962."
-      },
-      {
         "event": "oscar-actress-two-women",
         "topic": "film",
         "text": "Two Women earns Sophia Loren the Oscar for Best Actress.",
         "url": "https://www.oscars.org/oscars/ceremonies/1962",
-        "note": "The Academy names Two Women in its Best Actress winning entry for the 1962 ceremony."
+        "note": "The Academy names Two Women in its Best Actress winning entry for the 1962 ceremony.",
+        "accessibility": 3
+      },
+      {
+        "event": "singles-cliff-richard-the-shadows-the-young-ones",
+        "topic": "music",
+        "text": "“The Young Ones” by Cliff Richard & the Shadows hits No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Cliff Richard & the Shadows at the top of the singles chart on 11 January 1962.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "event-the-soviet-union-releases-pilot-francis-gary-powers-in",
+        "topic": "world",
+        "text": "The Soviets free US pilot Francis Gary Powers in a spy swap for the KGB’s Rudolf Abel.",
+        "url": "https://www.history.com/a-year-in-history/1962",
+        "note": "HISTORY’s February 10 entry dates the prisoner exchange to 1962.",
+        "accessibility": 5
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "film",
         "text": "The Best Actress Oscar goes to Patricia Neal for Hud.",
         "url": "https://www.oscars.org/oscars/ceremonies/1964",
-        "note": "The Academy names Hud in its Best Actress winning entry for the 1964 ceremony."
-      },
-      {
-        "event": "singles-the-supremes-baby-love",
-        "topic": "music",
-        "text": "“Baby Love” by the Supremes climbs to the top of Britain’s singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists The Supremes at the top of the singles chart on 19 November 1964."
+        "note": "The Academy names Hud in its Best Actress winning entry for the 1964 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-nikita-khrushchev-loses-his-job-as-soviet-premier",
         "topic": "world",
         "text": "Nikita Khrushchev loses his job as Soviet premier.",
         "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s October 14 entry dates Khrushchev’s removal to 1964."
+        "note": "HISTORY’s October 14 entry dates Khrushchev’s removal to 1964.",
+        "accessibility": 4.5
+      },
+      {
+        "event": "singles-the-supremes-baby-love",
+        "topic": "music",
+        "text": "“Baby Love” by the Supremes climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Supremes at the top of the singles chart on 19 November 1964.",
+        "accessibility": 5
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "business",
         "text": "Ford celebrates building its millionth Mustang.",
         "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s March 2 entry dates the production milestone to 1966."
+        "note": "HISTORY’s March 2 entry dates the production milestone to 1966.",
+        "accessibility": 3
       },
       {
         "event": "singles-nancy-sinatra-these-boots-are-made-for-walkin",
         "topic": "music",
         "text": "“These Boots Are Made for Walkin’” by Nancy Sinatra tops the UK singles chart in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Nancy Sinatra at the top of the singles chart on 17 February 1966."
+        "note": "Official Charts lists Nancy Sinatra at the top of the singles chart on 17 February 1966.",
+        "accessibility": 5
       },
       {
         "event": "event-ronald-reagan-wins-the-republican-nomination-for-califo",
         "topic": "world",
         "text": "Ronald Reagan wins the Republican nomination for California governor.",
         "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s June 7 entry dates the nomination to 1966."
+        "note": "HISTORY’s June 7 entry dates the nomination to 1966.",
+        "accessibility": 7
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "life",
         "text": "Julie Nixon marries David Eisenhower.",
         "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s December 22 entry dates the wedding to 1968."
+        "note": "HISTORY’s December 22 entry dates the wedding to 1968.",
+        "accessibility": 3
       },
       {
         "event": "oscar-director-the-graduate",
         "topic": "film",
         "text": "Mike Nichols takes Best Director at the Oscars for The Graduate.",
         "url": "https://www.oscars.org/oscars/ceremonies/1968",
-        "note": "The Academy names The Graduate in its Best Director winning entry for the 1968 ceremony."
+        "note": "The Academy names The Graduate in its Best Director winning entry for the 1968 ceremony.",
+        "accessibility": 5
       },
       {
         "event": "event-viet-cong-fighters-attack-the-us-embassy-in-saigon-duri",
         "topic": "world",
         "text": "Viet Cong fighters attack the US Embassy in Saigon during the Tet Offensive.",
         "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s January 31 entry dates the embassy attack to 1968."
+        "note": "HISTORY’s January 31 entry dates the embassy attack to 1968.",
+        "accessibility": 7
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "film",
         "text": "The Prime of Miss Jean Brodie earns Maggie Smith the Oscar for Best Actress.",
         "url": "https://www.oscars.org/oscars/ceremonies/1970",
-        "note": "The Academy names The Prime of Miss Jean Brodie in its Best Actress winning entry for the 1970 ceremony."
+        "note": "The Academy names The Prime of Miss Jean Brodie in its Best Actress winning entry for the 1970 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-egypt-completes-the-aswan-high-dam-across-the-nile",
         "topic": "tech",
         "text": "Egypt completes the Aswan High Dam across the Nile.",
         "url": "https://www.history.com/a-year-in-history/1970",
-        "note": "HISTORY’s July 21 entry dates construction’s completion to 1970."
+        "note": "HISTORY’s July 21 entry dates construction’s completion to 1970.",
+        "accessibility": 4.5
       },
       {
         "event": "singles-simon-garfunkel-bridge-over-troubled-water",
         "topic": "music",
         "text": "Simon & Garfunkel top the UK singles chart with “Bridge over Troubled Water”.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Simon & Garfunkel at the top of the singles chart on 28 March 1970."
+        "note": "Official Charts lists Simon & Garfunkel at the top of the singles chart on 28 March 1970.",
+        "accessibility": 5
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 1972,
     "clues": [
       {
-        "event": "singles-nilsson-without-you",
-        "topic": "music",
-        "text": "“Without You” takes Nilsson to the top of Britain’s singles chart in March.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Nilsson at the top of the singles chart on 11 March 1972."
-      },
-      {
         "event": "super-bowl-dallas-miami-24",
         "topic": "sports",
         "text": "Dallas holds Miami to just three points in a 24–3 Super Bowl win.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 24–3 title game at Tulane Stadium (New Orleans) to Jan. 16, 1972."
+        "note": "ESPN dates the 24–3 title game at Tulane Stadium (New Orleans) to Jan. 16, 1972.",
+        "accessibility": 3
+      },
+      {
+        "event": "singles-nilsson-without-you",
+        "topic": "music",
+        "text": "“Without You” takes Nilsson to the top of Britain’s singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Nilsson at the top of the singles chart on 11 March 1972.",
+        "accessibility": 4
       },
       {
         "event": "event-the-us-enacts-title-ix-to-ban-sex-discrimination-in-fed",
         "topic": "world",
         "text": "The US enacts Title IX to ban sex discrimination in federally funded education.",
         "url": "https://www.history.com/a-year-in-history/1972",
-        "note": "HISTORY’s June 23 entry dates the legislation to 1972."
+        "note": "HISTORY’s June 23 entry dates the legislation to 1972.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "sports",
         "text": "Jimmy Connors beats Ken Rosewall 6–1, 6–1, 6–4 in the Wimbledon final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1974 results list Jimmy Connors as singles champion and Rosewall as runner-up."
+        "note": "The 1974 results list Jimmy Connors as singles champion and Rosewall as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "event-the-symbionese-liberation-army-kidnaps-patty-hearst",
         "topic": "life",
         "text": "The Symbionese Liberation Army kidnaps Patty Hearst.",
         "url": "https://www.history.com/a-year-in-history/1974",
-        "note": "HISTORY’s February 4 entry dates the kidnapping to 1974."
+        "note": "HISTORY’s February 4 entry dates the kidnapping to 1974.",
+        "accessibility": 4
       },
       {
         "event": "event-gerald-ford-explains-his-pardon-of-richard-nixon-to-con",
         "topic": "world",
         "text": "Gerald Ford explains his pardon of Richard Nixon to Congress.",
         "url": "https://www.history.com/a-year-in-history/1974",
-        "note": "HISTORY’s October 17 entry dates the congressional testimony to 1974."
+        "note": "HISTORY’s October 17 entry dates the congressional testimony to 1974.",
+        "accessibility": 7
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "film",
         "text": "Grey Gardens begins a limited theatrical run in February.",
         "url": "https://www.history.com/a-year-in-history/1976",
-        "note": "HISTORY’s February 19 entry dates the film’s theatrical release to 1976."
+        "note": "HISTORY’s February 19 entry dates the film’s theatrical release to 1976.",
+        "accessibility": 3
       },
       {
         "event": "event-the-nba-announces-a-merger-with-the-rival-aba",
         "topic": "sports",
         "text": "The NBA announces a merger with the rival ABA.",
         "url": "https://www.history.com/a-year-in-history/1976",
-        "note": "HISTORY’s June 17 entry dates the leagues’ announcement to 1976."
+        "note": "HISTORY’s June 17 entry dates the leagues’ announcement to 1976.",
+        "accessibility": 4.5
       },
       {
         "event": "singles-abba-fernando",
         "topic": "music",
         "text": "ABBA takes “Fernando” to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists ABBA at the top of the singles chart on 08 May 1976."
+        "note": "Official Charts lists ABBA at the top of the singles chart on 08 May 1976.",
+        "accessibility": 5
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "exploration",
         "text": "Pieces of the Skylab space station fall to Earth.",
         "url": "https://www.history.com/a-year-in-history/1979",
-        "note": "HISTORY’s July 11 entry dates the reentry to 1979."
-      },
-      {
-        "event": "event-ayatollah-khomeini-returns-to-iran",
-        "topic": "world",
-        "text": "Ayatollah Khomeini returns to Iran.",
-        "url": "https://www.history.com/a-year-in-history/1979",
-        "note": "HISTORY’s February 1 entry dates Khomeini’s return to 1979."
+        "note": "HISTORY’s July 11 entry dates the reentry to 1979.",
+        "accessibility": 5
       },
       {
         "event": "singles-pink-floyd-another-brick-in-the-wall-part-2",
         "topic": "music",
         "text": "“Another Brick in the Wall (Part 2)” by Pink Floyd reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Pink Floyd at the top of the singles chart on 15 December 1979."
+        "note": "Official Charts lists Pink Floyd at the top of the singles chart on 15 December 1979.",
+        "accessibility": 5.5
+      },
+      {
+        "event": "event-ayatollah-khomeini-returns-to-iran",
+        "topic": "world",
+        "text": "Ayatollah Khomeini returns to Iran.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "HISTORY’s February 1 entry dates Khomeini’s return to 1979.",
+        "accessibility": 6
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1982,
     "clues": [
       {
-        "event": "theatrical-first-blood",
-        "topic": "film",
-        "text": "The action film First Blood opens in North American theaters in October.",
-        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Oct 22, 1982 as the domestic release date for First Blood."
+        "event": "event-grace-kelly-princess-of-monaco-dies",
+        "topic": "life",
+        "text": "Grace Kelly, Princess of Monaco, dies.",
+        "url": "https://www.history.com/a-year-in-history/1982",
+        "note": "HISTORY’s September 14 entry dates the princess’s death to 1982.",
+        "accessibility": 3.5
       },
       {
         "event": "event-ebony-and-ivory-starts-a-seven-week-run-atop-the-billbo",
         "topic": "music",
         "text": "“Ebony and Ivory” starts a seven-week run atop the Billboard Hot 100.",
         "url": "https://www.history.com/a-year-in-history/1982",
-        "note": "HISTORY’s May 15 entry dates the single’s rise to number one to 1982."
+        "note": "HISTORY’s May 15 entry dates the single’s rise to number one to 1982.",
+        "accessibility": 4
       },
       {
-        "event": "event-grace-kelly-princess-of-monaco-dies",
-        "topic": "life",
-        "text": "Grace Kelly, Princess of Monaco, dies.",
-        "url": "https://www.history.com/a-year-in-history/1982",
-        "note": "HISTORY’s September 14 entry dates the princess’s death to 1982."
+        "event": "theatrical-first-blood",
+        "topic": "film",
+        "text": "The action film First Blood opens in North American theaters in October.",
+        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
+        "note": "The Numbers gives Oct 22, 1982 as the domestic release date for First Blood.",
+        "accessibility": 6
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "sports",
         "text": "Bill Johnson becomes the first American man to win Olympic downhill gold.",
         "url": "https://www.history.com/a-year-in-history/1984",
-        "note": "HISTORY’s February 16 entry dates the skiing victory to 1984."
+        "note": "HISTORY’s February 16 entry dates the skiing victory to 1984.",
+        "accessibility": 3
       },
       {
         "event": "singles-wham-freedom",
         "topic": "music",
         "text": "“Freedom” takes Wham! to the top of Britain’s singles chart in October.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Wham! at the top of the singles chart on 20 October 1984."
+        "note": "Official Charts lists Wham! at the top of the singles chart on 20 October 1984.",
+        "accessibility": 4
       },
       {
         "event": "event-two-bodyguards-assassinate-indian-prime-minister-indira",
         "topic": "world",
         "text": "Two bodyguards assassinate Indian prime minister Indira Gandhi in New Delhi.",
         "url": "https://www.history.com/a-year-in-history/1984",
-        "note": "HISTORY’s October 31 entry dates the assassination to 1984."
+        "note": "HISTORY’s October 31 entry dates the assassination to 1984.",
+        "accessibility": 6
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1986,
     "clues": [
       {
+        "event": "event-michael-jordan-scores-63-points-in-an-nba-playoff-game",
+        "topic": "sports",
+        "text": "Michael Jordan scores 63 points in an NBA playoff game.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY’s April 20 entry dates Jordan’s scoring feat to 1986.",
+        "accessibility": 4
+      },
+      {
         "event": "theatrical-star-trek-iv-the-voyage-home",
         "topic": "film",
         "text": "November brings Star Trek IV: The Voyage Home to the North American box office.",
         "url": "https://www.the-numbers.com/market/1986/top-grossing-movies",
-        "note": "The Numbers gives Nov 26, 1986 as the domestic release date for Star Trek IV: The Voyage Home."
+        "note": "The Numbers gives Nov 26, 1986 as the domestic release date for Star Trek IV: The Voyage Home.",
+        "accessibility": 4.5
       },
       {
         "event": "event-the-public-gets-close-up-video-of-the-titanic-wreck",
         "topic": "exploration",
         "text": "The public gets close-up video of the Titanic wreck.",
         "url": "https://www.history.com/a-year-in-history/1986",
-        "note": "HISTORY’s July 18 entry dates the footage release to 1986."
-      },
-      {
-        "event": "event-michael-jordan-scores-63-points-in-an-nba-playoff-game",
-        "topic": "sports",
-        "text": "Michael Jordan scores 63 points in an NBA playoff game.",
-        "url": "https://www.history.com/a-year-in-history/1986",
-        "note": "HISTORY’s April 20 entry dates Jordan’s scoring feat to 1986."
+        "note": "HISTORY’s July 18 entry dates the footage release to 1986.",
+        "accessibility": 5
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1988,
     "clues": [
       {
-        "event": "theatrical-willow",
+        "event": "oscar-support-the-untouchables",
         "topic": "film",
-        "text": "The adventure film Willow opens in North American theaters in May.",
-        "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
-        "note": "The Numbers gives May 20, 1988 as the domestic release date for Willow."
+        "text": "Sean Connery takes Best Supporting Actor at the Oscars for The Untouchables.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1988",
+        "note": "The Academy names The Untouchables in its Best Supporting Actor winning entry for the 1988 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "event-sweet-child-o-mine-by-guns-n-roses-enters-the-billboard",
         "topic": "music",
         "text": "“Sweet Child O’ Mine” by Guns N’ Roses enters the Billboard Top 40.",
         "url": "https://www.history.com/a-year-in-history/1988",
-        "note": "HISTORY’s July 23 entry dates the chart breakthrough to 1988."
+        "note": "HISTORY’s July 23 entry dates the chart breakthrough to 1988.",
+        "accessibility": 4.5
       },
       {
-        "event": "oscar-support-the-untouchables",
+        "event": "theatrical-willow",
         "topic": "film",
-        "text": "Sean Connery takes Best Supporting Actor at the Oscars for The Untouchables.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1988",
-        "note": "The Academy names The Untouchables in its Best Supporting Actor winning entry for the 1988 ceremony."
+        "text": "The adventure film Willow opens in North American theaters in May.",
+        "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
+        "note": "The Numbers gives May 20, 1988 as the domestic release date for Willow.",
+        "accessibility": 5
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 1990,
     "clues": [
       {
+        "event": "oscar-support-glory",
+        "topic": "film",
+        "text": "Glory earns Denzel Washington the Oscar for Best Supporting Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1990",
+        "note": "The Academy names Glory in its Best Supporting Actor winning entry for the 1990 ceremony.",
+        "accessibility": 3
+      },
+      {
         "event": "singles-new-kids-on-the-block-hangin-tough",
         "topic": "music",
         "text": "“Hangin’ Tough” by New Kids on the Block tops the UK singles chart in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists New Kids on the Block at the top of the singles chart on 16 January 1990."
+        "note": "Official Charts lists New Kids on the Block at the top of the singles chart on 16 January 1990.",
+        "accessibility": 4
       },
       {
         "event": "event-panamas-manuel-noriega-surrenders-to-us-troops",
         "topic": "world",
         "text": "Panama’s Manuel Noriega surrenders to US troops.",
         "url": "https://www.history.com/a-year-in-history/1990",
-        "note": "HISTORY’s January 3 entry dates the surrender to 1990."
-      },
-      {
-        "event": "oscar-support-glory",
-        "topic": "film",
-        "text": "Glory earns Denzel Washington the Oscar for Best Supporting Actor.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1990",
-        "note": "The Academy names Glory in its Best Supporting Actor winning entry for the 1990 ceremony."
+        "note": "HISTORY’s January 3 entry dates the surrender to 1990.",
+        "accessibility": 5
       }
     ]
   },
@@ -494,21 +548,24 @@
         "topic": "sports",
         "text": "Goaltender Manon Rhéaume plays a regular-season pro hockey game for Atlanta.",
         "url": "https://www.history.com/a-year-in-history/1992",
-        "note": "HISTORY’s December 13 entry dates the Atlanta appearance to 1992."
+        "note": "HISTORY’s December 13 entry dates the Atlanta appearance to 1992.",
+        "accessibility": 3
       },
       {
-        "event": "event-stephen-hawkings-a-brief-history-of-time-breaks-a-briti",
-        "topic": "books",
-        "text": "Stephen Hawking’s A Brief History of Time breaks a British bestseller record.",
-        "url": "https://www.history.com/a-year-in-history/1992",
-        "note": "HISTORY’s July 2 entry dates the record run to 1992."
+        "event": "theatrical-patriot-games",
+        "topic": "film",
+        "text": "The action film Patriot Games opens in North American theaters in June.",
+        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
+        "note": "The Numbers gives Jun 5, 1992 as the domestic release date for Patriot Games.",
+        "accessibility": 4
       },
       {
         "event": "singles-boyz-ii-men-end-of-the-road",
         "topic": "music",
         "text": "“End of the Road” by Boyz II Men tops the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Boyz II Men at the top of the singles chart on 31 October 1992."
+        "note": "Official Charts lists Boyz II Men at the top of the singles chart on 31 October 1992.",
+        "accessibility": 5
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "sports",
         "text": "Dan Jansen sets a 500-meter speed skating world record in Calgary.",
         "url": "https://www.history.com/a-year-in-history/1994",
-        "note": "HISTORY’s January 30 entry dates the record time to 1994."
+        "note": "HISTORY’s January 30 entry dates the record time to 1994.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-interview-with-the-vampire",
         "topic": "film",
         "text": "Interview with the Vampire opens in North American theaters in November.",
         "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
-        "note": "The Numbers gives Nov 11, 1994 as the domestic release date for Interview with the Vampire."
+        "note": "The Numbers gives Nov 11, 1994 as the domestic release date for Interview with the Vampire.",
+        "accessibility": 5
       },
       {
         "event": "event-the-north-american-free-trade-agreement-takes-effect",
         "topic": "world",
         "text": "The North American Free Trade Agreement takes effect.",
         "url": "https://www.history.com/a-year-in-history/1994",
-        "note": "HISTORY’s January 1 entry dates NAFTA entering into force to 1994."
+        "note": "HISTORY’s January 1 entry dates NAFTA entering into force to 1994.",
+        "accessibility": 6
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "music",
         "text": "“Doctor Jones” by Aqua tops the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Aqua at the top of the singles chart on 07 February 1998."
+        "note": "Official Charts lists Aqua at the top of the singles chart on 07 February 1998.",
+        "accessibility": 3
       },
       {
         "event": "event-daimler-benz-announces-a-merger-with-chrysler",
         "topic": "business",
         "text": "Daimler-Benz announces a merger with Chrysler.",
         "url": "https://www.history.com/a-year-in-history/1998",
-        "note": "HISTORY’s May 7 entry dates the announcement to 1998."
+        "note": "HISTORY’s May 7 entry dates the announcement to 1998.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-saving-private-ryan",
         "topic": "film",
         "text": "Saving Private Ryan joins the July lineup at North American movie theaters.",
         "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
-        "note": "The Numbers gives Jul 24, 1998 as the domestic release date for Saving Private Ryan."
+        "note": "The Numbers gives Jul 24, 1998 as the domestic release date for Saving Private Ryan.",
+        "accessibility": 7
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "books",
         "text": "Michael Chabon publishes The Amazing Adventures of Kavalier & Clay.",
         "url": "https://www.history.com/a-year-in-history/2000",
-        "note": "HISTORY’s September 19 entry dates the novel’s publication to 2000."
+        "note": "HISTORY’s September 19 entry dates the novel’s publication to 2000.",
+        "accessibility": 2.5
       },
       {
         "event": "oscar-support-the-cider-house-rules",
         "topic": "film",
         "text": "The Best Supporting Actor Oscar goes to Michael Caine for The Cider House Rules.",
         "url": "https://www.oscars.org/oscars/ceremonies/2000",
-        "note": "The Academy names The Cider House Rules in its Best Supporting Actor winning entry for the 2000 ceremony."
+        "note": "The Academy names The Cider House Rules in its Best Supporting Actor winning entry for the 2000 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-usb-flash-drives-make-their-debut",
         "topic": "tech",
-        "text": "USB flash drives make their debut.",
+        "text": "USB flash drives debut with an advantage over floppy disks — magnets won’t erase them.",
         "url": "https://www.computerhistory.org/timeline/memory-storage/",
-        "note": "In the museum’s 2000 timeline, the storage section introduces the portable drives."
+        "note": "In the museum’s 2000 timeline, the storage section introduces the portable drives.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 2003,
     "clues": [
       {
-        "event": "event-millions-march-against-the-impending-invasion-of-iraq",
-        "topic": "world",
-        "text": "Millions march against the impending invasion of Iraq.",
-        "url": "https://www.history.com/a-year-in-history/2003",
-        "note": "HISTORY’s February 15 entry dates the February demonstrations to 2003."
-      },
-      {
         "event": "theatrical-2-fast-2-furious",
         "topic": "film",
         "text": "The action sequel 2 Fast 2 Furious opens in North America in June.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives Jun 6, 2003 as the domestic release date for 2 Fast 2 Furious."
+        "note": "The Numbers gives Jun 6, 2003 as the domestic release date for 2 Fast 2 Furious.",
+        "accessibility": 5
       },
       {
         "event": "event-britney-spears-and-madonna-kiss-at-the-mtv-video-music",
         "topic": "music",
         "text": "Britney Spears and Madonna kiss at the MTV Video Music Awards.",
         "url": "https://www.history.com/a-year-in-history/2003",
-        "note": "HISTORY’s August 28 entry dates the televised kiss to 2003."
+        "note": "HISTORY’s August 28 entry dates the televised kiss to 2003.",
+        "accessibility": 6
+      },
+      {
+        "event": "event-millions-march-against-the-impending-invasion-of-iraq",
+        "topic": "world",
+        "text": "Millions march against the impending invasion of Iraq.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "HISTORY’s February 15 entry dates the February demonstrations to 2003.",
+        "accessibility": 7
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "sports",
         "text": "Barry Bonds passes Babe Ruth with his 715th home run.",
         "url": "https://www.history.com/a-year-in-history/2006",
-        "note": "HISTORY’s May 28 entry dates the milestone homer to 2006."
+        "note": "HISTORY’s May 28 entry dates the milestone homer to 2006.",
+        "accessibility": 4
       },
       {
         "event": "oscar-actress-walk-the-line",
         "topic": "film",
         "text": "Reese Witherspoon wins the Best Actress Oscar for Walk the Line.",
         "url": "https://www.oscars.org/oscars/ceremonies/2006",
-        "note": "The Academy names Walk the Line in its Best Actress winning entry for the 2006 ceremony."
+        "note": "The Academy names Walk the Line in its Best Actress winning entry for the 2006 ceremony.",
+        "accessibility": 4.5
       },
       {
         "event": "event-disney-announces-a-7-4-billion-deal-to-buy-pixar",
         "topic": "business",
         "text": "Disney announces a $7.4 billion deal to buy Pixar.",
         "url": "https://www.history.com/a-year-in-history/2006",
-        "note": "HISTORY’s January 24 entry dates the acquisition announcement to 2006."
+        "note": "HISTORY’s January 24 entry dates the acquisition announcement to 2006.",
+        "accessibility": 5
       }
     ]
   },
@@ -652,25 +724,28 @@
     "year": 2008,
     "clues": [
       {
-        "event": "event-jpmorgan-chase-agrees-to-buy-bear-stearns",
-        "topic": "business",
-        "text": "JPMorgan Chase agrees to buy Bear Stearns.",
-        "url": "https://www.history.com/a-year-in-history/2008",
-        "note": "HISTORY’s March 16 entry dates the rescue deal to 2008."
-      },
-      {
         "event": "theatrical-madagascar-escape-2-africa",
         "topic": "film",
         "text": "November brings Madagascar: Escape 2 Africa to the North American box office.",
         "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Nov 7, 2008 as the domestic release date for Madagascar: Escape 2 Africa."
+        "note": "The Numbers gives Nov 7, 2008 as the domestic release date for Madagascar: Escape 2 Africa.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-jpmorgan-chase-agrees-to-buy-bear-stearns",
+        "topic": "business",
+        "text": "JPMorgan Chase agrees to buy Bear Stearns.",
+        "url": "https://www.history.com/a-year-in-history/2008",
+        "note": "HISTORY’s March 16 entry dates the rescue deal to 2008.",
+        "accessibility": 5.5
       },
       {
         "event": "albums-coldplay-viva-la-vida-or-death-all-his-friends",
         "topic": "music",
         "text": "Coldplay’s “Viva la Vida or Death and All His Friends” tops the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Coldplay at the top of the albums chart on 21 June 2008."
+        "note": "Official Charts lists Coldplay at the top of the albums chart on 21 June 2008.",
+        "accessibility": 6
       }
     ]
   }

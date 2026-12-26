@@ -8,21 +8,24 @@
         "topic": "music",
         "text": "Irving Berlin copyrights Alexander’s Ragtime Band.",
         "url": "https://www.history.com/a-year-in-history/1911",
-        "note": "The Mar 18 entry records the copyright date."
+        "note": "The Mar 18 entry records the copyright date.",
+        "accessibility": 3.5
       },
       {
         "event": "indy",
         "topic": "sports",
         "text": "Ray Harroun wins the inaugural Indianapolis 500.",
         "url": "https://www.history.com/a-year-in-history/1911",
-        "note": "The May 30 entry records the first race."
+        "note": "The May 30 entry records the first race.",
+        "accessibility": 4
       },
       {
         "event": "triangle",
         "topic": "life",
         "text": "Fire at New York’s Triangle Shirtwaist factory kills 146 people.",
         "url": "https://www.history.com/a-year-in-history/1911",
-        "note": "The Mar 25 entry records the workplace disaster."
+        "note": "The Mar 25 entry records the workplace disaster.",
+        "accessibility": 5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "life",
         "text": "First lady Helen Taft and Viscountess Chinda plant Japanese cherry trees in Washington.",
         "url": "https://www.history.com/a-year-in-history/1912",
-        "note": "The Mar 27 entry records the planting of two Yoshino trees."
+        "note": "The Mar 27 entry records the planting of two Yoshino trees.",
+        "accessibility": 3
       },
       {
         "event": "thorpe",
         "topic": "sports",
         "text": "Jim Thorpe wins the Olympic pentathlon.",
         "url": "https://www.history.com/a-year-in-history/1912",
-        "note": "The Jul 07 entry records the pentathlon result."
+        "note": "The Jul 07 entry records the pentathlon result.",
+        "accessibility": 4
       },
       {
         "event": "emperor-china",
         "topic": "world",
         "text": "China’s last emperor gives up the throne.",
         "url": "https://www.history.com/a-year-in-history/1912",
-        "note": "The Feb 12 entry records the abdication."
+        "note": "The Feb 12 entry records the abdication.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "id": "rb-006-03",
     "clues": [
       {
-        "event": "rite-spring",
-        "topic": "art",
-        "text": "The Rite of Spring shocks ballet fans at its Paris premiere.",
+        "event": "grand-central",
+        "topic": "life",
+        "text": "Grand Central Terminal opens in New York City.",
         "url": "https://www.history.com/a-year-in-history/1913",
-        "note": "The May 29 entry records the first Paris performance."
+        "note": "The Feb 02 entry records the terminal opening.",
+        "accessibility": 3
       },
       {
         "event": "denali",
         "topic": "sports",
         "text": "Hudson Stuck leads the first successful climb of North America’s highest peak.",
         "url": "https://www.history.com/a-year-in-history/1913",
-        "note": "The Jun 07 entry records the expedition reaching the summit."
+        "note": "The Jun 07 entry records the expedition reaching the summit.",
+        "accessibility": 4
       },
       {
-        "event": "grand-central",
-        "topic": "life",
-        "text": "Grand Central Terminal opens in New York City.",
+        "event": "rite-spring",
+        "topic": "art",
+        "text": "The Rite of Spring shocks ballet fans at its Paris premiere.",
         "url": "https://www.history.com/a-year-in-history/1913",
-        "note": "The Feb 02 entry records the terminal opening."
+        "note": "The May 29 entry records the first Paris performance.",
+        "accessibility": 5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "music",
         "text": "US songwriters and publishers form the music rights group ASCAP.",
         "url": "https://www.history.com/a-year-in-history/1914",
-        "note": "The Feb 13 entry records the society’s founding."
+        "note": "The Feb 13 entry records the society’s founding.",
+        "accessibility": 3
       },
       {
         "event": "ruth-debut",
         "topic": "sports",
         "text": "Babe Ruth pitches for Boston in his major league debut.",
         "url": "https://www.history.com/a-year-in-history/1914",
-        "note": "The Jul 11 entry records the win over Cleveland."
+        "note": "The Jul 11 entry records the win over Cleveland.",
+        "accessibility": 4
       },
       {
         "event": "ferdinand",
         "topic": "world",
         "text": "An assassin kills Archduke Franz Ferdinand of Austria.",
         "url": "https://www.history.com/a-year-in-history/1914",
-        "note": "The Jun 28 entry records the assassination."
+        "note": "The Jun 28 entry records the assassination.",
+        "accessibility": 9
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "books",
         "text": "Valley of the Dolls author Jacqueline Susann is born in Philadelphia.",
         "url": "https://www.history.com/a-year-in-history/1918",
-        "note": "The Aug 20 entry records the novelist’s birth."
+        "note": "The Aug 20 entry records the novelist’s birth.",
+        "accessibility": 3
       },
       {
         "event": "flu-parade",
         "topic": "life",
         "text": "A Philadelphia Liberty Loan parade exposes thousands to influenza.",
         "url": "https://www.history.com/a-year-in-history/1918",
-        "note": "The Sep 28 entry records the parade during the outbreak."
+        "note": "The Sep 28 entry records the parade during the outbreak.",
+        "accessibility": 7
       },
       {
         "event": "armistice",
         "topic": "world",
         "text": "An armistice silences the guns of World War I on November 11.",
         "url": "https://www.history.com/a-year-in-history/1918",
-        "note": "The Nov 11 entry records the ceasefire."
+        "note": "The Nov 11 entry records the ceasefire.",
+        "accessibility": 9
       }
     ]
   },
@@ -139,25 +154,28 @@
     "id": "rb-006-06",
     "clues": [
       {
-        "event": "molasses",
-        "topic": "life",
-        "text": "A deadly wave of molasses floods Boston streets.",
-        "url": "https://www.history.com/a-year-in-history/1919",
-        "note": "The Jan 15 entry records the Boston flood."
-      },
-      {
         "event": "united-artists",
         "topic": "film",
         "text": "Charlie Chaplin and Mary Pickford help launch United Artists.",
         "url": "https://www.history.com/a-year-in-history/1919",
-        "note": "The Feb 05 entry records the studio’s formation by four partners."
+        "note": "The Feb 05 entry records the studio’s formation by four partners.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "molasses",
+        "topic": "life",
+        "text": "A deadly wave of molasses floods Boston streets.",
+        "url": "https://www.history.com/a-year-in-history/1919",
+        "note": "The Jan 15 entry records the Boston flood.",
+        "accessibility": 4
       },
       {
         "event": "canyon",
         "topic": "world",
-        "text": "The Grand Canyon becomes a US national park.",
+        "text": "President Woodrow Wilson makes the Grand Canyon a national park.",
         "url": "https://www.history.com/a-year-in-history/1919",
-        "note": "The Feb 26 entry records the park designation."
+        "note": "The Feb 26 entry records the park designation.",
+        "accessibility": 5
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "business",
         "text": "Jujiro Matsuda starts the Hiroshima cork business that becomes Mazda.",
         "url": "https://www.history.com/a-year-in-history/1920",
-        "note": "The Jan 30 entry records the company’s founding."
-      },
-      {
-        "event": "league-nations",
-        "topic": "world",
-        "text": "The League of Nations officially comes into existence.",
-        "url": "https://www.history.com/a-year-in-history/1920",
-        "note": "The Jan 10 entry records the formal start."
+        "note": "The Jan 30 entry records the company’s founding.",
+        "accessibility": 3
       },
       {
         "event": "ruth-sale",
         "topic": "sports",
         "text": "The Yankees announce they’ve bought Babe Ruth from Boston.",
         "url": "https://www.history.com/a-year-in-history/1920",
-        "note": "The Jan 05 entry records the announcement of the deal."
+        "note": "The Jan 05 entry records the announcement of the deal.",
+        "accessibility": 6
+      },
+      {
+        "event": "nineteenth-amendment",
+        "topic": "world",
+        "text": "US states ratify the 19th Amendment on women’s voting rights.",
+        "url": "https://www.archives.gov/milestone-documents/19th-amendment",
+        "note": "August ratification follows congressional passage the previous year.",
+        "accessibility": 7
       }
     ]
   },
@@ -193,25 +214,28 @@
     "id": "rb-006-08",
     "clues": [
       {
-        "event": "kdka",
-        "topic": "sports",
-        "text": "Pittsburgh radio station KDKA broadcasts a live boxing match.",
-        "url": "https://www.history.com/a-year-in-history/1921",
-        "note": "The Apr 11 entry records the Ray–Dundee broadcast."
-      },
-      {
         "event": "chanel",
         "topic": "life",
         "text": "Chanel introduces its No. 5 perfume.",
         "url": "https://www.history.com/a-year-in-history/1921",
-        "note": "The May 05 entry records the fragrance launch."
+        "note": "The May 05 entry records the fragrance launch.",
+        "accessibility": 3
+      },
+      {
+        "event": "kdka",
+        "topic": "sports",
+        "text": "Pittsburgh radio station KDKA broadcasts a live boxing match.",
+        "url": "https://www.history.com/a-year-in-history/1921",
+        "note": "The Apr 11 entry records the Ray–Dundee broadcast.",
+        "accessibility": 4
       },
       {
         "event": "tulsa",
         "topic": "world",
         "text": "The Tulsa Race Massacre begins in Oklahoma.",
         "url": "https://www.history.com/a-year-in-history/1921",
-        "note": "The May 31 entry records the onset of violence."
+        "note": "The May 31 entry records the onset of violence.",
+        "accessibility": 7
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "art",
         "text": "Little Orphan Annie makes her comic strip debut.",
         "url": "https://www.history.com/a-year-in-history/1924",
-        "note": "The Aug 05 entry records the strip’s first publication."
+        "note": "The Aug 05 entry records the strip’s first publication.",
+        "accessibility": 3
       },
       {
         "event": "rhapsody",
         "topic": "music",
         "text": "George Gershwin’s Rhapsody in Blue gets its first public performance.",
         "url": "https://www.history.com/a-year-in-history/1924",
-        "note": "The Feb 12 entry records the concert premiere."
+        "note": "The Feb 12 entry records the concert premiere.",
+        "accessibility": 4.5
       },
       {
         "event": "chamonix",
         "topic": "sports",
         "text": "Chamonix hosts what becomes known as the first Winter Olympics.",
         "url": "https://www.history.com/a-year-in-history/1924",
-        "note": "The Jan 25 entry records the start of International Winter Sports Week."
+        "note": "The Jan 25 entry records the start of International Winter Sports Week.",
+        "accessibility": 5
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "music",
         "text": "The radio show that becomes the Grand Ole Opry starts broadcasting from Nashville.",
         "url": "https://www.history.com/a-year-in-history/1925",
-        "note": "The Nov 28 entry records the original Barn Dance broadcast."
+        "note": "The Nov 28 entry records the original Barn Dance broadcast.",
+        "accessibility": 3
       },
       {
         "event": "van-dyke",
         "topic": "tv",
         "text": "Actor Dick Van Dyke is born.",
         "url": "https://www.history.com/a-year-in-history/1925",
-        "note": "The Dec 13 entry records the entertainer’s birth."
+        "note": "The Dec 13 entry records the entertainer’s birth.",
+        "accessibility": 4
       },
       {
         "event": "mein-kampf",
         "topic": "books",
         "text": "The first volume of Adolf Hitler’s Mein Kampf appears in print.",
         "url": "https://www.history.com/a-year-in-history/1925",
-        "note": "The Jul 18 entry records the initial volume’s publication."
+        "note": "The Jul 18 entry records the initial volume’s publication.",
+        "accessibility": 6
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "sports",
         "text": "Gertrude Ederle becomes the first woman to swim the English Channel.",
         "url": "https://www.history.com/a-year-in-history/1926",
-        "note": "The Aug 06 entry records the crossing."
+        "note": "The Aug 06 entry records the crossing.",
+        "accessibility": 3
       },
       {
         "event": "goddard",
         "topic": "science",
         "text": "Robert Goddard launches the first liquid-fueled rocket.",
         "url": "https://www.history.com/a-year-in-history/1926",
-        "note": "The Mar 16 entry records the pioneering flight."
+        "note": "The Mar 16 entry records the pioneering flight.",
+        "accessibility": 4
       },
       {
         "event": "pooh",
         "topic": "books",
         "text": "A. A. Milne publishes Winnie-the-Pooh.",
         "url": "https://www.history.com/a-year-in-history/1926",
-        "note": "The Oct 14 entry records the book’s release."
+        "note": "The Oct 14 entry records the book’s release.",
+        "accessibility": 5
       }
     ]
   },
@@ -301,25 +334,28 @@
     "id": "rb-006-12",
     "clues": [
       {
+        "event": "rushmore",
+        "topic": "art",
+        "text": "Sculptors start carving Mount Rushmore.",
+        "url": "https://www.history.com/a-year-in-history/1927",
+        "note": "The Oct 04 entry records the start of work on the rock face.",
+        "accessibility": 5.5
+      },
+      {
         "event": "model-t",
         "topic": "business",
         "text": "Ford brings production of the Model T to an end.",
         "url": "https://www.history.com/a-year-in-history/1927",
-        "note": "The May 26 entry records the final production day."
+        "note": "The May 26 entry records the final production day.",
+        "accessibility": 6
       },
       {
         "event": "ruth-sixty",
         "topic": "sports",
         "text": "Babe Ruth sets a record with his 60th home run of the season.",
         "url": "https://www.history.com/a-year-in-history/1927",
-        "note": "The Sep 30 entry records the September milestone."
-      },
-      {
-        "event": "rushmore",
-        "topic": "art",
-        "text": "Sculptors start carving Mount Rushmore.",
-        "url": "https://www.history.com/a-year-in-history/1927",
-        "note": "The Oct 04 entry records the start of work on the rock face."
+        "note": "The Sep 30 entry records the September milestone.",
+        "accessibility": 6.5
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "world",
         "text": "Martin Luther King Jr. is born in Atlanta.",
         "url": "https://www.history.com/a-year-in-history/1929",
-        "note": "The Jan 15 entry records King’s birth."
+        "note": "The Jan 15 entry records King’s birth.",
+        "accessibility": 5
       },
       {
         "event": "oscars",
         "topic": "film",
         "text": "Hollywood hosts the first Academy Awards over dinner at the Roosevelt Hotel.",
         "url": "https://www.history.com/a-year-in-history/1929",
-        "note": "The May 16 entry records the inaugural ceremony."
+        "note": "The May 16 entry records the inaugural ceremony.",
+        "accessibility": 6
       },
       {
         "event": "black-tuesday",
         "topic": "business",
         "text": "Wall Street crashes on Black Tuesday.",
         "url": "https://www.history.com/a-year-in-history/1929",
-        "note": "The Oct 29 entry records the October stock market collapse."
+        "note": "The Oct 29 entry records the October stock market collapse.",
+        "accessibility": 9
       }
     ]
   },
@@ -359,21 +398,24 @@
         "topic": "film",
         "text": "Clint Eastwood is born in San Francisco.",
         "url": "https://www.history.com/a-year-in-history/1930",
-        "note": "The May 31 entry records the actor’s birth."
+        "note": "The May 31 entry records the actor’s birth.",
+        "accessibility": 4
       },
       {
         "event": "uruguay-cup",
         "topic": "sports",
         "text": "Uruguay hosts the first men’s soccer World Cup.",
         "url": "https://www.history.com/a-year-in-history/1930",
-        "note": "The Jul 13 entry records the opening matches in Montevideo."
+        "note": "The Jul 13 entry records the opening matches in Montevideo.",
+        "accessibility": 6
       },
       {
         "event": "salt-march",
         "topic": "world",
         "text": "Gandhi sets out for the sea to protest Britain’s salt monopoly.",
         "url": "https://www.history.com/a-year-in-history/1930",
-        "note": "The Mar 12 entry records the march’s departure."
+        "note": "The Mar 12 entry records the march’s departure.",
+        "accessibility": 7
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "life",
         "text": "Deadly Yangtze floods peak at Gaoyou in China.",
         "url": "https://www.history.com/a-year-in-history/1931",
-        "note": "The Aug 25 entry records the river crest."
+        "note": "The Aug 25 entry records the river crest.",
+        "accessibility": 4
       },
       {
         "event": "capone",
         "topic": "world",
         "text": "A jury convicts Al Capone of tax evasion.",
         "url": "https://www.history.com/a-year-in-history/1931",
-        "note": "The Oct 17 entry records the conviction."
+        "note": "The Oct 17 entry records the conviction.",
+        "accessibility": 5
       },
       {
         "event": "empire-state",
         "topic": "art",
         "text": "Herbert Hoover dedicates the Empire State Building.",
         "url": "https://www.history.com/a-year-in-history/1931",
-        "note": "The May 01 entry records the dedication."
+        "note": "The May 01 entry records the dedication.",
+        "accessibility": 7
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "science",
         "text": "The lab now known as the FBI crime lab opens in Washington, DC.",
         "url": "https://www.history.com/a-year-in-history/1932",
-        "note": "The Nov 24 entry records the official opening."
+        "note": "The Nov 24 entry records the official opening.",
+        "accessibility": 2.5
       },
       {
         "event": "radio-city",
         "topic": "art",
         "text": "Radio City Music Hall opens its doors during the Great Depression.",
         "url": "https://www.history.com/a-year-in-history/1932",
-        "note": "The Dec 27 entry records the venue’s debut."
+        "note": "The Dec 27 entry records the venue’s debut.",
+        "accessibility": 3
       },
       {
         "event": "lindbergh-kidnap",
         "topic": "world",
         "text": "Kidnappers take Charles Lindbergh’s baby son.",
         "url": "https://www.history.com/a-year-in-history/1932",
-        "note": "The Mar 01 entry records the abduction."
+        "note": "The Mar 01 entry records the abduction.",
+        "accessibility": 5
       }
     ]
   },
@@ -436,25 +484,28 @@
     "id": "rb-006-17",
     "clues": [
       {
-        "event": "golden-gate",
-        "topic": "tech",
-        "text": "Work begins on the Golden Gate Bridge.",
-        "url": "https://www.history.com/a-year-in-history/1933",
-        "note": "The Jan 05 entry records the start of construction."
-      },
-      {
         "event": "fireside",
         "topic": "radio",
         "text": "Franklin D. Roosevelt gives his first fireside chat on the radio.",
         "url": "https://www.history.com/a-year-in-history/1933",
-        "note": "The March 12 entry records the initial broadcast."
+        "note": "The March 12 entry records the initial broadcast.",
+        "accessibility": 6
+      },
+      {
+        "event": "golden-gate",
+        "topic": "tech",
+        "text": "Work begins on the Golden Gate Bridge.",
+        "url": "https://www.history.com/a-year-in-history/1933",
+        "note": "The Jan 05 entry records the start of construction.",
+        "accessibility": 7
       },
       {
         "event": "hitler-chancellor",
         "topic": "world",
         "text": "Adolf Hitler becomes chancellor of Germany.",
         "url": "https://www.history.com/a-year-in-history/1933",
-        "note": "The Jan 30 entry records the appointment."
+        "note": "The Jan 30 entry records the appointment.",
+        "accessibility": 8
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "music",
         "text": "Ella Fitzgerald wins Amateur Night at Harlem’s Apollo Theater.",
         "url": "https://www.history.com/a-year-in-history/1934",
-        "note": "The Nov 21 entry records her victory at the Apollo."
+        "note": "The Nov 21 entry records her victory at the Apollo.",
+        "accessibility": 3
       },
       {
         "event": "first-masters",
         "topic": "sports",
         "text": "Golfers tee off in Augusta for the tournament now known as the Masters.",
         "url": "https://www.history.com/a-year-in-history/1934",
-        "note": "The Mar 22 entry records the first round of the inaugural event."
+        "note": "The Mar 22 entry records the first round of the inaugural event.",
+        "accessibility": 4
       },
       {
         "event": "bonnie-clyde",
         "topic": "world",
         "text": "Police kill Bonnie and Clyde in an ambush.",
         "url": "https://www.history.com/a-year-in-history/1934",
-        "note": "The May 23 entry records the deaths of the two outlaws."
+        "note": "The May 23 entry records the deaths of the two outlaws.",
+        "accessibility": 5
       }
     ]
   },
@@ -490,25 +544,28 @@
     "id": "rb-006-19",
     "clues": [
       {
-        "event": "canned-beer",
-        "topic": "life",
-        "text": "Krueger brings canned beer to drinkers in Richmond, Virginia.",
-        "url": "https://www.history.com/a-year-in-history/1935",
-        "note": "The Jan 24 entry records the initial can deliveries."
-      },
-      {
         "event": "tortilla-flat",
         "topic": "books",
         "text": "John Steinbeck publishes Tortilla Flat.",
         "url": "https://www.history.com/a-year-in-history/1935",
-        "note": "The May 28 entry records the novel’s release."
+        "note": "The May 28 entry records the novel’s release.",
+        "accessibility": 3
+      },
+      {
+        "event": "canned-beer",
+        "topic": "life",
+        "text": "Krueger brings canned beer to drinkers in Richmond, Virginia.",
+        "url": "https://www.history.com/a-year-in-history/1935",
+        "note": "The Jan 24 entry records the initial can deliveries.",
+        "accessibility": 3.5
       },
       {
         "event": "black-sunday",
         "topic": "world",
-        "text": "The Black Sunday dust storm sweeps across the Dust Bowl.",
+        "text": "The Dust Bowl’s Black Sunday storm sweeps millions of tons of dirt into the sky.",
         "url": "https://www.history.com/a-year-in-history/1935",
-        "note": "The Apr 14 entry records the storm."
+        "note": "The Apr 14 entry records the storm.",
+        "accessibility": 4
       }
     ]
   },
@@ -517,25 +574,28 @@
     "id": "rb-006-20",
     "clues": [
       {
-        "event": "wind-novel",
-        "topic": "books",
-        "text": "Margaret Mitchell publishes Gone with the Wind.",
-        "url": "https://www.history.com/a-year-in-history/1936",
-        "note": "The Jun 30 entry records the novel’s publication."
-      },
-      {
         "event": "spain-war",
         "topic": "world",
         "text": "The Spanish Civil War breaks out.",
         "url": "https://www.history.com/a-year-in-history/1936",
-        "note": "The Jul 17 entry records the start of hostilities."
+        "note": "The Jul 17 entry records the start of hostilities.",
+        "accessibility": 4
+      },
+      {
+        "event": "wind-novel",
+        "topic": "books",
+        "text": "Margaret Mitchell publishes Gone with the Wind.",
+        "url": "https://www.history.com/a-year-in-history/1936",
+        "note": "The Jun 30 entry records the novel’s publication.",
+        "accessibility": 5
       },
       {
         "event": "owens",
         "topic": "sports",
         "text": "Jesse Owens claims his fourth gold medal at the Berlin Olympics.",
         "url": "https://www.history.com/a-year-in-history/1936",
-        "note": "The Aug 09 entry records the fourth win."
+        "note": "The Aug 09 entry records the fourth win.",
+        "accessibility": 8
       }
     ]
   },
@@ -544,25 +604,28 @@
     "id": "rb-006-21",
     "clues": [
       {
-        "event": "volkswagen",
-        "topic": "business",
-        "text": "Germany establishes the company that becomes Volkswagen.",
-        "url": "https://www.history.com/a-year-in-history/1937",
-        "note": "The May 28 entry records the company’s founding."
-      },
-      {
         "event": "harlow",
         "topic": "film",
         "text": "Hollywood star Jean Harlow dies at 26.",
         "url": "https://www.history.com/a-year-in-history/1937",
-        "note": "The Jun 07 entry records the actress’s death."
+        "note": "The Jun 07 entry records the actress’s death.",
+        "accessibility": 3
+      },
+      {
+        "event": "volkswagen",
+        "topic": "business",
+        "text": "Germany establishes the company that becomes Volkswagen.",
+        "url": "https://www.history.com/a-year-in-history/1937",
+        "note": "The May 28 entry records the company’s founding.",
+        "accessibility": 4
       },
       {
         "event": "hindenburg",
         "topic": "world",
         "text": "The airship Hindenburg bursts into flames in Lakehurst, New Jersey.",
         "url": "https://www.history.com/a-year-in-history/1937",
-        "note": "The May 06 entry records the disaster at the mooring mast."
+        "note": "The May 06 entry records the disaster at the mooring mast.",
+        "accessibility": 8
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "music",
         "text": "Benny Goodman brings swing jazz to Carnegie Hall.",
         "url": "https://www.history.com/a-year-in-history/1938",
-        "note": "The Jan 16 entry records the concert."
+        "note": "The Jan 16 entry records the concert.",
+        "accessibility": 3.5
       },
       {
         "event": "austria",
         "topic": "world",
         "text": "Nazi Germany annexes Austria.",
         "url": "https://www.history.com/a-year-in-history/1938",
-        "note": "The Mar 12 entry records the annexation."
+        "note": "The Mar 12 entry records the annexation.",
+        "accessibility": 4
       },
       {
         "event": "war-worlds",
         "topic": "radio",
         "text": "Orson Welles broadcasts his radio adaptation of The War of the Worlds.",
         "url": "https://www.history.com/a-year-in-history/1938",
-        "note": "The Oct 30 entry records the radio play."
+        "note": "The Oct 30 entry records the radio play.",
+        "accessibility": 6
       }
     ]
   }

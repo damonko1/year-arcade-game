@@ -4,25 +4,28 @@
     "year": 1999,
     "clues": [
       {
-        "event": "singles-ronan-keating-when-you-say-nothing-at-all",
-        "topic": "music",
-        "text": "“When You Say Nothing at All” by Ronan Keating climbs to the top of Britain’s singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ronan Keating at the top of the singles chart on 07 August 1999."
-      },
-      {
         "event": "event-new-york-city-reports-its-first-west-nile-virus-cases",
         "topic": "science",
         "text": "New York City reports its first West Nile virus cases.",
         "url": "https://www.history.com/a-year-in-history/1999",
-        "note": "HISTORY places this event on August 23, 1999, in its calendar for that year."
+        "note": "HISTORY places this event on August 23, 1999, in its calendar for that year.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-double-jeopardy",
         "topic": "film",
         "text": "Double Jeopardy hits the big screen in North America in September.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Sep 24, 1999 as the domestic release date for Double Jeopardy."
+        "note": "The Numbers gives Sep 24, 1999 as the domestic release date for Double Jeopardy.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-ronan-keating-when-you-say-nothing-at-all",
+        "topic": "music",
+        "text": "“When You Say Nothing at All” by Ronan Keating climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ronan Keating at the top of the singles chart on 07 August 1999.",
+        "accessibility": 5
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "albums-meat-loaf-dead-ringer",
-        "topic": "music",
-        "text": "“Dead Ringer” by Meat Loaf reaches No. 1 on the UK albums chart in September.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Meat Loaf at the top of the albums chart on 12 September 1981."
-      },
-      {
-        "event": "nobel-physiology-or-medicine-1981",
-        "topic": "science",
-        "text": "The Nobel Prize in Medicine honors research on how the brain’s two halves specialize.",
+        "event": "nobel-elias-canetti-literature-1981",
+        "topic": "books",
+        "text": "Elias Canetti wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1981-10-09 prize citation for Physiology or Medicine credits the different jobs of the brain’s two halves."
+        "note": "The Nobel Literature record dated 1981-10-15 names Elias Canetti among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actress-coal-miners-daughter",
         "topic": "film",
         "text": "Sissy Spacek takes Best Actress at the Oscars for Coal Miner’s Daughter.",
         "url": "https://www.oscars.org/oscars/ceremonies/1981",
-        "note": "The Academy names Coal Miner’s Daughter in its Best Actress winning entry for the 1981 ceremony."
+        "note": "The Academy names Coal Miner’s Daughter in its Best Actress winning entry for the 1981 ceremony.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-abc-premieres-the-soap-opera-dynasty",
+        "topic": "tv",
+        "text": "ABC premieres the soap opera Dynasty.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "HISTORY places this event on January 12, 1981, in its calendar for that year.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 2013,
     "clues": [
       {
-        "event": "albums-robin-thicke-blurred-lines",
-        "topic": "music",
-        "text": "“Blurred Lines” by Robin Thicke tops the UK albums chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Robin Thicke at the top of the albums chart on 27 July 2013."
-      },
-      {
         "event": "steam-europa-universalis-iv",
         "topic": "games",
         "text": "Europa Universalis IV arrives on Steam in August.",
         "url": "https://store.steampowered.com/app/236850/",
-        "note": "The Steam store lists Aug 13, 2013 as the release date for Europa Universalis IV on this platform."
+        "note": "The Steam store lists Aug 13, 2013 as the release date for Europa Universalis IV on this platform.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-grown-ups-2",
         "topic": "film",
         "text": "North American audiences get a July 12 sequel with Sony’s Grown Ups 2.",
         "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives Jul 12, 2013 as the domestic release date for Grown Ups 2."
+        "note": "The Numbers gives Jul 12, 2013 as the domestic release date for Grown Ups 2.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-robin-thicke-blurred-lines",
+        "topic": "music",
+        "text": "“Blurred Lines” by Robin Thicke tops the UK albums chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Robin Thicke at the top of the albums chart on 27 July 2013.",
+        "accessibility": 5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "science",
         "text": "The Physics Nobel recognizes superconductivity in ceramics.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1987-10-14 prize citation for Physics credits superconductivity in ceramics."
-      },
-      {
-        "event": "theatrical-planes-trains-automobiles",
-        "topic": "film",
-        "text": "North American moviegoers get to see Planes, Trains & Automobiles in November.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Nov 25, 1987 as the domestic release date for Planes, Trains & Automobiles."
+        "note": "The 1987-10-14 prize citation for Physics credits superconductivity in ceramics.",
+        "accessibility": 2
       },
       {
         "event": "singles-ben-e-king-stand-by-me",
         "topic": "music",
         "text": "“Stand by Me” by Ben E. King tops the UK singles chart in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ben E. King at the top of the singles chart on 21 February 1987."
+        "note": "Official Charts lists Ben E. King at the top of the singles chart on 21 February 1987.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-planes-trains-automobiles",
+        "topic": "film",
+        "text": "North American moviegoers get to see Planes, Trains & Automobiles in November.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Nov 25, 1987 as the domestic release date for Planes, Trains & Automobiles.",
+        "accessibility": 5
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 2005,
     "clues": [
       {
-        "event": "singles-oasis-the-importance-of-being-idle",
-        "topic": "music",
-        "text": "September sees “The Importance of Being Idle” by Oasis reach No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Oasis at the top of the singles chart on 03 September 2005."
-      },
-      {
         "event": "nobel-physics-2005",
         "topic": "science",
         "text": "The Nobel Prize in Physics honors advances in laser spectroscopy.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 2005-10-04 prize citation for Physics credits advances in laser spectroscopy."
+        "note": "The 2005-10-04 prize citation for Physics credits advances in laser spectroscopy.",
+        "accessibility": 2
       },
       {
         "event": "theatrical-monster-in-law",
         "topic": "film",
         "text": "New Line’s romantic comedy Monster-in-Law debuts in North America on May 13.",
         "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives May 13, 2005 as the domestic release date for Monster-in-Law."
+        "note": "The Numbers gives May 13, 2005 as the domestic release date for Monster-in-Law.",
+        "accessibility": 4
+      },
+      {
+        "event": "felt",
+        "topic": "world",
+        "text": "Mark Felt’s family identifies him as the Watergate source Deep Throat.",
+        "url": "https://www.history.com/a-year-in-history/2005",
+        "note": "The May 31 entry records the family disclosure.",
+        "accessibility": 5
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "music",
         "text": "“Blossoms” takes Blossoms to the top of Britain’s albums chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Blossoms at the top of the albums chart on 18 August 2016."
+        "note": "Official Charts lists Blossoms at the top of the albums chart on 18 August 2016.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-star-trek-beyond",
         "topic": "film",
         "text": "Paramount releases Star Trek Beyond in North America in late July.",
         "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Jul 22, 2016 as the domestic release date for Star Trek Beyond."
+        "note": "The Numbers gives Jul 22, 2016 as the domestic release date for Star Trek Beyond.",
+        "accessibility": 5
       },
       {
-        "event": "steam-stellaris",
-        "topic": "games",
-        "text": "Steam players get Stellaris on May 9.",
-        "url": "https://store.steampowered.com/app/281990/",
-        "note": "The Steam store lists May 9, 2016 as the release date for Stellaris on this platform."
+        "event": "nba2-cleveland-cavaliers-golden-state-warriors",
+        "topic": "sports",
+        "text": "The Cleveland Cavaliers beat the Golden State Warriors in seven games to win the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Cleveland Cavaliers in the season ending in 2016.",
+        "accessibility": 7
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 2006,
     "clues": [
       {
-        "event": "albums-the-strokes-first-impressions-of-earth",
-        "topic": "music",
-        "text": "“First Impressions of Earth” by the Strokes tops the UK albums chart in January.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists The Strokes at the top of the albums chart on 14 January 2006."
-      },
-      {
         "event": "event-construction-begins-on-the-global-seed-vault-on-spitsbe",
         "topic": "science",
         "text": "Construction begins on the Global Seed Vault on Spitsbergen.",
         "url": "https://www.history.com/a-year-in-history/2006",
-        "note": "HISTORY places this event on June 19, 2006, in its calendar for that year."
+        "note": "HISTORY places this event on June 19, 2006, in its calendar for that year.",
+        "accessibility": 3
+      },
+      {
+        "event": "albums-the-strokes-first-impressions-of-earth",
+        "topic": "music",
+        "text": "“First Impressions of Earth” by the Strokes tops the UK albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists The Strokes at the top of the albums chart on 14 January 2006.",
+        "accessibility": 4
       },
       {
         "event": "oscar-pic-crash",
         "topic": "film",
         "text": "Crash takes the Best Picture Oscar ahead of Brokeback Mountain.",
         "url": "https://www.oscars.org/oscars/ceremonies/2006",
-        "note": "The Academy names Crash in its Best Picture winning entry for the 2006 ceremony, with nominees grouped by category."
+        "note": "The Academy names Crash in its Best Picture winning entry for the 2006 ceremony, with nominees grouped by category.",
+        "accessibility": 5
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "music",
         "text": "“You Said No” by Busted reaches No. 1 on the UK singles chart in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Busted at the top of the singles chart on 03 May 2003."
-      },
-      {
-        "event": "rugby-england-2003",
-        "topic": "sports",
-        "text": "England edges Australia by three points to win the men’s Rugby World Cup 20–17.",
-        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
-        "note": "The 2003 final lists England as the winner by 20–17 over Australia."
+        "note": "Official Charts lists Busted at the top of the singles chart on 03 May 2003.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-bad-boys-ii",
         "topic": "film",
         "text": "Bad Boys II arrives as a July action release from Sony in North American theaters.",
         "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives Jul 18, 2003 as the domestic release date for Bad Boys II."
+        "note": "The Numbers gives Jul 18, 2003 as the domestic release date for Bad Boys II.",
+        "accessibility": 5
+      },
+      {
+        "event": "rugby-england-2003",
+        "topic": "sports",
+        "text": "England edges Australia by three points to win the men’s Rugby World Cup 20–17.",
+        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
+        "note": "The 2003 final lists England as the winner by 20–17 over Australia.",
+        "accessibility": 7
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 1995,
     "clues": [
       {
+        "event": "oscar-actress-blue-sky",
+        "topic": "film",
+        "text": "The Best Actress Oscar goes to Jessica Lange for Blue Sky.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1995",
+        "note": "The Academy names Blue Sky in its Best Actress winning entry for the 1995 ceremony.",
+        "accessibility": 2
+      },
+      {
         "event": "albums-supergrass-i-should-coco",
         "topic": "music",
         "text": "“I Should Coco” by Supergrass reaches No. 1 on the UK albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Supergrass at the top of the albums chart on 29 July 1995."
+        "note": "Official Charts lists Supergrass at the top of the albums chart on 29 July 1995.",
+        "accessibility": 4
       },
       {
         "event": "rugby-south-africa-1995",
         "topic": "sports",
         "text": "New Zealand falls 15–12 to South Africa in the men’s Rugby World Cup final.",
         "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
-        "note": "The 1995 final lists South Africa as the winner by 15–12 over New Zealand."
-      },
-      {
-        "event": "oscar-actress-blue-sky",
-        "topic": "film",
-        "text": "The Best Actress Oscar goes to Jessica Lange for Blue Sky.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1995",
-        "note": "The Academy names Blue Sky in its Best Actress winning entry for the 1995 ceremony."
+        "note": "The 1995 final lists South Africa as the winner by 15–12 over New Zealand.",
+        "accessibility": 7
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "music",
         "text": "April sees “My Camera Never Lies” by Bucks Fizz reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bucks Fizz at the top of the singles chart on 17 April 1982."
+        "note": "Official Charts lists Bucks Fizz at the top of the singles chart on 17 April 1982.",
+        "accessibility": 3
       },
       {
         "event": "nobel-gabriel-garcia-marquez-literature-1982",
         "topic": "books",
         "text": "Gabriel García Márquez wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1982-10-21 names Gabriel García Márquez among its laureates."
+        "note": "The Nobel Literature record dated 1982-10-21 names Gabriel García Márquez among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-48-hrs",
         "topic": "film",
         "text": "Paramount’s action movie 48 Hrs. opens in North America in early December.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Dec 8, 1982 as the domestic release date for 48 Hrs."
+        "note": "The Numbers gives Dec 8, 1982 as the domestic release date for 48 Hrs.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "music",
         "text": "“Blood Red Roses” by Rod Stewart reaches No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Rod Stewart at the top of the albums chart on 11 October 2018."
-      },
-      {
-        "event": "steam-rimworld",
-        "topic": "games",
-        "text": "RimWorld launches in full on October 17 on Steam.",
-        "url": "https://store.steampowered.com/app/294100/",
-        "note": "The Steam store lists Oct 17, 2018 as the release date for RimWorld on this platform."
+        "note": "Official Charts lists Rod Stewart at the top of the albums chart on 11 October 2018.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-oceans-8",
         "topic": "film",
         "text": "Ocean’s 8 makes its North American debut on June 8 through Warner Bros.",
         "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
-        "note": "The Numbers gives Jun 8, 2018 as the domestic release date for Ocean’s 8."
+        "note": "The Numbers gives Jun 8, 2018 as the domestic release date for Ocean’s 8.",
+        "accessibility": 5
+      },
+      {
+        "event": "thai-cave",
+        "topic": "life",
+        "text": "Rescuers bring the last members of a Thai soccer team out of a flooded cave.",
+        "url": "https://www.history.com/a-year-in-history/2018",
+        "note": "The Jul 10 entry records the final rescues.",
+        "accessibility": 7
       }
     ]
   },
@@ -301,25 +334,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "f1-nelson-piquet-1981",
-        "topic": "sports",
-        "text": "Brabham Ford driver Nelson Piquet wins Formula One’s top prize on 50 points.",
-        "url": "https://www.formula1.com/en/results/1981/drivers",
-        "note": "Formula 1 ranks Nelson Piquet first with 50 points in the 1981 drivers’ table."
+        "event": "theatrical-bustin-loose",
+        "topic": "film",
+        "text": "Universal opens the comedy Bustin’ Loose in North America on May 22.",
+        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
+        "note": "The Numbers gives May 22, 1981 as the domestic release date for Bustin’ Loose.",
+        "accessibility": 2.5
       },
       {
         "event": "singles-smokey-robinson-being-with-you",
         "topic": "music",
         "text": "June sees “Being with You” by Smokey Robinson reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Smokey Robinson at the top of the singles chart on 13 June 1981."
+        "note": "Official Charts lists Smokey Robinson at the top of the singles chart on 13 June 1981.",
+        "accessibility": 3
       },
       {
-        "event": "theatrical-bustin-loose",
-        "topic": "film",
-        "text": "Universal opens the comedy Bustin’ Loose in North America on May 22.",
-        "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
-        "note": "The Numbers gives May 22, 1981 as the domestic release date for Bustin’ Loose."
+        "event": "wmen-john-mcenroe-borg",
+        "topic": "sports",
+        "text": "John McEnroe takes two tiebreaks to beat Björn Borg for the Wimbledon title.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1981 results list John McEnroe as singles champion and Borg as runner-up.",
+        "accessibility": 5
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "music",
         "text": "April sees “Equally Cursed and Blessed” by Catatonia reach No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Catatonia at the top of the albums chart on 24 April 1999."
+        "note": "Official Charts lists Catatonia at the top of the albums chart on 24 April 1999.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-deep-blue-sea",
         "topic": "film",
         "text": "Deep Blue Sea arrives in North American cinemas in July.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Jul 28, 1999 as the domestic release date for Deep Blue Sea."
+        "note": "The Numbers gives Jul 28, 1999 as the domestic release date for Deep Blue Sea.",
+        "accessibility": 4
       },
       {
         "event": "cricket-australia-1999",
         "topic": "sports",
         "text": "Pakistan takes second place behind Australia in the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
-        "note": "The 1999 standings name Australia as champion and Pakistan as runner-up."
+        "note": "The 1999 standings name Australia as champion and Pakistan as runner-up.",
+        "accessibility": 5
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 2014,
     "clues": [
       {
-        "event": "singles-rita-ora-i-will-never-let-you-down",
-        "topic": "music",
-        "text": "“I Will Never Let You Down” by Rita Ora tops the UK singles chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Rita Ora at the top of the singles chart on 24 May 2014."
-      },
-      {
-        "event": "steam-geometry-dash",
-        "topic": "games",
-        "text": "Geometry Dash debuts on Steam in December.",
-        "url": "https://store.steampowered.com/app/322170/",
-        "note": "The Steam store lists Dec 22, 2014 as the release date for Geometry Dash on this platform."
-      },
-      {
         "event": "theatrical-ride-along",
         "topic": "film",
         "text": "Ride Along makes its North American theatrical debut in January.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Jan 17, 2014 as the domestic release date for Ride Along."
+        "note": "The Numbers gives Jan 17, 2014 as the domestic release date for Ride Along.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-flint-michigan-switches-its-water-supply-to-the-flint-r",
+        "topic": "life",
+        "text": "Flint, Michigan, switches its water supply to the Flint River.",
+        "url": "https://www.history.com/a-year-in-history/2014",
+        "note": "HISTORY places this event on April 25, 2014, in its calendar for that year.",
+        "accessibility": 5
+      },
+      {
+        "event": "shake-it-off",
+        "topic": "music",
+        "text": "Taylor Swift releases the video for Shake It Off.",
+        "url": "https://abcnews.com/Entertainment/taylor-swift-releases-video-song-shake-off/story?id=25028511",
+        "note": "ABC reports the video release on August 18, ahead of the album.",
+        "accessibility": 6
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 2013,
     "clues": [
       {
-        "event": "albums-disclosure-settle",
-        "topic": "music",
-        "text": "“Settle” by Disclosure tops the UK albums chart in June.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Disclosure at the top of the albums chart on 15 June 2013."
-      },
-      {
-        "event": "steam-path-of-exile",
-        "topic": "games",
-        "text": "Path of Exile makes its official Steam debut on October 23.",
-        "url": "https://store.steampowered.com/app/238960/",
-        "note": "The Steam store lists Oct 23, 2013 as the release date for Path of Exile on this platform."
-      },
-      {
         "event": "theatrical-the-heat",
         "topic": "film",
         "text": "The Heat arrives in North American cinemas in June.",
         "url": "https://www.the-numbers.com/market/2013/top-grossing-movies",
-        "note": "The Numbers gives Jun 28, 2013 as the domestic release date for The Heat."
+        "note": "The Numbers gives Jun 28, 2013 as the domestic release date for The Heat.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-ellie-goulding-burn",
+        "topic": "music",
+        "text": "“Burn” by Ellie Goulding tops the UK singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ellie Goulding at the top of the singles chart on 24 August 2013.",
+        "accessibility": 5
+      },
+      {
+        "event": "house-cards",
+        "topic": "internet",
+        "text": "Netflix starts streaming House of Cards.",
+        "url": "https://www.history.com/a-year-in-history/2013",
+        "note": "The Feb 01 entry records the February launch.",
+        "accessibility": 6
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "books",
         "text": "The Nobel committee singles out Camilo José Cela’s prose for its literature prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1989-10-09 names Camilo José Cela among its laureates."
+        "note": "The Nobel Literature record dated 1989-10-09 names Camilo José Cela among its laureates.",
+        "accessibility": 2
       },
       {
-        "event": "singles-simple-minds-belfast-child",
+        "event": "albums-chris-rea-the-road-to-hell",
         "topic": "music",
-        "text": "“Belfast Child” takes Simple Minds to the top of Britain’s singles chart in February.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Simple Minds at the top of the singles chart on 25 February 1989."
+        "text": "“The Road to Hell” by Chris Rea reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Chris Rea at the top of the albums chart on 11 November 1989.",
+        "accessibility": 3
       },
       {
-        "event": "theatrical-turner-hooch",
+        "event": "theatrical-field-of-dreams",
         "topic": "film",
-        "text": "Turner & Hooch makes its North American box office debut in late July.",
+        "text": "Field of Dreams opens in North American theaters in April.",
         "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Jul 28, 1989 as the domestic release date for Turner & Hooch."
+        "note": "The Numbers gives Apr 21, 1989 as the domestic release date for Field of Dreams.",
+        "accessibility": 6
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "books",
         "text": "Independence Day earns Richard Ford the Pulitzer Prize for Fiction.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists Independence Day as its fiction winner for 1996."
-      },
-      {
-        "event": "singles-fugees-ready-or-not",
-        "topic": "music",
-        "text": "“Ready or Not” by Fugees tops the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Fugees at the top of the singles chart on 21 September 1996."
+        "note": "The Pulitzer board lists Independence Day as its fiction winner for 1996.",
+        "accessibility": 2
       },
       {
         "event": "theatrical-the-first-wives-club",
         "topic": "film",
         "text": "The comedy The First Wives Club opens in North American theaters in September.",
         "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Sep 20, 1996 as the domestic release date for The First Wives Club."
+        "note": "The Numbers gives Sep 20, 1996 as the domestic release date for The First Wives Club.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-fugees-ready-or-not",
+        "topic": "music",
+        "text": "“Ready or Not” by Fugees tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Fugees at the top of the singles chart on 21 September 1996.",
+        "accessibility": 5
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "music",
         "text": "“Can’t Rush Greatness” by Central Cee climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Central Cee at the top of the albums chart on 06 February 2025."
+        "note": "Official Charts lists Central Cee at the top of the albums chart on 06 February 2025.",
+        "accessibility": 5
       },
       {
         "event": "steam-arc-raiders",
         "topic": "games",
         "text": "ARC Raiders arrives on Steam in October.",
         "url": "https://store.steampowered.com/app/1808500/",
-        "note": "The Steam store lists Oct 30, 2025 as the release date for ARC Raiders on this platform."
+        "note": "The Steam store lists Oct 30, 2025 as the release date for ARC Raiders on this platform.",
+        "accessibility": 6
       },
       {
         "event": "theatrical-black-phone-2",
         "topic": "film",
         "text": "Black Phone 2 makes its North American theatrical debut in October.",
         "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Oct 17, 2025 as the domestic release date for Black Phone 2."
+        "note": "The Numbers gives Oct 17, 2025 as the domestic release date for Black Phone 2.",
+        "accessibility": 7
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 2001,
     "clues": [
       {
-        "event": "wwomen-venus-williams-justine-henin",
-        "topic": "sports",
-        "text": "Venus Williams takes the deciding set 6–0 against Justine Henin in the Wimbledon final.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2001 results list Venus Williams as singles champion and Justine Henin as runner-up."
+        "event": "event-italy-reopens-the-leaning-tower-of-pisa-after-repairs",
+        "topic": "art",
+        "text": "Italy reopens the Leaning Tower of Pisa after repairs.",
+        "url": "https://www.history.com/a-year-in-history/2001",
+        "note": "HISTORY places this event on December 15, 2001, in its calendar for that year.",
+        "accessibility": 3
       },
       {
         "event": "singles-geri-halliwell-its-raining-men",
         "topic": "music",
         "text": "“It’s Raining Men” by Geri Halliwell tops the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Geri Halliwell at the top of the singles chart on 12 May 2001."
+        "note": "Official Charts lists Geri Halliwell at the top of the singles chart on 12 May 2001.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-the-princess-diaries",
         "topic": "film",
         "text": "The comedy The Princess Diaries opens in North American theaters in August.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Aug 3, 2001 as the domestic release date for The Princess Diaries."
+        "note": "The Numbers gives Aug 3, 2001 as the domestic release date for The Princess Diaries.",
+        "accessibility": 6
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 2022,
     "clues": [
       {
-        "event": "albums-sam-ryder-theres-nothing-but-space-man",
-        "topic": "music",
-        "text": "“There’s Nothing but Space Man” by Sam Ryder tops the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Sam Ryder at the top of the albums chart on 22 December 2022."
-      },
-      {
         "event": "steam-raft",
         "topic": "games",
         "text": "Raft gets its full release on Steam in June.",
         "url": "https://store.steampowered.com/app/648800/",
-        "note": "The Steam store lists Jun 20, 2022 as the release date for Raft on this platform."
+        "note": "The Steam store lists Jun 20, 2022 as the release date for Raft on this platform.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-black-adam",
         "topic": "film",
         "text": "Warner Bros. releases Black Adam in North America ten days before Halloween.",
         "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
-        "note": "The Numbers gives Oct 21, 2022 as the domestic release date for Black Adam."
+        "note": "The Numbers gives Oct 21, 2022 as the domestic release date for Black Adam.",
+        "accessibility": 5
+      },
+      {
+        "event": "singles-sam-smith-kim-petras-unholy",
+        "topic": "music",
+        "text": "“Unholy” by Sam Smith & Kim Petras reaches No. 1 on the UK singles chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Sam Smith & Kim Petras at the top of the singles chart on 06 October 2022.",
+        "accessibility": 6
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 2005,
     "clues": [
       {
-        "event": "singles-pussycat-dolls-stickwitu",
-        "topic": "music",
-        "text": "“Stickwitu” by the Pussycat Dolls reaches No. 1 on the UK singles chart in December.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Pussycat Dolls at the top of the singles chart on 10 December 2005."
-      },
-      {
         "event": "theatrical-the-dukes-of-hazzard",
         "topic": "film",
         "text": "The Dukes of Hazzard hits the big screen in North America in August.",
         "url": "https://www.the-numbers.com/market/2005/top-grossing-movies",
-        "note": "The Numbers gives Aug 5, 2005 as the domestic release date for The Dukes of Hazzard."
+        "note": "The Numbers gives Aug 5, 2005 as the domestic release date for The Dukes of Hazzard.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-coldplay-x-y",
+        "topic": "music",
+        "text": "“X & Y” by Coldplay reaches No. 1 on the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Coldplay at the top of the albums chart on 18 June 2005.",
+        "accessibility": 5
       },
       {
         "event": "ucl-liverpool-2005",
         "topic": "sports",
         "text": "Liverpool wins the Champions League in a penalty shootout against AC Milan.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 2004–05 row lists Liverpool as champion over AC Milan, score 3–3 (3–2)."
+        "note": "The 2004–05 row lists Liverpool as champion over AC Milan, score 3–3 (3–2).",
+        "accessibility": 6
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1994,
     "clues": [
       {
-        "event": "albums-chaka-demus-pliers-tease-me",
-        "topic": "music",
-        "text": "“Tease Me” takes Chaka Demus & Pliers to the top of Britain’s albums chart in January.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Chaka Demus & Pliers at the top of the albums chart on 29 January 1994."
-      },
-      {
         "event": "nobel-kenzaburo-oe-literature-1994",
         "topic": "books",
         "text": "Kenzaburō Ōe earns the literature Nobel for writing that brings myth and life together.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1994-10-13 names Kenzaburo Oe among its laureates."
+        "note": "The Nobel Literature record dated 1994-10-13 names Kenzaburo Oe among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actress-the-piano",
         "topic": "film",
         "text": "Holly Hunter takes Best Actress at the Oscars for The Piano.",
         "url": "https://www.oscars.org/oscars/ceremonies/1994",
-        "note": "The Academy names The Piano in its Best Actress winning entry for the 1994 ceremony."
+        "note": "The Academy names The Piano in its Best Actress winning entry for the 1994 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "channel-tunnel",
+        "topic": "tech",
+        "text": "Queen Elizabeth II and François Mitterrand open the Channel Tunnel.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "The May 06 entry records the joint ceremony.",
+        "accessibility": 7
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 2011,
     "clues": [
       {
+        "event": "steam-bastion",
+        "topic": "games",
+        "text": "Bastion reaches Steam players in mid-August.",
+        "url": "https://store.steampowered.com/app/107100/",
+        "note": "The Steam store lists Aug 16, 2011 as the release date for Bastion on this platform.",
+        "accessibility": 3
+      },
+      {
         "event": "albums-amy-winehouse-lioness-hidden-treasures",
         "topic": "music",
         "text": "“Lioness: Hidden Treasures” by Amy Winehouse reaches No. 1 on the UK albums chart in December.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Amy Winehouse at the top of the albums chart on 17 December 2011."
-      },
-      {
-        "event": "rugby-new-zealand-2011",
-        "topic": "sports",
-        "text": "New Zealand squeezes past France 8–7 for the men’s Rugby World Cup title.",
-        "url": "https://www.topendsports.com/events/rugby-world-cup/winners.htm",
-        "note": "The 2011 final lists New Zealand as the winner by 8–7 over France."
+        "note": "Official Charts lists Amy Winehouse at the top of the albums chart on 17 December 2011.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-bridesmaids",
         "topic": "film",
         "text": "Bridesmaids opens in North American theaters in May.",
         "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives May 13, 2011 as the domestic release date for Bridesmaids."
+        "note": "The Numbers gives May 13, 2011 as the domestic release date for Bridesmaids.",
+        "accessibility": 6
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "music",
         "text": "“Never Gonna Leave Your Side” by Daniel Bedingfield climbs to the top of Britain’s singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Daniel Bedingfield at the top of the singles chart on 02 August 2003."
-      },
-      {
-        "event": "theatrical-seabiscuit",
-        "topic": "film",
-        "text": "Universal sends the drama Seabiscuit to North American theaters on July 25.",
-        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives Jul 25, 2003 as the domestic release date for Seabiscuit."
+        "note": "Official Charts lists Daniel Bedingfield at the top of the singles chart on 02 August 2003.",
+        "accessibility": 3
       },
       {
         "event": "event-volkswagen-builds-the-last-classic-beetle",
         "topic": "life",
         "text": "Volkswagen builds the last classic Beetle.",
         "url": "https://www.history.com/a-year-in-history/2003",
-        "note": "HISTORY places this event on July 30, 2003, in its calendar for that year."
+        "note": "HISTORY places this event on July 30, 2003, in its calendar for that year.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-seabiscuit",
+        "topic": "film",
+        "text": "Universal sends the drama Seabiscuit to North American theaters on July 25.",
+        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 2003 as the domestic release date for Seabiscuit.",
+        "accessibility": 5
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "music",
         "text": "“It Won’t Always Be Like This” by Inhaler tops the UK albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Inhaler at the top of the albums chart on 22 July 2021."
+        "note": "Official Charts lists Inhaler at the top of the albums chart on 22 July 2021.",
+        "accessibility": 3
       },
       {
         "event": "steam-resident-evil-village",
         "topic": "games",
         "text": "Steam adds Resident Evil Village to its May releases.",
         "url": "https://store.steampowered.com/app/1196590/",
-        "note": "The Steam store lists May 6, 2021 as the release date for Resident Evil Village on this platform."
+        "note": "The Steam store lists May 6, 2021 as the release date for Resident Evil Village on this platform.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-cruella",
         "topic": "film",
         "text": "Disney gives Cruella a late May theatrical opening in North America.",
         "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
-        "note": "The Numbers gives May 28, 2021 as the domestic release date for Cruella."
+        "note": "The Numbers gives May 28, 2021 as the domestic release date for Cruella.",
+        "accessibility": 6
       }
     ]
   },
@@ -679,25 +754,28 @@
     "year": 1997,
     "clues": [
       {
-        "event": "albums-ocean-colour-scene-marchin-already",
-        "topic": "music",
-        "text": "“Marchin’ Already” by Ocean Colour Scene tops the UK albums chart in September.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Ocean Colour Scene at the top of the albums chart on 27 September 1997."
-      },
-      {
         "event": "nobel-dario-fo-literature-1997",
         "topic": "books",
         "text": "Dario Fo wins the literature Nobel for challenging authority in the tradition of jesters.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1997-10-09 names Dario Fo among its laureates."
+        "note": "The Nobel Literature record dated 1997-10-09 names Dario Fo among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-the-saint",
         "topic": "film",
         "text": "The Saint enters North American theaters as an April action release from Paramount.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Apr 4, 1997 as the domestic release date for The Saint."
+        "note": "The Numbers gives Apr 4, 1997 as the domestic release date for The Saint.",
+        "accessibility": 4
+      },
+      {
+        "event": "buffy",
+        "topic": "tv",
+        "text": "The WB premieres Buffy the Vampire Slayer.",
+        "url": "https://www.history.com/a-year-in-history/1997",
+        "note": "The Mar 10 entry records the network debut.",
+        "accessibility": 6
       }
     ]
   }

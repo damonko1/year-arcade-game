@@ -4,25 +4,28 @@
     "year": 1998,
     "clues": [
       {
-        "event": "event-shoppers-scramble-for-furby-toys-during-the-holiday-rus",
-        "topic": "life",
-        "text": "Shoppers scramble for Furby toys during the holiday rush.",
-        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
-        "note": "In the museum’s 1998 timeline, the museum documents the holiday buying frenzy."
-      },
-      {
         "event": "singles-run-dmc-versus-jason-nevins-its-like-that",
         "topic": "music",
         "text": "“It’s Like That” by Run-D.M.C. vs. Jason Nevins reaches No. 1 on the UK singles chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Run Dmc Versus Jason Nevins at the top of the singles chart on 21 March 1998."
+        "note": "Official Charts lists Run Dmc Versus Jason Nevins at the top of the singles chart on 21 March 1998.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-shoppers-scramble-for-furby-toys-during-the-holiday-rus",
+        "topic": "life",
+        "text": "Shoppers scramble for Furby toys during the holiday rush.",
+        "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+        "note": "In the museum’s 1998 timeline, the museum documents the holiday buying frenzy.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-armageddon",
         "topic": "film",
         "text": "Bruce Willis plays Harry Stamper as Armageddon reaches North American theaters.",
         "url": "https://www.the-numbers.com/movie/Armageddon",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1998."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 1st, 1998.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1965,
     "clues": [
       {
-        "event": "nobel-the-united-nations-children-s-fund-peace-1965",
-        "topic": "world",
-        "text": "UNICEF wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1965-10-25 names United Nations Children's Fund among its laureates."
+        "event": "singles-ken-dodd-tears",
+        "topic": "music",
+        "text": "“Tears” by Ken Dodd tops the UK singles chart in September.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ken Dodd at the top of the singles chart on 30 September 1965.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-my-fair-lady",
         "topic": "film",
         "text": "My Fair Lady earns Rex Harrison the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1965",
-        "note": "The Academy names My Fair Lady in its Best Actor winning entry for the 1965 ceremony."
+        "note": "The Academy names My Fair Lady in its Best Actor winning entry for the 1965 ceremony.",
+        "accessibility": 4
       },
       {
-        "event": "singles-ken-dodd-tears",
-        "topic": "music",
-        "text": "“Tears” by Ken Dodd tops the UK singles chart in September.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ken Dodd at the top of the singles chart on 30 September 1965."
+        "event": "namath-jets",
+        "topic": "sports",
+        "text": "Joe Namath turns down the NFL to sign with the New York Jets of the AFL.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "The Jan 02 entry records the quarterback’s contract.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1990,
     "clues": [
       {
-        "event": "singles-madonna-vogue",
+        "event": "albums-paul-simon-the-rhythm-of-the-saints",
         "topic": "music",
-        "text": "“Vogue” by Madonna climbs to the top of Britain’s singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Madonna at the top of the singles chart on 14 April 1990."
+        "text": "“The Rhythm of the Saints” takes Paul Simon to the top of Britain’s albums chart in October.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Paul Simon at the top of the albums chart on 27 October 1990.",
+        "accessibility": 3
       },
       {
         "event": "event-microsoft-ships-windows-3-0",
         "topic": "tech",
         "text": "Microsoft ships Windows 3.0.",
         "url": "https://www.computerhistory.org/timeline/software-languages/",
-        "note": "In the museum’s 1990 timeline, the Windows release appears on the software timeline."
+        "note": "In the museum’s 1990 timeline, the Windows release appears on the software timeline.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-ghost",
         "topic": "film",
         "text": "Ghost pairs Patrick Swayze with Demi Moore in North American cinemas.",
         "url": "https://www.the-numbers.com/movie/Ghost-(1990)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 13th, 1990."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 13th, 1990.",
+        "accessibility": 6
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "heritage",
         "text": "Egypt’s Historic Cairo joins UNESCO’s World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Historic Cairo in 1979 under site number 89."
+        "note": "UNESCO records the inscription of Historic Cairo in 1979 under site number 89.",
+        "accessibility": 1
       },
       {
         "event": "emmy-taxi",
         "topic": "tv",
         "text": "Taxi beats All in the Family for its first comedy series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1979/outstanding-comedy-series",
-        "note": "The Television Academy lists Taxi as the 1979 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Taxi as the 1979 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 4
       },
       {
-        "event": "singles-art-garfunkel-bright-eyes",
+        "event": "singles-blondie-heart-of-glass",
         "topic": "music",
-        "text": "“Bright Eyes” takes Art Garfunkel to No. 1 on the UK singles chart.",
+        "text": "“Heart of Glass” by Blondie reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Art Garfunkel at the top of the singles chart on 14 April 1979."
+        "note": "Official Charts lists Blondie at the top of the singles chart on 03 February 1979.",
+        "accessibility": 5
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 2011,
     "clues": [
       {
-        "event": "singles-wanted-glad-you-came",
-        "topic": "music",
-        "text": "July sees “Glad You Came” by The Wanted reach No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Wanted at the top of the singles chart on 23 July 2011."
+        "event": "nobel-tawakkol-karman-peace-2011",
+        "topic": "world",
+        "text": "Tawakkol Karman shares the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2011-10-07 names Tawakkol Karman among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "super-bowl-green-bay-pittsburgh-31",
         "topic": "sports",
         "text": "Pittsburgh falls to Green Bay in the Super Bowl, 31–25.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 31–25 title game at Cowboys Stadium (Arlington, Texas) to Feb. 6, 2011."
+        "note": "ESPN dates the 31–25 title game at Cowboys Stadium (Arlington, Texas) to Feb. 6, 2011.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-fast-five",
         "topic": "film",
         "text": "Vin Diesel and Paul Walker star in Fast Five’s North American rollout.",
         "url": "https://www.the-numbers.com/movie/Fast-Five",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on April 29th, 2011."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 29th, 2011.",
+        "accessibility": 5
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "world",
         "text": "National Dialogue Quartet wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2015-10-09 names National Dialogue Quartet among its laureates."
+        "note": "The Nobel Peace record dated 2015-10-09 names National Dialogue Quartet among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "singles-jason-derulo-want-to-want-me",
         "topic": "music",
         "text": "June sees “Want to Want Me” by Jason Derulo reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Jason Derulo at the top of the singles chart on 06 June 2015."
+        "note": "Official Charts lists Jason Derulo at the top of the singles chart on 06 June 2015.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-furious-7",
         "topic": "film",
         "text": "Furious 7 brings Vin Diesel back as Dominic Toretto in North American theaters.",
         "url": "https://www.the-numbers.com/movie/Furious-7",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on April 3rd, 2015."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on April 3rd, 2015.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "world",
         "text": "Lord Boyd Orr wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1949-10-12 names Lord Boyd Orr among its laureates."
+        "note": "The Nobel Peace record dated 1949-10-12 names Lord Boyd Orr among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "event-rodgers-and-hammerstein-open-south-pacific-on-broadway",
         "topic": "art",
         "text": "Rodgers and Hammerstein open South Pacific on Broadway.",
         "url": "https://www.history.com/a-year-in-history/1949",
-        "note": "HISTORY’s April 7 entry dates the Majestic Theatre debut to 1949."
+        "note": "HISTORY’s April 7 entry dates the Majestic Theatre debut to 1949.",
+        "accessibility": 3.5
       },
       {
         "event": "oscar-actor-hamlet",
         "topic": "film",
-        "text": "Laurence Olivier wins the Best Actor Oscar for Hamlet.",
+        "text": "Laurence Olivier takes Best Actor for Hamlet at the 21st Academy Awards.",
         "url": "https://www.oscars.org/oscars/ceremonies/1949",
-        "note": "The Academy names Hamlet in its Best Actor winning entry for the 1949 ceremony."
+        "note": "The Academy names Hamlet in its Best Actor winning entry for the 1949 ceremony.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 2006,
     "clues": [
       {
+        "event": "frey",
+        "topic": "tv",
+        "text": "Oprah confronts James Frey on air about fabrications in A Million Little Pieces.",
+        "url": "https://www.history.com/a-year-in-history/2006",
+        "note": "The Jan 26 entry records the live interview.",
+        "accessibility": 3
+      },
+      {
         "event": "super-bowl-pittsburgh-seattle-21",
         "topic": "sports",
         "text": "Pittsburgh beats Seattle 21–10 at the Super Bowl in Detroit.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 21–10 title game at Ford Field (Detroit) to Feb. 5, 2006."
-      },
-      {
-        "event": "singles-take-that-patience",
-        "topic": "music",
-        "text": "“Patience” by Take That tops the UK singles chart in December.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Take That at the top of the singles chart on 02 December 2006."
+        "note": "ESPN dates the 21–10 title game at Ford Field (Detroit) to Feb. 5, 2006.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-x-men-the-last-stand",
         "topic": "film",
         "text": "Hugh Jackman plays Wolverine in X-Men: The Last Stand, out in North America in May.",
         "url": "https://www.the-numbers.com/movie/X-Men-The-Last-Stand",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 26th, 2006."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 26th, 2006.",
+        "accessibility": 5
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 1966,
     "clues": [
       {
-        "event": "mlb-orioles-dodgers",
-        "topic": "sports",
-        "text": "The Orioles sweep the Dodgers in the World Series.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1966 series record lists a 4-0 win for the Orioles."
-      },
-      {
         "event": "oscar-actor-cat-ballou",
         "topic": "film",
         "text": "Lee Marvin wins the Best Actor Oscar for Cat Ballou.",
         "url": "https://www.oscars.org/oscars/ceremonies/1966",
-        "note": "The Academy names Cat Ballou in its Best Actor winning entry for the 1966 ceremony."
+        "note": "The Academy names Cat Ballou in its Best Actor winning entry for the 1966 ceremony.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "mlb-orioles-dodgers",
+        "topic": "sports",
+        "text": "The Orioles sweep the Dodgers in the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1966 series record lists a 4-0 win for the Orioles.",
+        "accessibility": 3
       },
       {
         "event": "singles-tom-jones-green-green-grass-of-home",
         "topic": "music",
-        "text": "“Green Green Grass of Home” takes Tom Jones to No. 1 on the UK singles chart.",
+        "text": "Tom Jones’s “Green Green Grass of Home” replaces “Good Vibrations” atop the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Tom Jones at the top of the singles chart on 01 December 1966."
+        "note": "Official Charts lists Tom Jones at the top of the singles chart on 01 December 1966. The preceding entry confirms the previous chart leader.",
+        "accessibility": 5
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "sports",
         "text": "Baltimore holds off San Francisco 34–31 at the Super Bowl in the Superdome.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 34–31 title game at Mercedes-Benz Superdome (New Orleans) to Feb. 3, 2013."
-      },
-      {
-        "event": "event-microsoft-introduces-the-xbox-one",
-        "topic": "games",
-        "text": "Microsoft introduces the Xbox One.",
-        "url": "https://www.computerhistory.org/timeline/graphics-games/",
-        "note": "In the museum’s 2013 timeline, the console succeeds the Xbox 360."
+        "note": "ESPN dates the 34–31 title game at Mercedes-Benz Superdome (New Orleans) to Feb. 3, 2013.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-despicable-me-2",
         "topic": "film",
         "text": "Steve Carell voices Gru as Despicable Me 2 opens in North America.",
         "url": "https://www.the-numbers.com/movie/Despicable-Me-2",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 3rd, 2013."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 3rd, 2013.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-microsoft-introduces-the-xbox-one",
+        "topic": "games",
+        "text": "Microsoft introduces the Xbox One.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 2013 timeline, the console succeeds the Xbox 360.",
+        "accessibility": 6
       }
     ]
   },
@@ -274,25 +304,28 @@
     "year": 1975,
     "clues": [
       {
-        "event": "super-bowl-pittsburgh-minnesota-16",
-        "topic": "sports",
-        "text": "Pittsburgh limits Minnesota to six points in a Super Bowl win at Tulane Stadium.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 16–6 title game at Tulane Stadium (New Orleans) to Jan. 12, 1975."
-      },
-      {
         "event": "oscar-actor-harry-and-tonto",
         "topic": "film",
         "text": "Art Carney wins the Best Actor Oscar for Harry and Tonto.",
         "url": "https://www.oscars.org/oscars/ceremonies/1975",
-        "note": "The Academy names Harry and Tonto in its Best Actor winning entry for the 1975 ceremony."
+        "note": "The Academy names Harry and Tonto in its Best Actor winning entry for the 1975 ceremony.",
+        "accessibility": 2
+      },
+      {
+        "event": "super-bowl-pittsburgh-minnesota-16",
+        "topic": "sports",
+        "text": "Pittsburgh limits Minnesota to six points in a Super Bowl win at Tulane Stadium.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 16–6 title game at Tulane Stadium (New Orleans) to Jan. 12, 1975.",
+        "accessibility": 3
       },
       {
         "event": "singles-bay-city-rollers-bye-bye-baby",
         "topic": "music",
-        "text": "“Bye Bye Baby” by Bay City Rollers reaches No. 1 on the UK singles chart.",
+        "text": "The Bay City Rollers begin six weeks atop the UK singles chart with “Bye Bye Baby”.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bay City Rollers at the top of the singles chart on 22 March 1975."
+        "note": "Official Charts lists Bay City Rollers at the top of the singles chart on 22 March 1975.",
+        "accessibility": 4
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "world",
         "text": "Joseph Rotblat shares the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1995-10-13 names Joseph Rotblat among its laureates."
+        "note": "The Nobel Peace record dated 1995-10-13 names Joseph Rotblat among its laureates.",
+        "accessibility": 2
       },
       {
-        "event": "event-sony-launches-the-original-playstation-in-north-america",
-        "topic": "games",
-        "text": "Sony launches the original PlayStation in North America.",
-        "url": "https://www.computerhistory.org/timeline/graphics-games/",
-        "note": "In the museum’s 1995 timeline, the US rollout follows the Japanese launch."
+        "event": "super-bowl-san-francisco-san-diego-49",
+        "topic": "sports",
+        "text": "San Francisco puts 49 points on the board in a Super Bowl rout of San Diego.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 49–26 title game at Joe Robbie Stadium (Miami) to Jan. 29, 1995.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-apollo-13",
         "topic": "film",
         "text": "Tom Hanks plays astronaut Jim Lovell in Apollo 13’s North American debut.",
         "url": "https://www.the-numbers.com/movie/Apollo-13",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 30th, 1995."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 30th, 1995.",
+        "accessibility": 6
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 1971,
     "clues": [
       {
-        "event": "event-intel-advertises-its-pioneering-microprocessor-in-elect",
-        "topic": "tech",
-        "text": "Intel advertises its pioneering microprocessor in Electronic News.",
-        "url": "https://www.computerhistory.org/timeline/computers/",
-        "note": "In the museum’s 1971 timeline, the chip appears in a trade publication."
-      },
-      {
-        "event": "emmy-all-in-the-family",
-        "topic": "tv",
-        "text": "CBS lands the comedy series Emmy as All in the Family edges out Arnie.",
-        "url": "https://www.emmys.com/awards/nominees-winners/1971/outstanding-comedy-series",
-        "note": "The Television Academy lists All in the Family as the 1971 winner in the comedy series category alongside the network and fellow nominees."
+        "event": "nba2-milwaukee-bucks-baltimore-bullets",
+        "topic": "sports",
+        "text": "The Milwaukee Bucks sweep the Baltimore Bullets in the NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-0 victory for the Milwaukee Bucks in the season ending in 1971.",
+        "accessibility": 3
       },
       {
         "event": "singles-t-rex-hot-love",
         "topic": "music",
         "text": "“Hot Love” takes T. Rex to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists T Rex at the top of the singles chart on 20 March 1971."
+        "note": "Official Charts lists T Rex at the top of the singles chart on 20 March 1971.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-intel-advertises-its-pioneering-microprocessor-in-elect",
+        "topic": "tech",
+        "text": "Intel advertises its pioneering microprocessor in Electronic News.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1971 timeline, the chip appears in a trade publication.",
+        "accessibility": 5
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1969,
     "clues": [
       {
-        "event": "super-bowl-new-york-jets-baltimore-16",
+        "event": "ucl-ac-milan-1969",
         "topic": "sports",
-        "text": "The Jets beat Baltimore 16–7 in Super Bowl III at Miami’s Orange Bowl.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 16–7 title game at Orange Bowl (Miami) to Jan. 12, 1969."
-      },
-      {
-        "event": "singles-the-rolling-stones-honky-tonk-women",
-        "topic": "music",
-        "text": "“Honky Tonk Women” by The Rolling Stones reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists The Rolling Stones at the top of the singles chart on 23 July 1969."
+        "text": "AC Milan scores four goals against Ajax in a 4–1 European Cup victory.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1968–69 row lists AC Milan as champion over Ajax, score 4–1.",
+        "accessibility": 3
       },
       {
         "event": "oscar-pic-oliver",
         "topic": "film",
         "text": "Oliver! wins the Oscar for Best Picture over Funny Girl.",
         "url": "https://www.oscars.org/oscars/ceremonies/1969",
-        "note": "The Academy names Oliver! in its Best Picture winning entry for the 1969 ceremony, with nominees grouped by category."
+        "note": "The Academy names Oliver! in its Best Picture winning entry for the 1969 ceremony, with nominees grouped by category.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-the-rolling-stones-honky-tonk-women",
+        "topic": "music",
+        "text": "“Honky Tonk Women” by The Rolling Stones reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Rolling Stones at the top of the singles chart on 23 July 1969.",
+        "accessibility": 5
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Warsaw’s historic center.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Historic Centre of Warsaw in 1980 under site number 30."
-      },
-      {
-        "event": "singles-barbra-streisand-woman-in-love",
-        "topic": "music",
-        "text": "October sees “Woman in Love” by Barbra Streisand reach No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Barbra Streisand at the top of the singles chart on 25 October 1980."
+        "note": "UNESCO records the inscription of Historic Centre of Warsaw in 1980 under site number 30.",
+        "accessibility": 1
       },
       {
         "event": "theatrical-stir-crazy",
         "topic": "film",
         "text": "The dark comedy Stir Crazy opens in North American theaters in December.",
         "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
-        "note": "The Numbers gives Dec 12, 1980 as the domestic release date for Stir Crazy."
+        "note": "The Numbers gives Dec 12, 1980 as the domestic release date for Stir Crazy.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-cnn-goes-on-the-air",
+        "topic": "tv",
+        "text": "CNN goes on the air.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on June 1, 1980, in its calendar for that year.",
+        "accessibility": 6
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "sports",
         "text": "The San Antonio Spurs sweep the Cleveland Cavaliers in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-0 victory for the San Antonio Spurs in the season ending in 2007."
+        "note": "The NBA records a 4-0 victory for the San Antonio Spurs in the season ending in 2007.",
+        "accessibility": 4
       },
       {
-        "event": "singles-sugababes-about-you-now",
+        "event": "singles-mika-grace-kelly",
         "topic": "music",
-        "text": "October sees “About You Now” by Sugababes reach No. 1 on the UK singles chart.",
+        "text": "“Grace Kelly” takes Mika to the top of Britain’s singles chart in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Sugababes at the top of the singles chart on 06 October 2007."
+        "note": "Official Charts lists Mika at the top of the singles chart on 27 January 2007.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-spider-man-3",
         "topic": "film",
         "text": "Spider-Man 3 swings into North America with Tobey Maguire as Peter Parker.",
         "url": "https://www.the-numbers.com/movie/Spider-Man-3",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 4th, 2007."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 4th, 2007.",
+        "accessibility": 6
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "world",
         "text": "Ales Bialiatski shares the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2022-10-07 names Ales Bialiatski among its laureates."
-      },
-      {
-        "event": "theatrical-jurassic-world-dominion",
-        "topic": "film",
-        "text": "North American moviegoers get to see Jurassic World: Dominion in June.",
-        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
-        "note": "The Numbers gives Jun 10, 2022 as the domestic release date for Jurassic World: Dominion."
+        "note": "The Nobel Peace record dated 2022-10-07 names Ales Bialiatski among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "singles-lf-system-afraid-to-feel",
         "topic": "music",
         "text": "“Afraid to Feel” by LF System tops the UK singles chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Lf System at the top of the singles chart on 14 July 2022."
+        "note": "Official Charts lists Lf System at the top of the singles chart on 14 July 2022.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-jurassic-world-dominion",
+        "topic": "film",
+        "text": "North American moviegoers get to see Jurassic World: Dominion in June.",
+        "url": "https://www.the-numbers.com/market/2022/top-grossing-movies",
+        "note": "The Numbers gives Jun 10, 2022 as the domestic release date for Jurassic World: Dominion.",
+        "accessibility": 6
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "sports",
         "text": "The San Francisco Warriors manage just one win against Boston in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-1 victory for the Boston Celtics in the season ending in 1964."
+        "note": "The NBA records a 4-1 victory for the Boston Celtics in the season ending in 1964.",
+        "accessibility": 3
       },
       {
-        "event": "singles-cilla-black-youre-my-world",
+        "event": "singles-searchers-needles-and-pins",
         "topic": "music",
-        "text": "“You’re My World” by Cilla Black tops the UK singles chart.",
+        "text": "The Searchers top the UK singles chart with “Needles and Pins”.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Cilla Black at the top of the singles chart on 28 May 1964."
+        "note": "Official Charts lists Searchers at the top of the singles chart on 30 January 1964.",
+        "accessibility": 4
       },
       {
         "event": "event-the-warren-commission-delivers-its-report-to-president",
         "topic": "world",
         "text": "The Warren Commission delivers its report to President Johnson.",
         "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s September 24 entry dates the handover to 1964."
+        "note": "HISTORY’s September 24 entry dates the handover to 1964.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1956,
     "clues": [
       {
+        "event": "nobel-physics-1956",
+        "topic": "science",
+        "text": "The Nobel Prize in Physics honors the transistor effect.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1956-11-01 prize citation for Physics credits the transistor effect.",
+        "accessibility": 2
+      },
+      {
         "event": "nba2-philadelphia-warriors-ft-wayne-pistons",
         "topic": "sports",
         "text": "The Philadelphia Warriors take the NBA Finals over the Fort Wayne Pistons, 4 games to 1.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-1 victory for the Philadelphia Warriors in the season ending in 1956."
-      },
-      {
-        "event": "event-congress-approves-the-federal-aid-highway-act-to-financ",
-        "topic": "tech",
-        "text": "Congress approves the Federal-Aid Highway Act to finance road construction.",
-        "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s June 26 entry dates the congressional vote to 1956."
+        "note": "The NBA records a 4-1 victory for the Philadelphia Warriors in the season ending in 1956.",
+        "accessibility": 3
       },
       {
         "event": "event-elvis-presley-makes-his-movie-debut-in-love-me-tender",
         "topic": "film",
-        "text": "Elvis Presley makes his movie debut in Love Me Tender.",
+        "text": "Elvis Presley makes his movie debut as Clint Reno in Love Me Tender in New York.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s November 15 entry dates the New York premiere to 1956."
+        "note": "HISTORY’s November 15 entry dates the New York premiere to 1956.",
+        "accessibility": 4
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 2010,
     "clues": [
       {
-        "event": "super-bowl-new-orleans-indianapolis-31",
-        "topic": "sports",
-        "text": "New Orleans beats Indianapolis 31–17 at the Super Bowl in Miami.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 31–17 title game at Sun Life Stadium (Miami) to Feb. 7, 2010."
-      },
-      {
         "event": "singles-roll-deep-good-times",
         "topic": "music",
         "text": "“Good Times” by Roll Deep tops the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Roll Deep at the top of the singles chart on 08 May 2010."
+        "note": "Official Charts lists Roll Deep at the top of the singles chart on 08 May 2010.",
+        "accessibility": 3
+      },
+      {
+        "event": "super-bowl-new-orleans-indianapolis-31",
+        "topic": "sports",
+        "text": "New Orleans beats Indianapolis 31–17 at the Super Bowl in Miami.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 31–17 title game at Sun Life Stadium (Miami) to Feb. 7, 2010.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-inception",
         "topic": "film",
         "text": "The thriller Inception opens in North American theaters in July.",
         "url": "https://www.the-numbers.com/market/2010/top-grossing-movies",
-        "note": "The Numbers gives Jul 16, 2010 as the domestic release date for Inception."
+        "note": "The Numbers gives Jul 16, 2010 as the domestic release date for Inception.",
+        "accessibility": 7
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 1983,
     "clues": [
       {
-        "event": "event-apple-introduces-the-lisa-computer-with-a-graphical-int",
-        "topic": "tech",
-        "text": "Apple introduces the Lisa computer with a graphical interface.",
-        "url": "https://www.computerhistory.org/timeline/computers/",
-        "note": "In the museum’s 1983 timeline, the Lisa makes its commercial debut."
-      },
-      {
         "event": "singles-flying-pickets-only-you",
         "topic": "music",
         "text": "“Only You” by The Flying Pickets reaches No. 1 on the UK singles chart in December.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Flying Pickets at the top of the singles chart on 10 December 1983."
+        "note": "Official Charts lists Flying Pickets at the top of the singles chart on 10 December 1983.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "event-apple-introduces-the-lisa-computer-with-a-graphical-int",
+        "topic": "tech",
+        "text": "Apple introduces the Lisa computer with a graphical interface.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1983 timeline, the Lisa makes its commercial debut.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-octopussy",
         "topic": "film",
         "text": "Roger Moore plays James Bond as Octopussy reaches North American cinemas.",
         "url": "https://www.the-numbers.com/movie/Octopussy",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 10th, 1983."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 10th, 1983.",
+        "accessibility": 5
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "heritage",
         "text": "UNESCO names Ecuador’s city of Quito a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of City of Quito in 1978 under site number 2."
+        "note": "UNESCO records the inscription of City of Quito in 1978 under site number 2.",
+        "accessibility": 1
       },
       {
         "event": "emmy-the-rockford-files",
         "topic": "tv",
         "text": "The Rockford Files outdoes Columbo in the Emmy race for best drama series.",
         "url": "https://www.emmys.com/awards/nominees-winners/1978/outstanding-drama-series",
-        "note": "The Television Academy lists The Rockford Files as the 1978 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists The Rockford Files as the 1978 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 3
       },
       {
-        "event": "singles-commodores-three-times-a-lady",
+        "event": "albums-fleetwood-mac-rumours",
         "topic": "music",
-        "text": "“Three Times a Lady” takes Commodores to the top of Britain’s singles chart in August.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Commodores at the top of the singles chart on 19 August 1978."
+        "text": "“Rumours” by Fleetwood Mac reaches No. 1 on the UK albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Fleetwood Mac at the top of the albums chart on 28 January 1978.",
+        "accessibility": 6
       }
     ]
   },
@@ -602,21 +668,24 @@
         "topic": "world",
         "text": "Martti Ahtisaari wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2008-10-10 names Martti Ahtisaari among its laureates."
+        "note": "The Nobel Peace record dated 2008-10-10 names Martti Ahtisaari among its laureates.",
+        "accessibility": 2
       },
       {
-        "event": "singles-katy-perry-i-kissed-a-girl",
+        "event": "singles-ne-yo-closer",
         "topic": "music",
-        "text": "“I Kissed a Girl” by Katy Perry tops the UK singles chart in August.",
+        "text": "July sees “Closer” by Ne-Yo reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Katy Perry at the top of the singles chart on 16 August 2008."
+        "note": "Official Charts lists Ne-Yo at the top of the singles chart on 05 July 2008.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-kung-fu-panda",
         "topic": "film",
         "text": "Kung Fu Panda opens in North American theaters in June.",
         "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Jun 6, 2008 as the domestic release date for Kung Fu Panda."
+        "note": "The Numbers gives Jun 6, 2008 as the domestic release date for Kung Fu Panda.",
+        "accessibility": 6
       }
     ]
   },
@@ -625,25 +694,28 @@
     "year": 1994,
     "clues": [
       {
-        "event": "super-bowl-dallas-buffalo-30",
-        "topic": "sports",
-        "text": "Dallas beats Buffalo 30–13 at the Super Bowl in Atlanta.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 30–13 title game at Georgia Dome (Atlanta) to Jan. 30, 1994."
-      },
-      {
-        "event": "singles-d-ream-things-can-only-get-better",
-        "topic": "music",
-        "text": "D:Ream tops the UK singles chart with Things Can Only Get Better.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists D:Ream at the top of the singles chart on 22 January 1994."
+        "event": "pulitzer-the-shipping-news",
+        "topic": "books",
+        "text": "The Shipping News earns E. Annie Proulx the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Shipping News as its fiction winner for 1994.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-clear-and-present-danger",
         "topic": "film",
         "text": "The action film Clear and Present Danger opens in North American theaters in August.",
         "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
-        "note": "The Numbers gives Aug 3, 1994 as the domestic release date for Clear and Present Danger."
+        "note": "The Numbers gives Aug 3, 1994 as the domestic release date for Clear and Present Danger.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-george-foreman-becomes-boxings-oldest-heavyweight-champ",
+        "topic": "sports",
+        "text": "George Foreman becomes boxing’s oldest heavyweight champion.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on November 5, 1994, in its calendar for that year.",
+        "accessibility": 5
       }
     ]
   },
@@ -652,25 +724,28 @@
     "year": 1946,
     "clues": [
       {
+        "event": "oscar-pic-the-lost-weekend",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to The Lost Weekend.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1946",
+        "note": "The Academy names The Lost Weekend in its Best Picture winning entry for the 1946 ceremony.",
+        "accessibility": 3
+      },
+      {
         "event": "event-bugsy-siegel-opens-the-flamingo-hotel-in-las-vegas",
         "topic": "life",
         "text": "Bugsy Siegel opens the Flamingo Hotel in Las Vegas.",
         "url": "https://www.history.com/a-year-in-history/1946",
-        "note": "HISTORY’s December 26 entry dates the Nevada hotel opening to 1946."
+        "note": "HISTORY’s December 26 entry dates the Nevada hotel opening to 1946.",
+        "accessibility": 4
       },
       {
         "event": "event-the-public-gets-its-first-look-at-the-eniac-computer",
         "topic": "tech",
         "text": "The public gets its first look at the ENIAC computer.",
         "url": "https://www.computerhistory.org/timeline/computers/",
-        "note": "In the museum’s 1946 timeline, the museum dates the public unveiling."
-      },
-      {
-        "event": "oscar-pic-the-lost-weekend",
-        "topic": "film",
-        "text": "The Best Picture Oscar goes to The Lost Weekend.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1946",
-        "note": "The Academy names The Lost Weekend in its Best Picture winning entry for the 1946 ceremony."
+        "note": "In the museum’s 1946 timeline, the museum dates the public unveiling.",
+        "accessibility": 5
       }
     ]
   }

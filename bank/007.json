@@ -4,25 +4,28 @@
     "id": "rb-007-01",
     "clues": [
       {
-        "event": "aol-deal",
-        "topic": "internet",
-        "text": "AOL and Time Warner announce plans to merge.",
-        "url": "https://www.history.com/a-year-in-history/2000",
-        "note": "The Jan 10 entry records the deal announcement."
+        "event": "heritage-696",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Kronborg Castle.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Kronborg Castle in 2000 under site number 696.",
+        "accessibility": 1
       },
       {
-        "event": "venus-wimbledon",
-        "topic": "sports",
-        "text": "Venus Williams wins her first Wimbledon singles title.",
-        "url": "https://www.history.com/a-year-in-history/2000",
-        "note": "The Jul 08 entry records her breakthrough at Wimbledon."
+        "event": "singles-bob-the-builder-can-we-fix-it",
+        "topic": "music",
+        "text": "“Can We Fix It?” takes Bob the Builder to the top of Britain’s singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Bob the Builder at the top of the singles chart on 23 December 2000.",
+        "accessibility": 4
       },
       {
         "event": "majoras-mask",
         "topic": "games",
         "text": "The Legend of Zelda: Majora’s Mask joins the Nintendo 64 lineup.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo lists the title among that year’s additions to its console library."
+        "note": "Nintendo lists the title among that year’s additions to its console library.",
+        "accessibility": 5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "sports",
         "text": "Seattle sets an American League record with its 115th win of the season.",
         "url": "https://www.history.com/a-year-in-history/2001",
-        "note": "The Oct 05 entry records the record-breaking win over Texas."
+        "note": "The Oct 05 entry records the record-breaking win over Texas.",
+        "accessibility": 3
       },
       {
-        "event": "patriot-act",
-        "topic": "world",
-        "text": "George W. Bush signs the Patriot Act.",
-        "url": "https://www.history.com/a-year-in-history/2001",
-        "note": "The Oct 26 entry records the signing."
+        "event": "theatrical-dr-dolittle-2",
+        "topic": "film",
+        "text": "Fox opens Dr. Dolittle 2 in North American cinemas on June 22.",
+        "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
+        "note": "The Numbers gives Jun 22, 2001 as the domestic release date for Dr. Dolittle 2.",
+        "accessibility": 4
       },
       {
         "event": "gamecube",
         "topic": "games",
         "text": "Nintendo launches the GameCube in Japan and then in the US.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo dates the two launches to September and November."
+        "note": "Nintendo dates the two launches to September and November.",
+        "accessibility": 7
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "sports",
         "text": "The Lakers sweep the New Jersey Nets in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The league records a four-game Los Angeles win in the season ending that year."
+        "note": "The league records a four-game Los Angeles win in the season ending that year.",
+        "accessibility": 4
       },
       {
         "event": "milosevic",
         "topic": "world",
         "text": "Former Yugoslav president Slobodan Milošević goes on trial for war crimes.",
         "url": "https://www.history.com/a-year-in-history/2002",
-        "note": "The Feb 12 entry records the trial opening."
+        "note": "The Feb 12 entry records the trial opening.",
+        "accessibility": 5
       },
       {
         "event": "spider-man",
         "topic": "film",
         "text": "Sam Raimi’s Spider-Man earns over $100 million in its opening weekend.",
         "url": "https://www.history.com/a-year-in-history/2002",
-        "note": "The May 05 entry records the May box office milestone."
+        "note": "The May 05 entry records the May box office milestone.",
+        "accessibility": 7
       }
     ]
   },
@@ -85,25 +94,28 @@
     "id": "rb-007-04",
     "clues": [
       {
-        "event": "lawrence",
-        "topic": "world",
-        "text": "The US Supreme Court strikes down a Texas sodomy law in Lawrence v. Texas.",
-        "url": "https://www.history.com/a-year-in-history/2003",
-        "note": "The Jun 26 entry records the court ruling."
-      },
-      {
-        "event": "sars",
-        "topic": "science",
-        "text": "The World Health Organization declares SARS contained worldwide.",
-        "url": "https://www.history.com/a-year-in-history/2003",
-        "note": "The Jul 05 entry records the containment announcement."
+        "event": "event-apple-releases-the-power-mac-g5",
+        "topic": "tech",
+        "text": "Apple releases the Power Mac G5.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2003 timeline, the computer timeline dates the G5 launch.",
+        "accessibility": 4
       },
       {
         "event": "advance-sp",
         "topic": "games",
         "text": "Nintendo releases the Game Boy Advance SP.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo lists the handheld in its March releases."
+        "note": "Nintendo lists the handheld in its March releases.",
+        "accessibility": 5
+      },
+      {
+        "event": "sars",
+        "topic": "science",
+        "text": "The World Health Organization declares SARS contained worldwide.",
+        "url": "https://www.history.com/a-year-in-history/2003",
+        "note": "The Jul 05 entry records the containment announcement.",
+        "accessibility": 7
       }
     ]
   },
@@ -112,25 +124,28 @@
     "id": "rb-007-05",
     "clues": [
       {
-        "event": "madrid",
-        "topic": "world",
-        "text": "Bombs strike commuter trains in Madrid.",
+        "event": "jackson-halftime",
+        "topic": "music",
+        "text": "Janet Jackson and Justin Timberlake’s Super Bowl duet ends in a wardrobe malfunction.",
         "url": "https://www.history.com/a-year-in-history/2004",
-        "note": "The Mar 11 entry records the train attacks."
+        "note": "The Feb 01 entry records the halftime incident.",
+        "accessibility": 4
       },
       {
         "event": "ds",
         "topic": "games",
         "text": "Nintendo rolls out the dual-screen Nintendo DS in Japan and the US.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo records both launches near year’s end."
+        "note": "Nintendo records both launches near year’s end.",
+        "accessibility": 6
       },
       {
-        "event": "jackson-halftime",
-        "topic": "music",
-        "text": "Janet Jackson and Justin Timberlake’s Super Bowl duet ends in a wardrobe malfunction.",
+        "event": "madrid",
+        "topic": "world",
+        "text": "Bombs strike commuter trains in Madrid.",
         "url": "https://www.history.com/a-year-in-history/2004",
-        "note": "The Feb 01 entry records the halftime incident."
+        "note": "The Mar 11 entry records the train attacks.",
+        "accessibility": 7
       }
     ]
   },
@@ -139,25 +154,28 @@
     "id": "rb-007-06",
     "clues": [
       {
-        "event": "felt",
-        "topic": "world",
-        "text": "Mark Felt’s family identifies him as the Watergate source Deep Throat.",
-        "url": "https://www.history.com/a-year-in-history/2005",
-        "note": "The May 31 entry records the family disclosure."
+        "event": "singles-oasis-the-importance-of-being-idle",
+        "topic": "music",
+        "text": "September sees “The Importance of Being Idle” by Oasis reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Oasis at the top of the singles chart on 03 September 2005.",
+        "accessibility": 4
       },
       {
         "event": "foxx-ray",
         "topic": "film",
         "text": "Jamie Foxx earns the Best Actor Oscar for Ray.",
         "url": "https://www.oscars.org/oscars/ceremonies/2005",
-        "note": "The Academy names Foxx as the leading actor winner at this ceremony."
+        "note": "The Academy names Foxx as the leading actor winner at this ceremony.",
+        "accessibility": 5
       },
       {
         "event": "london-bombings",
         "topic": "life",
         "text": "Bombers strike London’s transit system during the July 7 morning rush.",
         "url": "https://www.history.com/a-year-in-history/2005",
-        "note": "The Jul 07 entry records the transit attacks."
+        "note": "The Jul 07 entry records the transit attacks.",
+        "accessibility": 8
       }
     ]
   },
@@ -166,25 +184,28 @@
     "id": "rb-007-07",
     "clues": [
       {
-        "event": "frey",
-        "topic": "tv",
-        "text": "Oprah confronts James Frey on air about fabrications in A Million Little Pieces.",
-        "url": "https://www.history.com/a-year-in-history/2006",
-        "note": "The Jan 26 entry records the live interview."
-      },
-      {
         "event": "manley",
         "topic": "sports",
         "text": "Effa Manley becomes the first woman elected to the Baseball Hall of Fame.",
         "url": "https://www.history.com/a-year-in-history/2006",
-        "note": "The Feb 27 entry records her election."
+        "note": "The Feb 27 entry records her election.",
+        "accessibility": 3
       },
       {
-        "event": "wii",
-        "topic": "games",
-        "text": "Nintendo launches the Wii with its new control system.",
-        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo places the console launch at the end of the year."
+        "event": "theatrical-over-the-hedge",
+        "topic": "film",
+        "text": "Over the Hedge arrives in North American cinemas in May.",
+        "url": "https://www.the-numbers.com/market/2006/top-grossing-movies",
+        "note": "The Numbers gives May 19, 2006 as the domestic release date for Over the Hedge.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-take-that-patience",
+        "topic": "music",
+        "text": "“Patience” by Take That tops the UK singles chart in December.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Take That at the top of the singles chart on 02 December 2006.",
+        "accessibility": 5
       }
     ]
   },
@@ -193,25 +214,28 @@
     "id": "rb-007-08",
     "clues": [
       {
-        "event": "simpsons",
-        "topic": "tv",
-        "text": "The Simpsons airs its 400th episode.",
-        "url": "https://www.history.com/a-year-in-history/2007",
-        "note": "The May 20 entry records the broadcast milestone."
-      },
-      {
         "event": "gore-nobel",
         "topic": "science",
         "text": "Al Gore shares the Nobel Peace Prize with the UN climate panel.",
         "url": "https://www.history.com/a-year-in-history/2007",
-        "note": "The Oct 12 entry records the joint award."
+        "note": "The Oct 12 entry records the joint award.",
+        "accessibility": 4
       },
       {
         "event": "departed",
         "topic": "film",
         "text": "The Departed takes Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/2007",
-        "note": "The Academy lists the film as the ceremony’s Best Picture winner."
+        "note": "The Academy lists the film as the ceremony’s Best Picture winner.",
+        "accessibility": 5
+      },
+      {
+        "event": "simpsons",
+        "topic": "tv",
+        "text": "The Simpsons airs its 400th episode.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The May 20 entry records the broadcast milestone.",
+        "accessibility": 7
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "sports",
         "text": "The original Yankee Stadium hosts its last baseball game.",
         "url": "https://www.history.com/a-year-in-history/2008",
-        "note": "The Sep 21 entry records the final game at the old park."
-      },
-      {
-        "event": "writers",
-        "topic": "tv",
-        "text": "Hollywood writers end a 100-day strike.",
-        "url": "https://www.history.com/a-year-in-history/2008",
-        "note": "The Feb 12 entry records the end of the work stoppage."
+        "note": "The Sep 21 entry records the final game at the old park.",
+        "accessibility": 3
       },
       {
         "event": "wii-fit",
         "topic": "games",
         "text": "Wii Fit brings Nintendo’s Balance Board to Europe.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo places the European rollout in April."
+        "note": "Nintendo places the European rollout in April.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-step-brothers",
+        "topic": "film",
+        "text": "Sony releases Step Brothers to North American comedy fans in late July.",
+        "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 2008 as the domestic release date for Step Brothers.",
+        "accessibility": 5
       }
     ]
   },
@@ -247,25 +274,28 @@
     "id": "rb-007-10",
     "clues": [
       {
-        "event": "maersk",
-        "topic": "world",
-        "text": "Somali pirates seize the Maersk Alabama.",
-        "url": "https://www.history.com/a-year-in-history/2009",
-        "note": "The Apr 08 entry records the cargo ship hijacking."
+        "event": "usmen-juan-martin-del-potro-roger-federer",
+        "topic": "sports",
+        "text": "Juan Martín del Potro beats Roger Federer in the men’s singles final at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2009 results list Juan Martín del Potro as singles champion and Roger Federer as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "toyota-hybrid",
         "topic": "business",
         "text": "Toyota announces it has sold more than a million hybrids in the US.",
         "url": "https://www.history.com/a-year-in-history/2009",
-        "note": "The Mar 11 entry records the company’s sales announcement."
+        "note": "The Mar 11 entry records the company’s sales announcement.",
+        "accessibility": 5
       },
       {
-        "event": "slumdog",
+        "event": "avatar",
         "topic": "film",
-        "text": "Slumdog Millionaire wins the Oscar for Best Picture.",
-        "url": "https://www.oscars.org/oscars/ceremonies/2009",
-        "note": "The Academy lists the film under the top award for this ceremony."
+        "text": "US moviegoers meet the Na’vi in James Cameron’s Avatar.",
+        "url": "https://www.20thcenturystudios.com/movies/avatar",
+        "note": "The studio lists the December 18 release of Cameron’s film.",
+        "accessibility": 8
       }
     ]
   },
@@ -274,25 +304,28 @@
     "id": "rb-007-11",
     "clues": [
       {
+        "event": "albums-kings-of-leon-come-around-sundown",
+        "topic": "music",
+        "text": "October sees “Come Around Sundown” by Kings of Leon reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Kings of Leon at the top of the albums chart on 30 October 2010.",
+        "accessibility": 4
+      },
+      {
         "event": "galaxy-two",
         "topic": "games",
         "text": "Nintendo brings Super Mario Galaxy 2 to the Wii.",
         "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo dates the sequel to its summer lineup."
-      },
-      {
-        "event": "deepwater",
-        "topic": "world",
-        "text": "An explosion on the Deepwater Horizon rig starts a massive Gulf oil spill.",
-        "url": "https://www.history.com/a-year-in-history/2010",
-        "note": "The Apr 20 entry records the start of the spill."
+        "note": "Nintendo dates the sequel to its summer lineup.",
+        "accessibility": 5
       },
       {
         "event": "miners",
         "topic": "life",
         "text": "Rescuers bring the last of 33 Chilean miners to safety after 69 days underground.",
         "url": "https://www.history.com/a-year-in-history/2010",
-        "note": "The Oct 13 entry records the final rescue."
+        "note": "The Oct 13 entry records the final rescue.",
+        "accessibility": 7
       }
     ]
   },
@@ -301,25 +334,28 @@
     "id": "rb-007-12",
     "clues": [
       {
-        "event": "three-ds",
-        "topic": "games",
-        "text": "Nintendo releases the 3DS with glasses-free 3D graphics.",
-        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo dates the handheld’s debut to early in the year."
-      },
-      {
         "event": "last-shuttle",
         "topic": "science",
         "text": "NASA wraps up its final space shuttle mission.",
         "url": "https://www.history.com/a-year-in-history/2011",
-        "note": "The Jul 21 entry records the program’s final mission ending."
+        "note": "The Jul 21 entry records the program’s final mission ending.",
+        "accessibility": 5
+      },
+      {
+        "event": "three-ds",
+        "topic": "games",
+        "text": "Nintendo releases the 3DS with glasses-free 3D graphics.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo dates the handheld’s debut to early in the year.",
+        "accessibility": 6
       },
       {
         "event": "william-kate",
         "topic": "world",
         "text": "Prince William marries Kate Middleton.",
         "url": "https://www.history.com/a-year-in-history/2011",
-        "note": "The Apr 29 entry records the royal wedding."
+        "note": "The Apr 29 entry records the royal wedding.",
+        "accessibility": 7
       }
     ]
   },
@@ -328,25 +364,28 @@
     "id": "rb-007-13",
     "clues": [
       {
+        "event": "nobel-shinya-yamanaka-physiology-or-medicine-2012",
+        "topic": "science",
+        "text": "Shinya Yamanaka shares the Nobel Prize in Physiology or Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physiology or Medicine record dated 2012-10-08 names Shinya Yamanaka among its laureates.",
+        "accessibility": 3
+      },
+      {
         "event": "wallenda-falls",
         "topic": "life",
         "text": "Nik Wallenda crosses Niagara Falls on a tightrope.",
         "url": "https://www.history.com/a-year-in-history/2012",
-        "note": "The Jun 15 entry records the aerialist’s crossing."
-      },
-      {
-        "event": "wii-u",
-        "topic": "games",
-        "text": "Nintendo launches the Wii U, its first high-definition home console.",
-        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
-        "note": "Nintendo dates the new system’s launch to November."
+        "note": "The Jun 15 entry records the aerialist’s crossing.",
+        "accessibility": 4
       },
       {
         "event": "sandy",
         "topic": "world",
         "text": "Superstorm Sandy hits the New Jersey coast.",
         "url": "https://www.history.com/a-year-in-history/2012",
-        "note": "The Oct 29 entry records the storm’s landfall."
+        "note": "The Oct 29 entry records the storm’s landfall.",
+        "accessibility": 7
       }
     ]
   },
@@ -355,25 +394,28 @@
     "id": "rb-007-14",
     "clues": [
       {
-        "event": "house-cards",
-        "topic": "internet",
-        "text": "Netflix starts streaming House of Cards.",
-        "url": "https://www.history.com/a-year-in-history/2013",
-        "note": "The Feb 01 entry records the February launch."
+        "event": "albums-disclosure-settle",
+        "topic": "music",
+        "text": "“Settle” by Disclosure tops the UK albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Disclosure at the top of the albums chart on 15 June 2013.",
+        "accessibility": 4
       },
       {
-        "event": "snowden",
-        "topic": "tech",
-        "text": "Edward Snowden’s disclosures expose mass surveillance in the US.",
-        "url": "https://www.history.com/a-year-in-history/2013",
-        "note": "The Jun 05 entry records the public revelations."
+        "event": "oscar-actress-silver-linings-playbook",
+        "topic": "film",
+        "text": "Jennifer Lawrence wins the Best Actress Oscar for Silver Linings Playbook.",
+        "url": "https://www.oscars.org/oscars/ceremonies/2013",
+        "note": "The Academy names Silver Linings Playbook in its Best Actress winning entry for the 2013 ceremony.",
+        "accessibility": 5
       },
       {
         "event": "benedict",
         "topic": "world",
         "text": "Pope Benedict XVI steps down.",
         "url": "https://www.history.com/a-year-in-history/2013",
-        "note": "The Feb 28 entry records the date he leaves office."
+        "note": "The Feb 28 entry records the date he leaves office.",
+        "accessibility": 6
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "world",
         "text": "Felipe VI becomes king of Spain after his father abdicates.",
         "url": "https://www.history.com/a-year-in-history/2014",
-        "note": "The Jun 19 entry records the change of monarch."
+        "note": "The Jun 19 entry records the change of monarch.",
+        "accessibility": 4
       },
       {
         "event": "mcconaughey",
         "topic": "film",
         "text": "Matthew McConaughey takes home an Oscar for Dallas Buyers Club.",
         "url": "https://www.oscars.org/oscars/ceremonies/2014",
-        "note": "The Academy identifies him as the leading actor winner."
+        "note": "The Academy identifies him as the leading actor winner.",
+        "accessibility": 5
       },
       {
         "event": "mh370",
         "topic": "life",
         "text": "Malaysia Airlines Flight 370 vanishes with over 200 people aboard.",
         "url": "https://www.history.com/a-year-in-history/2014",
-        "note": "The Mar 08 entry records the flight’s disappearance."
+        "note": "The Mar 08 entry records the flight’s disappearance.",
+        "accessibility": 7
       }
     ]
   },
@@ -409,25 +454,28 @@
     "id": "rb-007-16",
     "clues": [
       {
-        "event": "one-child",
-        "topic": "world",
-        "text": "China announces plans to end its one-child policy.",
-        "url": "https://www.history.com/a-year-in-history/2015",
-        "note": "The Oct 29 entry records the policy announcement."
+        "event": "steam-ori-and-the-blind-forest",
+        "topic": "games",
+        "text": "Ori and the Blind Forest launches on Steam in March.",
+        "url": "https://store.steampowered.com/app/261570/",
+        "note": "The Steam store lists Mar 11, 2015 as the release date for Ori and the Blind Forest on this platform.",
+        "accessibility": 4
       },
       {
         "event": "redmayne",
         "topic": "film",
         "text": "Eddie Redmayne wins Best Actor at the Oscars for The Theory of Everything.",
         "url": "https://www.oscars.org/oscars/ceremonies/2015",
-        "note": "The Academy records the leading actor award for this performance."
+        "note": "The Academy records the leading actor award for this performance.",
+        "accessibility": 5
       },
       {
-        "event": "ireland",
-        "topic": "life",
-        "text": "Irish voters approve same-sex marriage in a referendum.",
-        "url": "https://www.history.com/a-year-in-history/2015",
-        "note": "The May 23 entry records the referendum result."
+        "event": "singles-ellie-goulding-love-me-like-you-do",
+        "topic": "music",
+        "text": "February sees “Love Me Like You Do” by Ellie Goulding reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ellie Goulding at the top of the singles chart on 14 February 2015.",
+        "accessibility": 6
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "life",
         "text": "The Catholic Church declares Mother Teresa a saint.",
         "url": "https://www.history.com/a-year-in-history/2016",
-        "note": "The Sep 04 entry records her canonization."
+        "note": "The Sep 04 entry records her canonization.",
+        "accessibility": 4
       },
       {
-        "event": "paris-agreement",
-        "topic": "world",
-        "text": "The Paris climate agreement enters into force.",
-        "url": "https://www.history.com/a-year-in-history/2016",
-        "note": "The Nov 04 entry records the effective date."
+        "event": "singles-little-mix-shout-out-to-my-ex",
+        "topic": "music",
+        "text": "“Shout Out to My Ex” by Little Mix climbs to the top of Britain’s singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Little Mix at the top of the singles chart on 27 October 2016.",
+        "accessibility": 5
       },
       {
         "event": "dicaprio",
         "topic": "film",
         "text": "Leonardo DiCaprio wins the Best Actor Oscar for The Revenant.",
         "url": "https://www.oscars.org/oscars/ceremonies/2016",
-        "note": "The ceremony results name DiCaprio as the leading actor winner."
+        "note": "The ceremony results name DiCaprio as the leading actor winner.",
+        "accessibility": 7
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "sports",
         "text": "Golden State beats Cleveland in five games in the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a four-to-one Warriors victory for the season ending that year."
+        "note": "The NBA records a four-to-one Warriors victory for the season ending that year.",
+        "accessibility": 4
       },
       {
-        "event": "grenfell",
-        "topic": "world",
-        "text": "Fire engulfs London’s Grenfell Tower, killing 72 people.",
-        "url": "https://www.history.com/a-year-in-history/2017",
-        "note": "The Jun 14 entry records the tower fire."
+        "event": "steam-cuphead",
+        "topic": "games",
+        "text": "Cuphead arrives on Steam in September.",
+        "url": "https://store.steampowered.com/app/268910/",
+        "note": "The Steam store lists Sep 29, 2017 as the release date for Cuphead on this platform.",
+        "accessibility": 5
       },
       {
         "event": "moonlight",
         "topic": "film",
         "text": "Moonlight wins Best Picture at the Academy Awards.",
         "url": "https://www.oscars.org/oscars/ceremonies/2017",
-        "note": "The Academy records Moonlight as the ceremony’s winning picture."
+        "note": "The Academy records Moonlight as the ceremony’s winning picture.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "id": "rb-007-19",
     "clues": [
       {
+        "event": "steam-rimworld",
+        "topic": "games",
+        "text": "RimWorld launches in full on October 17 on Steam.",
+        "url": "https://store.steampowered.com/app/294100/",
+        "note": "The Steam store lists Oct 17, 2018 as the release date for RimWorld on this platform.",
+        "accessibility": 3
+      },
+      {
         "event": "lamar",
         "topic": "music",
         "text": "Kendrick Lamar wins the Pulitzer Prize for Music for DAMN.",
         "url": "https://www.history.com/a-year-in-history/2018",
-        "note": "The Apr 16 entry records the prize announcement."
-      },
-      {
-        "event": "thai-cave",
-        "topic": "life",
-        "text": "Rescuers bring the last members of a Thai soccer team out of a flooded cave.",
-        "url": "https://www.history.com/a-year-in-history/2018",
-        "note": "The Jul 10 entry records the final rescues."
+        "note": "The Apr 16 entry records the prize announcement.",
+        "accessibility": 5
       },
       {
         "event": "harry-meghan",
         "topic": "world",
         "text": "Prince Harry marries Meghan Markle.",
         "url": "https://www.history.com/a-year-in-history/2018",
-        "note": "The May 19 entry records the wedding."
+        "note": "The May 19 entry records the wedding.",
+        "accessibility": 8
       }
     ]
   },
@@ -517,25 +574,28 @@
     "id": "rb-007-20",
     "clues": [
       {
-        "event": "akihito",
-        "topic": "world",
-        "text": "Japan’s Emperor Akihito gives up the throne.",
-        "url": "https://www.history.com/a-year-in-history/2019",
-        "note": "The Apr 30 entry records his abdication."
-      },
-      {
         "event": "us-fourth",
         "topic": "sports",
         "text": "The US wins its fourth Women’s World Cup in soccer.",
         "url": "https://www.history.com/a-year-in-history/2019",
-        "note": "The Jul 07 entry records the record title."
+        "note": "The Jul 07 entry records the record title.",
+        "accessibility": 4
+      },
+      {
+        "event": "akihito",
+        "topic": "world",
+        "text": "Japan’s Emperor Akihito gives up the throne.",
+        "url": "https://www.history.com/a-year-in-history/2019",
+        "note": "The Apr 30 entry records his abdication.",
+        "accessibility": 5
       },
       {
         "event": "thunberg",
         "topic": "life",
         "text": "Time names teenage climate activist Greta Thunberg Person of the Year.",
         "url": "https://www.history.com/a-year-in-history/2019",
-        "note": "The Dec 11 entry records the magazine’s selection."
+        "note": "The Dec 11 entry records the magazine’s selection.",
+        "accessibility": 6
       }
     ]
   }

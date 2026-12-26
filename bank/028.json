@@ -4,25 +4,28 @@
     "year": 1835,
     "clues": [
       {
-        "event": "event-the-united-states-pays-off-its-national-debt",
-        "topic": "business",
-        "text": "The United States pays off its national debt.",
-        "url": "https://www.history.com/a-year-in-history/1835",
-        "note": "HISTORY’s January 1 entry dates the zero balance to 1835."
-      },
-      {
         "event": "event-the-new-york-sun-prints-the-great-moon-hoax",
         "topic": "science",
         "text": "The New York Sun prints the Great Moon Hoax.",
         "url": "https://www.history.com/a-year-in-history/1835",
-        "note": "HISTORY’s August 25 entry dates the newspaper hoax to 1835."
+        "note": "HISTORY’s August 25 entry dates the newspaper hoax to 1835.",
+        "accessibility": 2
+      },
+      {
+        "event": "event-the-united-states-pays-off-its-national-debt",
+        "topic": "business",
+        "text": "The United States pays off its national debt.",
+        "url": "https://www.history.com/a-year-in-history/1835",
+        "note": "HISTORY’s January 1 entry dates the zero balance to 1835.",
+        "accessibility": 2.5
       },
       {
         "event": "event-mark-twain-is-born",
         "topic": "books",
-        "text": "Mark Twain is born.",
+        "text": "Samuel Clemens, the future Mark Twain, is born in Florida, Missouri.",
         "url": "https://www.history.com/a-year-in-history/1835",
-        "note": "HISTORY’s November 30 entry dates Twain’s birth to 1835."
+        "note": "HISTORY’s November 30 entry dates Twain’s birth to 1835.",
+        "accessibility": 3
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "exploration",
         "text": "Herman Melville sets sail for the South Seas.",
         "url": "https://www.history.com/a-year-in-history/1841",
-        "note": "HISTORY’s January 3 entry dates Melville’s departure to 1841."
+        "note": "HISTORY’s January 3 entry dates Melville’s departure to 1841.",
+        "accessibility": 2
       },
       {
         "event": "event-john-quincy-adams-argues-the-amistad-case",
         "topic": "world",
         "text": "John Quincy Adams argues the Amistad case.",
         "url": "https://www.history.com/a-year-in-history/1841",
-        "note": "HISTORY’s February 24 entry dates the start of Adams’s argument to 1841."
+        "note": "HISTORY’s February 24 entry dates the start of Adams’s argument to 1841.",
+        "accessibility": 3
       },
       {
         "event": "event-john-tyler-takes-the-us-presidential-oath",
         "topic": "world",
-        "text": "John Tyler takes the US presidential oath.",
+        "text": "John Tyler takes the US presidential oath after Harrison dies a month into office.",
         "url": "https://www.history.com/a-year-in-history/1841",
-        "note": "HISTORY’s April 6 entry dates Tyler’s inauguration to 1841."
+        "note": "HISTORY’s April 6 entry dates Tyler’s inauguration to 1841.",
+        "accessibility": 5
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "life",
         "text": "Japanese fisherman Manjiro reaches the US aboard a whaling ship.",
         "url": "https://www.history.com/a-year-in-history/1843",
-        "note": "HISTORY’s May 7 entry dates Manjiro’s arrival to 1843."
+        "note": "HISTORY’s May 7 entry dates Manjiro’s arrival to 1843.",
+        "accessibility": 2
       },
       {
         "event": "event-roughly-a-thousand-settlers-set-out-on-the-oregon-trail",
         "topic": "exploration",
         "text": "Roughly a thousand settlers set out on the Oregon Trail.",
         "url": "https://www.history.com/a-year-in-history/1843",
-        "note": "HISTORY’s May 22 entry dates the mass migration to 1843."
+        "note": "HISTORY’s May 22 entry dates the mass migration to 1843.",
+        "accessibility": 4
       },
       {
         "event": "event-charles-dickens-publishes-a-christmas-carol",
         "topic": "books",
         "text": "Charles Dickens publishes A Christmas Carol.",
         "url": "https://www.history.com/a-year-in-history/1843",
-        "note": "HISTORY’s December 19 entry dates the book’s publication to 1843."
+        "note": "HISTORY’s December 19 entry dates the book’s publication to 1843.",
+        "accessibility": 5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "books",
         "text": "Elizabeth Barrett elopes with fellow poet Robert Browning.",
         "url": "https://www.history.com/a-year-in-history/1846",
-        "note": "HISTORY’s September 12 entry dates the poets’ marriage to 1846."
-      },
-      {
-        "event": "event-the-donner-party-sends-for-food-from-california",
-        "topic": "exploration",
-        "text": "The Donner Party sends for food from California.",
-        "url": "https://www.history.com/a-year-in-history/1846",
-        "note": "HISTORY’s September 10 entry dates the appeal for provisions to 1846."
+        "note": "HISTORY’s September 12 entry dates the poets’ marriage to 1846.",
+        "accessibility": 2.5
       },
       {
         "event": "event-the-smithsonian-institution-comes-into-being",
         "topic": "art",
         "text": "The Smithsonian Institution comes into being.",
         "url": "https://www.history.com/a-year-in-history/1846",
-        "note": "HISTORY’s August 10 entry dates the institution’s creation to 1846."
+        "note": "HISTORY’s August 10 entry dates the institution’s creation to 1846.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-the-donner-party-sends-for-food-from-california",
+        "topic": "exploration",
+        "text": "The Donner Party sends for food from California.",
+        "url": "https://www.history.com/a-year-in-history/1846",
+        "note": "HISTORY’s September 10 entry dates the appeal for provisions to 1846.",
+        "accessibility": 5
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "business",
         "text": "Samuel Colt lands a US government contract for revolvers.",
         "url": "https://www.history.com/a-year-in-history/1847",
-        "note": "HISTORY’s January 4 entry dates the revolver contract to 1847."
+        "note": "HISTORY’s January 4 entry dates the revolver contract to 1847.",
+        "accessibility": 2
       },
       {
         "event": "event-henry-david-thoreau-leaves-walden-pond-to-live-with-the",
         "topic": "life",
         "text": "Henry David Thoreau leaves Walden Pond to live with the Emersons.",
         "url": "https://www.history.com/a-year-in-history/1847",
-        "note": "HISTORY’s September 6 entry dates Thoreau’s move to 1847."
+        "note": "HISTORY’s September 6 entry dates Thoreau’s move to 1847.",
+        "accessibility": 4
       },
       {
         "event": "event-charlotte-brontes-jane-eyre-comes-out-in-london",
         "topic": "books",
         "text": "Charlotte Brontë’s Jane Eyre comes out in London.",
         "url": "https://www.history.com/a-year-in-history/1847",
-        "note": "HISTORY’s October 19 entry dates the London publication to 1847."
+        "note": "HISTORY’s October 19 entry dates the London publication to 1847.",
+        "accessibility": 5
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "tech",
         "text": "Walter Hunt patents the safety pin.",
         "url": "https://www.history.com/a-year-in-history/1849",
-        "note": "HISTORY’s April 10 entry dates the patent to 1849."
-      },
-      {
-        "event": "event-elizabeth-blackwell-earns-her-medical-degree-in-the-us",
-        "topic": "science",
-        "text": "Elizabeth Blackwell earns her medical degree in the US.",
-        "url": "https://www.history.com/a-year-in-history/1849",
-        "note": "HISTORY’s January 23 entry dates the medical degree to 1849."
+        "note": "HISTORY’s April 10 entry dates the patent to 1849.",
+        "accessibility": 2.5
       },
       {
         "event": "event-a-delirious-edgar-allan-poe-turns-up-in-baltimore",
         "topic": "books",
         "text": "A delirious Edgar Allan Poe turns up in Baltimore.",
         "url": "https://www.history.com/a-year-in-history/1849",
-        "note": "HISTORY’s October 3 entry dates the discovery of Poe to 1849."
+        "note": "HISTORY’s October 3 entry dates the discovery of Poe to 1849.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-elizabeth-blackwell-earns-her-medical-degree-in-the-us",
+        "topic": "science",
+        "text": "Elizabeth Blackwell becomes the first woman to earn a medical degree in the US.",
+        "url": "https://www.history.com/a-year-in-history/1849",
+        "note": "HISTORY’s January 23 entry dates the medical degree to 1849.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "music",
         "text": "P. T. Barnum brings singer Jenny Lind to New York.",
         "url": "https://www.history.com/a-year-in-history/1850",
-        "note": "HISTORY’s September 1 entry dates the singer’s arrival to 1850."
+        "note": "HISTORY’s September 1 entry dates the singer’s arrival to 1850.",
+        "accessibility": 2
       },
       {
         "event": "event-millard-fillmore-takes-the-oath-as-us-president",
         "topic": "world",
         "text": "Millard Fillmore takes the oath as US president.",
         "url": "https://www.history.com/a-year-in-history/1850",
-        "note": "HISTORY’s July 10 entry dates Fillmore’s inauguration to 1850."
+        "note": "HISTORY’s July 10 entry dates Fillmore’s inauguration to 1850.",
+        "accessibility": 3.5
       },
       {
         "event": "event-california-joins-the-union-as-the-31st-state",
         "topic": "world",
-        "text": "California joins the Union as the 31st state.",
+        "text": "California becomes the 31st state without first being an organized US territory.",
         "url": "https://www.history.com/a-year-in-history/1850",
-        "note": "HISTORY’s September 9 entry dates California’s admission to 1850."
+        "note": "HISTORY’s September 9 entry dates California’s admission to 1850.",
+        "accessibility": 4
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "sports",
         "text": "The schooner America wins a race around the Isle of Wight.",
         "url": "https://www.history.com/a-year-in-history/1851",
-        "note": "HISTORY’s August 22 entry dates the race to 1851."
+        "note": "HISTORY’s August 22 entry dates the race to 1851.",
+        "accessibility": 3.5
       },
       {
         "event": "event-london-opens-the-great-exhibition",
         "topic": "art",
         "text": "London opens the Great Exhibition.",
         "url": "https://www.history.com/a-year-in-history/1851",
-        "note": "HISTORY’s May 1 entry dates the exhibition opening to 1851."
+        "note": "HISTORY’s May 1 entry dates the exhibition opening to 1851.",
+        "accessibility": 4
       },
       {
         "event": "event-herman-melvilles-moby-dick-reaches-us-readers",
         "topic": "books",
         "text": "Herman Melville’s Moby-Dick reaches US readers.",
         "url": "https://www.history.com/a-year-in-history/1851",
-        "note": "HISTORY’s November 14 entry dates the US publication to 1851."
+        "note": "HISTORY’s November 14 entry dates the US publication to 1851.",
+        "accessibility": 5
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "life",
         "text": "The school that becomes Lincoln University receives its charter.",
         "url": "https://www.history.com/a-year-in-history/1854",
-        "note": "HISTORY’s April 29 entry dates the school’s charter to 1854."
+        "note": "HISTORY’s April 29 entry dates the school’s charter to 1854.",
+        "accessibility": 2
       },
       {
         "event": "event-oscar-wilde-is-born-in-dublin",
         "topic": "books",
         "text": "Oscar Wilde is born in Dublin.",
         "url": "https://www.history.com/a-year-in-history/1854",
-        "note": "HISTORY’s October 16 entry dates Wilde’s birth to 1854."
+        "note": "HISTORY’s October 16 entry dates Wilde’s birth to 1854.",
+        "accessibility": 3
       },
       {
         "event": "event-henry-david-thoreau-publishes-walden",
         "topic": "books",
         "text": "Henry David Thoreau publishes Walden.",
         "url": "https://www.history.com/a-year-in-history/1854",
-        "note": "HISTORY’s August 9 entry dates the book’s publication to 1854."
+        "note": "HISTORY’s August 9 entry dates the book’s publication to 1854.",
+        "accessibility": 5
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "business",
         "text": "The Overland Mail Company sends out its first stagecoaches.",
         "url": "https://www.history.com/a-year-in-history/1858",
-        "note": "HISTORY’s September 15 entry dates the dispatch to 1858."
+        "note": "HISTORY’s September 15 entry dates the dispatch to 1858.",
+        "accessibility": 2.5
       },
       {
         "event": "event-minnesota-joins-the-united-states",
         "topic": "world",
         "text": "Minnesota joins the United States.",
         "url": "https://www.history.com/a-year-in-history/1858",
-        "note": "HISTORY’s May 11 entry dates Minnesota’s admission to 1858."
+        "note": "HISTORY’s May 11 entry dates Minnesota’s admission to 1858.",
+        "accessibility": 3
       },
       {
         "event": "event-abraham-lincoln-delivers-his-house-divided-speech",
         "topic": "world",
         "text": "Abraham Lincoln delivers his House Divided speech.",
         "url": "https://www.history.com/a-year-in-history/1858",
-        "note": "HISTORY’s June 16 entry dates Lincoln’s speech to 1858."
+        "note": "HISTORY’s June 16 entry dates Lincoln’s speech to 1858.",
+        "accessibility": 6
       }
     ]
   },
@@ -274,25 +304,28 @@
     "year": 1860,
     "clues": [
       {
-        "event": "event-mathew-brady-photographs-presidential-hopeful-abraham-l",
-        "topic": "art",
-        "text": "Mathew Brady photographs presidential hopeful Abraham Lincoln.",
-        "url": "https://www.history.com/a-year-in-history/1860",
-        "note": "HISTORY’s February 27 entry dates the portrait session to 1860."
-      },
-      {
         "event": "event-the-pony-express-starts-carrying-mail",
         "topic": "life",
         "text": "The Pony Express starts carrying mail.",
         "url": "https://www.history.com/a-year-in-history/1860",
-        "note": "HISTORY’s April 3 entry dates the service launch to 1860."
+        "note": "HISTORY’s April 3 entry dates the service launch to 1860.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-mathew-brady-photographs-presidential-hopeful-abraham-l",
+        "topic": "art",
+        "text": "Mathew Brady photographs presidential hopeful Abraham Lincoln.",
+        "url": "https://www.history.com/a-year-in-history/1860",
+        "note": "HISTORY’s February 27 entry dates the portrait session to 1860.",
+        "accessibility": 5.5
       },
       {
         "event": "event-south-carolina-votes-to-leave-the-union",
         "topic": "world",
         "text": "South Carolina votes to leave the Union.",
         "url": "https://www.history.com/a-year-in-history/1860",
-        "note": "HISTORY’s December 20 entry dates South Carolina’s secession to 1860."
+        "note": "HISTORY’s December 20 entry dates South Carolina’s secession to 1860.",
+        "accessibility": 6
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "science",
         "text": "Robert FitzRoy publishes a weather forecast in The Times.",
         "url": "https://www.history.com/a-year-in-history/1861",
-        "note": "HISTORY’s August 1 entry dates the printed forecast to 1861."
+        "note": "HISTORY’s August 1 entry dates the printed forecast to 1861.",
+        "accessibility": 2.5
       },
       {
         "event": "event-western-union-finishes-a-telegraph-line-across-the-us",
         "topic": "tech",
         "text": "Western Union finishes a telegraph line across the US.",
         "url": "https://www.history.com/a-year-in-history/1861",
-        "note": "HISTORY’s October 24 entry dates the transcontinental connection to 1861."
+        "note": "HISTORY’s October 24 entry dates the transcontinental connection to 1861.",
+        "accessibility": 3
       },
       {
         "event": "event-abraham-lincoln-begins-his-first-term-as-us-president",
         "topic": "world",
         "text": "Abraham Lincoln begins his first term as US president.",
         "url": "https://www.history.com/a-year-in-history/1861",
-        "note": "HISTORY’s March 4 entry dates Lincoln’s inauguration to 1861."
+        "note": "HISTORY’s March 4 entry dates Lincoln’s inauguration to 1861.",
+        "accessibility": 8
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "books",
         "text": "Novelist Edith Wharton is born.",
         "url": "https://www.history.com/a-year-in-history/1862",
-        "note": "HISTORY’s January 24 entry dates Wharton’s birth to 1862."
+        "note": "HISTORY’s January 24 entry dates Wharton’s birth to 1862.",
+        "accessibility": 3
       },
       {
         "event": "event-the-us-passes-the-legal-tender-act-to-fund-the-civil-wa",
         "topic": "business",
         "text": "The US passes the Legal Tender Act to fund the Civil War.",
         "url": "https://www.history.com/a-year-in-history/1862",
-        "note": "HISTORY’s February 25 entry dates the act’s passage to 1862."
+        "note": "HISTORY’s February 25 entry dates the act’s passage to 1862.",
+        "accessibility": 5
       },
       {
         "event": "event-the-battle-of-antietam-begins",
         "topic": "world",
         "text": "The Battle of Antietam begins.",
         "url": "https://www.history.com/a-year-in-history/1862",
-        "note": "HISTORY’s September 17 entry dates the battle to 1862."
+        "note": "HISTORY’s September 17 entry dates the battle to 1862.",
+        "accessibility": 6
       }
     ]
   },
@@ -359,21 +398,24 @@
         "topic": "science",
         "text": "Rebecca Lee Crumpler earns her medical degree.",
         "url": "https://www.history.com/a-year-in-history/1864",
-        "note": "HISTORY’s March 1 entry dates Crumpler’s graduation to 1864."
+        "note": "HISTORY’s March 1 entry dates Crumpler’s graduation to 1864.",
+        "accessibility": 2
       },
       {
         "event": "event-the-first-geneva-convention-sets-protections-for-wounde",
         "topic": "world",
         "text": "The first Geneva Convention sets protections for wounded soldiers.",
         "url": "https://www.history.com/a-year-in-history/1864",
-        "note": "HISTORY’s August 22 entry dates the convention to 1864."
+        "note": "HISTORY’s August 22 entry dates the convention to 1864.",
+        "accessibility": 4
       },
       {
         "event": "event-abraham-lincoln-wins-a-second-presidential-term",
         "topic": "world",
         "text": "Abraham Lincoln wins a second presidential term.",
         "url": "https://www.history.com/a-year-in-history/1864",
-        "note": "HISTORY’s November 8 entry dates Lincoln’s reelection to 1864."
+        "note": "HISTORY’s November 8 entry dates Lincoln’s reelection to 1864.",
+        "accessibility": 7
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "life",
         "text": "The Reno brothers rob a train in Indiana.",
         "url": "https://www.history.com/a-year-in-history/1866",
-        "note": "HISTORY’s October 6 entry dates the train robbery to 1866."
+        "note": "HISTORY’s October 6 entry dates the train robbery to 1866.",
+        "accessibility": 1.5
       },
       {
         "event": "event-pierre-lallement-patents-a-bicycle-with-pedals",
         "topic": "tech",
         "text": "Pierre Lallement patents a bicycle with pedals.",
         "url": "https://www.history.com/a-year-in-history/1866",
-        "note": "HISTORY’s November 20 entry dates the bicycle patent to 1866."
+        "note": "HISTORY’s November 20 entry dates the bicycle patent to 1866.",
+        "accessibility": 2
       },
       {
         "event": "event-the-aspca-forms-to-fight-cruelty-to-animals",
         "topic": "life",
-        "text": "The ASPCA forms to fight cruelty to animals.",
+        "text": "Henry Bergh founds the ASPCA in New York City to fight cruelty to animals.",
         "url": "https://www.history.com/a-year-in-history/1866",
-        "note": "HISTORY’s April 10 entry dates the society’s founding to 1866."
+        "note": "HISTORY’s April 10 entry dates the society’s founding to 1866.",
+        "accessibility": 3
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "life",
         "text": "Beauty entrepreneur Madam C. J. Walker is born in Louisiana.",
         "url": "https://www.history.com/a-year-in-history/1867",
-        "note": "HISTORY’s December 23 entry dates Walker’s birth to 1867."
+        "note": "HISTORY’s December 23 entry dates Walker’s birth to 1867.",
+        "accessibility": 2.5
       },
       {
         "event": "event-the-stock-ticker-makes-its-debut",
         "topic": "tech",
         "text": "The stock ticker makes its debut.",
         "url": "https://www.history.com/a-year-in-history/1867",
-        "note": "HISTORY’s November 15 entry dates the ticker’s debut to 1867."
+        "note": "HISTORY’s November 15 entry dates the ticker’s debut to 1867.",
+        "accessibility": 3
       },
       {
         "event": "event-the-us-takes-formal-possession-of-alaska",
         "topic": "world",
         "text": "The US takes formal possession of Alaska.",
         "url": "https://www.history.com/a-year-in-history/1867",
-        "note": "HISTORY’s October 18 entry dates the transfer to 1867."
+        "note": "HISTORY’s October 18 entry dates the transfer to 1867.",
+        "accessibility": 5
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "life",
         "text": "W. E. B. Du Bois is born.",
         "url": "https://www.history.com/a-year-in-history/1868",
-        "note": "HISTORY’s February 23 entry dates Du Bois’s birth to 1868."
+        "note": "HISTORY’s February 23 entry dates Du Bois’s birth to 1868.",
+        "accessibility": 3
       },
       {
         "event": "event-the-first-volume-of-little-women-comes-out",
         "topic": "books",
         "text": "The first volume of Little Women comes out.",
         "url": "https://www.history.com/a-year-in-history/1868",
-        "note": "HISTORY’s September 30 entry dates the first volume’s release to 1868."
+        "note": "HISTORY’s September 30 entry dates the first volume’s release to 1868.",
+        "accessibility": 4.5
       },
       {
         "event": "event-the-us-adopts-the-fourteenth-amendment",
         "topic": "world",
         "text": "The US adopts the Fourteenth Amendment.",
         "url": "https://www.history.com/a-year-in-history/1868",
-        "note": "HISTORY’s July 28 entry dates the amendment’s adoption to 1868."
+        "note": "HISTORY’s July 28 entry dates the amendment’s adoption to 1868.",
+        "accessibility": 5
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "business",
         "text": "Workers form the Knights of Labor.",
         "url": "https://www.history.com/a-year-in-history/1869",
-        "note": "HISTORY’s December 9 entry dates the union’s founding to 1869."
+        "note": "HISTORY’s December 9 entry dates the union’s founding to 1869.",
+        "accessibility": 2.5
       },
       {
         "event": "event-rutgers-beats-princeton-in-a-pioneering-college-footbal",
         "topic": "sports",
         "text": "Rutgers beats Princeton in a pioneering college football game.",
         "url": "https://www.history.com/a-year-in-history/1869",
-        "note": "HISTORY’s November 6 entry dates the Rutgers game to 1869."
+        "note": "HISTORY’s November 6 entry dates the Rutgers game to 1869.",
+        "accessibility": 3
       },
       {
         "event": "event-the-us-completes-its-first-transcontinental-railroad",
         "topic": "tech",
         "text": "The US completes its first transcontinental railroad.",
         "url": "https://www.history.com/a-year-in-history/1869",
-        "note": "HISTORY’s May 10 entry dates the railroad’s completion to 1869."
+        "note": "HISTORY’s May 10 entry dates the railroad’s completion to 1869.",
+        "accessibility": 6
       }
     ]
   },
@@ -494,21 +548,24 @@
         "topic": "books",
         "text": "Novelist Dorothy Richardson is born.",
         "url": "https://www.history.com/a-year-in-history/1873",
-        "note": "HISTORY’s May 17 entry dates Richardson’s birth to 1873."
+        "note": "HISTORY’s May 17 entry dates Richardson’s birth to 1873.",
+        "accessibility": 2
       },
       {
         "event": "event-joseph-glidden-files-a-patent-application-for-barbed-wi",
         "topic": "tech",
         "text": "Joseph Glidden files a patent application for barbed wire.",
         "url": "https://www.history.com/a-year-in-history/1873",
-        "note": "HISTORY’s October 27 entry dates the filing to 1873."
+        "note": "HISTORY’s October 27 entry dates the filing to 1873.",
+        "accessibility": 3
       },
       {
         "event": "event-levi-strauss-and-jacob-davis-secure-a-patent-for-blue-j",
         "topic": "life",
-        "text": "Levi Strauss and Jacob Davis secure a patent for blue jeans.",
+        "text": "Levi Strauss and Jacob Davis patent the riveted work pants that become blue jeans.",
         "url": "https://www.history.com/a-year-in-history/1873",
-        "note": "HISTORY’s May 20 entry dates the patent to 1873."
+        "note": "HISTORY’s May 20 entry dates the patent to 1873.",
+        "accessibility": 4
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "life",
         "text": "Henry Ossian Flipper graduates from West Point.",
         "url": "https://www.history.com/a-year-in-history/1877",
-        "note": "HISTORY’s June 14 entry dates Flipper’s graduation to 1877."
+        "note": "HISTORY’s June 14 entry dates Flipper’s graduation to 1877.",
+        "accessibility": 2
       },
       {
         "event": "event-rutherford-b-hayes-takes-the-presidential-oath-in-priva",
         "topic": "world",
         "text": "Rutherford B. Hayes takes the presidential oath in private.",
         "url": "https://www.history.com/a-year-in-history/1877",
-        "note": "HISTORY’s March 3 entry dates the private ceremony to 1877."
+        "note": "HISTORY’s March 3 entry dates the private ceremony to 1877.",
+        "accessibility": 4
       },
       {
         "event": "event-wimbledon-holds-its-inaugural-tennis-tournament",
         "topic": "sports",
         "text": "Wimbledon holds its inaugural tennis tournament.",
         "url": "https://www.history.com/a-year-in-history/1877",
-        "note": "HISTORY’s July 9 entry dates the tournament opening to 1877."
+        "note": "HISTORY’s July 9 entry dates the tournament opening to 1877.",
+        "accessibility": 5
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "sports",
         "text": "Cyclists form the Boston Bicycle Club.",
         "url": "https://www.history.com/a-year-in-history/1878",
-        "note": "HISTORY’s February 11 entry dates the club’s founding to 1878."
+        "note": "HISTORY’s February 11 entry dates the club’s founding to 1878.",
+        "accessibility": 1.5
       },
       {
         "event": "event-upton-sinclair-is-born",
         "topic": "books",
         "text": "Upton Sinclair is born.",
         "url": "https://www.history.com/a-year-in-history/1878",
-        "note": "HISTORY’s September 20 entry dates Sinclair’s birth to 1878."
+        "note": "HISTORY’s September 20 entry dates Sinclair’s birth to 1878.",
+        "accessibility": 2
       },
       {
         "event": "event-thomas-edison-patents-the-phonograph",
         "topic": "tech",
-        "text": "Thomas Edison patents the phonograph.",
+        "text": "Thomas Edison secures US patent No. 200,521 for his phonograph.",
         "url": "https://www.history.com/a-year-in-history/1878",
-        "note": "HISTORY’s February 19 entry dates the patent to 1878."
+        "note": "HISTORY’s February 19 entry dates the patent to 1878.",
+        "accessibility": 4
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1881,
     "clues": [
       {
-        "event": "event-chester-arthur-becomes-us-president",
-        "topic": "world",
-        "text": "Chester Arthur becomes US president.",
-        "url": "https://www.history.com/a-year-in-history/1881",
-        "note": "HISTORY’s September 20 entry dates Arthur’s accession to 1881."
-      },
-      {
         "event": "event-pablo-picasso-is-born",
         "topic": "art",
         "text": "Pablo Picasso is born.",
         "url": "https://www.history.com/a-year-in-history/1881",
-        "note": "HISTORY’s October 25 entry dates Picasso’s birth to 1881."
+        "note": "HISTORY’s October 25 entry dates Picasso’s birth to 1881.",
+        "accessibility": 3.5
       },
       {
         "event": "event-assassins-kill-russias-alexander-ii-in-st-petersburg",
         "topic": "world",
-        "text": "Assassins kill Russia’s Alexander II in St. Petersburg.",
+        "text": "A revolutionary’s bomb kills Tsar Alexander II on a street in St. Petersburg.",
         "url": "https://www.history.com/a-year-in-history/1881",
-        "note": "HISTORY’s March 13 entry dates the assassination to 1881."
+        "note": "HISTORY’s March 13 entry dates the assassination to 1881.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-chester-arthur-becomes-us-president",
+        "topic": "world",
+        "text": "Chester Arthur becomes US president.",
+        "url": "https://www.history.com/a-year-in-history/1881",
+        "note": "HISTORY’s September 20 entry dates Arthur’s accession to 1881.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -602,21 +668,24 @@
         "topic": "life",
         "text": "A switchback roller coaster opens at Coney Island.",
         "url": "https://www.history.com/a-year-in-history/1884",
-        "note": "HISTORY’s June 16 entry dates the coaster opening to 1884."
+        "note": "HISTORY’s June 16 entry dates the coaster opening to 1884.",
+        "accessibility": 2.5
       },
       {
         "event": "event-the-first-installment-of-the-oxford-english-dictionary",
         "topic": "books",
         "text": "The first installment of the Oxford English Dictionary appears.",
         "url": "https://www.history.com/a-year-in-history/1884",
-        "note": "HISTORY’s February 1 entry dates the installment to 1884."
+        "note": "HISTORY’s February 1 entry dates the installment to 1884.",
+        "accessibility": 3
       },
       {
         "event": "event-france-formally-presents-the-statue-of-liberty-to-the-u",
         "topic": "art",
-        "text": "France formally presents the Statue of Liberty to the US in Paris.",
+        "text": "On the Fourth of July in Paris, France presents the Statue of Liberty to the US ambassador.",
         "url": "https://www.history.com/a-year-in-history/1884",
-        "note": "HISTORY’s July 4 entry dates the Paris ceremony to 1884."
+        "note": "HISTORY’s July 4 entry dates the Paris ceremony to 1884.",
+        "accessibility": 4
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "business",
         "text": "Harvey Wilcox registers Hollywood with Los Angeles County.",
         "url": "https://www.history.com/a-year-in-history/1887",
-        "note": "HISTORY’s February 1 entry dates the registration to 1887."
+        "note": "HISTORY’s February 1 entry dates the registration to 1887.",
+        "accessibility": 2.5
       },
       {
         "event": "event-punxsutawney-celebrates-its-first-groundhog-day",
         "topic": "life",
         "text": "Punxsutawney celebrates its first Groundhog Day.",
         "url": "https://www.history.com/a-year-in-history/1887",
-        "note": "HISTORY’s February 2 entry dates the local observance to 1887."
+        "note": "HISTORY’s February 2 entry dates the local observance to 1887.",
+        "accessibility": 3
       },
       {
         "event": "event-helen-keller-meets-her-teacher-anne-sullivan",
         "topic": "books",
-        "text": "Helen Keller meets her teacher Anne Sullivan.",
+        "text": "Anne Sullivan starts teaching six-year-old Helen Keller.",
         "url": "https://www.history.com/a-year-in-history/1887",
-        "note": "HISTORY’s March 3 entry dates their introduction to 1887."
+        "note": "HISTORY’s March 3 entry dates their introduction to 1887.",
+        "accessibility": 4
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "exploration",
         "text": "The National Geographic Society incorporates.",
         "url": "https://www.history.com/a-year-in-history/1888",
-        "note": "HISTORY’s January 27 entry dates the incorporation to 1888."
+        "note": "HISTORY’s January 27 entry dates the incorporation to 1888.",
+        "accessibility": 3
       },
       {
         "event": "event-george-eastman-patents-his-kodak-camera",
         "topic": "tech",
         "text": "George Eastman patents his Kodak camera.",
         "url": "https://www.history.com/a-year-in-history/1888",
-        "note": "HISTORY’s September 4 entry dates the patent to 1888."
+        "note": "HISTORY’s September 4 entry dates the patent to 1888.",
+        "accessibility": 4
       },
       {
         "event": "event-vincent-van-gogh-cuts-off-part-of-his-ear",
         "topic": "art",
         "text": "Vincent van Gogh cuts off part of his ear.",
         "url": "https://www.history.com/a-year-in-history/1888",
-        "note": "HISTORY’s December 23 entry dates the injury to 1888."
+        "note": "HISTORY’s December 23 entry dates the injury to 1888.",
+        "accessibility": 5
       }
     ]
   },
@@ -683,21 +758,24 @@
         "topic": "world",
         "text": "Joseph Hernández wins election to the US Congress.",
         "url": "https://www.history.com/a-year-in-history/1822",
-        "note": "HISTORY’s September 30 entry dates Hernández’s election to 1822."
+        "note": "HISTORY’s September 30 entry dates Hernández’s election to 1822.",
+        "accessibility": 2
       },
       {
         "event": "event-future-us-president-ulysses-s-grant-is-born-in-ohio",
         "topic": "life",
         "text": "Future US president Ulysses S. Grant is born in Ohio.",
         "url": "https://www.history.com/a-year-in-history/1822",
-        "note": "HISTORY’s April 27 entry dates Grant’s birth to 1822."
+        "note": "HISTORY’s April 27 entry dates Grant’s birth to 1822.",
+        "accessibility": 3
       },
       {
         "event": "event-champollion-announces-his-breakthrough-with-the-rosetta",
         "topic": "art",
-        "text": "Champollion announces his breakthrough with the Rosetta Stone in Paris.",
+        "text": "In Paris, Jean-François Champollion announces he’s cracked the Rosetta Stone’s code.",
         "url": "https://www.history.com/a-year-in-history/1822",
-        "note": "HISTORY’s September 27 entry dates Champollion’s presentation to 1822."
+        "note": "HISTORY’s September 27 entry dates Champollion’s presentation to 1822.",
+        "accessibility": 4
       }
     ]
   }

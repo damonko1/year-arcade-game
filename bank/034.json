@@ -4,25 +4,28 @@
     "year": 1994,
     "clues": [
       {
+        "event": "theatrical-maverick",
+        "topic": "film",
+        "text": "Maverick arrives in North American cinemas in May.",
+        "url": "https://www.the-numbers.com/market/1994/top-grossing-movies",
+        "note": "The Numbers gives May 20, 1994 as the domestic release date for Maverick.",
+        "accessibility": 4
+      },
+      {
         "event": "singles-east-17-stay-another-day",
         "topic": "music",
         "text": "“Stay Another Day” by East 17 reaches No. 1 on the UK singles chart in December.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists East 17 at the top of the singles chart on 10 December 1994."
+        "note": "Official Charts lists East 17 at the top of the singles chart on 10 December 1994.",
+        "accessibility": 5
       },
       {
         "event": "event-the-northridge-earthquake-strikes-the-los-angeles-area",
         "topic": "science",
         "text": "The Northridge earthquake strikes the Los Angeles area.",
         "url": "https://www.history.com/a-year-in-history/1994",
-        "note": "HISTORY places this event on January 17, 1994, in its calendar for that year."
-      },
-      {
-        "event": "theatrical-the-flintstones",
-        "topic": "film",
-        "text": "John Goodman plays Fred as The Flintstones reaches North American cinemas.",
-        "url": "https://www.the-numbers.com/movie/Flintstones-The-(1994)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 27th, 1994."
+        "note": "HISTORY places this event on January 17, 1994, in its calendar for that year.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1983,
     "clues": [
       {
-        "event": "singles-duran-duran-is-there-something-i-should-know",
-        "topic": "music",
-        "text": "“Is There Something I Should Know?” by Duran Duran reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Duran Duran at the top of the singles chart on 26 March 1983."
-      },
-      {
         "event": "theatrical-the-big-chill",
         "topic": "film",
         "text": "The comedy The Big Chill opens in North American theaters in September.",
         "url": "https://www.the-numbers.com/market/1983/top-grossing-movies",
-        "note": "The Numbers gives Sep 28, 1983 as the domestic release date for The Big Chill."
+        "note": "The Numbers gives Sep 28, 1983 as the domestic release date for The Big Chill.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "singles-duran-duran-is-there-something-i-should-know",
+        "topic": "music",
+        "text": "“Is There Something I Should Know?” by Duran Duran reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Duran Duran at the top of the singles chart on 26 March 1983.",
+        "accessibility": 4
       },
       {
         "event": "cricket-india-1983",
         "topic": "sports",
         "text": "India beats the West Indies to the men’s Cricket World Cup trophy.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
-        "note": "The 1983 standings name India as champion and the West Indies as runner-up."
+        "note": "The 1983 standings name India as champion and the West Indies as runner-up.",
+        "accessibility": 7
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1963,
     "clues": [
       {
-        "event": "fifa-lev-yashin-1963",
-        "topic": "sports",
-        "text": "Soccer’s men’s Ballon d’Or goes to Lev Yashin.",
-        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Lev Yashin with the 1963 award."
-      },
-      {
         "event": "singles-gerry-the-pacemakers-i-like-it",
         "topic": "music",
         "text": "“I Like It” by Gerry & the Pacemakers reaches No. 1 on the UK singles chart in June.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Gerry & the Pacemakers at the top of the singles chart on 20 June 1963."
+        "note": "Official Charts lists Gerry & the Pacemakers at the top of the singles chart on 20 June 1963.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actress-the-miracle-worker",
         "topic": "film",
         "text": "The Best Actress Oscar goes to Anne Bancroft for The Miracle Worker.",
         "url": "https://www.oscars.org/oscars/ceremonies/1963",
-        "note": "The Academy names The Miracle Worker in its Best Actress winning entry for the 1963 ceremony."
+        "note": "The Academy names The Miracle Worker in its Best Actress winning entry for the 1963 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-betty-friedan-publishes-the-feminine-mystique",
+        "topic": "books",
+        "text": "Betty Friedan publishes The Feminine Mystique.",
+        "url": "https://www.history.com/a-year-in-history/1963",
+        "note": "HISTORY’s February 19 entry dates the book’s release to 1963.",
+        "accessibility": 5
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1993,
     "clues": [
       {
-        "event": "albums-new-order-republic",
-        "topic": "music",
-        "text": "“Republic” by New Order reaches No. 1 on the UK albums chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists New Order at the top of the albums chart on 15 May 1993."
-      },
-      {
         "event": "nobel-chemistry-1993",
         "topic": "science",
         "text": "The Chemistry Nobel recognizes the invention of PCR.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1993-10-13 prize citation for Chemistry credits the invention of PCR."
+        "note": "The 1993-10-13 prize citation for Chemistry credits the invention of PCR.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-rookie-of-the-year",
         "topic": "film",
         "text": "Thomas Ian Nicholas stars in Rookie of the Year’s North American release.",
         "url": "https://www.the-numbers.com/movie/Rookie-of-the-Year",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1993."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1993.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-the-first-person-shooter-doom-makes-its-debut",
+        "topic": "games",
+        "text": "The first-person shooter Doom makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/graphics-games/",
+        "note": "In the museum’s 1993 timeline, the museum dates the game’s release.",
+        "accessibility": 6
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1997,
     "clues": [
       {
-        "event": "singles-aqua-barbie-girl",
-        "topic": "music",
-        "text": "November sees “Barbie Girl” by Aqua reach No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Aqua at the top of the singles chart on 01 November 1997."
-      },
-      {
         "event": "theatrical-george-of-the-jungle",
         "topic": "film",
         "text": "Brendan Fraser plays George when George of the Jungle opens in North America.",
         "url": "https://www.the-numbers.com/movie/George-Of-The-Jungle",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 16th, 1997."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 16th, 1997.",
+        "accessibility": 5
       },
       {
         "event": "event-countries-adopt-the-kyoto-protocol-in-japan",
         "topic": "world",
         "text": "Countries adopt the Kyoto Protocol in Japan.",
         "url": "https://www.history.com/a-year-in-history/1997",
-        "note": "HISTORY places this event on December 11, 1997, in its calendar for that year."
+        "note": "HISTORY places this event on December 11, 1997, in its calendar for that year.",
+        "accessibility": 6
+      },
+      {
+        "event": "singles-aqua-barbie-girl",
+        "topic": "music",
+        "text": "November sees “Barbie Girl” by Aqua reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Aqua at the top of the singles chart on 01 November 1997.",
+        "accessibility": 7
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "music",
         "text": "“Human’s Lib” by Howard Jones reaches No. 1 on the UK albums chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Howard Jones at the top of the albums chart on 17 March 1984."
-      },
-      {
-        "event": "theatrical-the-natural",
-        "topic": "film",
-        "text": "Robert Redford plays Roy Hobbs in The Natural, a May release in North America.",
-        "url": "https://www.the-numbers.com/movie/Natural-The-(1984)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 11th, 1984."
+        "note": "Official Charts lists Howard Jones at the top of the albums chart on 17 March 1984.",
+        "accessibility": 3
       },
       {
         "event": "event-the-baltimore-colts-relocate-to-indianapolis",
         "topic": "sports",
         "text": "The Baltimore Colts relocate to Indianapolis.",
         "url": "https://www.history.com/a-year-in-history/1984",
-        "note": "HISTORY places this event on March 28, 1984, in its calendar for that year."
+        "note": "HISTORY places this event on March 28, 1984, in its calendar for that year.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-the-natural",
+        "topic": "film",
+        "text": "Robert Redford plays Roy Hobbs in The Natural, a May release in North America.",
+        "url": "https://www.the-numbers.com/movie/Natural-The-(1984)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 11th, 1984.",
+        "accessibility": 5
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "music",
         "text": "“Brand New Eyes” by Paramore hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Paramore at the top of the albums chart on 10 October 2009."
+        "note": "Official Charts lists Paramore at the top of the albums chart on 10 October 2009.",
+        "accessibility": 4
       },
       {
         "event": "steam-left-4-dead-2",
         "topic": "games",
         "text": "Steam adds Left 4 Dead 2 to its November releases.",
         "url": "https://store.steampowered.com/app/550/",
-        "note": "The Steam store lists Nov 16, 2009 as the release date for Left 4 Dead 2 on this platform."
+        "note": "The Steam store lists Nov 16, 2009 as the release date for Left 4 Dead 2 on this platform.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-inglourious-basterds",
         "topic": "film",
         "text": "Brad Pitt plays Lt. Aldo Raine as Inglourious Basterds debuts in North America.",
         "url": "https://www.the-numbers.com/movie/Inglourious-Basterds-(2009)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on August 20th, 2009."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 20th, 2009.",
+        "accessibility": 6
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 2010,
     "clues": [
       {
-        "event": "singles-cheryl-cole-promise-this",
-        "topic": "music",
-        "text": "“Promise This” by Cheryl Cole reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Cheryl Cole at the top of the singles chart on 06 November 2010."
-      },
-      {
         "event": "pulitzer-tinkers",
         "topic": "books",
         "text": "The Pulitzer for fiction goes to Paul Harding for Tinkers.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists Tinkers as its fiction winner for 2010."
+        "note": "The Pulitzer board lists Tinkers as its fiction winner for 2010.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actor-crazy-heart",
         "topic": "film",
         "text": "Jeff Bridges takes Best Actor at the Oscars for Crazy Heart.",
         "url": "https://www.oscars.org/oscars/ceremonies/2010",
-        "note": "The Academy names Crazy Heart in its Best Actor winning entry for the 2010 ceremony."
+        "note": "The Academy names Crazy Heart in its Best Actor winning entry for the 2010 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-eminem-recovery",
+        "topic": "music",
+        "text": "“Recovery” by Eminem climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Eminem at the top of the albums chart on 03 July 2010.",
+        "accessibility": 5
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 2005,
     "clues": [
       {
-        "event": "albums-gorillaz-demon-days",
-        "topic": "music",
-        "text": "“Demon Days” takes Gorillaz to the top of Britain’s albums chart in June.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Gorillaz at the top of the albums chart on 04 June 2005."
-      },
-      {
         "event": "theatrical-flightplan",
         "topic": "film",
         "text": "Jodie Foster stars in the thriller Flightplan, out in North America in September.",
         "url": "https://www.the-numbers.com/movie/Flightplan",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on September 23rd, 2005."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on September 23rd, 2005.",
+        "accessibility": 4
       },
       {
         "event": "fifa-ronaldinho-2005",
         "topic": "sports",
         "text": "Barcelona’s Ronaldinho receives soccer’s Ballon d’Or.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Ronaldinho with the 2005 award."
+        "note": "The men’s winners table credits Ronaldinho with the 2005 award.",
+        "accessibility": 5
+      },
+      {
+        "event": "albums-gorillaz-demon-days",
+        "topic": "music",
+        "text": "“Demon Days” takes Gorillaz to the top of Britain’s albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Gorillaz at the top of the albums chart on 04 June 2005.",
+        "accessibility": 6
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 1961,
     "clues": [
       {
-        "event": "ucl-benfica-1961",
-        "topic": "sports",
-        "text": "Benfica edges Barcelona 3–2 for the European Cup.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1960–61 row lists Benfica as champion over Barcelona, score 3–2."
-      },
-      {
-        "event": "singles-helen-shapiro-walkin-back-to-happiness",
+        "event": "singles-frankie-vaughan-tower-of-strength",
         "topic": "music",
-        "text": "October sees “Walkin’ Back to Happiness” by Helen Shapiro reach No. 1 on the UK singles chart.",
+        "text": "“Tower of Strength” takes Frankie Vaughan to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Helen Shapiro at the top of the singles chart on 19 October 1961."
+        "note": "Official Charts lists Frankie Vaughan at the top of the singles chart on 07 December 1961.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actor-elmer-gantry",
         "topic": "film",
         "text": "Elmer Gantry earns Burt Lancaster the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1961",
-        "note": "The Academy names Elmer Gantry in its Best Actor winning entry for the 1961 ceremony."
+        "note": "The Academy names Elmer Gantry in its Best Actor winning entry for the 1961 ceremony.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-roger-maris-breaks-babe-ruths-record-with-his-61st-home",
+        "topic": "sports",
+        "text": "Roger Maris breaks Babe Ruth’s record with his 61st homer of the season.",
+        "url": "https://www.history.com/a-year-in-history/1961",
+        "note": "HISTORY’s October 1 entry dates the record swing to 1961.",
+        "accessibility": 6
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "music",
         "text": "“Long Road Out of Eden” by Eagles climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Eagles at the top of the albums chart on 10 November 2007."
-      },
-      {
-        "event": "theatrical-alvin-and-the-chipmunks",
-        "topic": "film",
-        "text": "December brings Alvin and the Chipmunks to the North American box office.",
-        "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Dec 14, 2007 as the domestic release date for Alvin and the Chipmunks."
+        "note": "Official Charts lists Eagles at the top of the albums chart on 10 November 2007.",
+        "accessibility": 4
       },
       {
         "event": "steam-team-fortress-2",
         "topic": "games",
         "text": "PC gamers get Team Fortress 2 on Steam in October.",
         "url": "https://store.steampowered.com/app/440/",
-        "note": "The Steam store lists Oct 10, 2007 as the release date for Team Fortress 2 on this platform."
+        "note": "The Steam store lists Oct 10, 2007 as the release date for Team Fortress 2 on this platform.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-amazon-releases-its-first-kindle-reader",
+        "topic": "books",
+        "text": "Amazon releases its first Kindle reader.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2007 timeline, the museum dates the e-reader’s launch.",
+        "accessibility": 6
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "music",
         "text": "“The Desired Effect” by Brandon Flowers tops the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Brandon Flowers at the top of the albums chart on 30 May 2015."
+        "note": "Official Charts lists Brandon Flowers at the top of the albums chart on 30 May 2015.",
+        "accessibility": 3
       },
       {
-        "event": "theatrical-straight-outta-compton",
-        "topic": "film",
-        "text": "North American moviegoers get to see Straight Outta Compton in August.",
-        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
-        "note": "The Numbers gives Aug 14, 2015 as the domestic release date for Straight Outta Compton."
+        "event": "pulitzer-all-the-light-we-cannot-see",
+        "topic": "books",
+        "text": "Anthony Doerr wins the fiction Pulitzer for All the Light We Cannot See.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists All the Light We Cannot See as its fiction winner for 2015.",
+        "accessibility": 4
       },
       {
         "event": "steam-rocket-league",
         "topic": "games",
         "text": "Rocket League arrives on Steam in July.",
         "url": "https://store.steampowered.com/app/252950/",
-        "note": "The Steam store lists Jul 7, 2015 as the release date for Rocket League on this platform."
+        "note": "The Steam store lists Jul 7, 2015 as the release date for Rocket League on this platform.",
+        "accessibility": 6
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "books",
         "text": "Samuel Beckett wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1969-10-23 names Samuel Beckett among its laureates."
+        "note": "The Nobel Literature record dated 1969-10-23 names Samuel Beckett among its laureates.",
+        "accessibility": 3
       },
       {
-        "event": "ucl-ac-milan-1969",
+        "event": "super-bowl-new-york-jets-baltimore-16",
         "topic": "sports",
-        "text": "AC Milan scores four goals against Ajax in a 4–1 European Cup victory.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1968–69 row lists AC Milan as champion over Ajax, score 4–1."
+        "text": "The Jets beat Baltimore 16–7 in Super Bowl III at Miami’s Orange Bowl.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 16–7 title game at Orange Bowl (Miami) to Jan. 12, 1969.",
+        "accessibility": 5
       },
       {
-        "event": "singles-thunderclap-newman-something-in-the-air",
+        "event": "woodstock",
         "topic": "music",
-        "text": "“Something in the Air” by Thunderclap Newman tops the UK singles chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Thunderclap Newman at the top of the singles chart on 02 July 1969."
+        "text": "Woodstock draws half a million people to a dairy farm in New York.",
+        "url": "https://www.woodstock.com/woodstock-1969/",
+        "note": "The festival history locates the August gathering in Bethel.",
+        "accessibility": 9
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1990,
     "clues": [
       {
-        "event": "fifa-lothar-matthaus-1990",
-        "topic": "sports",
-        "text": "Lothar Matthäus takes home the men’s Ballon d’Or.",
-        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Lothar Matthäus with the 1990 award."
-      },
-      {
         "event": "singles-righteous-brothers-unchained-melody",
         "topic": "music",
         "text": "“Unchained Melody” takes Righteous Brothers to the top of Britain’s singles chart in November.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Righteous Brothers at the top of the singles chart on 03 November 1990."
+        "note": "Official Charts lists Righteous Brothers at the top of the singles chart on 03 November 1990.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-my-left-foot",
         "topic": "film",
         "text": "The Best Actor Oscar goes to Daniel Day-Lewis for My Left Foot.",
         "url": "https://www.oscars.org/oscars/ceremonies/1990",
-        "note": "The Academy names My Left Foot in its Best Actor winning entry for the 1990 ceremony."
+        "note": "The Academy names My Left Foot in its Best Actor winning entry for the 1990 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-the-knoll-brothers-photo-editor-photoshop-makes-its-deb",
+        "topic": "tech",
+        "text": "The Knoll brothers’ photo editor Photoshop makes its debut.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1990 timeline, the museum dates the release of their program.",
+        "accessibility": 5
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 1989,
     "clues": [
       {
-        "event": "theatrical-field-of-dreams",
-        "topic": "film",
-        "text": "Field of Dreams opens in North American theaters in April.",
-        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Apr 21, 1989 as the domestic release date for Field of Dreams."
-      },
-      {
         "event": "singles-jive-bunny-the-mastermixers-swing-the-mood",
         "topic": "music",
         "text": "“Swing the Mood” by Jive Bunny & the Mastermixers hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Jive Bunny & the Mastermixers at the top of the singles chart on 05 August 1989."
+        "note": "Official Charts lists Jive Bunny & the Mastermixers at the top of the singles chart on 05 August 1989.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-turner-hooch",
+        "topic": "film",
+        "text": "Turner & Hooch makes its North American box office debut in late July.",
+        "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
+        "note": "The Numbers gives Jul 28, 1989 as the domestic release date for Turner & Hooch.",
+        "accessibility": 4
       },
       {
         "event": "event-the-loma-prieta-earthquake-shakes-the-san-francisco-bay",
         "topic": "science",
         "text": "The Loma Prieta earthquake shakes the San Francisco Bay Area.",
         "url": "https://www.history.com/a-year-in-history/1989",
-        "note": "HISTORY places this event on October 17, 1989, in its calendar for that year."
+        "note": "HISTORY places this event on October 17, 1989, in its calendar for that year.",
+        "accessibility": 6
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "music",
         "text": "“Ultra Mono” takes Idles to the top of Britain’s albums chart in October.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Idles at the top of the albums chart on 08 October 2020."
+        "note": "Official Charts lists Idles at the top of the albums chart on 08 October 2020.",
+        "accessibility": 3
       },
       {
         "event": "oscar-female-marriage-story",
         "topic": "film",
         "text": "Laura Dern wins the Best Supporting Actress Oscar for Marriage Story.",
         "url": "https://www.oscars.org/oscars/ceremonies/2020",
-        "note": "The Academy names Marriage Story in its Best Supporting Actress winning entry for the 2020 ceremony."
+        "note": "The Academy names Marriage Story in its Best Supporting Actress winning entry for the 2020 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "steam-apex-legends",
         "topic": "games",
         "text": "Apex Legends debuts on Steam in November.",
         "url": "https://store.steampowered.com/app/1172470/",
-        "note": "The Steam store lists Nov 4, 2020 as the release date for Apex Legends on this platform."
+        "note": "The Steam store lists Nov 4, 2020 as the release date for Apex Legends on this platform.",
+        "accessibility": 6
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1986,
     "clues": [
       {
-        "event": "ucl-steaua-bucuresti-1986",
+        "event": "usmen-ivan-lendl-miloslav-mecir",
         "topic": "sports",
-        "text": "Steaua București beats Barcelona on penalties in the European Cup final.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1985–86 row lists Steaua București as champion over Barcelona, score 0–0 (2–0)."
+        "text": "Ivan Lendl finishes the US Open final with a 6–0 set against Miloslav Mečíř.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1986 results list Ivan Lendl as singles champion and Miloslav Mečíř as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "oscar-pic-out-of-africa",
         "topic": "film",
         "text": "Out of Africa wins Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1986",
-        "note": "The Academy names Out of Africa in its Best Picture winning entry for the 1986 ceremony."
+        "note": "The Academy names Out of Africa in its Best Picture winning entry for the 1986 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "albums-madonna-true-blue",
         "topic": "music",
         "text": "Madonna takes “True Blue” to No. 1 on the British albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Madonna at the top of the albums chart on 12 July 1986."
+        "note": "Official Charts lists Madonna at the top of the albums chart on 12 July 1986.",
+        "accessibility": 5
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "science",
         "text": "Research into what controls the cell cycle earns Nobel recognition in Medicine.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 2001-10-08 prize citation for Physiology or Medicine credits research into what controls the cell cycle."
+        "note": "The 2001-10-08 prize citation for Physiology or Medicine credits research into what controls the cell cycle.",
+        "accessibility": 2
       },
       {
         "event": "singles-atomic-kitten-whole-again",
         "topic": "music",
         "text": "“Whole Again” by Atomic Kitten tops the UK singles chart in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Atomic Kitten at the top of the singles chart on 10 February 2001."
+        "note": "Official Charts lists Atomic Kitten at the top of the singles chart on 10 February 2001.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-legally-blonde",
         "topic": "film",
         "text": "MGM sends the comedy Legally Blonde to North American cinemas on July 13.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Jul 13, 2001 as the domestic release date for Legally Blonde."
+        "note": "The Numbers gives Jul 13, 2001 as the domestic release date for Legally Blonde.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1958,
     "clues": [
       {
-        "event": "oscar-support-sayonara",
-        "topic": "film",
-        "text": "The Best Supporting Actor Oscar goes to Red Buttons for Sayonara.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1958",
-        "note": "The Academy names Sayonara in its Best Supporting Actor winning entry for the 1958 ceremony."
-      },
-      {
-        "event": "nobel-georges-pire-peace-1958",
-        "topic": "world",
-        "text": "Georges Pire wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1958-11-10 names Georges Pire among its laureates."
-      },
-      {
         "event": "singles-kalin-twins-when",
         "topic": "music",
         "text": "“When” takes Kalin Twins to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Kalin Twins at the top of the singles chart on 22 August 1958."
+        "note": "Official Charts lists Kalin Twins at the top of the singles chart on 22 August 1958.",
+        "accessibility": 2
+      },
+      {
+        "event": "oscar-support-sayonara",
+        "topic": "film",
+        "text": "The Best Supporting Actor Oscar goes to Red Buttons for Sayonara.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1958",
+        "note": "The Academy names Sayonara in its Best Supporting Actor winning entry for the 1958 ceremony.",
+        "accessibility": 3
+      },
+      {
+        "event": "ramen",
+        "topic": "life",
+        "text": "Momofuku Ando creates Chicken Ramen, instant noodles that cook in two minutes, in Japan.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "The Aug 25 entry records the development of the noodles.",
+        "accessibility": 4
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "music",
         "text": "April sees “This New Day” by Embrace reach No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Embrace at the top of the albums chart on 08 April 2006."
-      },
-      {
-        "event": "fifa-fabio-cannavaro-2006",
-        "topic": "sports",
-        "text": "Fabio Cannavaro wins the men’s Ballon d’Or in soccer.",
-        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Fabio Cannavaro with the 2006 award."
+        "note": "Official Charts lists Embrace at the top of the albums chart on 08 April 2006.",
+        "accessibility": 3
       },
       {
         "event": "oscar-animation-wallace-gromit-in-the-curse-of-the-were-rabbit",
         "topic": "film",
         "text": "Wallace & Gromit in The Curse of the Were-Rabbit takes the Oscar for Best Animated Feature.",
         "url": "https://www.oscars.org/oscars/ceremonies/2006",
-        "note": "The Academy names Wallace & Gromit in The Curse of the Were-Rabbit in its Best Animated Feature winning entry for the 2006 ceremony."
+        "note": "The Academy names Wallace & Gromit in The Curse of the Were-Rabbit in its Best Animated Feature winning entry for the 2006 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "fifa-fabio-cannavaro-2006",
+        "topic": "sports",
+        "text": "Fabio Cannavaro wins the men’s Ballon d’Or in soccer.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Fabio Cannavaro with the 2006 award.",
+        "accessibility": 5
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "music",
         "text": "June sees “Bring It All Back” by S Club 7 reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists S Club 7 at the top of the singles chart on 19 June 1999."
-      },
-      {
-        "event": "ucl-manchester-united-1999",
-        "topic": "sports",
-        "text": "Manchester United gets past Bayern Munich 2–1 to become Champions League winners.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1998–99 row lists Manchester United as champion over Bayern Munich, score 2–1."
+        "note": "Official Charts lists S Club 7 at the top of the singles chart on 19 June 1999.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-runaway-bride",
         "topic": "film",
         "text": "North American moviegoers get to see Runaway Bride in July.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Jul 30, 1999 as the domestic release date for Runaway Bride."
+        "note": "The Numbers gives Jul 30, 1999 as the domestic release date for Runaway Bride.",
+        "accessibility": 5
+      },
+      {
+        "event": "ucl-manchester-united-1999",
+        "topic": "sports",
+        "text": "Manchester United gets past Bayern Munich 2–1 to become Champions League winners.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1998–99 row lists Manchester United as champion over Bayern Munich, score 2–1.",
+        "accessibility": 6
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "music",
         "text": "“Love & Hate” by Michael Kiwanuka climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Michael Kiwanuka at the top of the albums chart on 28 July 2016."
+        "note": "Official Charts lists Michael Kiwanuka at the top of the albums chart on 28 July 2016.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-independence-day-resurgence",
         "topic": "film",
         "text": "Independence Day: Resurgence hits the big screen in North America in June.",
         "url": "https://www.the-numbers.com/market/2016/top-grossing-movies",
-        "note": "The Numbers gives Jun 24, 2016 as the domestic release date for Independence Day: Resurgence."
+        "note": "The Numbers gives Jun 24, 2016 as the domestic release date for Independence Day: Resurgence.",
+        "accessibility": 5
       },
       {
         "event": "steam-stardew-valley",
         "topic": "games",
         "text": "PC gamers get Stardew Valley on Steam in February.",
         "url": "https://store.steampowered.com/app/413150/",
-        "note": "The Steam store lists Feb 26, 2016 as the release date for Stardew Valley on this platform."
+        "note": "The Steam store lists Feb 26, 2016 as the release date for Stardew Valley on this platform.",
+        "accessibility": 6
       }
     ]
   },
@@ -602,21 +668,24 @@
         "topic": "music",
         "text": "“More” takes Pulp to the top of Britain’s albums chart in June.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Pulp at the top of the albums chart on 19 June 2025."
-      },
-      {
-        "event": "theatrical-weapons",
-        "topic": "film",
-        "text": "Weapons arrives in North American cinemas in August.",
-        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Aug 8, 2025 as the domestic release date for Weapons."
+        "note": "Official Charts lists Pulp at the top of the albums chart on 19 June 2025.",
+        "accessibility": 5
       },
       {
         "event": "fifa-ousmane-dembele-2025",
         "topic": "sports",
         "text": "Soccer’s men’s Ballon d’Or goes to Ousmane Dembélé.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Ousmane Dembélé with the 2025 award."
+        "note": "The men’s winners table credits Ousmane Dembélé with the 2025 award.",
+        "accessibility": 6
+      },
+      {
+        "event": "theatrical-weapons",
+        "topic": "film",
+        "text": "Weapons arrives in North American cinemas in August.",
+        "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
+        "note": "The Numbers gives Aug 8, 2025 as the domestic release date for Weapons.",
+        "accessibility": 7
       }
     ]
   },
@@ -625,25 +694,28 @@
     "year": 2000,
     "clues": [
       {
-        "event": "albums-the-corrs-in-blue",
-        "topic": "music",
-        "text": "The Corrs lead Britain’s albums chart with “In Blue” in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists The Corrs at the top of the albums chart on 29 July 2000."
-      },
-      {
         "event": "fifa-luis-figo-2000",
         "topic": "sports",
         "text": "Luís Figo wins the men’s Ballon d’Or in soccer.",
         "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Luís Figo with the 2000 award."
+        "note": "The men’s winners table credits Luís Figo with the 2000 award.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-meet-the-parents",
         "topic": "film",
         "text": "Universal opens Meet the Parents in North America on October 6.",
         "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
-        "note": "The Numbers gives Oct 6, 2000 as the domestic release date for Meet the Parents."
+        "note": "The Numbers gives Oct 6, 2000 as the domestic release date for Meet the Parents.",
+        "accessibility": 5
+      },
+      {
+        "event": "survivor",
+        "topic": "tv",
+        "text": "Richard Hatch wins the first US season of Survivor.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Aug 23 entry records the televised finale.",
+        "accessibility": 7
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "music",
         "text": "May sees “Waves” by Mr. Probz reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Mr. Probz at the top of the singles chart on 03 May 2014."
+        "note": "Official Charts lists Mr. Probz at the top of the singles chart on 03 May 2014.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-how-to-train-your-dragon-2",
         "topic": "film",
         "text": "How to Train Your Dragon 2 makes its North American theatrical debut in June.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Jun 13, 2014 as the domestic release date for How to Train Your Dragon 2."
+        "note": "The Numbers gives Jun 13, 2014 as the domestic release date for How to Train Your Dragon 2.",
+        "accessibility": 5
       },
       {
-        "event": "event-the-true-crime-podcast-serial-debuts",
+        "event": "ice-bucket",
         "topic": "internet",
-        "text": "The true crime podcast Serial debuts.",
-        "url": "https://www.history.com/a-year-in-history/2014",
-        "note": "HISTORY places this event on October 3, 2014, in its calendar for that year."
+        "text": "The Ice Bucket Challenge goes viral for ALS awareness.",
+        "url": "https://www.als.org/ibc-how-it-started",
+        "note": "The ALS Association traces the worldwide campaign to the summer.",
+        "accessibility": 8
       }
     ]
   },
@@ -679,25 +754,28 @@
     "year": 1997,
     "clues": [
       {
-        "event": "singles-chemical-brothers-block-rockin-beats",
-        "topic": "music",
-        "text": "The Chemical Brothers top the UK singles chart with “Block Rockin’ Beats”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Chemical Brothers at the top of the singles chart on 05 April 1997."
-      },
-      {
         "event": "nobel-physics-1997",
         "topic": "science",
         "text": "The Physics Nobel honors methods for cooling and trapping atoms with lasers.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1997-10-15 prize citation for Physics credits using lasers to cool and trap atoms."
+        "note": "The 1997-10-15 prize citation for Physics credits using lasers to cool and trap atoms.",
+        "accessibility": 2
+      },
+      {
+        "event": "singles-chemical-brothers-block-rockin-beats",
+        "topic": "music",
+        "text": "The Chemical Brothers top the UK singles chart with “Block Rockin’ Beats”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Chemical Brothers at the top of the singles chart on 05 April 1997.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-face-off",
         "topic": "film",
         "text": "Paramount’s action film Face/Off arrives in North America in late June.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jun 27, 1997 as the domestic release date for Face/Off."
+        "note": "The Numbers gives Jun 27, 1997 as the domestic release date for Face/Off.",
+        "accessibility": 5
       }
     ]
   }

@@ -4,25 +4,28 @@
     "year": 1985,
     "clues": [
       {
-        "event": "wmen-boris-becker-curren",
-        "topic": "sports",
-        "text": "Boris Becker defeats Kevin Curren in a four-set Wimbledon final.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1985 results list Boris Becker as singles champion and Curren as runner-up."
-      },
-      {
         "event": "singles-jennifer-rush-the-power-of-love",
         "topic": "music",
         "text": "October sees “The Power of Love” by Jennifer Rush reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Jennifer Rush at the top of the singles chart on 12 October 1985."
+        "note": "Official Charts lists Jennifer Rush at the top of the singles chart on 12 October 1985.",
+        "accessibility": 4
+      },
+      {
+        "event": "wmen-boris-becker-curren",
+        "topic": "sports",
+        "text": "Boris Becker defeats Kevin Curren in a four-set Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1985 results list Boris Becker as singles champion and Curren as runner-up.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-rocky-iv",
         "topic": "film",
         "text": "Rocky IV arrives in North American cinemas in November.",
         "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
-        "note": "The Numbers gives Nov 27, 1985 as the domestic release date for Rocky IV."
+        "note": "The Numbers gives Nov 27, 1985 as the domestic release date for Rocky IV.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1964,
     "clues": [
       {
-        "event": "nobel-martin-luther-king-jr-peace-1964",
-        "topic": "world",
-        "text": "Martin Luther King Jr. wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1964-10-14 names Martin Luther King Jr. among its laureates."
+        "event": "oscar-pic-tom-jones",
+        "topic": "film",
+        "text": "The Best Picture Oscar goes to Tom Jones.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1964",
+        "note": "The Academy names Tom Jones in its Best Picture winning entry for the 1964 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "albums-the-rolling-stones-rolling-stones",
         "topic": "music",
         "text": "The Rolling Stones reach No. 1 in Britain with a self-titled album in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists The Rolling Stones at the top of the albums chart on 02 May 1964."
+        "note": "Official Charts lists The Rolling Stones at the top of the albums chart on 02 May 1964.",
+        "accessibility": 5
       },
       {
-        "event": "oscar-pic-tom-jones",
-        "topic": "film",
-        "text": "The Best Picture Oscar goes to Tom Jones.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1964",
-        "note": "The Academy names Tom Jones in its Best Picture winning entry for the 1964 ceremony."
+        "event": "nobel-martin-luther-king-jr-peace-1964",
+        "topic": "world",
+        "text": "Martin Luther King Jr. wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1964-10-14 names Martin Luther King Jr. among its laureates.",
+        "accessibility": 6
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "books",
         "text": "Pär Lagerkvist wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1951-11-15 names Pär Lagerkvist among its laureates."
-      },
-      {
-        "event": "nba2-rochester-royals-new-york-knicks",
-        "topic": "sports",
-        "text": "The Rochester Royals edge the New York Knicks 4–3 in basketball’s NBA Finals.",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-3 victory for the Rochester Royals in the season ending in 1951."
+        "note": "The Nobel Literature record dated 1951-11-15 names Pär Lagerkvist among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actor-cyrano-de-bergerac",
         "topic": "film",
         "text": "José Ferrer takes Best Actor at the Oscars for Cyrano de Bergerac.",
         "url": "https://www.oscars.org/oscars/ceremonies/1951",
-        "note": "The Academy names Cyrano de Bergerac in its Best Actor winning entry for the 1951 ceremony."
+        "note": "The Academy names Cyrano de Bergerac in its Best Actor winning entry for the 1951 ceremony.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-bobby-thomson-hits-a-three-run-homer-to-win-the-pennant",
+        "topic": "sports",
+        "text": "Bobby Thomson’s ninth-inning homer wins the New York Giants the pennant over the Brooklyn Dodgers.",
+        "url": "https://www.history.com/a-year-in-history/1951",
+        "note": "HISTORY’s October 3 entry dates the ninth-inning win to 1951.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "film",
         "text": "Producer Harold Hecht wins the Academy’s Best Picture award for Marty.",
         "url": "https://www.oscars.org/oscars/ceremonies/1956",
-        "note": "The Academy names Marty in its Best Picture winning entry for the 1956 ceremony, with nominees grouped by category."
+        "note": "The Academy names Marty in its Best Picture winning entry for the 1956 ceremony, with nominees grouped by category.",
+        "accessibility": 3
       },
       {
-        "event": "singles-ronnie-hilton-no-other-love",
-        "topic": "music",
-        "text": "“No Other Love” by Ronnie Hilton tops the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ronnie Hilton at the top of the singles chart on 04 May 1956."
+        "event": "plath-hughes",
+        "topic": "books",
+        "text": "Sylvia Plath meets fellow poet Ted Hughes.",
+        "url": "https://www.history.com/a-year-in-history/1956",
+        "note": "The Feb 25 entry records the couple’s first encounter.",
+        "accessibility": 4
       },
       {
         "event": "event-soviet-tanks-crush-the-uprising-in-hungary",
         "topic": "world",
         "text": "Soviet tanks crush the uprising in Hungary.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s November 4 entry dates the Soviet crackdown to 1956."
+        "note": "HISTORY’s November 4 entry dates the Soviet crackdown to 1956.",
+        "accessibility": 6
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Independence Hall to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Independence Hall in 1979 under site number 78."
-      },
-      {
-        "event": "singles-gloria-gaynor-i-will-survive",
-        "topic": "music",
-        "text": "“I Will Survive” by Gloria Gaynor tops the UK singles chart in March.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Gloria Gaynor at the top of the singles chart on 17 March 1979."
+        "note": "UNESCO records the inscription of Independence Hall in 1979 under site number 78.",
+        "accessibility": 1
       },
       {
         "event": "emmy-lou-grant",
         "topic": "tv",
         "text": "Lou Grant beats The Rockford Files for its first top drama Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/1979/outstanding-drama-series",
-        "note": "The Television Academy lists Lou Grant as the 1979 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Lou Grant as the 1979 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 2
+      },
+      {
+        "event": "singles-gloria-gaynor-i-will-survive",
+        "topic": "music",
+        "text": "“I Will Survive” by Gloria Gaynor tops the UK singles chart in March.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Gloria Gaynor at the top of the singles chart on 17 March 1979.",
+        "accessibility": 6
       }
     ]
   },
@@ -139,25 +154,28 @@
     "year": 1984,
     "clues": [
       {
-        "event": "heritage-308",
-        "topic": "heritage",
-        "text": "Yosemite National Park joins the US sites on UNESCO’s World Heritage List.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Yosemite National Park in 1984 under site number 308."
+        "event": "oscar-actor-tender-mercies",
+        "topic": "film",
+        "text": "Robert Duvall takes Best Actor at the Oscars for Tender Mercies.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1984",
+        "note": "The Academy names Tender Mercies in its Best Actor winning entry for the 1984 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "singles-duran-duran-the-reflex",
         "topic": "music",
         "text": "May sees “The Reflex” by Duran Duran reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Duran Duran at the top of the singles chart on 05 May 1984."
+        "note": "Official Charts lists Duran Duran at the top of the singles chart on 05 May 1984.",
+        "accessibility": 4
       },
       {
-        "event": "oscar-actor-tender-mercies",
-        "topic": "film",
-        "text": "Robert Duvall takes Best Actor at the Oscars for Tender Mercies.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1984",
-        "note": "The Academy names Tender Mercies in its Best Actor winning entry for the 1984 ceremony."
+        "event": "event-mary-lou-retton-scores-two-perfect-tens-on-her-way-to-o",
+        "topic": "sports",
+        "text": "Mary Lou Retton scores two perfect tens on her way to Olympic gold.",
+        "url": "https://www.history.com/a-year-in-history/1984",
+        "note": "HISTORY places this event on August 3, 1984, in its calendar for that year.",
+        "accessibility": 5
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "heritage",
         "text": "Chile’s Rapa Nui National Park gains World Heritage recognition.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Rapa Nui National Park in 1995 under site number 715."
-      },
-      {
-        "event": "theatrical-se7en",
-        "topic": "film",
-        "text": "Brad Pitt and Morgan Freeman star in Se7en’s North American release.",
-        "url": "https://www.the-numbers.com/movie/Se7en-(1995)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on September 15th, 1995."
+        "note": "UNESCO records the inscription of Rapa Nui National Park in 1995 under site number 715.",
+        "accessibility": 1
       },
       {
         "event": "singles-michael-jackson-earth-song",
         "topic": "music",
         "text": "December sees “Earth Song” by Michael Jackson reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Michael Jackson at the top of the singles chart on 09 December 1995."
+        "note": "Official Charts lists Michael Jackson at the top of the singles chart on 09 December 1995.",
+        "accessibility": 5
+      },
+      {
+        "event": "theatrical-se7en",
+        "topic": "film",
+        "text": "Brad Pitt and Morgan Freeman star in Se7en’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Se7en-(1995)",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on September 15th, 1995.",
+        "accessibility": 6
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "sports",
         "text": "Manuel Orantes takes the men’s singles title at the US Open against Jimmy Connors.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1975 results list Manuel Orantes as singles champion and Jimmy Connors as runner-up."
+        "note": "The 1975 results list Manuel Orantes as singles champion and Jimmy Connors as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "albums-rod-stewart-atlantic-crossing",
         "topic": "music",
         "text": "“Atlantic Crossing” takes Rod Stewart to the top of Britain’s albums chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Rod Stewart at the top of the albums chart on 30 August 1975."
+        "note": "Official Charts lists Rod Stewart at the top of the albums chart on 30 August 1975.",
+        "accessibility": 4
       },
       {
         "event": "oscar-pic-the-godfather-part-ii",
         "topic": "film",
         "text": "The Godfather Part II beats Chinatown for the Academy Award for Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/1975",
-        "note": "The Academy names The Godfather Part II in its Best Picture winning entry for the 1975 ceremony, with nominees grouped by category."
+        "note": "The Academy names The Godfather Part II in its Best Picture winning entry for the 1975 ceremony, with nominees grouped by category.",
+        "accessibility": 5
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "sports",
         "text": "Rafael Nadal beats Kevin Anderson 6–3, 6–3, 6–4 to win the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2017 results list Rafael Nadal as singles champion and Kevin Anderson as runner-up."
+        "note": "The 2017 results list Rafael Nadal as singles champion and Kevin Anderson as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "singles-dua-lipa-new-rules",
         "topic": "music",
         "text": "“New Rules” takes Dua Lipa to the top of Britain’s singles chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Dua Lipa at the top of the singles chart on 24 August 2017."
+        "note": "Official Charts lists Dua Lipa at the top of the singles chart on 24 August 2017.",
+        "accessibility": 6
       },
       {
         "event": "theatrical-logan",
         "topic": "film",
         "text": "Hugh Jackman plays the title role in Logan, out in North America in March.",
         "url": "https://www.the-numbers.com/movie/Logan-(2017)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on March 3rd, 2017."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 3rd, 2017.",
+        "accessibility": 7
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "heritage",
         "text": "UNESCO recognizes Canada’s Rideau Canal as a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Rideau Canal in 2007 under site number 1221."
+        "note": "UNESCO records the inscription of Rideau Canal in 2007 under site number 1221.",
+        "accessibility": 1
       },
       {
-        "event": "singles-mika-grace-kelly",
+        "event": "singles-sugababes-about-you-now",
         "topic": "music",
-        "text": "“Grace Kelly” takes Mika to the top of Britain’s singles chart in January.",
+        "text": "October sees “About You Now” by Sugababes reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Mika at the top of the singles chart on 27 January 2007."
+        "note": "Official Charts lists Sugababes at the top of the singles chart on 06 October 2007.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-shrek-the-third",
         "topic": "film",
         "text": "Shrek the Third opens in North America with Eddie Murphy voicing Donkey.",
         "url": "https://www.the-numbers.com/movie/Shrek-the-Third",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 17th, 2007."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 17th, 2007.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "sports",
         "text": "Lindsay Davenport finishes off Steffi Graf in two sets for the Wimbledon crown.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 1999 results list Lindsay Davenport as singles champion and Graf as runner-up."
+        "note": "The 1999 results list Lindsay Davenport as singles champion and Graf as runner-up.",
+        "accessibility": 3
       },
       {
-        "event": "singles-ricky-martin-livin-la-vida-loca",
+        "event": "albums-fatboy-slim-youve-come-a-long-way-baby",
         "topic": "music",
-        "text": "“Livin’ La Vida Loca” by Ricky Martin tops the UK singles chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ricky Martin at the top of the singles chart on 17 July 1999."
+        "text": "“You’ve Come a Long Way, Baby” takes Fatboy Slim to the top of Britain’s albums chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Fatboy Slim at the top of the albums chart on 23 January 1999.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-toy-story-2",
         "topic": "film",
         "text": "Toy Story 2 arrives in North American cinemas in November.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Nov 19, 1999 as the domestic release date for Toy Story 2."
+        "note": "The Numbers gives Nov 19, 1999 as the domestic release date for Toy Story 2.",
+        "accessibility": 6
       }
     ]
   },
@@ -301,25 +334,28 @@
     "year": 1998,
     "clues": [
       {
-        "event": "pulitzer-american-pastoral",
-        "topic": "books",
-        "text": "Philip Roth wins the fiction Pulitzer for American Pastoral.",
-        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists American Pastoral as its fiction winner for 1998."
-      },
-      {
         "event": "heritage-880",
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Beijing’s Summer Palace.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Summer Palace, an Imperial Garden in Beijing in 1998 under site number 880."
+        "note": "UNESCO records the inscription of Summer Palace, an Imperial Garden in Beijing in 1998 under site number 880.",
+        "accessibility": 1
+      },
+      {
+        "event": "pulitzer-american-pastoral",
+        "topic": "books",
+        "text": "Philip Roth wins the fiction Pulitzer for American Pastoral.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists American Pastoral as its fiction winner for 1998.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-doctor-dolittle",
         "topic": "film",
         "text": "Eddie Murphy plays Dr. John Dolittle in Doctor Dolittle’s North American release.",
         "url": "https://www.the-numbers.com/movie/Doctor-Dolittle-(1998)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1998."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1998.",
+        "accessibility": 5
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 1991,
     "clues": [
       {
-        "event": "albums-queen-innuendo",
-        "topic": "music",
-        "text": "Queen takes the top spot on Britain’s albums chart with “Innuendo” in February.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Queen at the top of the albums chart on 16 February 1991."
+        "event": "theatrical-the-fisher-king",
+        "topic": "film",
+        "text": "The Fisher King hits the big screen in North America in September.",
+        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
+        "note": "The Numbers gives Sep 20, 1991 as the domestic release date for The Fisher King.",
+        "accessibility": 3
       },
       {
         "event": "super-bowl-new-york-giants-buffalo-20",
         "topic": "sports",
         "text": "Buffalo falls one point short against the Giants in a 20–19 Super Bowl in Tampa.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 20–19 title game at Tampa (Fla.) Stadium to Jan. 27, 1991."
+        "note": "ESPN dates the 20–19 title game at Tampa (Fla.) Stadium to Jan. 27, 1991.",
+        "accessibility": 4
       },
       {
-        "event": "theatrical-sleeping-with-the-enemy",
-        "topic": "film",
-        "text": "The thriller Sleeping with the Enemy opens in North American theaters in February.",
-        "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
-        "note": "The Numbers gives Feb 8, 1991 as the domestic release date for Sleeping with the Enemy."
+        "event": "albums-queen-innuendo",
+        "topic": "music",
+        "text": "Queen takes the top spot on Britain’s albums chart with “Innuendo” in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Queen at the top of the albums chart on 16 February 1991.",
+        "accessibility": 5
       }
     ]
   },
@@ -359,21 +398,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Maritime Greenwich to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Maritime Greenwich in 1997 under site number 795."
+        "note": "UNESCO records the inscription of Maritime Greenwich in 1997 under site number 795.",
+        "accessibility": 1
       },
       {
-        "event": "singles-will-smith-men-in-black",
+        "event": "singles-no-doubt-dont-speak",
         "topic": "music",
-        "text": "“Men in Black” by Will Smith climbs to the top of Britain’s singles chart.",
+        "text": "“Don’t Speak” by No Doubt climbs to the top of Britain’s singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Will Smith at the top of the singles chart on 16 August 1997."
+        "note": "Official Charts lists No Doubt at the top of the singles chart on 22 February 1997.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-the-lost-world-jurassic-park",
         "topic": "film",
         "text": "The Lost World: Jurassic Park opens in North American theaters in May.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives May 22, 1997 as the domestic release date for The Lost World: Jurassic Park."
+        "note": "The Numbers gives May 22, 1997 as the domestic release date for The Lost World: Jurassic Park.",
+        "accessibility": 6
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Lake Baikal in Russia to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Lake Baikal in 1996 under site number 754."
+        "note": "UNESCO records the inscription of Lake Baikal in 1996 under site number 754.",
+        "accessibility": 1
       },
       {
         "event": "singles-babylon-zoo-spaceman",
         "topic": "music",
         "text": "“Spaceman” by Babylon Zoo climbs to the top of Britain’s singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Babylon Zoo at the top of the singles chart on 27 January 1996."
+        "note": "Official Charts lists Babylon Zoo at the top of the singles chart on 27 January 1996.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-mission-impossible",
         "topic": "film",
         "text": "Tom Cruise brings Ethan Hunt to North American screens in Mission: Impossible.",
         "url": "https://www.the-numbers.com/movie/Mission-Impossible",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 21st, 1996."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 21st, 1996.",
+        "accessibility": 6
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "super-bowl-oakland-philadelphia-27",
-        "topic": "sports",
-        "text": "Oakland takes the Super Bowl in New Orleans, beating Philadelphia by 17 points.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 27–10 title game at Superdome (New Orleans) to Jan. 25, 1981."
+        "event": "heritage-154",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Great Barrier Reef.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Great Barrier Reef in 1981 under site number 154.",
+        "accessibility": 1
       },
       {
         "event": "singles-shakin-stevens-green-door",
         "topic": "music",
         "text": "“Green Door” by Shakin’ Stevens tops the UK singles chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Shakin’ Stevens at the top of the singles chart on 01 August 1981."
+        "note": "Official Charts lists Shakin’ Stevens at the top of the singles chart on 01 August 1981.",
+        "accessibility": 3
       },
       {
-        "event": "emmy-hill-street-blues",
-        "topic": "tv",
-        "text": "Hill Street Blues scores its first win for best drama at the Emmys, ahead of Dallas.",
-        "url": "https://www.emmys.com/awards/nominees-winners/1981/outstanding-drama-series",
-        "note": "The Television Academy lists Hill Street Blues as the 1981 winner in the drama series category alongside the network and fellow nominees."
+        "event": "reagan-shot",
+        "topic": "world",
+        "text": "A gunman shoots Ronald Reagan outside a Washington hotel.",
+        "url": "https://www.history.com/a-year-in-history/1981",
+        "note": "The Mar 30 entry records the attack in DC.",
+        "accessibility": 7
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "sports",
         "text": "Martina Navratilova takes a first-set tiebreak en route to beating Hana Mandlíková at Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 1986 results list Martina Navratilova as singles champion and Mandlikova as runner-up."
+        "note": "The 1986 results list Martina Navratilova as singles champion and Mandlikova as runner-up.",
+        "accessibility": 3
       },
       {
-        "event": "singles-boris-gardiner-i-want-to-wake-up-with-you",
-        "topic": "music",
-        "text": "“I Want to Wake Up with You” takes Boris Gardiner to the top of Britain’s singles chart in August.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Boris Gardiner at the top of the singles chart on 23 August 1986."
+        "event": "nobel-elie-wiesel-peace-1986",
+        "topic": "world",
+        "text": "Elie Wiesel wins the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 1986-10-14 names Elie Wiesel among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-aliens",
         "topic": "film",
         "text": "Sigourney Weaver returns as Ellen Ripley when Aliens opens in North America.",
         "url": "https://www.the-numbers.com/movie/Aliens",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 1986."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 18th, 1986.",
+        "accessibility": 7
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 1988,
     "clues": [
       {
-        "event": "heritage-119",
-        "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Timbuktu in Mali.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Timbuktu in 1988 under site number 119."
-      },
-      {
-        "event": "singles-enya-orinoco-flow",
+        "event": "singles-aswad-dont-turn-around",
         "topic": "music",
-        "text": "October sees “Orinoco Flow” by Enya reach No. 1 on the UK singles chart.",
+        "text": "“Don’t Turn Around” takes Aswad to the top of Britain’s singles chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Enya at the top of the singles chart on 29 October 1988."
+        "note": "Official Charts lists Aswad at the top of the singles chart on 26 March 1988.",
+        "accessibility": 3
       },
       {
         "event": "event-roseanne-barrs-sitcom-roseanne-premieres-on-abc",
         "topic": "tv",
         "text": "Roseanne Barr’s sitcom Roseanne premieres on ABC.",
         "url": "https://www.history.com/a-year-in-history/1988",
-        "note": "HISTORY’s October 18 entry dates the first episode to 1988."
+        "note": "HISTORY’s October 18 entry dates the first episode to 1988.",
+        "accessibility": 4
+      },
+      {
+        "event": "summer-games-seoul",
+        "topic": "sports",
+        "text": "The Summer Olympics come to Seoul.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "The summer host table pairs Seoul with 1988.",
+        "accessibility": 7
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1959,
     "clues": [
       {
-        "event": "nobel-philip-noel-baker-peace-1959",
-        "topic": "world",
-        "text": "Philip Noel-Baker wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1959-11-05 names Philip Noel-Baker among its laureates."
-      },
-      {
-        "event": "singles-bobby-darin-dream-lover",
-        "topic": "music",
-        "text": "“Dream Lover” takes Bobby Darin to the top of Britain’s singles chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bobby Darin at the top of the singles chart on 03 July 1959."
-      },
-      {
         "event": "oscar-actor-separate-tables",
         "topic": "film",
         "text": "The Best Actor Oscar goes to David Niven for Separate Tables.",
         "url": "https://www.oscars.org/oscars/ceremonies/1959",
-        "note": "The Academy names Separate Tables in its Best Actor winning entry for the 1959 ceremony."
+        "note": "The Academy names Separate Tables in its Best Actor winning entry for the 1959 ceremony.",
+        "accessibility": 2
+      },
+      {
+        "event": "mlb-dodgers-white-sox",
+        "topic": "sports",
+        "text": "The White Sox come up two wins short as the Dodgers claim the World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1959 series record lists a 4-2 win for the Dodgers.",
+        "accessibility": 3
+      },
+      {
+        "event": "singles-bobby-darin-dream-lover",
+        "topic": "music",
+        "text": "Bobby Darin’s “Dream Lover” tops the UK singles chart until Cliff Richard’s “Living Doll”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Bobby Darin at the top of the singles chart on 03 July 1959. The adjacent chart entry confirms the change at No. 1.",
+        "accessibility": 4
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 1992,
     "clues": [
       {
-        "event": "albums-madness-divine-madness",
-        "topic": "music",
-        "text": "“Divine Madness” takes Madness to No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Madness at the top of the albums chart on 14 March 1992."
-      },
-      {
         "event": "nobel-rigoberta-menchu-tum-peace-1992",
         "topic": "world",
         "text": "Rigoberta Menchú Tum wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1992-10-16 names Rigoberta Menchú Tum among its laureates."
+        "note": "The Nobel Peace record dated 1992-10-16 names Rigoberta Menchú Tum among its laureates.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-larry-bird-retires-from-the-boston-celtics",
+        "topic": "sports",
+        "text": "Larry Bird retires from the Boston Celtics.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "HISTORY places this event on August 18, 1992, in its calendar for that year.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-lethal-weapon-3",
         "topic": "film",
         "text": "Danny Glover and Mel Gibson star in Lethal Weapon 3’s North American debut.",
         "url": "https://www.the-numbers.com/movie/Lethal-Weapon-3",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 15th, 1992."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 15th, 1992.",
+        "accessibility": 5
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 2014,
     "clues": [
       {
-        "event": "usmen-marin-cilic-kei-nishikori",
-        "topic": "sports",
-        "text": "Marin Čilić beats Kei Nishikori in the men’s singles final at the US Open.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2014 results list Marin Čilić as singles champion and Kei Nishikori as runner-up."
-      },
-      {
         "event": "albums-kaiser-chiefs-education-education-education-war",
         "topic": "music",
         "text": "“Education Education Education & War” by Kaiser Chiefs climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Kaiser Chiefs at the top of the albums chart on 12 April 2014."
+        "note": "Official Charts lists Kaiser Chiefs at the top of the albums chart on 12 April 2014.",
+        "accessibility": 3
+      },
+      {
+        "event": "usmen-marin-cilic-kei-nishikori",
+        "topic": "sports",
+        "text": "Marin Čilić beats Kei Nishikori in the men’s singles final at the US Open.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 2014 results list Marin Čilić as singles champion and Kei Nishikori as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-x-men-days-of-future-past",
         "topic": "film",
         "text": "X-Men: Days of Future Past hits the big screen in North America in May.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives May 23, 2014 as the domestic release date for X-Men: Days of Future Past."
+        "note": "The Numbers gives May 23, 2014 as the domestic release date for X-Men: Days of Future Past.",
+        "accessibility": 6
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1980,
     "clues": [
       {
-        "event": "wmen-bjorn-borg-mcenroe",
-        "topic": "sports",
-        "text": "Björn Borg wins Wimbledon after an 8–6 fifth set against John McEnroe.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1980 results list Björn Borg as singles champion and McEnroe as runner-up."
-      },
-      {
         "event": "albums-peter-gabriel-peter-gabriel",
         "topic": "music",
         "text": "A self-titled Peter Gabriel album tops the UK chart in June.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Peter Gabriel at the top of the albums chart on 14 June 1980."
+        "note": "Official Charts lists Peter Gabriel at the top of the albums chart on 14 June 1980.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-smokey-and-the-bandit-ii",
         "topic": "film",
         "text": "Smokey and the Bandit II joins the August lineup at North American movie theaters.",
         "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
-        "note": "The Numbers gives Aug 15, 1980 as the domestic release date for Smokey and the Bandit II."
+        "note": "The Numbers gives Aug 15, 1980 as the domestic release date for Smokey and the Bandit II.",
+        "accessibility": 4
+      },
+      {
+        "event": "wmen-bjorn-borg-mcenroe",
+        "topic": "sports",
+        "text": "Björn Borg wins Wimbledon after an 8–6 fifth set against John McEnroe.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 1980 results list Björn Borg as singles champion and McEnroe as runner-up.",
+        "accessibility": 5
       }
     ]
   }

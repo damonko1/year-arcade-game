@@ -4,25 +4,28 @@
     "year": 1982,
     "clues": [
       {
+        "event": "f1-keke-rosberg-1982",
+        "topic": "sports",
+        "text": "A 44-point season makes Williams driver Keke Rosberg the F1 champion.",
+        "url": "https://www.formula1.com/en/results/1982/drivers",
+        "note": "Formula 1 ranks Keke Rosberg first with 44 points in the 1982 drivers’ table.",
+        "accessibility": 3
+      },
+      {
         "event": "theatrical-the-world-according-to-garp",
         "topic": "film",
         "text": "The World According to Garp makes its North American theatrical debut in July.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Jul 23, 1982 as the domestic release date for The World According to Garp."
-      },
-      {
-        "event": "nobel-chemistry-1982",
-        "topic": "science",
-        "text": "The Chemistry Nobel recognizes advances in electron microscopy.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1982-10-18 prize citation for Chemistry credits advances in electron microscopy."
+        "note": "The Numbers gives Jul 23, 1982 as the domestic release date for The World According to Garp.",
+        "accessibility": 4
       },
       {
         "event": "singles-survivor-eye-of-the-tiger",
         "topic": "music",
         "text": "“Eye of the Tiger” by Survivor tops the UK singles chart in September.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Survivor at the top of the singles chart on 04 September 1982."
+        "note": "Official Charts lists Survivor at the top of the singles chart on 04 September 1982.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1986,
     "clues": [
       {
-        "event": "albums-five-star-silk-and-steel",
-        "topic": "music",
-        "text": "“Silk and Steel” takes Five Star to the top of Britain’s albums chart in September.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Five Star at the top of the albums chart on 27 September 1986."
-      },
-      {
-        "event": "nobel-physics-1986",
-        "topic": "science",
-        "text": "The design of the first electron microscope earns Nobel recognition in Physics.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1986-10-15 prize citation for Physics credits the design of the first electron microscope."
-      },
-      {
         "event": "oscar-actress-the-trip-to-bountiful",
         "topic": "film",
         "text": "The Best Actress Oscar goes to Geraldine Page for The Trip to Bountiful.",
         "url": "https://www.oscars.org/oscars/ceremonies/1986",
-        "note": "The Academy names The Trip to Bountiful in its Best Actress winning entry for the 1986 ceremony."
+        "note": "The Academy names The Trip to Bountiful in its Best Actress winning entry for the 1986 ceremony.",
+        "accessibility": 2
+      },
+      {
+        "event": "singles-nick-berry-every-loser-wins",
+        "topic": "music",
+        "text": "“Every Loser Wins” by Nick Berry tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Nick Berry at the top of the singles chart on 18 October 1986.",
+        "accessibility": 3
+      },
+      {
+        "event": "webb-dunk",
+        "topic": "sports",
+        "text": "At 5′7″, Spud Webb beats Hawks teammate Dominique Wilkins in the NBA slam dunk contest.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "The Feb 08 entry records the contest victory.",
+        "accessibility": 5
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "books",
         "text": "Elfriede Jelinek wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2004-10-07 names Elfriede Jelinek among its laureates."
-      },
-      {
-        "event": "singles-eric-prydz-call-on-me",
-        "topic": "music",
-        "text": "“Call on Me” by Eric Prydz climbs to the top of Britain’s singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Eric Prydz at the top of the singles chart on 25 September 2004."
+        "note": "The Nobel Literature record dated 2004-10-07 names Elfriede Jelinek among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "event-ken-jennings-loses-on-jeopardy-after-74-wins",
         "topic": "tv",
         "text": "Ken Jennings loses on Jeopardy! after 74 wins.",
         "url": "https://www.history.com/a-year-in-history/2004",
-        "note": "HISTORY places this event on November 30, 2004, in its calendar for that year."
+        "note": "HISTORY places this event on November 30, 2004, in its calendar for that year.",
+        "accessibility": 5
+      },
+      {
+        "event": "gmail",
+        "topic": "internet",
+        "text": "Google announces Gmail on April Fools’ Day.",
+        "url": "https://www.computinghistory.org.uk/det/57262/Google-launches-Gmail/",
+        "note": "The computing museum dates Google’s announcement to April 1.",
+        "accessibility": 6
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 2018,
     "clues": [
       {
-        "event": "singles-george-ezra-shotgun",
-        "topic": "music",
-        "text": "“Shotgun” by George Ezra reaches No. 1 on the UK singles chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists George Ezra at the top of the singles chart on 05 July 2018."
-      },
-      {
         "event": "steam-overcooked-2",
         "topic": "games",
         "text": "Overcooked! 2 arrives on Steam in August.",
         "url": "https://store.steampowered.com/app/728880/",
-        "note": "The Steam store lists Aug 7, 2018 as the release date for Overcooked! 2 on this platform."
+        "note": "The Steam store lists Aug 7, 2018 as the release date for Overcooked! 2 on this platform.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-george-ezra-shotgun",
+        "topic": "music",
+        "text": "“Shotgun” by George Ezra reaches No. 1 on the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists George Ezra at the top of the singles chart on 05 July 2018.",
+        "accessibility": 4.5
       },
       {
         "event": "theatrical-aquaman",
         "topic": "film",
         "text": "Warner Bros. launches Aquaman in North America on December 21.",
         "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
-        "note": "The Numbers gives Dec 21, 2018 as the domestic release date for Aquaman."
+        "note": "The Numbers gives Dec 21, 2018 as the domestic release date for Aquaman.",
+        "accessibility": 5
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "music",
         "text": "“I Wanna Feel” takes Secondcity to the top of Britain’s singles chart in June.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Secondcity at the top of the singles chart on 07 June 2014."
-      },
-      {
-        "event": "steam-the-binding-of-isaac-rebirth",
-        "topic": "games",
-        "text": "PC gamers get The Binding of Isaac: Rebirth on Steam in November.",
-        "url": "https://store.steampowered.com/app/250900/",
-        "note": "The Steam store lists Nov 4, 2014 as the release date for The Binding of Isaac: Rebirth on this platform."
+        "note": "Official Charts lists Secondcity at the top of the singles chart on 07 June 2014.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-mr-peabody-sherman",
         "topic": "film",
         "text": "Fox releases Mr. Peabody & Sherman in North American theaters on March 7.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Mar 7, 2014 as the domestic release date for Mr. Peabody & Sherman."
+        "note": "The Numbers gives Mar 7, 2014 as the domestic release date for Mr. Peabody & Sherman.",
+        "accessibility": 4
+      },
+      {
+        "event": "nobel-malala-yousafzai-peace-2014",
+        "topic": "world",
+        "text": "Malala Yousafzai and Kailash Satyarthi share the Nobel Peace Prize.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Peace record dated 2014-10-10 names Malala Yousafzai among its laureates.",
+        "accessibility": 6
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "music",
         "text": "Liam Gallagher and John Squire top the UK chart with their self-titled album.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Liam Gallagher & John Squire at the top of the albums chart on 14 March 2024."
+        "note": "Official Charts lists Liam Gallagher & John Squire at the top of the albums chart on 14 March 2024.",
+        "accessibility": 4
       },
       {
         "event": "f1-max-verstappen-2024",
         "topic": "sports",
         "text": "Max Verstappen wins the Formula One drivers’ title with 437 points.",
         "url": "https://www.formula1.com/en/results/2024/drivers",
-        "note": "Formula 1 ranks Max Verstappen first with 437 points in the 2024 drivers’ table."
+        "note": "Formula 1 ranks Max Verstappen first with 437 points in the 2024 drivers’ table.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-red-one",
         "topic": "film",
         "text": "North American moviegoers get to see Red One in November.",
         "url": "https://www.the-numbers.com/market/2024/top-grossing-movies",
-        "note": "The Numbers gives Nov 15, 2024 as the domestic release date for Red One."
+        "note": "The Numbers gives Nov 15, 2024 as the domestic release date for Red One.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "music",
         "text": "“Konk” takes Kooks to the top of Britain’s albums chart in April.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Kooks at the top of the albums chart on 26 April 2008."
+        "note": "Official Charts lists Kooks at the top of the albums chart on 26 April 2008.",
+        "accessibility": 3
       },
       {
         "event": "pulitzer-the-brief-wondrous-life-of-oscar-wao",
         "topic": "books",
         "text": "The Pulitzer for fiction goes to Junot Diaz for The Brief Wondrous Life of Oscar Wao.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists The Brief Wondrous Life of Oscar Wao as its fiction winner for 2008."
+        "note": "The Pulitzer board lists The Brief Wondrous Life of Oscar Wao as its fiction winner for 2008.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-tropic-thunder",
         "topic": "film",
         "text": "The comedy Tropic Thunder opens in North American theaters in August.",
         "url": "https://www.the-numbers.com/market/2008/top-grossing-movies",
-        "note": "The Numbers gives Aug 13, 2008 as the domestic release date for Tropic Thunder."
+        "note": "The Numbers gives Aug 13, 2008 as the domestic release date for Tropic Thunder.",
+        "accessibility": 5
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1994,
     "clues": [
       {
-        "event": "ucl-ac-milan-1994",
-        "topic": "sports",
-        "text": "AC Milan routs Barcelona 4–0 to take the Champions League crown.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1993–94 row lists AC Milan as champion over Barcelona, score 4–0."
-      },
-      {
         "event": "singles-whigfield-saturday-night",
         "topic": "music",
         "text": "“Saturday Night” by Whigfield tops the UK singles chart in September.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Whigfield at the top of the singles chart on 17 September 1994."
+        "note": "Official Charts lists Whigfield at the top of the singles chart on 17 September 1994.",
+        "accessibility": 4
       },
       {
         "event": "oscar-actor-philadelphia",
         "topic": "film",
         "text": "Philadelphia earns Tom Hanks the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1994",
-        "note": "The Academy names Philadelphia in its Best Actor winning entry for the 1994 ceremony."
+        "note": "The Academy names Philadelphia in its Best Actor winning entry for the 1994 ceremony.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-jeff-bezos-founds-amazon",
+        "topic": "business",
+        "text": "Jeff Bezos founds Amazon.",
+        "url": "https://www.history.com/a-year-in-history/1994",
+        "note": "HISTORY places this event on July 5, 1994, in its calendar for that year.",
+        "accessibility": 6
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 1989,
     "clues": [
       {
-        "event": "albums-chris-rea-the-road-to-hell",
-        "topic": "music",
-        "text": "“The Road to Hell” by Chris Rea reaches No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Chris Rea at the top of the albums chart on 11 November 1989."
-      },
-      {
         "event": "event-reebok-releases-its-pump-sneakers",
         "topic": "life",
         "text": "Reebok releases its Pump sneakers.",
         "url": "https://www.history.com/a-year-in-history/1989",
-        "note": "HISTORY places this event on November 24, 1989, in its calendar for that year."
+        "note": "HISTORY places this event on November 24, 1989, in its calendar for that year.",
+        "accessibility": 3
+      },
+      {
+        "event": "singles-simple-minds-belfast-child",
+        "topic": "music",
+        "text": "“Belfast Child” takes Simple Minds to the top of Britain’s singles chart in February.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Simple Minds at the top of the singles chart on 25 February 1989.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-ghostbusters-ii",
         "topic": "film",
         "text": "Ghostbusters II brings the comedy series back to North American screens in June.",
         "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Jun 16, 1989 as the domestic release date for Ghostbusters II."
+        "note": "The Numbers gives Jun 16, 1989 as the domestic release date for Ghostbusters II.",
+        "accessibility": 6
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "music",
         "text": "“Wasting Light” by Foo Fighters reaches No. 1 on the UK albums chart in April.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Foo Fighters at the top of the albums chart on 23 April 2011."
+        "note": "Official Charts lists Foo Fighters at the top of the albums chart on 23 April 2011.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-puss-in-boots",
         "topic": "film",
         "text": "Puss in Boots arrives in North American cinemas in October.",
         "url": "https://www.the-numbers.com/market/2011/top-grossing-movies",
-        "note": "The Numbers gives Oct 28, 2011 as the domestic release date for Puss in Boots."
+        "note": "The Numbers gives Oct 28, 2011 as the domestic release date for Puss in Boots.",
+        "accessibility": 5
       },
       {
         "event": "cricket-india-2011",
         "topic": "sports",
         "text": "Sri Lanka finishes second to India in the men’s Cricket World Cup.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
-        "note": "The 2011 standings name India as champion and Sri Lanka as runner-up."
+        "note": "The 2011 standings name India as champion and Sri Lanka as runner-up.",
+        "accessibility": 7
       }
     ]
   },
@@ -274,25 +304,28 @@
     "year": 1982,
     "clues": [
       {
-        "event": "singles-adam-ant-goody-two-shoes",
-        "topic": "music",
-        "text": "“Goody Two Shoes” by Adam Ant reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Adam Ant at the top of the singles chart on 12 June 1982."
-      },
-      {
         "event": "theatrical-the-sword-and-the-sorcerer",
         "topic": "film",
         "text": "The adventure film The Sword and the Sorcerer opens in North American theaters in April.",
         "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
-        "note": "The Numbers gives Apr 23, 1982 as the domestic release date for The Sword and the Sorcerer."
+        "note": "The Numbers gives Apr 23, 1982 as the domestic release date for The Sword and the Sorcerer.",
+        "accessibility": 3
       },
       {
         "event": "ucl-aston-villa-1982",
         "topic": "sports",
         "text": "Bayern Munich loses the European Cup final 1–0 to Aston Villa.",
         "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1981–82 row lists Aston Villa as champion over Bayern Munich, score 1–0."
+        "note": "The 1981–82 row lists Aston Villa as champion over Bayern Munich, score 1–0.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-irene-cara-fame",
+        "topic": "music",
+        "text": "“Fame” by Irene Cara reaches No. 1 on the UK singles chart in July.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Irene Cara at the top of the singles chart on 17 July 1982.",
+        "accessibility": 5
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "music",
         "text": "“Blue Weekend” by Wolf Alice hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Wolf Alice at the top of the albums chart on 17 June 2021."
+        "note": "Official Charts lists Wolf Alice at the top of the albums chart on 17 June 2021.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-raya-and-the-last-dragon",
         "topic": "film",
         "text": "Disney’s Raya and the Last Dragon reaches North American moviegoers in early March.",
         "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
-        "note": "The Numbers gives Mar 5, 2021 as the domestic release date for Raya and the Last Dragon."
+        "note": "The Numbers gives Mar 5, 2021 as the domestic release date for Raya and the Last Dragon.",
+        "accessibility": 6
       },
       {
         "event": "f1-max-verstappen-2021",
         "topic": "sports",
         "text": "Max Verstappen tops Formula One’s final drivers’ standings on 395.5 points.",
         "url": "https://www.formula1.com/en/results/2021/drivers",
-        "note": "Formula 1 ranks Max Verstappen first with 395.5 points in the 2021 drivers’ table."
+        "note": "Formula 1 ranks Max Verstappen first with 395.5 points in the 2021 drivers’ table.",
+        "accessibility": 7
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 1996,
     "clues": [
       {
+        "event": "event-oprah-winfrey-launches-her-book-club",
+        "topic": "books",
+        "text": "Oprah Winfrey launches her book club.",
+        "url": "https://www.history.com/a-year-in-history/1996",
+        "note": "HISTORY places this event on September 17, 1996, in its calendar for that year.",
+        "accessibility": 4
+      },
+      {
         "event": "singles-spice-girls-say-youll-be-there",
         "topic": "music",
         "text": "“Say You’ll Be There” takes Spice Girls to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Spice Girls at the top of the singles chart on 26 October 1996."
+        "note": "Official Charts lists Spice Girls at the top of the singles chart on 26 October 1996.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-jerry-maguire",
         "topic": "film",
         "text": "The drama Jerry Maguire opens in North American theaters in December.",
         "url": "https://www.the-numbers.com/market/1996/top-grossing-movies",
-        "note": "The Numbers gives Dec 13, 1996 as the domestic release date for Jerry Maguire."
-      },
-      {
-        "event": "f1-damon-hill-1996",
-        "topic": "sports",
-        "text": "Damon Hill tops Formula One’s drivers’ standings for Williams with 97 points.",
-        "url": "https://www.formula1.com/en/results/1996/drivers",
-        "note": "Formula 1 ranks Damon Hill first with 97 points in the 1996 drivers’ table."
+        "note": "The Numbers gives Dec 13, 1996 as the domestic release date for Jerry Maguire.",
+        "accessibility": 6
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1993,
     "clues": [
       {
+        "event": "oscar-actress-howards-end",
+        "topic": "film",
+        "text": "Emma Thompson takes Best Actress at the Oscars for Howards End.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1993",
+        "note": "The Academy names Howards End in its Best Actress winning entry for the 1993 ceremony.",
+        "accessibility": 3
+      },
+      {
         "event": "f1-alain-prost-1993",
         "topic": "sports",
         "text": "Alain Prost tops Formula One’s final drivers’ standings on 99 points.",
         "url": "https://www.formula1.com/en/results/1993/drivers",
-        "note": "Formula 1 ranks Alain Prost first with 99 points in the 1993 drivers’ table."
+        "note": "Formula 1 ranks Alain Prost first with 99 points in the 1993 drivers’ table.",
+        "accessibility": 4
       },
       {
         "event": "singles-ace-of-base-all-that-she-wants",
         "topic": "music",
         "text": "“All That She Wants” takes Ace of Base to the top of Britain’s singles chart in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ace of Base at the top of the singles chart on 22 May 1993."
-      },
-      {
-        "event": "oscar-actress-howards-end",
-        "topic": "film",
-        "text": "Emma Thompson takes Best Actress at the Oscars for Howards End.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1993",
-        "note": "The Academy names Howards End in its Best Actress winning entry for the 1993 ceremony."
+        "note": "Official Charts lists Ace of Base at the top of the singles chart on 22 May 1993.",
+        "accessibility": 5
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "music",
         "text": "“Night & Day” by the Vamps tops the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists The Vamps at the top of the albums chart on 27 July 2017."
+        "note": "Official Charts lists The Vamps at the top of the albums chart on 27 July 2017.",
+        "accessibility": 3
       },
       {
         "event": "f1-lewis-hamilton-2017",
         "topic": "sports",
         "text": "A 363-point campaign gives Mercedes driver Lewis Hamilton the F1 crown.",
         "url": "https://www.formula1.com/en/results/2017/drivers",
-        "note": "Formula 1 ranks Lewis Hamilton first with 363 points in the 2017 drivers’ table."
+        "note": "Formula 1 ranks Lewis Hamilton first with 363 points in the 2017 drivers’ table.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-get-out",
         "topic": "film",
         "text": "The horror film Get Out opens in North American theaters in February.",
         "url": "https://www.the-numbers.com/market/2017/top-grossing-movies",
-        "note": "The Numbers gives Feb 24, 2017 as the domestic release date for Get Out."
+        "note": "The Numbers gives Feb 24, 2017 as the domestic release date for Get Out.",
+        "accessibility": 7
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1980,
     "clues": [
       {
+        "event": "event-animal-rights-advocates-found-peta",
+        "topic": "life",
+        "text": "Animal rights advocates found PETA.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "HISTORY places this event on August 21, 1980, in its calendar for that year.",
+        "accessibility": 3
+      },
+      {
         "event": "singles-dexys-midnight-runners-geno",
         "topic": "music",
         "text": "Dexys Midnight Runners reach the top of the UK singles chart with “Geno”.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Dexy’s Midnight Runners at the top of the singles chart on 03 May 1980."
+        "note": "Official Charts lists Dexy’s Midnight Runners at the top of the singles chart on 03 May 1980.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-the-shining",
         "topic": "film",
         "text": "The Shining makes its North American theatrical debut in May.",
         "url": "https://www.the-numbers.com/market/1980/top-grossing-movies",
-        "note": "The Numbers gives May 23, 1980 as the domestic release date for The Shining."
-      },
-      {
-        "event": "event-animal-rights-advocates-found-peta",
-        "topic": "life",
-        "text": "Animal rights advocates found PETA.",
-        "url": "https://www.history.com/a-year-in-history/1980",
-        "note": "HISTORY places this event on August 21, 1980, in its calendar for that year."
+        "note": "The Numbers gives May 23, 1980 as the domestic release date for The Shining.",
+        "accessibility": 7
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "music",
         "text": "“Attack of the Grey Lantern” takes Mansun to the top of Britain’s albums chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Mansun at the top of the albums chart on 01 March 1997."
-      },
-      {
-        "event": "f1-jacques-villeneuve-1997",
-        "topic": "sports",
-        "text": "Jacques Villeneuve finishes first in Formula One with 81 championship points.",
-        "url": "https://www.formula1.com/en/results/1997/drivers",
-        "note": "Formula 1 ranks Jacques Villeneuve first with 81 points in the 1997 drivers’ table."
+        "note": "Official Charts lists Mansun at the top of the albums chart on 01 March 1997.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actress-fargo",
         "topic": "film",
         "text": "The Best Actress Oscar goes to Frances McDormand for Fargo.",
         "url": "https://www.oscars.org/oscars/ceremonies/1997",
-        "note": "The Academy names Fargo in its Best Actress winning entry for the 1997 ceremony."
+        "note": "The Academy names Fargo in its Best Actress winning entry for the 1997 ceremony.",
+        "accessibility": 5
+      },
+      {
+        "event": "philosophers-stone",
+        "topic": "books",
+        "text": "The first Harry Potter book is published in the UK.",
+        "url": "https://www.jkrowling.com/about/",
+        "note": "Rowling’s biography distinguishes UK publication from the later conclusion of the series.",
+        "accessibility": 8
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 2000,
     "clues": [
       {
-        "event": "singles-all-saints-black-coffee",
+        "event": "singles-westlife-my-love",
         "topic": "music",
-        "text": "“Black Coffee” by All Saints reaches No. 1 on the UK singles chart in October.",
+        "text": "“My Love” takes Westlife to the top of Britain’s singles chart in November.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists All Saints at the top of the singles chart on 14 October 2000."
+        "note": "Official Charts lists Westlife at the top of the singles chart on 11 November 2000.",
+        "accessibility": 4
       },
       {
-        "event": "nobel-gao-xingjian-literature-2000",
-        "topic": "books",
-        "text": "Gao Xingjian wins the Nobel Prize in Literature.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2000-10-12 names Gao Xingjian among its laureates."
+        "event": "aol-deal",
+        "topic": "internet",
+        "text": "AOL and Time Warner announce plans to merge.",
+        "url": "https://www.history.com/a-year-in-history/2000",
+        "note": "The Jan 10 entry records the deal announcement.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-mission-impossible-2",
         "topic": "film",
         "text": "Paramount opens Mission: Impossible 2 in North America on May 24.",
         "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
-        "note": "The Numbers gives May 24, 2000 as the domestic release date for Mission: Impossible 2."
+        "note": "The Numbers gives May 24, 2000 as the domestic release date for Mission: Impossible 2.",
+        "accessibility": 6
       }
     ]
   },
@@ -494,21 +548,24 @@
         "topic": "music",
         "text": "“Idols” by Yungblud reaches No. 1 on the UK albums chart in July.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Yungblud at the top of the albums chart on 03 July 2025."
+        "note": "Official Charts lists Yungblud at the top of the albums chart on 03 July 2025.",
+        "accessibility": 4
       },
       {
-        "event": "steam-hades-ii",
-        "topic": "games",
-        "text": "The full version of Hades II lands on Steam on September 25.",
-        "url": "https://store.steampowered.com/app/1145350/",
-        "note": "The Steam store lists Sep 25, 2025 as the release date for Hades II on this platform."
+        "event": "wmen-jannik-sinner-carlos-alcaraz",
+        "topic": "sports",
+        "text": "Jannik Sinner takes the men’s singles title at Wimbledon against Carlos Alcaraz.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
+        "note": "The 2025 results list Jannik Sinner as singles champion and Carlos Alcaraz as runner-up.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-the-conjuring-last-rites",
         "topic": "film",
         "text": "North American moviegoers get to see The Conjuring: Last Rites in September.",
         "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Sep 5, 2025 as the domestic release date for The Conjuring: Last Rites."
+        "note": "The Numbers gives Sep 5, 2025 as the domestic release date for The Conjuring: Last Rites.",
+        "accessibility": 6
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 2012,
     "clues": [
       {
-        "event": "nobel-mo-yan-literature-2012",
-        "topic": "books",
-        "text": "Mo Yan’s mix of folklore and history wins him the literature Nobel.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2012-10-11 names Mo Yan among its laureates."
-      },
-      {
         "event": "singles-justice-collective-he-aint-heavy-hes-my-brother",
         "topic": "music",
         "text": "“He Ain’t Heavy He’s My Brother” takes Justice Collective to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Justice Collective at the top of the singles chart on 22 December 2012."
+        "note": "Official Charts lists Justice Collective at the top of the singles chart on 22 December 2012.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-hotel-transylvania",
         "topic": "film",
         "text": "Hotel Transylvania makes its North American theatrical debut in September.",
         "url": "https://www.the-numbers.com/market/2012/top-grossing-movies",
-        "note": "The Numbers gives Sep 28, 2012 as the domestic release date for Hotel Transylvania."
+        "note": "The Numbers gives Sep 28, 2012 as the domestic release date for Hotel Transylvania.",
+        "accessibility": 5
+      },
+      {
+        "event": "london-olympics",
+        "topic": "sports",
+        "text": "London hosts its third Summer Olympics.",
+        "url": "https://www.olympics.com.au/games/london-2012/",
+        "note": "Australia’s Olympic committee counts London’s third turn as host.",
+        "accessibility": 8
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 1991,
     "clues": [
       {
-        "event": "albums-enya-shepherd-moons",
-        "topic": "music",
-        "text": "“Shepherd Moons” by Enya reaches No. 1 on the UK albums chart in November.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Enya at the top of the albums chart on 16 November 1991."
-      },
-      {
         "event": "usmen-stefan-edberg-jim-courier",
         "topic": "sports",
         "text": "Stefan Edberg takes the men’s singles title at the US Open against Jim Courier.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1991 results list Stefan Edberg as singles champion and Jim Courier as runner-up."
+        "note": "The 1991 results list Stefan Edberg as singles champion and Jim Courier as runner-up.",
+        "accessibility": 3
+      },
+      {
+        "event": "albums-enya-shepherd-moons",
+        "topic": "music",
+        "text": "“Shepherd Moons” by Enya reaches No. 1 on the UK albums chart in November.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Enya at the top of the albums chart on 16 November 1991.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-hook",
         "topic": "film",
         "text": "Hook starts its North American box office run two weeks before Christmas.",
         "url": "https://www.the-numbers.com/market/1991/top-grossing-movies",
-        "note": "The Numbers gives Dec 11, 1991 as the domestic release date for Hook."
+        "note": "The Numbers gives Dec 11, 1991 as the domestic release date for Hook.",
+        "accessibility": 5
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 2019,
     "clues": [
       {
-        "event": "albums-sam-fender-hypersonic-missiles",
-        "topic": "music",
-        "text": "“Hypersonic Missiles” takes Sam Fender to the top of Britain’s albums chart in September.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Sam Fender at the top of the albums chart on 26 September 2019."
-      },
-      {
         "event": "steam-octopath-traveler",
         "topic": "games",
         "text": "Steam adds Octopath Traveler to its June releases.",
         "url": "https://store.steampowered.com/app/921570/",
-        "note": "The Steam store lists Jun 7, 2019 as the release date for Octopath Traveler on this platform."
+        "note": "The Steam store lists Jun 7, 2019 as the release date for Octopath Traveler on this platform.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-maleficent-mistress-of-evil",
         "topic": "film",
         "text": "Maleficent: Mistress of Evil makes its North American theatrical debut in October.",
         "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
-        "note": "The Numbers gives Oct 18, 2019 as the domestic release date for Maleficent: Mistress of Evil."
+        "note": "The Numbers gives Oct 18, 2019 as the domestic release date for Maleficent: Mistress of Evil.",
+        "accessibility": 5
+      },
+      {
+        "event": "old-town-road",
+        "topic": "music",
+        "text": "Lil Nas X sets a Billboard Hot 100 record as Old Town Road spends a 17th week at No. 1.",
+        "url": "https://www.sonymusic.ca/press_release/lil-nas-x-takes-the-old-town-road-to-the-record-books",
+        "note": "Sony reports a record seventeenth consecutive week in July.",
+        "accessibility": 8
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 2001,
     "clues": [
       {
-        "event": "albums-destinys-child-survivor",
-        "topic": "music",
-        "text": "“Survivor” by Destiny’s Child tops the UK albums chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Destiny’s Child at the top of the albums chart on 12 May 2001."
-      },
-      {
         "event": "f1-michael-schumacher-2001",
         "topic": "sports",
         "text": "123 points give Michael Schumacher the Formula One drivers’ crown.",
         "url": "https://www.formula1.com/en/results/2001/drivers",
-        "note": "Formula 1 ranks Michael Schumacher first with 123 points in the 2001 drivers’ table."
+        "note": "Formula 1 ranks Michael Schumacher first with 123 points in the 2001 drivers’ table.",
+        "accessibility": 4
       },
       {
-        "event": "theatrical-artificial-intelligence-ai",
+        "event": "albums-destinys-child-survivor",
+        "topic": "music",
+        "text": "“Survivor” by Destiny’s Child tops the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Destiny’s Child at the top of the albums chart on 12 May 2001.",
+        "accessibility": 5
+      },
+      {
+        "event": "theatrical-monsters-inc",
         "topic": "film",
-        "text": "A.I. Artificial Intelligence comes to North American theaters in June.",
+        "text": "Monsters, Inc. arrives in North American cinemas in November.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Jun 29, 2001 as the domestic release date for Artificial Intelligence: AI."
+        "note": "The Numbers gives Nov 2, 2001 as the domestic release date for Monsters, Inc.",
+        "accessibility": 6
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "books",
         "text": "Doris Lessing wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2007-10-11 names Doris Lessing among its laureates."
+        "note": "The Nobel Literature record dated 2007-10-11 names Doris Lessing among its laureates.",
+        "accessibility": 3
       },
       {
-        "event": "singles-leon-jackson-when-you-believe",
+        "event": "albums-kaiser-chiefs-yours-truly-angry-mob",
         "topic": "music",
-        "text": "“When You Believe” by Leon Jackson tops the UK singles chart in December.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Leon Jackson at the top of the singles chart on 29 December 2007."
+        "text": "“Yours Truly, Angry Mob” by Kaiser Chiefs reaches No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Kaiser Chiefs at the top of the albums chart on 10 March 2007.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-superbad",
         "topic": "film",
         "text": "Sony gives the comedy Superbad an August 17 opening in North America.",
         "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Aug 17, 2007 as the domestic release date for Superbad."
+        "note": "The Numbers gives Aug 17, 2007 as the domestic release date for Superbad.",
+        "accessibility": 6
       }
     ]
   },
@@ -652,25 +724,28 @@
     "year": 1990,
     "clues": [
       {
-        "event": "albums-luciano-pavarotti-the-essential-pavarotti",
-        "topic": "music",
-        "text": "“The Essential Pavarotti” takes Luciano Pavarotti to No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Luciano Pavarotti at the top of the albums chart on 23 June 1990."
-      },
-      {
         "event": "nobel-physiology-or-medicine-1990",
         "topic": "science",
         "text": "The Medicine Nobel recognizes organ and cell transplants.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The 1990-10-08 prize citation for Physiology or Medicine credits organ and cell transplants."
+        "note": "The 1990-10-08 prize citation for Physiology or Medicine credits organ and cell transplants.",
+        "accessibility": 2
       },
       {
-        "event": "theatrical-robocop-2",
+        "event": "albums-luciano-pavarotti-the-essential-pavarotti",
+        "topic": "music",
+        "text": "“The Essential Pavarotti” takes Luciano Pavarotti to No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Luciano Pavarotti at the top of the albums chart on 23 June 1990.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-die-hard-2",
         "topic": "film",
-        "text": "Orion Pictures brings RoboCop 2 to North America in June.",
+        "text": "Die Hard 2 arrives in North American cinemas in July.",
         "url": "https://www.the-numbers.com/market/1990/top-grossing-movies",
-        "note": "The Numbers gives Jun 22, 1990 as the domestic release date for RoboCop 2."
+        "note": "The Numbers gives Jul 3, 1990 as the domestic release date for Die Hard 2.",
+        "accessibility": 5
       }
     ]
   },
@@ -679,25 +754,28 @@
     "year": 2015,
     "clues": [
       {
-        "event": "singles-lost-frequencies-are-you-with-me",
-        "topic": "music",
-        "text": "“Are You with Me?” by Lost Frequencies reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Lost Frequencies at the top of the singles chart on 09 July 2015."
-      },
-      {
         "event": "theatrical-the-peanuts-movie",
         "topic": "film",
         "text": "The Peanuts Movie hits the big screen in North America in November.",
         "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
-        "note": "The Numbers gives Nov 6, 2015 as the domestic release date for The Peanuts Movie."
+        "note": "The Numbers gives Nov 6, 2015 as the domestic release date for The Peanuts Movie.",
+        "accessibility": 4
       },
       {
         "event": "cricket-australia-2015",
         "topic": "sports",
         "text": "Australia tops New Zealand for the men’s cricket world championship.",
         "url": "https://www.topendsports.com/events/cricket-world-cup/winners.htm",
-        "note": "The 2015 standings name Australia as champion and New Zealand as runner-up."
+        "note": "The 2015 standings name Australia as champion and New Zealand as runner-up.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-the-first-apple-watch-goes-on-sale",
+        "topic": "tech",
+        "text": "The first Apple Watch goes on sale.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 2015 timeline, the museum dates the watch release.",
+        "accessibility": 6
       }
     ]
   }

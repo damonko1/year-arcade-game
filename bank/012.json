@@ -4,25 +4,28 @@
     "year": 1960,
     "clues": [
       {
-        "event": "event-lucille-ball-files-for-divorce-from-desi-arnaz",
-        "topic": "tv",
-        "text": "Lucille Ball files for divorce from Desi Arnaz.",
+        "event": "event-project-ozma-begins-listening-for-signs-of-extraterrest",
+        "topic": "science",
+        "text": "Project Ozma begins listening for signs of extraterrestrial life.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s March 4 entry dates the divorce filing to 1960."
+        "note": "HISTORY places this event on April 12, 1960, in its calendar for that year.",
+        "accessibility": 3
       },
       {
         "event": "event-ted-williams-homers-in-his-last-major-league-at-bat",
         "topic": "sports",
         "text": "Ted Williams homers in his last major league at-bat.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s September 28 entry dates the farewell home run at Fenway to 1960."
+        "note": "HISTORY’s September 28 entry dates the farewell home run at Fenway to 1960.",
+        "accessibility": 4
       },
       {
         "event": "event-john-f-kennedy-and-richard-nixon-debate-on-television-f",
         "topic": "world",
         "text": "John F. Kennedy and Richard Nixon debate on television for the first time.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s September 26 entry dates the televised debate to 1960."
+        "note": "HISTORY’s September 26 entry dates the televised debate to 1960.",
+        "accessibility": 8
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "sports",
         "text": "Montreal wins its fifth Stanley Cup in a row.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s April 14 entry dates the Canadiens’ fifth straight title to 1960."
+        "note": "HISTORY’s April 14 entry dates the Canadiens’ fifth straight title to 1960.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-jane-goodall-watches-a-chimpanzee-make-and-use-a-tool",
+        "topic": "science",
+        "text": "Jane Goodall watches a chimpanzee make and use a tool.",
+        "url": "https://www.history.com/a-year-in-history/1960",
+        "note": "HISTORY’s November 4 entry dates her observation of toolmaking to 1960.",
+        "accessibility": 4
       },
       {
         "event": "event-chubby-checker-starts-a-dance-craze-with-the-twist",
         "topic": "music",
         "text": "Chubby Checker starts a dance craze with The Twist.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s September 19 entry dates the hit that popularizes the dance to 1960."
-      },
-      {
-        "event": "event-the-fda-approves-the-birth-control-pill",
-        "topic": "science",
-        "text": "The FDA approves the birth control pill.",
-        "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s May 9 entry dates the approval for contraception to 1960."
+        "note": "HISTORY’s September 19 entry dates the hit that popularizes the dance to 1960.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1960,
     "clues": [
       {
+        "event": "nobel-saint-john-perse-literature-1960",
+        "topic": "books",
+        "text": "Saint-John Perse earns the literature Nobel for the imagery in his poetry.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1960-10-26 names Saint-John Perse among its laureates.",
+        "accessibility": 2
+      },
+      {
         "event": "singles-the-everly-brothers-cathys-clown",
         "topic": "music",
         "text": "“Cathy’s Clown” by The Everly Brothers hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists The Everly Brothers at the top of the singles chart on 05 May 1960."
-      },
-      {
-        "event": "event-jane-goodall-watches-a-chimpanzee-make-and-use-a-tool",
-        "topic": "science",
-        "text": "Jane Goodall watches a chimpanzee make and use a tool.",
-        "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s November 4 entry dates her observation of toolmaking to 1960."
+        "note": "Official Charts lists The Everly Brothers at the top of the singles chart on 05 May 1960.",
+        "accessibility": 4
       },
       {
         "event": "event-ruby-bridges-integrates-her-new-orleans-school",
         "topic": "life",
         "text": "Ruby Bridges integrates her New Orleans school.",
         "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s November 14 entry dates the start of school desegregation to 1960."
+        "note": "HISTORY’s November 14 entry dates the start of school desegregation to 1960.",
+        "accessibility": 5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "tech",
         "text": "The Unimate industrial robot starts work at General Motors.",
         "url": "https://www.computerhistory.org/timeline/ai-robotics/",
-        "note": "In the museum’s 1961 timeline, GM puts the robot to work."
+        "note": "In the museum’s 1961 timeline, GM puts the robot to work.",
+        "accessibility": 2
       },
       {
-        "event": "event-roger-maris-breaks-babe-ruths-record-with-his-61st-home",
+        "event": "ucl-benfica-1961",
         "topic": "sports",
-        "text": "Roger Maris breaks Babe Ruth’s record with his 61st homer of the season.",
-        "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s October 1 entry dates the record swing to 1961."
+        "text": "Benfica edges Barcelona 3–2 for the European Cup.",
+        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
+        "note": "The 1960–61 row lists Benfica as champion over Barcelona, score 3–2.",
+        "accessibility": 3
       },
       {
         "event": "event-john-f-kennedy-takes-office-as-us-president",
         "topic": "world",
         "text": "John F. Kennedy takes office as US president.",
         "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s January 20 entry dates his inauguration to 1961."
+        "note": "HISTORY’s January 20 entry dates his inauguration to 1961.",
+        "accessibility": 8
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1961,
     "clues": [
       {
-        "event": "event-judy-garland-performs-at-carnegie-hall",
-        "topic": "music",
-        "text": "Judy Garland performs at Carnegie Hall.",
-        "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s April 23 entry dates the concert to 1961."
-      },
-      {
         "event": "event-the-first-six-flags-theme-park-opens-in-texas",
         "topic": "life",
         "text": "The first Six Flags theme park opens in Texas.",
         "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s August 1 entry dates the park debut to 1961."
+        "note": "HISTORY’s August 1 entry dates the park debut to 1961.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-judy-garland-performs-at-carnegie-hall",
+        "topic": "music",
+        "text": "Judy Garland performs at Carnegie Hall.",
+        "url": "https://www.history.com/a-year-in-history/1961",
+        "note": "HISTORY’s April 23 entry dates the concert to 1961.",
+        "accessibility": 4
       },
       {
         "event": "event-east-german-troops-start-building-a-barrier-that-divide",
         "topic": "world",
         "text": "East German troops start building a barrier that divides Berlin.",
         "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s August 13 entry dates the first barbed wire and bricks to 1961."
+        "note": "HISTORY’s August 13 entry dates the first barbed wire and bricks to 1961.",
+        "accessibility": 8
       }
     ]
   },
@@ -139,25 +154,28 @@
     "year": 1961,
     "clues": [
       {
+        "event": "singles-john-leyton-johnny-remember-me",
+        "topic": "music",
+        "text": "“Johnny Remember Me” by John Leyton reaches No. 1 on the UK singles chart in August.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists John Leyton at the top of the singles chart on 31 August 1961.",
+        "accessibility": 3
+      },
+      {
         "event": "event-the-dick-van-dyke-show-makes-its-tv-debut",
         "topic": "tv",
         "text": "The Dick Van Dyke Show makes its TV debut.",
         "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s October 3 entry dates the premiere to 1961."
-      },
-      {
-        "event": "event-the-first-freedom-ride-leaves-washington-dc",
-        "topic": "life",
-        "text": "The first Freedom Ride leaves Washington, DC.",
-        "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s May 4 entry dates the riders’ departure to 1961."
+        "note": "HISTORY’s October 3 entry dates the premiere to 1961.",
+        "accessibility": 4
       },
       {
         "event": "event-alan-shepard-becomes-the-first-american-in-space",
         "topic": "science",
         "text": "Alan Shepard becomes the first American in space.",
         "url": "https://www.history.com/a-year-in-history/1961",
-        "note": "HISTORY’s May 5 entry dates Shepard’s flight to 1961."
+        "note": "HISTORY’s May 5 entry dates Shepard’s flight to 1961.",
+        "accessibility": 7
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "music",
         "text": "James Brown records Live at the Apollo.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s October 24 entry dates the live recording to 1962."
+        "note": "HISTORY’s October 24 entry dates the live recording to 1962.",
+        "accessibility": 3.5
       },
       {
         "event": "event-jackie-kennedy-gives-tv-viewers-a-tour-of-the-white-hou",
         "topic": "tv",
         "text": "Jackie Kennedy gives TV viewers a tour of the White House.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s February 14 entry dates the televised tour to 1962."
+        "note": "HISTORY’s February 14 entry dates the televised tour to 1962.",
+        "accessibility": 4
       },
       {
         "event": "event-wilt-chamberlain-scores-100-points-in-a-single-nba-game",
         "topic": "sports",
         "text": "Wilt Chamberlain scores 100 points in a single NBA game.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s March 2 entry dates the Philadelphia center’s scoring feat to 1962."
+        "note": "HISTORY’s March 2 entry dates the Philadelphia center’s scoring feat to 1962.",
+        "accessibility": 6
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "games",
         "text": "Spacewar! makes its debut on an MIT computer.",
         "url": "https://www.computerhistory.org/timeline/graphics-games/",
-        "note": "In the museum’s 1962 timeline, the game runs on a PDP-1."
+        "note": "In the museum’s 1962 timeline, the game runs on a PDP-1.",
+        "accessibility": 3.5
       },
       {
         "event": "event-monster-mash-tops-the-billboard-hot-100-just-before-hal",
         "topic": "music",
         "text": "Monster Mash tops the Billboard Hot 100 just before Halloween.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s October 20 entry dates the single reaching the summit to 1962."
+        "note": "HISTORY’s October 20 entry dates the single reaching the summit to 1962.",
+        "accessibility": 4
       },
       {
         "event": "event-john-f-kennedy-tells-americans-about-soviet-missiles-in",
         "topic": "world",
         "text": "John F. Kennedy tells Americans about Soviet missiles in Cuba.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s October 22 entry dates the televised crisis address to 1962."
+        "note": "HISTORY’s October 22 entry dates the televised crisis address to 1962.",
+        "accessibility": 8
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "film",
         "text": "Rita Moreno becomes the first Hispanic woman to win an Oscar.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s April 9 entry dates Moreno’s award to 1962."
-      },
-      {
-        "event": "world-cup-brazil-1962",
-        "topic": "sports",
-        "text": "Czechoslovakia loses 3–1 to Brazil in the men’s soccer World Cup final.",
-        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
-        "note": "The 1962 results list Brazil as champion with the score Brazil 3-1 Czechoslovakia."
+        "note": "HISTORY’s April 9 entry dates Moreno’s award to 1962.",
+        "accessibility": 3.5
       },
       {
         "event": "event-johnny-carson-takes-over-as-host-of-the-tonight-show",
         "topic": "tv",
         "text": "Johnny Carson takes over as host of The Tonight Show.",
         "url": "https://www.history.com/a-year-in-history/1962",
-        "note": "HISTORY’s October 1 entry dates his debut as host to 1962."
+        "note": "HISTORY’s October 1 entry dates his debut as host to 1962.",
+        "accessibility": 4
+      },
+      {
+        "event": "world-cup-brazil-1962",
+        "topic": "sports",
+        "text": "Czechoslovakia loses 3–1 to Brazil in the men’s soccer World Cup final.",
+        "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
+        "note": "The 1962 results list Brazil as champion with the score Brazil 3-1 Czechoslovakia.",
+        "accessibility": 5
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "business",
         "text": "Mary Kay launches the company that bears her name.",
         "url": "https://www.history.com/a-year-in-history/1963",
-        "note": "HISTORY’s September 13 entry dates the cosmetics business launch to 1963."
+        "note": "HISTORY’s September 13 entry dates the cosmetics business launch to 1963.",
+        "accessibility": 3
       },
       {
-        "event": "event-betty-friedan-publishes-the-feminine-mystique",
-        "topic": "books",
-        "text": "Betty Friedan publishes The Feminine Mystique.",
-        "url": "https://www.history.com/a-year-in-history/1963",
-        "note": "HISTORY’s February 19 entry dates the book’s release to 1963."
+        "event": "fifa-lev-yashin-1963",
+        "topic": "sports",
+        "text": "Soccer’s men’s Ballon d’Or goes to Lev Yashin.",
+        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
+        "note": "The men’s winners table credits Lev Yashin with the 1963 award.",
+        "accessibility": 4
       },
       {
         "event": "event-kenya-declares-independence-from-britain",
         "topic": "world",
         "text": "Kenya declares independence from Britain.",
         "url": "https://www.history.com/a-year-in-history/1963",
-        "note": "HISTORY’s December 12 entry dates the declaration to 1963."
+        "note": "HISTORY’s December 12 entry dates the declaration to 1963.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "life",
         "text": "The Hula Hoop gets a US patent.",
         "url": "https://www.history.com/a-year-in-history/1963",
-        "note": "HISTORY’s March 5 entry dates the patent grant to 1963."
+        "note": "HISTORY’s March 5 entry dates the patent grant to 1963.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-to-kill-a-mockingbird",
         "topic": "film",
         "text": "Gregory Peck takes Best Actor at the Oscars for To Kill a Mockingbird.",
         "url": "https://www.oscars.org/oscars/ceremonies/1963",
-        "note": "The Academy names To Kill a Mockingbird in its Best Actor winning entry for the 1963 ceremony."
+        "note": "The Academy names To Kill a Mockingbird in its Best Actor winning entry for the 1963 ceremony.",
+        "accessibility": 5
       },
       {
         "event": "singles-the-beatles-i-want-to-hold-your-hand",
         "topic": "music",
         "text": "“I Want to Hold Your Hand” by The Beatles hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists The Beatles at the top of the singles chart on 12 December 1963."
+        "note": "Official Charts lists The Beatles at the top of the singles chart on 12 December 1963.",
+        "accessibility": 6
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "life",
         "text": "Kellogg’s introduces Pop-Tarts.",
         "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s September 14 entry dates the toaster pastry launch to 1964."
+        "note": "HISTORY’s September 14 entry dates the toaster pastry launch to 1964.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-dartmouth-professors-create-the-basic-programming-langu",
+        "topic": "tech",
+        "text": "Dartmouth professors create the BASIC programming language for students.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1964 timeline, Kurtz and Kemeny develop BASIC.",
+        "accessibility": 4
       },
       {
         "event": "event-sidney-poitier-becomes-the-first-black-man-to-win-the-b",
         "topic": "film",
         "text": "Sidney Poitier becomes the first Black man to win the Best Actor Oscar.",
         "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s April 13 entry dates his award to 1964."
-      },
-      {
-        "event": "event-lyndon-johnson-signs-the-civil-rights-act",
-        "topic": "world",
-        "text": "Lyndon Johnson signs the Civil Rights Act.",
-        "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s July 2 entry dates the signing to 1964."
+        "note": "HISTORY’s April 13 entry dates his award to 1964.",
+        "accessibility": 5
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 1964,
     "clues": [
       {
-        "event": "event-dartmouth-professors-create-the-basic-programming-langu",
-        "topic": "tech",
-        "text": "Dartmouth professors create the BASIC programming language for students.",
-        "url": "https://www.computerhistory.org/timeline/software-languages/",
-        "note": "In the museum’s 1964 timeline, Kurtz and Kemeny develop BASIC."
+        "event": "f1-john-surtees-1964",
+        "topic": "sports",
+        "text": "John Surtees tops Formula One’s final drivers’ standings on 40 points.",
+        "url": "https://www.formula1.com/en/results/1964/drivers",
+        "note": "Formula 1 ranks John Surtees first with 40 points in the 1964 drivers’ table.",
+        "accessibility": 3
       },
       {
         "event": "event-the-us-surgeon-general-issues-a-report-linking-smoking",
         "topic": "science",
         "text": "The US surgeon general issues a report linking smoking to cancer.",
         "url": "https://www.history.com/a-year-in-history/1964",
-        "note": "HISTORY’s January 11 entry dates Luther Terry’s report to 1964."
+        "note": "HISTORY’s January 11 entry dates Luther Terry’s report to 1964.",
+        "accessibility": 4
       },
       {
         "event": "albums-the-beatles-a-hard-days-night",
         "topic": "music",
         "text": "“A Hard Day’s Night” by The Beatles hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists The Beatles at the top of the albums chart on 25 July 1964."
+        "note": "Official Charts lists The Beatles at the top of the albums chart on 25 July 1964.",
+        "accessibility": 6
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1965,
     "clues": [
       {
-        "event": "event-eric-clapton-quits-the-yardbirds",
-        "topic": "music",
-        "text": "Eric Clapton quits the Yardbirds.",
-        "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s March 13 entry dates his departure to 1965."
-      },
-      {
         "event": "event-the-florida-gators-test-gatorade-during-a-college-footb",
         "topic": "life",
         "text": "The Florida Gators test Gatorade during a college football game.",
         "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s October 2 entry dates the game against LSU to 1965."
+        "note": "HISTORY’s October 2 entry dates the game against LSU to 1965.",
+        "accessibility": 3
       },
       {
         "event": "event-lyndon-johnson-signs-medicare-into-law",
         "topic": "world",
         "text": "Lyndon Johnson signs Medicare into law.",
         "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s July 30 entry dates the signing to 1965."
+        "note": "HISTORY’s July 30 entry dates the signing to 1965.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-bob-dylan-goes-electric-at-the-newport-folk-festival",
+        "topic": "music",
+        "text": "Bob Dylan goes electric at the Newport Folk Festival.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "HISTORY’s July 25 entry dates the electric performance to 1965.",
+        "accessibility": 6
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "art",
         "text": "Workers finish the Gateway Arch in St. Louis.",
         "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s October 28 entry dates the end of construction to 1965."
+        "note": "HISTORY’s October 28 entry dates the end of construction to 1965.",
+        "accessibility": 3
+      },
+      {
+        "event": "nobel-richard-p-feynman-physics-1965",
+        "topic": "science",
+        "text": "Richard P. Feynman shares the Nobel Prize in Physics.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Physics record dated 1965-10-21 names Richard P. Feynman among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "oscar-actress-mary-poppins",
         "topic": "film",
         "text": "Julie Andrews takes Best Actress at the Oscars for Mary Poppins.",
         "url": "https://www.oscars.org/oscars/ceremonies/1965",
-        "note": "The Academy names Mary Poppins in its Best Actress winning entry for the 1965 ceremony."
-      },
-      {
-        "event": "event-president-johnson-signs-the-voting-rights-act",
-        "topic": "world",
-        "text": "President Johnson signs the Voting Rights Act.",
-        "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s August 6 entry dates the act becoming law to 1965."
+        "note": "The Academy names Mary Poppins in its Best Actress winning entry for the 1965 ceremony.",
+        "accessibility": 5
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1965,
     "clues": [
       {
+        "event": "event-eric-clapton-quits-the-yardbirds",
+        "topic": "music",
+        "text": "Eric Clapton quits the Yardbirds.",
+        "url": "https://www.history.com/a-year-in-history/1965",
+        "note": "HISTORY’s March 13 entry dates his departure to 1965.",
+        "accessibility": 3
+      },
+      {
         "event": "event-a-massive-blackout-hits-the-northeastern-us",
         "topic": "life",
         "text": "A massive blackout hits the northeastern US.",
         "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s November 9 entry dates the power failure to 1965."
+        "note": "HISTORY’s November 9 entry dates the power failure to 1965.",
+        "accessibility": 4
       },
       {
         "event": "event-the-autobiography-of-malcolm-x-reaches-readers",
         "topic": "books",
         "text": "The Autobiography of Malcolm X reaches readers.",
         "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s October 29 entry dates the book’s release to 1965."
-      },
-      {
-        "event": "event-bob-dylan-goes-electric-at-the-newport-folk-festival",
-        "topic": "music",
-        "text": "Bob Dylan goes electric at the Newport Folk Festival.",
-        "url": "https://www.history.com/a-year-in-history/1965",
-        "note": "HISTORY’s July 25 entry dates the electric performance to 1965."
+        "note": "HISTORY’s October 29 entry dates the book’s release to 1965.",
+        "accessibility": 5
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1966,
     "clues": [
       {
+        "event": "nobel-physiology-or-medicine-1966",
+        "topic": "science",
+        "text": "The Nobel Prize in Medicine honors viruses that cause tumors.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1966-10-13 prize citation for Physiology or Medicine credits viruses that cause tumors.",
+        "accessibility": 2
+      },
+      {
         "event": "event-joseph-weizenbaum-finishes-eliza-a-program-that-can-imi",
         "topic": "tech",
         "text": "Joseph Weizenbaum finishes ELIZA, a program that can imitate a therapist.",
         "url": "https://www.computerhistory.org/timeline/ai-robotics/",
-        "note": "In the museum’s 1966 timeline, the program includes a mode called DOCTOR."
-      },
-      {
-        "event": "event-bobby-seale-and-huey-newton-form-the-black-panther-part",
-        "topic": "world",
-        "text": "Bobby Seale and Huey Newton form the Black Panther Party.",
-        "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s October 15 entry dates the founding to 1966."
+        "note": "In the museum’s 1966 timeline, the program includes a mode called DOCTOR.",
+        "accessibility": 3
       },
       {
         "event": "world-cup-england-1966",
         "topic": "sports",
         "text": "England scores four goals against West Germany in the men’s World Cup final.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
-        "note": "The 1966 results list England as champion with the score England 4-2 West Germany."
+        "note": "The 1966 results list England as champion with the score England 4-2 West Germany.",
+        "accessibility": 8
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "sports",
         "text": "The NFL and AFL announce plans to merge.",
         "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s June 8 entry dates the leagues’ announcement to 1966."
-      },
-      {
-        "event": "event-the-soviet-union-achieves-a-soft-landing-on-the-moon-wi",
-        "topic": "science",
-        "text": "The Soviet Union achieves a soft landing on the Moon with Luna 9.",
-        "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s February 3 entry dates the lunar landing to 1966."
+        "note": "HISTORY’s June 8 entry dates the leagues’ announcement to 1966.",
+        "accessibility": 4
       },
       {
         "event": "oscar-pic-the-sound-of-music",
         "topic": "film",
         "text": "The Best Picture Oscar goes to The Sound of Music.",
         "url": "https://www.oscars.org/oscars/ceremonies/1966",
-        "note": "The Academy names The Sound of Music in its Best Picture winning entry for the 1966 ceremony."
+        "note": "The Academy names The Sound of Music in its Best Picture winning entry for the 1966 ceremony.",
+        "accessibility": 5
+      },
+      {
+        "event": "event-bobby-seale-and-huey-newton-form-the-black-panther-part",
+        "topic": "world",
+        "text": "Bobby Seale and Huey Newton form the Black Panther Party.",
+        "url": "https://www.history.com/a-year-in-history/1966",
+        "note": "HISTORY’s October 15 entry dates the founding to 1966.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 1966,
     "clues": [
       {
+        "event": "singles-walker-brothers-the-sun-aint-gonna-shine-anymore",
+        "topic": "music",
+        "text": "The Walker Brothers top the UK chart with “The Sun Ain’t Gonna Shine Anymore”.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Walker Brothers at the top of the singles chart on 17 March 1966.",
+        "accessibility": 3
+      },
+      {
         "event": "event-texas-western-upsets-kentucky-in-the-ncaa-basketball-fi",
         "topic": "sports",
         "text": "Texas Western upsets Kentucky in the NCAA basketball final.",
         "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s March 19 entry dates the college championship to 1966."
-      },
-      {
-        "event": "event-the-us-supreme-court-establishes-miranda-rights",
-        "topic": "world",
-        "text": "The US Supreme Court establishes Miranda rights.",
-        "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s June 13 entry dates the Miranda v. Arizona ruling to 1966."
+        "note": "HISTORY’s March 19 entry dates the college championship to 1966.",
+        "accessibility": 4
       },
       {
         "event": "event-its-the-great-pumpkin-charlie-brown-makes-its-tv-debut",
         "topic": "tv",
         "text": "It’s the Great Pumpkin, Charlie Brown makes its TV debut.",
         "url": "https://www.history.com/a-year-in-history/1966",
-        "note": "HISTORY’s October 27 entry dates the special’s first airing to 1966."
+        "note": "HISTORY’s October 27 entry dates the special’s first airing to 1966.",
+        "accessibility": 5
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 1967,
     "clues": [
       {
-        "event": "event-elvis-presley-marries-priscilla-beaulieu",
-        "topic": "life",
-        "text": "Elvis Presley marries Priscilla Beaulieu.",
-        "url": "https://www.history.com/a-year-in-history/1967",
-        "note": "HISTORY’s May 1 entry dates their wedding to 1967."
-      },
-      {
-        "event": "event-the-senate-confirms-thurgood-marshall-to-the-us-supreme",
-        "topic": "world",
-        "text": "The Senate confirms Thurgood Marshall to the US Supreme Court.",
-        "url": "https://www.history.com/a-year-in-history/1967",
-        "note": "HISTORY’s August 30 entry dates the confirmation to 1967."
+        "event": "oscar-support-the-fortune-cookie",
+        "topic": "film",
+        "text": "The Fortune Cookie earns Walter Matthau the Oscar for Best Supporting Actor.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1967",
+        "note": "The Academy names The Fortune Cookie in its Best Supporting Actor winning entry for the 1967 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-surgeons-perform-the-first-human-heart-transplant-in-ca",
         "topic": "science",
         "text": "Surgeons perform the first human heart transplant in Cape Town.",
         "url": "https://www.history.com/a-year-in-history/1967",
-        "note": "HISTORY’s December 3 entry dates Louis Washkansky’s operation to 1967."
+        "note": "HISTORY’s December 3 entry dates Louis Washkansky’s operation to 1967.",
+        "accessibility": 5
+      },
+      {
+        "event": "solitude",
+        "topic": "books",
+        "text": "Gabriel García Márquez publishes One Hundred Years of Solitude.",
+        "url": "https://www.history.com/a-year-in-history/1967",
+        "note": "The May 30 entry records the novel’s Spanish publication.",
+        "accessibility": 6
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "film",
         "text": "A Man for All Seasons wins Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1967",
-        "note": "The Academy names A Man for All Seasons in its Best Picture winning entry for the 1967 ceremony."
+        "note": "The Academy names A Man for All Seasons in its Best Picture winning entry for the 1967 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-muhammad-ali-refuses-induction-into-the-us-army",
         "topic": "sports",
         "text": "Muhammad Ali refuses induction into the US Army.",
         "url": "https://www.history.com/a-year-in-history/1967",
-        "note": "HISTORY’s April 28 entry dates the boxer’s refusal to 1967."
+        "note": "HISTORY’s April 28 entry dates the boxer’s refusal to 1967.",
+        "accessibility": 6
       },
       {
         "event": "event-the-beatles-release-sgt-peppers-lonely-hearts-club-band",
         "topic": "music",
         "text": "The Beatles release Sgt. Pepper’s Lonely Hearts Club Band.",
         "url": "https://www.history.com/a-year-in-history/1967",
-        "note": "HISTORY’s June 1 entry dates the album release to 1967."
+        "note": "HISTORY’s June 1 entry dates the album release to 1967.",
+        "accessibility": 7
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1968,
     "clues": [
       {
+        "event": "nobel-yasunari-kawabata-literature-1968",
+        "topic": "books",
+        "text": "Yasunari Kawabata wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1968-10-17 names Yasunari Kawabata among its laureates.",
+        "accessibility": 3
+      },
+      {
         "event": "event-the-rock-musical-hair-opens-on-broadway",
         "topic": "art",
         "text": "The rock musical Hair opens on Broadway.",
         "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s April 29 entry dates the Broadway launch to 1968."
-      },
-      {
-        "event": "event-cbs-broadcasts-its-first-episode-of-60-minutes",
-        "topic": "tv",
-        "text": "CBS broadcasts its first episode of 60 Minutes.",
-        "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s September 24 entry dates the news program’s first airing to 1968."
+        "note": "HISTORY’s April 29 entry dates the Broadway launch to 1968.",
+        "accessibility": 4
       },
       {
         "event": "event-the-prague-spring-begins-in-czechoslovakia",
         "topic": "world",
         "text": "The Prague Spring begins in Czechoslovakia.",
         "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s January 5 entry dates the political change to 1968."
+        "note": "HISTORY’s January 5 entry dates the political change to 1968.",
+        "accessibility": 7
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 1968,
     "clues": [
       {
-        "event": "event-douglas-engelbart-stages-the-mother-of-all-demos-in-san",
-        "topic": "tech",
-        "text": "Douglas Engelbart stages the Mother of All Demos in San Francisco.",
-        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
-        "note": "In the museum’s 1968 timeline, his team demonstrates an online system."
-      },
-      {
         "event": "oscar-pic-in-the-heat-of-the-night",
         "topic": "film",
         "text": "In the Heat of the Night wins Best Picture against a field including Bonnie and Clyde.",
         "url": "https://www.oscars.org/oscars/ceremonies/1968",
-        "note": "The Academy names In the Heat of the Night in its Best Picture winning entry for the 1968 ceremony, with nominees grouped by category."
+        "note": "The Academy names In the Heat of the Night in its Best Picture winning entry for the 1968 ceremony, with nominees grouped by category.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "event-douglas-engelbart-stages-the-mother-of-all-demos-in-san",
+        "topic": "tech",
+        "text": "Douglas Engelbart stages the Mother of All Demos in San Francisco.",
+        "url": "https://www.computerhistory.org/timeline/networking-the-web/",
+        "note": "In the museum’s 1968 timeline, his team demonstrates an online system.",
+        "accessibility": 4
       },
       {
         "event": "event-tommie-smith-and-john-carlos-raise-their-fists-on-the-o",
         "topic": "sports",
         "text": "Tommie Smith and John Carlos raise their fists on the Olympic podium.",
         "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s October 16 entry dates the medal ceremony protest to 1968."
+        "note": "HISTORY’s October 16 entry dates the medal ceremony protest to 1968.",
+        "accessibility": 7
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "sports",
         "text": "Mickey Mantle retires from the New York Yankees.",
         "url": "https://www.history.com/a-year-in-history/1969",
-        "note": "HISTORY’s March 1 entry dates his retirement to 1969."
+        "note": "HISTORY’s March 1 entry dates his retirement to 1969.",
+        "accessibility": 3
       },
       {
         "event": "event-arpanet-switches-on-in-october",
         "topic": "internet",
         "text": "ARPANET switches on in October.",
         "url": "https://www.computerhistory.org/timeline/networking-the-web/",
-        "note": "In the museum’s 1969 timeline, the network goes live late in the month."
+        "note": "In the museum’s 1969 timeline, the network goes live late in the month.",
+        "accessibility": 4
       },
       {
         "event": "event-sesame-street-makes-its-tv-debut",
         "topic": "tv",
         "text": "Sesame Street makes its TV debut.",
         "url": "https://www.history.com/a-year-in-history/1969",
-        "note": "HISTORY’s November 10 entry dates the show’s premiere to 1969."
+        "note": "HISTORY’s November 10 entry dates the show’s premiere to 1969.",
+        "accessibility": 6
       }
     ]
   },
@@ -652,25 +724,28 @@
     "year": 1969,
     "clues": [
       {
-        "event": "event-bell-labs-programmers-develop-unix-on-a-spare-minicompu",
-        "topic": "tech",
-        "text": "Bell Labs programmers develop Unix on a spare minicomputer.",
-        "url": "https://www.computerhistory.org/timeline/software-languages/",
-        "note": "In the museum’s 1969 timeline, Thompson and Ritchie build the system."
-      },
-      {
         "event": "event-barbra-streisand-and-katharine-hepburn-tie-for-the-best",
         "topic": "film",
         "text": "Barbra Streisand and Katharine Hepburn tie for the Best Actress Oscar.",
         "url": "https://www.history.com/a-year-in-history/1969",
-        "note": "HISTORY’s April 14 entry dates the shared award to 1969."
+        "note": "HISTORY’s April 14 entry dates the shared award to 1969.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-bell-labs-programmers-develop-unix-on-a-spare-minicompu",
+        "topic": "tech",
+        "text": "Bell Labs programmers develop Unix on a spare minicomputer.",
+        "url": "https://www.computerhistory.org/timeline/software-languages/",
+        "note": "In the museum’s 1969 timeline, Thompson and Ritchie build the system.",
+        "accessibility": 5
       },
       {
         "event": "event-the-stonewall-uprising-begins-in-new-yorks-greenwich-vi",
         "topic": "world",
         "text": "The Stonewall uprising begins in New York’s Greenwich Village.",
         "url": "https://www.history.com/a-year-in-history/1969",
-        "note": "HISTORY’s June 28 entry dates the start of the protests to 1969."
+        "note": "HISTORY’s June 28 entry dates the start of the protests to 1969.",
+        "accessibility": 7
       }
     ]
   }

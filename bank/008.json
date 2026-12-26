@@ -4,25 +4,28 @@
     "year": 1800,
     "clues": [
       {
-        "event": "beethoven-first",
-        "text": "Beethoven’s First Symphony premieres at a concert he organizes in Vienna.",
-        "topic": "music",
-        "url": "https://www.esm.rochester.edu/beethoven/symphony-no-1/",
-        "note": "Eastman dates the premiere to April 2."
-      },
-      {
         "event": "library-congress",
         "text": "The US establishes the Library of Congress.",
         "topic": "books",
         "url": "https://www.loc.gov/about/fascinating-facts/",
-        "note": "The Library gives its founding year."
+        "note": "The Library gives its founding year.",
+        "accessibility": 3.5
       },
       {
         "event": "volta",
         "text": "Alessandro Volta describes his electric battery in a letter to the Royal Society’s president.",
         "topic": "science",
         "url": "https://alessandrovolta.it/en/tool/the-column-battery/",
-        "note": "Volta writes to Joseph Banks on March 20."
+        "note": "Volta writes to Joseph Banks on March 20.",
+        "accessibility": 4
+      },
+      {
+        "event": "beethoven-first",
+        "text": "Beethoven’s First Symphony premieres at a concert he organizes in Vienna.",
+        "topic": "music",
+        "url": "https://www.esm.rochester.edu/beethoven/symphony-no-1/",
+        "note": "Eastman dates the premiere to April 2.",
+        "accessibility": 5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "text": "American sealer Nathaniel Palmer sights land south of the South Shetland Islands.",
         "topic": "exploration",
         "url": "https://www.antarctica.gov.au/about-antarctica/history/exploration-and-expeditions/australasian-antarctic-expedition/home-of-the-blizzard-book/appendix3/",
-        "note": "Australia’s Antarctic chronology dates Palmer’s sighting."
-      },
-      {
-        "event": "maine",
-        "text": "Maine separates from Massachusetts to become the 23rd US state.",
-        "topic": "world",
-        "url": "https://www.legislature.maine.gov/house/house/HouseActivities/FAQs",
-        "note": "The legislature dates statehood to March 15."
+        "note": "Australia’s Antarctic chronology dates Palmer’s sighting.",
+        "accessibility": 4
       },
       {
         "event": "venus",
         "text": "The Venus de Milo turns up on the Greek island of Melos.",
         "topic": "art",
         "url": "https://www.louvre.fr/en/explore/the-palace/ideal-greek-beauty",
-        "note": "The Louvre gives the island and discovery year."
+        "note": "The Louvre gives the island and discovery year.",
+        "accessibility": 5
+      },
+      {
+        "event": "maine",
+        "text": "Maine separates from Massachusetts to become the 23rd US state.",
+        "topic": "world",
+        "url": "https://www.legislature.maine.gov/house/house/HouseActivities/FAQs",
+        "note": "The legislature dates statehood to March 15.",
+        "accessibility": 6
       }
     ]
   },
@@ -62,21 +68,24 @@
         "text": "Michigan joins the Union as the 26th US state.",
         "topic": "world",
         "url": "https://www.michigan.gov/som/about-michigan/state-facts-and-symbols",
-        "note": "The state dates admission to January 26."
+        "note": "The state dates admission to January 26.",
+        "accessibility": 3
       },
       {
         "event": "oliver-twist",
         "text": "Charles Dickens starts publishing Oliver Twist in monthly installments.",
         "topic": "books",
         "url": "https://www.vam.ac.uk/articles/charles-dickens",
-        "note": "The V&A dates the start of the serial in Bentley’s Miscellany."
+        "note": "The V&A dates the start of the serial in Bentley’s Miscellany.",
+        "accessibility": 4
       },
       {
         "event": "victoria",
         "text": "Victoria becomes queen after William IV dies.",
         "topic": "life",
         "url": "https://www.royal.uk/encyclopedia/victoria-r-1837-1901",
-        "note": "The royal biography dates her accession."
+        "note": "The royal biography dates her accession.",
+        "accessibility": 7
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1890,
     "clues": [
       {
-        "event": "christie",
-        "text": "Mystery novelist Agatha Christie is born.",
-        "topic": "books",
-        "url": "https://www.history.com/a-year-in-history/1890",
-        "note": "The chronology gives the author’s birth year."
-      },
-      {
         "event": "yosemite",
         "text": "Congress establishes Yosemite National Park.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1890",
-        "note": "The October entry dates the act creating the park."
+        "note": "The October entry dates the act creating the park.",
+        "accessibility": 3
+      },
+      {
+        "event": "christie",
+        "text": "Mystery novelist Agatha Christie is born.",
+        "topic": "books",
+        "url": "https://www.history.com/a-year-in-history/1890",
+        "note": "The chronology gives the author’s birth year.",
+        "accessibility": 4
       },
       {
         "event": "wounded-knee",
         "text": "US troops massacre Lakota people at Wounded Knee.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1890",
-        "note": "The account dates the massacre to December 29."
+        "note": "The account dates the massacre to December 29.",
+        "accessibility": 6
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1892,
     "clues": [
       {
-        "event": "vogue",
-        "text": "Arthur Turnure publishes the first issue of Vogue.",
-        "topic": "art",
-        "url": "https://www.history.com/a-year-in-history/1892",
-        "note": "The first issue appears in December."
-      },
-      {
         "event": "borden",
         "text": "Andrew and Abby Borden are found dead in Lizzie Borden’s family home.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1892",
-        "note": "The discovery takes place on August 4."
+        "note": "The discovery takes place on August 4.",
+        "accessibility": 3
+      },
+      {
+        "event": "vogue",
+        "text": "Arthur Turnure publishes the first issue of Vogue.",
+        "topic": "art",
+        "url": "https://www.history.com/a-year-in-history/1892",
+        "note": "The first issue appears in December.",
+        "accessibility": 5
       },
       {
         "event": "ellis-island",
         "text": "Teenager Annie Moore becomes the first immigrant processed at Ellis Island.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1892",
-        "note": "She arrives on New Year’s Day."
+        "note": "She arrives on New Year’s Day.",
+        "accessibility": 6
       }
     ]
   },
@@ -143,21 +158,24 @@
         "text": "Antonín Dvořák’s New World Symphony premieres in New York.",
         "topic": "music",
         "url": "https://www.history.com/a-year-in-history/1893",
-        "note": "The account dates the premiere to December."
+        "note": "The account dates the premiere to December.",
+        "accessibility": 3.5
       },
       {
         "event": "smith-basketball",
         "text": "Smith College hosts a women’s basketball game with two 15-minute halves.",
         "topic": "sports",
         "url": "https://www.history.com/a-year-in-history/1893",
-        "note": "The college game takes place on March 22."
+        "note": "The college game takes place on March 22.",
+        "accessibility": 4
       },
       {
         "event": "nz-vote",
         "text": "New Zealand grants women the vote in parliamentary elections.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1893",
-        "note": "The chronology dates the signing of the electoral legislation."
+        "note": "The chronology dates the signing of the electoral legislation.",
+        "accessibility": 6
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 1895,
     "clues": [
       {
-        "event": "rawlins",
-        "text": "England’s Horace Rawlins wins the inaugural US Open golf tournament.",
-        "topic": "sports",
-        "url": "https://www.history.com/a-year-in-history/1895",
-        "note": "He wins at Newport in October."
-      },
-      {
         "event": "panopticon",
         "text": "Woodville Latham and his sons demonstrate their Panopticon movie projector.",
         "topic": "film",
         "url": "https://www.history.com/a-year-in-history/1895",
-        "note": "The demonstration takes place in April."
+        "note": "The demonstration takes place in April.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "rawlins",
+        "text": "England’s Horace Rawlins wins the inaugural US Open golf tournament.",
+        "topic": "sports",
+        "url": "https://www.history.com/a-year-in-history/1895",
+        "note": "He wins at Newport in October.",
+        "accessibility": 3
       },
       {
         "event": "x-rays",
         "text": "Wilhelm Röntgen discovers X-rays.",
         "topic": "science",
         "url": "https://www.history.com/a-year-in-history/1895",
-        "note": "The physicist makes the discovery on November 8."
+        "note": "The physicist makes the discovery on November 8.",
+        "accessibility": 6
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1896,
     "clues": [
       {
-        "event": "boheme",
-        "text": "Puccini’s opera La Bohème premieres in Turin.",
-        "topic": "music",
-        "url": "https://www.history.com/a-year-in-history/1896",
-        "note": "The Italian premiere falls on February 1."
-      },
-      {
         "event": "quadricycle",
         "text": "Henry Ford takes his Quadricycle for a test drive.",
         "topic": "tech",
         "url": "https://www.history.com/a-year-in-history/1896",
-        "note": "He drives it early on June 4."
+        "note": "He drives it early on June 4.",
+        "accessibility": 3
+      },
+      {
+        "event": "boheme",
+        "text": "Puccini’s opera La Bohème premieres in Turin.",
+        "topic": "music",
+        "url": "https://www.history.com/a-year-in-history/1896",
+        "note": "The Italian premiere falls on February 1.",
+        "accessibility": 4
       },
       {
         "event": "klondike",
         "text": "Gold turns up near the Klondike River in Canada’s Yukon.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1896",
-        "note": "The entry dates the find by a fishing party."
+        "note": "The entry dates the find by a fishing party.",
+        "accessibility": 5
       }
     ]
   },
@@ -224,21 +248,24 @@
         "text": "John McDermott wins the first Boston Marathon.",
         "topic": "sports",
         "url": "https://www.history.com/a-year-in-history/1897",
-        "note": "The inaugural race takes place in April."
+        "note": "The inaugural race takes place in April.",
+        "accessibility": 3.5
       },
       {
         "event": "electron",
         "text": "J. J. Thomson announces the discovery of the electron.",
         "topic": "science",
         "url": "https://www.history.com/a-year-in-history/1897",
-        "note": "The announcement falls on April 30."
+        "note": "The announcement falls on April 30.",
+        "accessibility": 4
       },
       {
         "event": "dracula",
         "text": "London booksellers offer the first copies of Dracula.",
         "topic": "books",
         "url": "https://www.history.com/a-year-in-history/1897",
-        "note": "The entry cites London newspaper coverage of the sale."
+        "note": "The entry cites London newspaper coverage of the sale.",
+        "accessibility": 6
       }
     ]
   },
@@ -251,21 +278,24 @@
         "text": "The first car to carry the Mercedes name goes for a test drive.",
         "topic": "tech",
         "url": "https://www.history.com/a-year-in-history/1900",
-        "note": "The car goes out in November."
+        "note": "The car goes out in November.",
+        "accessibility": 4
       },
       {
         "event": "galveston",
         "text": "A devastating hurricane strikes Galveston, Texas.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1900",
-        "note": "The chronology dates the Gulf Coast disaster."
+        "note": "The chronology dates the Gulf Coast disaster.",
+        "accessibility": 5
       },
       {
         "event": "boxer",
         "text": "The Boxer Rebellion reaches Beijing’s diplomatic quarter.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1900",
-        "note": "The entry dates the advance to June 20."
+        "note": "The entry dates the advance to June 20.",
+        "accessibility": 6
       }
     ]
   },
@@ -278,21 +308,24 @@
         "text": "Oil gushes from a well at Spindletop near Beaumont, Texas.",
         "topic": "business",
         "url": "https://www.history.com/a-year-in-history/1901",
-        "note": "The drilling breakthrough comes on January 10."
+        "note": "The drilling breakthrough comes on January 10.",
+        "accessibility": 2.5
       },
       {
         "event": "american-league",
         "text": "Baseball’s American League takes shape as a major league.",
         "topic": "sports",
         "url": "https://www.history.com/a-year-in-history/1901",
-        "note": "The league entry dates the change to January."
+        "note": "The league entry dates the change to January.",
+        "accessibility": 3
       },
       {
         "event": "victoria-death",
         "text": "Queen Victoria dies, ending Britain’s Victorian era.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1901",
-        "note": "The monarch dies on January 22."
+        "note": "The monarch dies on January 22.",
+        "accessibility": 7
       }
     ]
   },
@@ -301,25 +334,28 @@
     "year": 1902,
     "clues": [
       {
-        "event": "farmer",
-        "text": "Cookbook author Fannie Farmer opens a cooking school in Boston.",
-        "topic": "life",
-        "url": "https://www.history.com/a-year-in-history/1902",
-        "note": "The School of Cookery opens in September."
-      },
-      {
         "event": "pelee",
         "text": "Mount Pelée erupts on the Caribbean island of Martinique.",
         "topic": "science",
         "url": "https://www.history.com/a-year-in-history/1902",
-        "note": "The fatal eruption strikes in May."
+        "note": "The fatal eruption strikes in May.",
+        "accessibility": 3
+      },
+      {
+        "event": "farmer",
+        "text": "Cookbook author Fannie Farmer opens a cooking school in Boston.",
+        "topic": "life",
+        "url": "https://www.history.com/a-year-in-history/1902",
+        "note": "The School of Cookery opens in September.",
+        "accessibility": 4
       },
       {
         "event": "real-madrid",
         "text": "Spanish soccer fans found the club that becomes Real Madrid.",
         "topic": "sports",
         "url": "https://www.history.com/a-year-in-history/1902",
-        "note": "Madrid Foot Ball Club forms on March 6."
+        "note": "Madrid Foot Ball Club forms on March 6.",
+        "accessibility": 5
       }
     ]
   },
@@ -332,21 +368,24 @@
         "text": "The RMS Gaelic brings a group of Korean immigrants to Honolulu.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1903",
-        "note": "The ship arrives on January 13."
+        "note": "The ship arrives on January 13.",
+        "accessibility": 3
       },
       {
         "event": "michtom",
         "text": "Morris Michtom puts two stuffed bears in his shop window and calls them Teddy bears.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1903",
-        "note": "The toy display appears in February."
+        "note": "The toy display appears in February.",
+        "accessibility": 4
       },
       {
         "event": "ford-company",
         "text": "Henry Ford and his partners incorporate Ford Motor Company.",
         "topic": "business",
         "url": "https://www.history.com/a-year-in-history/1903",
-        "note": "The incorporation takes place on June 16."
+        "note": "The incorporation takes place on June 16.",
+        "accessibility": 5
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1904,
     "clues": [
       {
-        "event": "butterfly",
-        "text": "Puccini’s Madame Butterfly premieres at La Scala in Milan.",
-        "topic": "music",
-        "url": "https://www.history.com/a-year-in-history/1904",
-        "note": "The opera debuts on February 17."
-      },
-      {
         "event": "keller",
         "text": "Helen Keller earns her bachelor’s degree from Radcliffe.",
         "topic": "books",
         "url": "https://www.history.com/a-year-in-history/1904",
-        "note": "The graduation takes place in June."
+        "note": "The graduation takes place in June.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "butterfly",
+        "text": "Puccini’s Madame Butterfly premieres at La Scala in Milan.",
+        "topic": "music",
+        "url": "https://www.history.com/a-year-in-history/1904",
+        "note": "The opera debuts on February 17.",
+        "accessibility": 3
       },
       {
         "event": "seuss",
-        "text": "Theodor Geisel, better known as Dr. Seuss, is born.",
+        "text": "The future author of Green Eggs and Ham, Dr. Seuss, is born in Massachusetts.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1904",
-        "note": "The chronology dates the author’s birth."
+        "note": "The chronology dates the author’s birth.",
+        "accessibility": 4
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 1905,
     "clues": [
       {
-        "event": "nickelodeon",
-        "text": "Hundreds of moviegoers attend opening day at Pittsburgh’s Nickelodeon theater.",
-        "topic": "film",
-        "url": "https://www.history.com/a-year-in-history/1905",
-        "note": "The crowd gathers on June 19."
-      },
-      {
         "event": "diamond",
         "text": "A mine superintendent finds a 3,106-carat diamond in South Africa.",
         "topic": "business",
         "url": "https://www.history.com/a-year-in-history/1905",
-        "note": "Accounts differ on the exact January day but agree on the year."
+        "note": "Accounts differ on the exact January day but agree on the year.",
+        "accessibility": 3.5
+      },
+      {
+        "event": "nickelodeon",
+        "text": "Hundreds of moviegoers attend opening day at Pittsburgh’s Nickelodeon theater.",
+        "topic": "film",
+        "url": "https://www.history.com/a-year-in-history/1905",
+        "note": "The crowd gathers on June 19.",
+        "accessibility": 4
       },
       {
         "event": "relativity",
         "text": "Albert Einstein publishes his theory of special relativity.",
         "topic": "science",
         "url": "https://www.history.com/a-year-in-history/1905",
-        "note": "The chronology identifies the German physics paper."
+        "note": "The chronology identifies the German physics paper.",
+        "accessibility": 6
       }
     ]
   },
@@ -413,21 +458,24 @@
         "text": "The US creates the investigative force that becomes the FBI.",
         "topic": "world",
         "url": "https://www.history.com/a-year-in-history/1908",
-        "note": "The bureau traces its origins to July."
+        "note": "The bureau traces its origins to July.",
+        "accessibility": 3
       },
       {
         "event": "scouting",
         "text": "Robert Baden-Powell publishes the first installment of Scouting for Boys.",
         "topic": "books",
         "url": "https://www.history.com/a-year-in-history/1908",
-        "note": "The series starts in England in January."
+        "note": "The series starts in England in January.",
+        "accessibility": 4
       },
       {
         "event": "model-t-launch",
         "text": "Ford introduces the Model T.",
         "topic": "tech",
         "url": "https://www.history.com/a-year-in-history/1908",
-        "note": "The entry dates the production car to October."
+        "note": "The entry dates the production car to October.",
+        "accessibility": 6
       }
     ]
   },
@@ -440,21 +488,24 @@
         "text": "Angel Island opens its immigration station in San Francisco Bay.",
         "topic": "life",
         "url": "https://www.history.com/a-year-in-history/1910",
-        "note": "The chronology dates the opening."
+        "note": "The chronology dates the opening.",
+        "accessibility": 3
       },
       {
         "event": "taft",
         "text": "William Howard Taft starts the presidential tradition of throwing an MLB opening pitch.",
         "topic": "sports",
         "url": "https://www.history.com/a-year-in-history/1910",
-        "note": "Taft throws the pitch on April 14."
+        "note": "Taft throws the pitch on April 14.",
+        "accessibility": 4.5
       },
       {
         "event": "scott",
         "text": "Robert Falcon Scott’s Terra Nova sails from Cardiff for Antarctica.",
         "topic": "exploration",
         "url": "https://www.history.com/a-year-in-history/1910",
-        "note": "The ship departs in June."
+        "note": "The ship departs in June.",
+        "accessibility": 5
       }
     ]
   },
@@ -467,21 +518,24 @@
         "text": "Frances McDormand earns the Best Actress Oscar for Nomadland.",
         "topic": "film",
         "url": "https://www.oscars.org/oscars/ceremonies/2021",
-        "note": "The Academy names her as the ceremony’s leading actress winner."
+        "note": "The Academy names her as the ceremony’s leading actress winner.",
+        "accessibility": 4
       },
       {
         "event": "perseverance",
         "text": "NASA’s Perseverance rover touches down on Mars.",
         "topic": "science",
         "url": "https://www.nasa.gov/news-release/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/",
-        "note": "NASA reports the landing on February 18."
+        "note": "NASA reports the landing on February 18.",
+        "accessibility": 7
       },
       {
         "event": "ever-given",
         "text": "The container ship Ever Given runs aground and blocks the Suez Canal.",
         "topic": "world",
         "url": "https://maritimecyprus.com/wp-content/uploads/2023/08/Final-Investigation-Report-Ever-Given-23-March-2021.pdf#page=8",
-        "note": "The investigation dates the grounding to March 23."
+        "note": "The investigation dates the grounding to March 23.",
+        "accessibility": 8
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 2025,
     "clues": [
       {
-        "event": "thunder-pacers",
-        "text": "Oklahoma City wins a seven-game NBA Finals against the Indiana Pacers.",
+        "event": "leo",
+        "text": "Cardinal Robert Prevost wins election as Pope Leo XIV.",
+        "topic": "world",
+        "url": "https://www.vaticannews.va/en/pope/news/2025-05/cardinal-elected-pope-papal-name.html",
+        "note": "Vatican News records his election and choice of name.",
+        "accessibility": 5
+      },
+      {
+        "event": "mlb-dodgers-blue-jays",
         "topic": "sports",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a four-to-three Thunder win in the season ending that year."
+        "text": "The Blue Jays fall to the Dodgers in a seven-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2025 series record lists a 4-3 win for the Dodgers.",
+        "accessibility": 6
       },
       {
         "event": "switch-two",
         "text": "Nintendo launches the Switch 2 alongside Mario Kart World in the US.",
         "topic": "games",
         "url": "https://www.nintendo.com/us/whatsnew/power-up-your-play-with-nintendo-switch-2-and-mario-kart-world-launching-today/",
-        "note": "Nintendo’s US launch notice dates both releases to June 5."
-      },
-      {
-        "event": "leo",
-        "text": "Cardinal Robert Prevost wins election as Pope Leo XIV.",
-        "topic": "world",
-        "url": "https://www.vaticannews.va/en/pope/news/2025-05/cardinal-elected-pope-papal-name.html",
-        "note": "Vatican News records his election and choice of name."
+        "note": "Nintendo’s US launch notice dates both releases to June 5.",
+        "accessibility": 8
       }
     ]
   },
@@ -521,21 +578,24 @@
         "text": "Jessie Buckley wins the Best Actress Oscar for Hamnet.",
         "topic": "film",
         "url": "https://www.oscars.org/oscars/ceremonies/2026",
-        "note": "The Academy lists her as the March ceremony’s leading actress winner."
-      },
-      {
-        "event": "artemis",
-        "text": "The Artemis II crew splashes down in the Pacific after circling the Moon.",
-        "topic": "science",
-        "url": "https://www.nasa.gov/news-release/NASA-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
-        "note": "NASA confirms the crew’s April 10 return off California."
+        "note": "The Academy lists her as the March ceremony’s leading actress winner.",
+        "accessibility": 3
       },
       {
         "event": "cortina",
         "text": "Milan and Cortina d’Ampezzo jointly host the Winter Olympics.",
         "topic": "sports",
         "url": "https://www.olympics.com.au/games/milano-cortina-2026/",
-        "note": "Australia’s Olympic committee documents both hosts and completed events."
+        "note": "Australia’s Olympic committee documents both hosts and completed events.",
+        "accessibility": 5
+      },
+      {
+        "event": "artemis",
+        "text": "The Artemis II crew splashes down in the Pacific after circling the Moon.",
+        "topic": "science",
+        "url": "https://www.nasa.gov/news-release/NASA-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+        "note": "NASA confirms the crew’s April 10 return off California.",
+        "accessibility": 6
       }
     ]
   }

@@ -4,25 +4,28 @@
     "year": 2001,
     "clues": [
       {
-        "event": "wmen-goran-ivanisevic-pat-rafter",
+        "event": "wwomen-venus-williams-justine-henin",
         "topic": "sports",
-        "text": "Goran Ivanišević wins a five-set Wimbledon thriller over Pat Rafter, 9–7 in the fifth.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 2001 results list Goran Ivanišević as singles champion and Pat Rafter as runner-up."
+        "text": "Venus Williams takes the deciding set 6–0 against Justine Henin in the Wimbledon final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2001 results list Venus Williams as singles champion and Justine Henin as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-lara-croft-tomb-raider",
         "topic": "film",
         "text": "The adventure film Lara Croft: Tomb Raider opens in North American theaters in June.",
         "url": "https://www.the-numbers.com/market/2001/top-grossing-movies",
-        "note": "The Numbers gives Jun 15, 2001 as the domestic release date for Lara Croft: Tomb Raider."
+        "note": "The Numbers gives Jun 15, 2001 as the domestic release date for Lara Croft: Tomb Raider.",
+        "accessibility": 5
       },
       {
         "event": "singles-kylie-minogue-cant-get-you-out-of-my-head",
         "topic": "music",
         "text": "September sees “Can’t Get You Out of My Head” by Kylie Minogue reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Kylie Minogue at the top of the singles chart on 29 September 2001."
+        "note": "Official Charts lists Kylie Minogue at the top of the singles chart on 29 September 2001.",
+        "accessibility": 6
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1998,
     "clues": [
       {
-        "event": "albums-massive-attack-mezzanine",
-        "topic": "music",
-        "text": "“Mezzanine” by Massive Attack reaches No. 1 on the UK albums chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Massive Attack at the top of the albums chart on 02 May 1998."
-      },
-      {
-        "event": "super-bowl-denver-green-bay-31",
+        "event": "usmen-patrick-rafter-mark-philippoussis",
         "topic": "sports",
-        "text": "A 31–24 victory over Green Bay gives Denver the Super Bowl in San Diego.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 31–24 title game at Qualcomm Stadium (San Diego) to Jan. 25, 1998."
+        "text": "Patrick Rafter takes the men’s singles title at the US Open against Mark Philippoussis.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1998 results list Patrick Rafter as singles champion and Mark Philippoussis as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actress-as-good-as-it-gets",
         "topic": "film",
         "text": "The Best Actress Oscar goes to Helen Hunt for As Good as It Gets.",
         "url": "https://www.oscars.org/oscars/ceremonies/1998",
-        "note": "The Academy names As Good as It Gets in its Best Actress winning entry for the 1998 ceremony."
+        "note": "The Academy names As Good as It Gets in its Best Actress winning entry for the 1998 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-massive-attack-mezzanine",
+        "topic": "music",
+        "text": "“Mezzanine” by Massive Attack reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Massive Attack at the top of the albums chart on 02 May 1998.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1996,
     "clues": [
       {
+        "event": "heritage-765",
+        "topic": "heritage",
+        "text": "UNESCO grants World Heritage status to Volcanoes of Kamchatka.",
+        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
+        "note": "UNESCO records the inscription of Volcanoes of Kamchatka in 1996 under site number 765.",
+        "accessibility": 1
+      },
+      {
         "event": "usmen-pete-sampras-michael-chang",
         "topic": "sports",
         "text": "Pete Sampras beats Michael Chang in the men’s singles final at the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1996 results list Pete Sampras as singles champion and Michael Chang as runner-up."
-      },
-      {
-        "event": "singles-george-michael-fastlove",
-        "topic": "music",
-        "text": "“Fastlove” by George Michael reaches No. 1 on the UK singles chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists George Michael at the top of the singles chart on 04 May 1996."
+        "note": "The 1996 results list Pete Sampras as singles champion and Michael Chang as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-a-time-to-kill",
         "topic": "film",
         "text": "Sandra Bullock and Samuel L. Jackson star as A Time to Kill opens in North America.",
         "url": "https://www.the-numbers.com/movie/Time-to-Kill-A-(1996)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1996."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1996.",
+        "accessibility": 5
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "wmen-john-mcenroe-borg",
+        "event": "f1-nelson-piquet-1981",
         "topic": "sports",
-        "text": "John McEnroe takes two tiebreaks to beat Björn Borg for the Wimbledon title.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1981 results list John McEnroe as singles champion and Borg as runner-up."
+        "text": "Brabham Ford driver Nelson Piquet wins Formula One’s top prize on 50 points.",
+        "url": "https://www.formula1.com/en/results/1981/drivers",
+        "note": "Formula 1 ranks Nelson Piquet first with 50 points in the 1981 drivers’ table.",
+        "accessibility": 3
       },
       {
         "event": "singles-adam-the-ants-stand-and-deliver",
         "topic": "music",
         "text": "“Stand and Deliver” takes Adam & the Ants to the top of Britain’s singles chart in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Adam & the Ants at the top of the singles chart on 09 May 1981."
+        "note": "Official Charts lists Adam & the Ants at the top of the singles chart on 09 May 1981.",
+        "accessibility": 4
       },
       {
         "event": "oscar-actor-raging-bull",
         "topic": "film",
         "text": "The Best Actor Oscar goes to Robert De Niro for Raging Bull.",
         "url": "https://www.oscars.org/oscars/ceremonies/1981",
-        "note": "The Academy names Raging Bull in its Best Actor winning entry for the 1981 ceremony."
+        "note": "The Academy names Raging Bull in its Best Actor winning entry for the 1981 ceremony.",
+        "accessibility": 5
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1986,
     "clues": [
       {
-        "event": "usmen-ivan-lendl-miloslav-mecir",
-        "topic": "sports",
-        "text": "Ivan Lendl finishes the US Open final with a 6–0 set against Miloslav Mečíř.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1986 results list Ivan Lendl as singles champion and Miloslav Mečíř as runner-up."
-      },
-      {
         "event": "nobel-wole-soyinka-literature-1986",
         "topic": "books",
         "text": "Wole Soyinka wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1986-10-16 names Wole Soyinka among its laureates."
+        "note": "The Nobel Literature record dated 1986-10-16 names Wole Soyinka among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-back-to-school",
         "topic": "film",
         "text": "Rodney Dangerfield plays Thornton Melon in Back to School on North American screens.",
         "url": "https://www.the-numbers.com/movie/Back-to-School",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 13th, 1986."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 13th, 1986.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-mike-tyson-becomes-boxings-youngest-heavyweight-champio",
+        "topic": "sports",
+        "text": "Mike Tyson becomes boxing’s youngest heavyweight champion.",
+        "url": "https://www.history.com/a-year-in-history/1986",
+        "note": "HISTORY places this event on November 22, 1986, in its calendar for that year.",
+        "accessibility": 6
       }
     ]
   },
@@ -139,25 +154,28 @@
     "year": 1987,
     "clues": [
       {
-        "event": "albums-curiosity-killed-the-cat-keep-your-distance",
-        "topic": "music",
-        "text": "“Keep Your Distance” by Curiosity Killed the Cat climbs to the top of Britain’s albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Curiosity Killed the Cat at the top of the albums chart on 09 May 1987."
-      },
-      {
         "event": "heritage-428",
         "topic": "heritage",
         "text": "UNESCO gives the English city of Bath World Heritage status.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of City of Bath in 1987 under site number 428."
+        "note": "UNESCO records the inscription of City of Bath in 1987 under site number 428.",
+        "accessibility": 1
+      },
+      {
+        "event": "albums-curiosity-killed-the-cat-keep-your-distance",
+        "topic": "music",
+        "text": "“Keep Your Distance” by Curiosity Killed the Cat climbs to the top of Britain’s albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Curiosity Killed the Cat at the top of the albums chart on 09 May 1987.",
+        "accessibility": 2
       },
       {
         "event": "theatrical-3-men-and-a-baby",
         "topic": "film",
         "text": "3 Men and a Baby arrives in North American cinemas in November.",
         "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Nov 25, 1987 as the domestic release date for 3 Men and a Baby."
+        "note": "The Numbers gives Nov 25, 1987 as the domestic release date for 3 Men and a Baby.",
+        "accessibility": 5
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 1992,
     "clues": [
       {
+        "event": "pulitzer-a-thousand-acres",
+        "topic": "books",
+        "text": "A Thousand Acres earns Jane Smiley the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists A Thousand Acres as its fiction winner for 1992.",
+        "accessibility": 3
+      },
+      {
         "event": "nba2-chicago-bulls-portland-trail-blazers",
         "topic": "sports",
         "text": "The Bulls put away Portland in Game 6 to become NBA champions.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1992."
-      },
-      {
-        "event": "theatrical-the-hand-that-rocks-the-cradle",
-        "topic": "film",
-        "text": "The thriller The Hand That Rocks the Cradle opens in North American theaters in January.",
-        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives Jan 10, 1992 as the domestic release date for The Hand That Rocks the Cradle."
+        "note": "The NBA records a 4-2 victory for the Chicago Bulls in the season ending in 1992.",
+        "accessibility": 4
       },
       {
         "event": "singles-whitney-houston-i-will-always-love-you",
         "topic": "music",
         "text": "December sees “I Will Always Love You” by Whitney Houston reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Whitney Houston at the top of the singles chart on 05 December 1992."
+        "note": "Official Charts lists Whitney Houston at the top of the singles chart on 05 December 1992.",
+        "accessibility": 6
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 2007,
     "clues": [
       {
-        "event": "heritage-166",
-        "topic": "heritage",
-        "text": "UNESCO puts the Sydney Opera House on the World Heritage List.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Sydney Opera House in 2007 under site number 166."
-      },
-      {
         "event": "albums-paul-potts-one-chance",
         "topic": "music",
         "text": "“One Chance” by Paul Potts hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Paul Potts at the top of the albums chart on 28 July 2007."
+        "note": "Official Charts lists Paul Potts at the top of the albums chart on 28 July 2007.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-the-last-king-of-scotland",
         "topic": "film",
         "text": "Forest Whitaker wins the Best Actor Oscar for The Last King of Scotland.",
         "url": "https://www.oscars.org/oscars/ceremonies/2007",
-        "note": "The Academy names The Last King of Scotland in its Best Actor winning entry for the 2007 ceremony."
+        "note": "The Academy names The Last King of Scotland in its Best Actor winning entry for the 2007 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "sopranos",
+        "topic": "tv",
+        "text": "HBO airs the final episode of The Sopranos.",
+        "url": "https://www.history.com/a-year-in-history/2007",
+        "note": "The Jun 10 entry records the series finale.",
+        "accessibility": 7
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "sports",
         "text": "Petra Kvitová drops only three games in her Wimbledon win over Eugenie Bouchard.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2014 results list Petra Kvitová as singles champion and Eugenie Bouchard as runner-up."
+        "note": "The 2014 results list Petra Kvitová as singles champion and Eugenie Bouchard as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "singles-nico-vinz-am-i-wrong",
         "topic": "music",
         "text": "“Am I Wrong” by Nico & Vinz hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Nico & Vinz at the top of the singles chart on 16 August 2014."
+        "note": "Official Charts lists Nico & Vinz at the top of the singles chart on 16 August 2014.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-big-hero-6",
         "topic": "film",
         "text": "Big Hero 6 opens in North American theaters in November.",
         "url": "https://www.the-numbers.com/market/2014/top-grossing-movies",
-        "note": "The Numbers gives Nov 7, 2014 as the domestic release date for Big Hero 6."
+        "note": "The Numbers gives Nov 7, 2014 as the domestic release date for Big Hero 6.",
+        "accessibility": 6
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "science",
         "text": "John B. Goodenough shares the Nobel Prize in Chemistry.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Chemistry record dated 2019-10-09 names John B. Goodenough among its laureates."
+        "note": "The Nobel Chemistry record dated 2019-10-09 names John B. Goodenough among its laureates.",
+        "accessibility": 3
       },
       {
-        "event": "albums-ariana-grande-thank-u-next",
+        "event": "singles-ava-max-sweet-but-psycho",
         "topic": "music",
-        "text": "“Thank U, Next” by Ariana Grande tops the UK albums chart in February.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Ariana Grande at the top of the albums chart on 21 February 2019."
+        "text": "January sees “Sweet but Psycho” by Ava Max reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ava Max at the top of the singles chart on 03 January 2019.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-us",
         "topic": "film",
         "text": "Lupita Nyong’o plays two roles in Us, a March horror release in North America.",
         "url": "https://www.the-numbers.com/movie/Us-(2019)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on March 22nd, 2019."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 22nd, 2019.",
+        "accessibility": 6
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "heritage",
         "text": "UNESCO adds India’s Agra Fort to its roster of World Heritage sites.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Agra Fort in 1983 under site number 251."
-      },
-      {
-        "event": "albums-david-bowie-lets-dance",
-        "topic": "music",
-        "text": "April sees “Let’s Dance” by David Bowie reach No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists David Bowie at the top of the albums chart on 23 April 1983."
+        "note": "UNESCO records the inscription of Agra Fort in 1983 under site number 251.",
+        "accessibility": 1
       },
       {
         "event": "oscar-actress-sophies-choice",
         "topic": "film",
         "text": "Meryl Streep takes Best Actress at the Oscars for Sophie’s Choice.",
         "url": "https://www.oscars.org/oscars/ceremonies/1983",
-        "note": "The Academy names Sophie’s Choice in its Best Actress winning entry for the 1983 ceremony."
+        "note": "The Academy names Sophie’s Choice in its Best Actress winning entry for the 1983 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-david-bowie-lets-dance",
+        "topic": "music",
+        "text": "April sees “Let’s Dance” by David Bowie reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists David Bowie at the top of the albums chart on 23 April 1983.",
+        "accessibility": 6
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "heritage",
         "text": "UNESCO recognizes the Tower of London as World Heritage.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Tower of London in 1988 under site number 488."
-      },
-      {
-        "event": "singles-tiffany-i-think-were-alone-now",
-        "topic": "music",
-        "text": "“I Think We’re Alone Now” by Tiffany tops the UK singles chart in January.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Tiffany at the top of the singles chart on 30 January 1988."
+        "note": "UNESCO records the inscription of Tower of London in 1988 under site number 488.",
+        "accessibility": 1
       },
       {
         "event": "theatrical-crocodile-dundee-2",
         "topic": "film",
         "text": "North American moviegoers get to see Crocodile Dundee 2 in May.",
         "url": "https://www.the-numbers.com/market/1988/top-grossing-movies",
-        "note": "The Numbers gives May 25, 1988 as the domestic release date for Crocodile Dundee 2."
+        "note": "The Numbers gives May 25, 1988 as the domestic release date for Crocodile Dundee 2.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-tiffany-i-think-were-alone-now",
+        "topic": "music",
+        "text": "“I Think We’re Alone Now” by Tiffany tops the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Tiffany at the top of the singles chart on 30 January 1988.",
+        "accessibility": 5
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 1992,
     "clues": [
       {
+        "event": "singles-wet-wet-wet-goodnight-girl",
+        "topic": "music",
+        "text": "“Goodnight Girl” by Wet Wet Wet reaches No. 1 on the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Wet Wet Wet at the top of the singles chart on 25 January 1992.",
+        "accessibility": 3
+      },
+      {
         "event": "wmen-andre-agassi-ivanisevic",
         "topic": "sports",
         "text": "Andre Agassi edges Goran Ivanišević 6–4 in the fifth set to win Wimbledon.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1992 results list Andre Agassi as singles champion and Ivanisevic as runner-up."
+        "note": "The 1992 results list Andre Agassi as singles champion and Ivanisevic as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-unforgiven",
         "topic": "film",
         "text": "Unforgiven opens in North America with Clint Eastwood as William Munny.",
         "url": "https://www.the-numbers.com/movie/Unforgiven",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on August 7th, 1992."
-      },
-      {
-        "event": "singles-wet-wet-wet-goodnight-girl",
-        "topic": "music",
-        "text": "“Goodnight Girl” by Wet Wet Wet reaches No. 1 on the UK singles chart in January.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Wet Wet Wet at the top of the singles chart on 25 January 1992."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on August 7th, 1992.",
+        "accessibility": 6
       }
     ]
   },
@@ -359,21 +398,24 @@
         "topic": "sports",
         "text": "Venus Williams beats Marion Bartoli 6–4, 6–1 for the Wimbledon singles trophy.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2007 results list Venus Williams as singles champion and Marion Bartoli as runner-up."
-      },
-      {
-        "event": "singles-kanye-west-stronger",
-        "topic": "music",
-        "text": "“Stronger” by Kanye West reaches No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Kanye West at the top of the singles chart on 25 August 2007."
+        "note": "The 2007 results list Venus Williams as singles champion and Marion Bartoli as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-knocked-up",
         "topic": "film",
         "text": "Seth Rogen and Katherine Heigl star in Knocked Up’s North American release.",
         "url": "https://www.the-numbers.com/movie/Knocked-Up",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 1st, 2007."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 1st, 2007.",
+        "accessibility": 5
+      },
+      {
+        "event": "singles-kanye-west-stronger",
+        "topic": "music",
+        "text": "“Stronger” by Kanye West reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kanye West at the top of the singles chart on 25 August 2007.",
+        "accessibility": 6
       }
     ]
   },
@@ -386,21 +428,24 @@
         "topic": "sports",
         "text": "Mats Wilander outlasts Ivan Lendl over five sets in the US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1988 results list Mats Wilander as singles champion and Ivan Lendl as runner-up."
-      },
-      {
-        "event": "singles-bros-i-owe-you-nothing",
-        "topic": "music",
-        "text": "“I Owe You Nothing” takes Bros to the top of Britain’s singles chart in June.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bros at the top of the singles chart on 25 June 1988."
+        "note": "The 1988 results list Mats Wilander as singles champion and Ivan Lendl as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-wall-street",
         "topic": "film",
         "text": "The Best Actor Oscar goes to Michael Douglas for Wall Street.",
         "url": "https://www.oscars.org/oscars/ceremonies/1988",
-        "note": "The Academy names Wall Street in its Best Actor winning entry for the 1988 ceremony."
+        "note": "The Academy names Wall Street in its Best Actor winning entry for the 1988 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "singles-belinda-carlisle-heaven-is-a-place-on-earth",
+        "topic": "music",
+        "text": "“Heaven Is a Place on Earth” by Belinda Carlisle tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Belinda Carlisle at the top of the singles chart on 16 January 1988.",
+        "accessibility": 5
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "sports",
         "text": "John McEnroe beats Chris Lewis in the Wimbledon men’s final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1983 results list John McEnroe as singles champion and Lewis as runner-up."
+        "note": "The 1983 results list John McEnroe as singles champion and Lewis as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "albums-culture-club-colour-by-numbers",
         "topic": "music",
         "text": "“Colour by Numbers” by Culture Club reaches No. 1 on the UK albums chart in October.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Culture Club at the top of the albums chart on 22 October 1983."
+        "note": "Official Charts lists Culture Club at the top of the albums chart on 22 October 1983.",
+        "accessibility": 4
       },
       {
-        "event": "theatrical-staying-alive",
+        "event": "scarface",
         "topic": "film",
-        "text": "John Travolta returns as Tony Manero in Staying Alive in North American cinemas.",
-        "url": "https://www.the-numbers.com/movie/Staying-Alive",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 15th, 1983."
+        "text": "Scarface opens in theaters with Al Pacino playing a Cuban refugee.",
+        "url": "https://www.history.com/a-year-in-history/1983",
+        "note": "The Dec 09 entry records the film’s opening.",
+        "accessibility": 6
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1998,
     "clues": [
       {
-        "event": "albums-robbie-williams-life-thru-a-lens",
-        "topic": "music",
-        "text": "April sees “Life Thru a Lens” by Robbie Williams reach No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Robbie Williams at the top of the albums chart on 18 April 1998."
-      },
-      {
         "event": "wwomen-jana-novotna-tauziat",
         "topic": "sports",
         "text": "Jana Novotná beats Nathalie Tauziat to win Wimbledon’s women’s singles title.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 1998 results list Jana Novotna as singles champion and Tauziat as runner-up."
+        "note": "The 1998 results list Jana Novotna as singles champion and Tauziat as runner-up.",
+        "accessibility": 3
+      },
+      {
+        "event": "albums-robbie-williams-life-thru-a-lens",
+        "topic": "music",
+        "text": "April sees “Life Thru a Lens” by Robbie Williams reach No. 1 on the UK albums chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Robbie Williams at the top of the albums chart on 18 April 1998.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-deep-impact",
         "topic": "film",
         "text": "Deep Impact opens in North America with Robert Duvall and Téa Leoni in the cast.",
         "url": "https://www.the-numbers.com/movie/Deep-Impact",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 8th, 1998."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 8th, 1998.",
+        "accessibility": 5
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 1987,
     "clues": [
       {
-        "event": "nobel-joseph-brodsky-literature-1987",
-        "topic": "books",
-        "text": "Joseph Brodsky wins the Nobel Prize in Literature.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1987-10-22 names Joseph Brodsky among its laureates."
-      },
-      {
         "event": "heritage-400",
         "topic": "heritage",
         "text": "UNESCO recognizes the Danube banks in Budapest as World Heritage.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue in 1987 under site number 400."
+        "note": "UNESCO records the inscription of Budapest, including the Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue in 1987 under site number 400.",
+        "accessibility": 1
       },
       {
-        "event": "theatrical-dragnet",
+        "event": "nobel-joseph-brodsky-literature-1987",
+        "topic": "books",
+        "text": "Joseph Brodsky wins the Nobel Prize in Literature.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The Nobel Literature record dated 1987-10-22 names Joseph Brodsky among its laureates.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-lethal-weapon",
         "topic": "film",
-        "text": "Dan Aykroyd plays Friday alongside Tom Hanks in Dragnet’s North American debut.",
-        "url": "https://www.the-numbers.com/movie/Dragnet",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1987."
+        "text": "Lethal Weapon arrives in North American cinemas in March.",
+        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
+        "note": "The Numbers gives Mar 6, 1987 as the domestic release date for Lethal Weapon.",
+        "accessibility": 6
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 2019,
     "clues": [
       {
-        "event": "wwomen-simona-halep-serena-williams",
-        "topic": "sports",
-        "text": "Simona Halep claims Wimbledon with a 6–2, 6–2 win over Serena Williams.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2019 results list Simona Halep as singles champion and Serena Williams as runner-up."
-      },
-      {
         "event": "nobel-peter-handke-literature-2019",
         "topic": "books",
         "text": "Peter Handke wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2019-10-10 names Peter Handke among its laureates."
+        "note": "The Nobel Literature record dated 2019-10-10 names Peter Handke among its laureates.",
+        "accessibility": 3
+      },
+      {
+        "event": "wwomen-simona-halep-serena-williams",
+        "topic": "sports",
+        "text": "Simona Halep claims Wimbledon with a 6–2, 6–2 win over Serena Williams.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 2019 results list Simona Halep as singles champion and Serena Williams as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-jumanji-the-next-level",
         "topic": "film",
         "text": "Dwayne Johnson plays Bravestone as Jumanji: The Next Level opens in North America.",
         "url": "https://www.the-numbers.com/movie/Jumanji-The-Next-Level-(2019)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on December 13th, 2019."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on December 13th, 2019.",
+        "accessibility": 5
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "sports",
         "text": "Daniil Medvedev loses the men’s singles final to Rafael Nadal at the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2019 results list Rafael Nadal as singles champion and Daniil Medvedev as runner-up."
+        "note": "The 2019 results list Rafael Nadal as singles champion and Daniil Medvedev as runner-up.",
+        "accessibility": 4
       },
       {
-        "event": "albums-ed-sheeran-no-6-collaborations-project",
+        "event": "singles-ed-sheeran-justin-bieber-i-dont-care",
         "topic": "music",
-        "text": "“No.6 Collaborations Project” takes Ed Sheeran to the top of Britain’s albums chart in July.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Ed Sheeran at the top of the albums chart on 25 July 2019."
+        "text": "“I Don’t Care” by Ed Sheeran & Justin Bieber reaches No. 1 on the UK singles chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Ed Sheeran & Justin Bieber at the top of the singles chart on 23 May 2019.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-joker",
         "topic": "film",
         "text": "Joker opens in North American theaters in October.",
         "url": "https://www.the-numbers.com/market/2019/top-grossing-movies",
-        "note": "The Numbers gives Oct 4, 2019 as the domestic release date for Joker."
+        "note": "The Numbers gives Oct 4, 2019 as the domestic release date for Joker.",
+        "accessibility": 7
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "books",
         "text": "A Summons to Memphis earns Peter Taylor the Pulitzer Prize for Fiction.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists A Summons to Memphis as its fiction winner for 1987."
+        "note": "The Pulitzer board lists A Summons to Memphis as its fiction winner for 1987.",
+        "accessibility": 2
       },
       {
         "event": "super-bowl-new-york-giants-denver-39",
         "topic": "sports",
         "text": "The New York Giants score 39 against Denver to win the Super Bowl at the Rose Bowl.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 39–20 title game at Rose Bowl (Pasadena, Calif.) to Jan. 25, 1987."
+        "note": "ESPN dates the 39–20 title game at Rose Bowl (Pasadena, Calif.) to Jan. 25, 1987.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-la-bamba",
         "topic": "film",
         "text": "Lou Diamond Phillips portrays Ritchie Valens in La Bamba, out in North America in July.",
         "url": "https://www.the-numbers.com/movie/Bamba-La-(1987)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1987."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 24th, 1987.",
+        "accessibility": 5
       }
     ]
   },
@@ -575,21 +638,24 @@
         "topic": "sports",
         "text": "Pat Cash takes the opening tiebreak and wins Wimbledon in three sets over Ivan Lendl.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1987 results list Pat Cash as singles champion and Lendl as runner-up."
+        "note": "The 1987 results list Pat Cash as singles champion and Lendl as runner-up.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-dragnet",
+        "topic": "film",
+        "text": "Dan Aykroyd plays Friday alongside Tom Hanks in Dragnet’s North American debut.",
+        "url": "https://www.the-numbers.com/movie/Dragnet",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 26th, 1987.",
+        "accessibility": 4
       },
       {
         "event": "singles-los-lobos-la-bamba",
         "topic": "music",
         "text": "“La Bamba” by Los Lobos reaches No. 1 on the UK singles chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Los Lobos at the top of the singles chart on 01 August 1987."
-      },
-      {
-        "event": "theatrical-lethal-weapon",
-        "topic": "film",
-        "text": "Lethal Weapon arrives in North American cinemas in March.",
-        "url": "https://www.the-numbers.com/market/1987/top-grossing-movies",
-        "note": "The Numbers gives Mar 6, 1987 as the domestic release date for Lethal Weapon."
+        "note": "Official Charts lists Los Lobos at the top of the singles chart on 01 August 1987.",
+        "accessibility": 5
       }
     ]
   }

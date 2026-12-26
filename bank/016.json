@@ -8,21 +8,24 @@
         "topic": "tech",
         "text": "MATLAB debuts as a language for working with matrices.",
         "url": "https://www.computerhistory.org/timeline/software-languages/",
-        "note": "In the museum’s 1984 timeline, the Matrix Laboratory software launches."
+        "note": "In the museum’s 1984 timeline, the Matrix Laboratory software launches.",
+        "accessibility": 2
       },
       {
         "event": "mlb-tigers-padres",
         "topic": "sports",
         "text": "The Tigers beat the Padres in five games to win the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1984 series record lists a 4-1 win for the Tigers."
+        "note": "MLB’s 1984 series record lists a 4-1 win for the Tigers.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-romancing-the-stone",
         "topic": "film",
         "text": "Romancing the Stone makes its North American theatrical debut in March.",
         "url": "https://www.the-numbers.com/market/1984/top-grossing-movies",
-        "note": "The Numbers gives Mar 30, 1984 as the domestic release date for Romancing the Stone."
+        "note": "The Numbers gives Mar 30, 1984 as the domestic release date for Romancing the Stone.",
+        "accessibility": 5
       }
     ]
   },
@@ -35,21 +38,24 @@
         "topic": "world",
         "text": "René Cassin wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1968-10-09 names René Cassin among its laureates."
-      },
-      {
-        "event": "event-a-broadcast-of-heidi-cuts-short-tv-coverage-of-a-raider",
-        "topic": "tv",
-        "text": "A broadcast of Heidi cuts short TV coverage of a Raiders football game.",
-        "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s November 17 entry dates the broadcast interruption to 1968."
+        "note": "The Nobel Peace record dated 1968-10-09 names René Cassin among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "albums-small-faces-ogdens-nut-gone-flake",
         "topic": "music",
         "text": "“Ogden’s Nut Gone Flake” by Small Faces climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Small Faces at the top of the albums chart on 29 June 1968."
+        "note": "Official Charts lists Small Faces at the top of the albums chart on 29 June 1968.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-a-broadcast-of-heidi-cuts-short-tv-coverage-of-a-raider",
+        "topic": "tv",
+        "text": "NBC cuts away to Heidi just as the Raiders are about to score twice in nine seconds.",
+        "url": "https://www.history.com/a-year-in-history/1968",
+        "note": "HISTORY’s November 17 entry dates the broadcast interruption to 1968.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "heritage",
         "text": "Italy’s historic center of Florence earns World Heritage recognition.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Historic Centre of Florence in 1982 under site number 174."
+        "note": "UNESCO records the inscription of Historic Centre of Florence in 1982 under site number 174.",
+        "accessibility": 1
       },
       {
         "event": "albums-kids-from-fame-the-kids-from-fame",
         "topic": "music",
         "text": "“The Kids from Fame” takes Kids from Fame to the top of Britain’s albums chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Kids from Fame at the top of the albums chart on 07 August 1982."
+        "note": "Official Charts lists Kids from Fame at the top of the albums chart on 07 August 1982.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-porkys",
         "topic": "film",
-        "text": "The comedy Porky’s opens in North America with Kim Cattrall as Honeywell.",
-        "url": "https://www.the-numbers.com/movie/Porkys-(1982)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on March 19th, 1982."
+        "text": "Porky’s opens in North America in March and trails E.T. in the year’s box office rankings.",
+        "url": "https://www.the-numbers.com/market/1982/top-grossing-movies",
+        "note": "The Numbers lists the domestic release and ranks the film fifth behind E.T. in 1982.",
+        "accessibility": 5
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Rio de Janeiro’s cultural landscapes.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea in 2012 under site number 1100."
+        "note": "UNESCO records the inscription of Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea in 2012 under site number 1100.",
+        "accessibility": 1
       },
       {
         "event": "nobel-the-european-union-peace-2012",
         "topic": "world",
         "text": "The European Union wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2012-10-12 names European Union among its laureates."
+        "note": "The Nobel Peace record dated 2012-10-12 names European Union among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-the-hunger-games",
         "topic": "film",
         "text": "Jennifer Lawrence plays Katniss Everdeen as The Hunger Games opens in North America.",
         "url": "https://www.the-numbers.com/movie/Hunger-Games-The-(2012)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on March 23rd, 2012."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on March 23rd, 2012.",
+        "accessibility": 7
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "sports",
         "text": "The Royals lose a seven-game World Series to the Giants.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2014 series record lists a 4-3 win for the Giants."
+        "note": "MLB’s 2014 series record lists a 4-3 win for the Giants.",
+        "accessibility": 4
       },
       {
-        "event": "albums-paolo-nutini-caustic-love",
+        "event": "albums-pharrell-williams-girl",
         "topic": "music",
-        "text": "“Caustic Love” by Paolo Nutini reaches No. 1 on the UK albums chart.",
+        "text": "“Girl” by Pharrell Williams tops the UK albums chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Paolo Nutini at the top of the albums chart on 26 April 2014."
+        "note": "Official Charts lists Pharrell Williams at the top of the albums chart on 15 March 2014.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-the-lego-movie",
         "topic": "film",
         "text": "Chris Pratt lends his voice to Emmet in The Lego Movie’s North American debut.",
         "url": "https://www.the-numbers.com/movie/LEGO-Movie-The",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on February 7th, 2014."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on February 7th, 2014.",
+        "accessibility": 6
       }
     ]
   },
@@ -139,25 +154,28 @@
     "year": 1988,
     "clues": [
       {
-        "event": "event-steve-jobs-unveils-a-black-cube-of-a-computer-at-next",
-        "topic": "tech",
-        "text": "Steve Jobs unveils a black cube of a computer at NeXT.",
-        "url": "https://www.computerhistory.org/timeline/computers/",
-        "note": "In the museum’s 1988 timeline, the museum dates the unveiling of the cube."
-      },
-      {
         "event": "singles-yazz-the-plastic-population-the-only-way-is-up",
         "topic": "music",
         "text": "“The Only Way Is Up” takes Yazz & the Plastic Population to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Yazz & the Plastic Population at the top of the singles chart on 06 August 1988."
+        "note": "Official Charts lists Yazz & the Plastic Population at the top of the singles chart on 06 August 1988.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-steve-jobs-unveils-a-black-cube-of-a-computer-at-next",
+        "topic": "tech",
+        "text": "Steve Jobs unveils a black cube of a computer at NeXT.",
+        "url": "https://www.computerhistory.org/timeline/computers/",
+        "note": "In the museum’s 1988 timeline, the museum dates the unveiling of the cube.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-coming-to-america",
         "topic": "film",
         "text": "Eddie Murphy plays Prince Akeem and Clarence in Coming to America’s North American release.",
         "url": "https://www.the-numbers.com/movie/Coming-to-America-(1988)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 1988."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 29th, 1988.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,21 +188,24 @@
         "topic": "heritage",
         "text": "Cambodia’s Angkor becomes a UNESCO World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Angkor in 1992 under site number 668."
+        "note": "UNESCO records the inscription of Angkor in 1992 under site number 668.",
+        "accessibility": 1
       },
       {
         "event": "singles-shamen-ebeneezer-goode",
         "topic": "music",
         "text": "“Ebeneezer Goode” by The Shamen reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Shamen at the top of the singles chart on 19 September 1992."
+        "note": "Official Charts lists Shamen at the top of the singles chart on 19 September 1992.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-home-alone-2-lost-in-new-york",
         "topic": "film",
         "text": "Home Alone 2: Lost in New York joins the November lineup at North American movie theaters.",
         "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
-        "note": "The Numbers gives Nov 20, 1992 as the domestic release date for Home Alone 2: Lost in New York."
+        "note": "The Numbers gives Nov 20, 1992 as the domestic release date for Home Alone 2: Lost in New York.",
+        "accessibility": 7
       }
     ]
   },
@@ -197,21 +218,24 @@
         "topic": "heritage",
         "text": "France’s Canal du Midi earns a spot on the World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Canal du Midi in 1996 under site number 770."
+        "note": "UNESCO records the inscription of Canal du Midi in 1996 under site number 770.",
+        "accessibility": 1
       },
       {
         "event": "singles-fugees-killing-me-softly",
         "topic": "music",
         "text": "“Killing Me Softly” by Fugees climbs to the top of Britain’s singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Fugees at the top of the singles chart on 08 June 1996."
+        "note": "Official Charts lists Fugees at the top of the singles chart on 08 June 1996.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-independence-day",
         "topic": "film",
         "text": "Independence Day opens in North America with Will Smith as Captain Steven Hiller.",
         "url": "https://www.the-numbers.com/movie/Independence-Day",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 2nd, 1996."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 2nd, 1996.",
+        "accessibility": 7
       }
     ]
   },
@@ -224,21 +248,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to the Dolomites in Italy.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of The Dolomites in 2009 under site number 1237."
-      },
-      {
-        "event": "theatrical-the-blind-side",
-        "topic": "film",
-        "text": "The Blind Side arrives in North American cinemas in November.",
-        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
-        "note": "The Numbers gives Nov 20, 2009 as the domestic release date for The Blind Side."
+        "note": "UNESCO records the inscription of The Dolomites in 2009 under site number 1237.",
+        "accessibility": 1
       },
       {
         "event": "albums-michael-jackson-the-essential",
         "topic": "music",
         "text": "“The Essential” by Michael Jackson climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Michael Jackson at the top of the albums chart on 11 July 2009."
+        "note": "Official Charts lists Michael Jackson at the top of the albums chart on 11 July 2009.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-the-blind-side",
+        "topic": "film",
+        "text": "The Blind Side arrives in North American cinemas in November.",
+        "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
+        "note": "The Numbers gives Nov 20, 2009 as the domestic release date for The Blind Side.",
+        "accessibility": 6
       }
     ]
   },
@@ -251,21 +278,24 @@
         "topic": "world",
         "text": "Denis Mukwege shares the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2018-10-05 names Denis Mukwege among its laureates."
+        "note": "The Nobel Peace record dated 2018-10-05 names Denis Mukwege among its laureates.",
+        "accessibility": 3
       },
       {
-        "event": "albums-eminem-kamikaze",
+        "event": "albums-muse-simulation-theory",
         "topic": "music",
-        "text": "“Kamikaze” by Eminem reaches No. 1 on the UK albums chart in September.",
+        "text": "“Simulation Theory” by Muse tops the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Eminem at the top of the albums chart on 13 September 2018."
+        "note": "Official Charts lists Muse at the top of the albums chart on 22 November 2018.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-jurassic-world-fallen-kingdom",
         "topic": "film",
         "text": "The action film Jurassic World: Fallen Kingdom opens in North American theaters in June.",
         "url": "https://www.the-numbers.com/market/2018/top-grossing-movies",
-        "note": "The Numbers gives Jun 22, 2018 as the domestic release date for Jurassic World: Fallen Kingdom."
+        "note": "The Numbers gives Jun 22, 2018 as the domestic release date for Jurassic World: Fallen Kingdom.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Petra in Jordan.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Petra in 1985 under site number 326."
+        "note": "UNESCO records the inscription of Petra in 1985 under site number 326.",
+        "accessibility": 1
       },
       {
         "event": "event-commodore-unveils-the-amiga-computer-at-new-yorks-linco",
         "topic": "tech",
         "text": "Commodore unveils the Amiga computer at New York’s Lincoln Center.",
         "url": "https://www.computerhistory.org/timeline/computers/",
-        "note": "In the museum’s 1985 timeline, Andy Warhol attends the launch."
+        "note": "In the museum’s 1985 timeline, Andy Warhol attends the launch.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-rambo-first-blood-part-ii",
         "topic": "film",
         "text": "Rambo: First Blood Part II arrives in North American cinemas in May.",
         "url": "https://www.the-numbers.com/market/1985/top-grossing-movies",
-        "note": "The Numbers gives May 22, 1985 as the domestic release date for Rambo: First Blood Part II."
+        "note": "The Numbers gives May 22, 1985 as the domestic release date for Rambo: First Blood Part II.",
+        "accessibility": 5
       }
     ]
   },
@@ -305,21 +338,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Stonehenge and Avebury to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Stonehenge, Avebury and Associated Sites in 1986 under site number 373."
+        "note": "UNESCO records the inscription of Stonehenge, Avebury and Associated Sites in 1986 under site number 373.",
+        "accessibility": 1
       },
       {
         "event": "singles-diana-ross-chain-reaction",
         "topic": "music",
         "text": "“Chain Reaction” by Diana Ross reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Diana Ross at the top of the singles chart on 08 March 1986."
+        "note": "Official Charts lists Diana Ross at the top of the singles chart on 08 March 1986.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-top-gun",
         "topic": "film",
         "text": "Tom Cruise plays Maverick opposite Kelly McGillis in Top Gun’s North American debut.",
         "url": "https://www.the-numbers.com/movie/Top-Gun-(1986)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 16th, 1986."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 16th, 1986.",
+        "accessibility": 8
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "world",
         "text": "Cordell Hull wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1945-11-12 names Cordell Hull among its laureates."
-      },
-      {
-        "event": "event-five-navy-planes-vanish-on-flight-19-in-the-bermuda-tri",
-        "topic": "exploration",
-        "text": "Five Navy planes vanish on Flight 19 in the Bermuda Triangle.",
-        "url": "https://www.history.com/a-year-in-history/1945",
-        "note": "HISTORY’s December 5 entry dates the squadron’s disappearance to 1945."
+        "note": "The Nobel Peace record dated 1945-11-12 names Cordell Hull among its laureates.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actress-gaslight",
         "topic": "film",
         "text": "Gaslight earns Ingrid Bergman an Oscar for her leading role.",
         "url": "https://www.oscars.org/oscars/ceremonies/1945",
-        "note": "The Academy names Gaslight in its Best Actress winning entry for the 1945 ceremony, with nominees grouped by category."
+        "note": "The Academy names Gaslight in its Best Actress winning entry for the 1945 ceremony, with nominees grouped by category.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-five-navy-planes-vanish-on-flight-19-in-the-bermuda-tri",
+        "topic": "exploration",
+        "text": "Five US Navy torpedo bombers vanish in the Bermuda Triangle on training mission Flight 19.",
+        "url": "https://www.history.com/a-year-in-history/1945",
+        "note": "HISTORY’s December 5 entry dates the squadron’s disappearance to 1945.",
+        "accessibility": 4.5
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1974,
     "clues": [
       {
-        "event": "event-peter-foldes-debuts-his-computer-animated-short-hunger",
-        "topic": "art",
-        "text": "Peter Foldes debuts his computer-animated short Hunger.",
-        "url": "https://www.computerhistory.org/timeline/graphics-games/",
-        "note": "In the museum’s 1974 timeline, the ten-minute film reaches audiences."
-      },
-      {
-        "event": "nobel-eisaku-sato-peace-1974",
-        "topic": "world",
-        "text": "Eisaku Satō shares the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1974-10-09 names Eisaku Satō among its laureates."
-      },
-      {
         "event": "oscar-actor-save-the-tiger",
         "topic": "film",
         "text": "Save the Tiger earns Jack Lemmon the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1974",
-        "note": "The Academy names Save the Tiger in its Best Actor winning entry for the 1974 ceremony."
+        "note": "The Academy names Save the Tiger in its Best Actor winning entry for the 1974 ceremony.",
+        "accessibility": 2
+      },
+      {
+        "event": "mlb-athletics-dodgers",
+        "topic": "sports",
+        "text": "The Athletics beat the Dodgers in five games for baseball’s biggest prize.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1974 series record lists a 4-1 win for the Athletics.",
+        "accessibility": 3
+      },
+      {
+        "event": "carrie",
+        "topic": "books",
+        "text": "Stephen King publishes his first novel, Carrie.",
+        "url": "https://www.history.com/a-year-in-history/1974",
+        "note": "The Apr 05 entry records the novel’s debut.",
+        "accessibility": 5
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 2023,
     "clues": [
       {
-        "event": "nba2-denver-nuggets-miami-heat",
-        "topic": "sports",
-        "text": "The Miami Heat fall to the Denver Nuggets in a five-game NBA Finals.",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-1 victory for the Denver Nuggets in the season ending in 2023."
-      },
-      {
-        "event": "oscar-actor-the-whale",
-        "topic": "film",
-        "text": "Brendan Fraser takes Best Actor at the Oscars for The Whale.",
-        "url": "https://www.oscars.org/oscars/ceremonies/2023",
-        "note": "The Academy names The Whale in its Best Actor winning entry for the 2023 ceremony."
-      },
-      {
         "event": "singles-dave-central-cee-sprinter",
         "topic": "music",
         "text": "“Sprinter” by Dave & Central Cee reaches No. 1 on the UK singles chart in June.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Dave & Central Cee at the top of the singles chart on 22 June 2023."
+        "note": "Official Charts lists Dave & Central Cee at the top of the singles chart on 22 June 2023.",
+        "accessibility": 5
+      },
+      {
+        "event": "nba2-denver-nuggets-miami-heat",
+        "topic": "sports",
+        "text": "The Miami Heat fall to the Denver Nuggets in a five-game NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-1 victory for the Denver Nuggets in the season ending in 2023.",
+        "accessibility": 6
+      },
+      {
+        "event": "theatrical-the-super-mario-bros-movie",
+        "topic": "film",
+        "text": "The Super Mario Bros. Movie arrives in North American cinemas in April.",
+        "url": "https://www.the-numbers.com/market/2023/top-grossing-movies",
+        "note": "The Numbers gives Apr 5, 2023 as the domestic release date for The Super Mario Bros. Movie.",
+        "accessibility": 7
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "event-sony-introduces-a-floppy-disk-drive-for-312-inch-disks",
-        "topic": "tech",
-        "text": "Sony introduces a floppy disk drive for 3½-inch disks.",
-        "url": "https://www.computerhistory.org/timeline/memory-storage/",
-        "note": "In the museum’s 1981 timeline, Sony debuts both drives and disks."
-      },
-      {
         "event": "albums-star-sound-stars-on-45",
         "topic": "music",
         "text": "“Stars on 45” by Star Sound reaches No. 1 on the UK albums chart in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Star Sound at the top of the albums chart on 23 May 1981."
+        "note": "Official Charts lists Star Sound at the top of the albums chart on 23 May 1981.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "event-sony-introduces-a-floppy-disk-drive-for-312-inch-disks",
+        "topic": "tech",
+        "text": "Sony introduces a floppy disk drive for 3½-inch disks.",
+        "url": "https://www.computerhistory.org/timeline/memory-storage/",
+        "note": "In the museum’s 1981 timeline, Sony debuts both drives and disks.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-raiders-of-the-lost-ark",
         "topic": "film",
         "text": "June brings Raiders of the Lost Ark to the North American box office.",
         "url": "https://www.the-numbers.com/market/1981/top-grossing-movies",
-        "note": "The Numbers gives Jun 12, 1981 as the domestic release date for Raiders of the Lost Ark."
+        "note": "The Numbers gives Jun 12, 1981 as the domestic release date for Raiders of the Lost Ark.",
+        "accessibility": 7
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 2021,
     "clues": [
       {
+        "event": "pulitzer-the-night-watchman",
+        "topic": "books",
+        "text": "The Night Watchman earns Louise Erdrich the Pulitzer Prize for Fiction.",
+        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
+        "note": "The Pulitzer board lists The Night Watchman as its fiction winner for 2021.",
+        "accessibility": 3
+      },
+      {
         "event": "nba2-milwaukee-bucks-phoenix-suns",
         "topic": "sports",
         "text": "The Milwaukee Bucks seal the NBA title in Game 6 against the Phoenix Suns.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-2 victory for the Milwaukee Bucks in the season ending in 2021."
-      },
-      {
-        "event": "theatrical-f9-the-fast-saga",
-        "topic": "film",
-        "text": "North American moviegoers get to see F9: The Fast Saga in June.",
-        "url": "https://www.the-numbers.com/market/2021/top-grossing-movies",
-        "note": "The Numbers gives Jun 25, 2021 as the domestic release date for F9: The Fast Saga."
+        "note": "The NBA records a 4-2 victory for the Milwaukee Bucks in the season ending in 2021.",
+        "accessibility": 5
       },
       {
         "event": "singles-ed-sheeran-bad-habits",
         "topic": "music",
         "text": "“Bad Habits” by Ed Sheeran reaches No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ed Sheeran at the top of the singles chart on 08 July 2021."
+        "note": "Official Charts lists Ed Sheeran at the top of the singles chart on 08 July 2021.",
+        "accessibility": 6
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 2000,
     "clues": [
       {
-        "event": "mlb-yankees-mets",
-        "topic": "sports",
-        "text": "The Mets fall to the Yankees in a five-game World Series.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2000 series record lists a 4-1 win for the Yankees."
-      },
-      {
         "event": "nobel-kim-dae-jung-peace-2000",
         "topic": "world",
         "text": "Kim Dae-jung wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2000-10-13 names Kim Dae-jung among its laureates."
+        "note": "The Nobel Peace record dated 2000-10-13 names Kim Dae-jung among its laureates.",
+        "accessibility": 3
+      },
+      {
+        "event": "mlb-yankees-mets",
+        "topic": "sports",
+        "text": "The Mets fall to the Yankees in a five-game World Series.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 2000 series record lists a 4-1 win for the Yankees.",
+        "accessibility": 5
       },
       {
         "event": "theatrical-how-the-grinch-stole-christmas",
         "topic": "film",
         "text": "Universal’s How the Grinch Stole Christmas hits North American theaters in November.",
         "url": "https://www.the-numbers.com/market/2000/top-grossing-movies",
-        "note": "The Numbers gives Nov 17, 2000 as the domestic release date for How the Grinch Stole Christmas."
+        "note": "The Numbers gives Nov 17, 2000 as the domestic release date for How the Grinch Stole Christmas.",
+        "accessibility": 6
       }
     ]
   },
@@ -494,21 +548,24 @@
         "topic": "music",
         "text": "“Oh Mein Papa” by Eddie Calvert tops the UK singles chart in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Eddie Calvert at the top of the singles chart on 08 January 1954."
+        "note": "Official Charts lists Eddie Calvert at the top of the singles chart on 08 January 1954.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actor-stalag-17",
         "topic": "film",
         "text": "The Best Actor Oscar goes to William Holden for Stalag 17.",
         "url": "https://www.oscars.org/oscars/ceremonies/1954",
-        "note": "The Academy names Stalag 17 in its Best Actor winning entry for the 1954 ceremony."
+        "note": "The Academy names Stalag 17 in its Best Actor winning entry for the 1954 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "world-cup-west-germany-1954",
         "topic": "sports",
         "text": "West Germany edges Hungary by a goal in a 3–2 men’s World Cup decider.",
         "url": "https://www.topendsports.com/events/worldcupsoccer/winners.htm",
-        "note": "The 1954 results list West Germany as champion with the score West Germany 3-2 Hungary."
+        "note": "The 1954 results list West Germany as champion with the score West Germany 3-2 Hungary.",
+        "accessibility": 5
       }
     ]
   },
@@ -517,25 +574,28 @@
     "year": 1961,
     "clues": [
       {
-        "event": "singles-john-leyton-johnny-remember-me",
-        "topic": "music",
-        "text": "“Johnny Remember Me” by John Leyton reaches No. 1 on the UK singles chart in August.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists John Leyton at the top of the singles chart on 31 August 1961."
-      },
-      {
         "event": "nobel-dag-hammarskjold-peace-1961",
         "topic": "world",
         "text": "Dag Hammarskjöld wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1961-10-23 names Dag Hammarskjöld among its laureates."
+        "note": "The Nobel Peace record dated 1961-10-23 names Dag Hammarskjöld among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "oscar-pic-the-apartment",
         "topic": "film",
         "text": "Billy Wilder wins the Best Picture Oscar as producer of The Apartment.",
         "url": "https://www.oscars.org/oscars/ceremonies/1961",
-        "note": "The Academy names The Apartment in its Best Picture winning entry for the 1961 ceremony, with nominees grouped by category."
+        "note": "The Academy names The Apartment in its Best Picture winning entry for the 1961 ceremony, with nominees grouped by category.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-the-first-freedom-ride-leaves-washington-dc",
+        "topic": "life",
+        "text": "The first Freedom Ride leaves Washington, DC.",
+        "url": "https://www.history.com/a-year-in-history/1961",
+        "note": "HISTORY’s May 4 entry dates the riders’ departure to 1961.",
+        "accessibility": 5
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Hoi An Ancient Town.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Hoi An Ancient Town in 1999 under site number 948."
+        "note": "UNESCO records the inscription of Hoi An Ancient Town in 1999 under site number 948.",
+        "accessibility": 1
       },
       {
         "event": "event-everquest-brings-fantasy-role-playing-to-online-adventu",
         "topic": "games",
         "text": "EverQuest brings fantasy role-playing to online adventurers.",
         "url": "https://www.computerhistory.org/timeline/graphics-games/",
-        "note": "In the museum’s 1999 timeline, the online game launches."
+        "note": "In the museum’s 1999 timeline, the online game launches.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-tarzan",
         "topic": "film",
         "text": "Disney brings Tarzan to North American cinemas in June.",
         "url": "https://www.the-numbers.com/market/1999/top-grossing-movies",
-        "note": "The Numbers gives Jun 16, 1999 as the domestic release date for Tarzan."
+        "note": "The Numbers gives Jun 16, 1999 as the domestic release date for Tarzan.",
+        "accessibility": 6
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1989,
     "clues": [
       {
-        "event": "singles-kylie-minogue-jason-donovan-especially-for-you",
-        "topic": "music",
-        "text": "“Especially for You” by Kylie Minogue & Jason Donovan tops the UK singles chart in January.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Kylie Minogue & Jason Donovan at the top of the singles chart on 07 January 1989."
-      },
-      {
         "event": "super-bowl-san-francisco-cincinnati-20",
         "topic": "sports",
         "text": "San Francisco wins a 20–16 Super Bowl thriller against Cincinnati in Miami.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 20–16 title game at Joe Robbie Stadium (Miami) to Jan. 22, 1989."
+        "note": "ESPN dates the 20–16 title game at Joe Robbie Stadium (Miami) to Jan. 22, 1989.",
+        "accessibility": 3
+      },
+      {
+        "event": "singles-kylie-minogue-jason-donovan-especially-for-you",
+        "topic": "music",
+        "text": "“Especially for You” by Kylie Minogue & Jason Donovan tops the UK singles chart in January.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Kylie Minogue & Jason Donovan at the top of the singles chart on 07 January 1989.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-lethal-weapon-2",
         "topic": "film",
         "text": "Mel Gibson and Danny Glover team up for Lethal Weapon 2 in North American theaters.",
         "url": "https://www.the-numbers.com/movie/Lethal-Weapon-2",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1989."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 7th, 1989.",
+        "accessibility": 5
       }
     ]
   },
@@ -602,21 +668,24 @@
         "topic": "world",
         "text": "Shirin Ebadi wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 2003-10-10 names Shirin Ebadi among its laureates."
+        "note": "The Nobel Peace record dated 2003-10-10 names Shirin Ebadi among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "albums-norah-jones-come-away-with-me",
         "topic": "music",
         "text": "“Come Away with Me” by Norah Jones hits No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Norah Jones at the top of the albums chart on 08 March 2003."
+        "note": "Official Charts lists Norah Jones at the top of the albums chart on 08 March 2003.",
+        "accessibility": 5
       },
       {
-        "event": "theatrical-x-men-2",
+        "event": "theatrical-bruce-almighty",
         "topic": "film",
-        "text": "X2, the second X-Men movie, opens in North America in May.",
-        "url": "https://www.the-numbers.com/market/2003/top-grossing-movies",
-        "note": "The Numbers gives May 2, 2003 as the domestic release date for X-Men 2."
+        "text": "Jim Carrey plays Bruce Nolan in Bruce Almighty’s North American release.",
+        "url": "https://www.the-numbers.com/movie/Bruce-Almighty",
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 23rd, 2003.",
+        "accessibility": 6
       }
     ]
   },
@@ -625,25 +694,28 @@
     "year": 2002,
     "clues": [
       {
-        "event": "mlb-angels-giants",
-        "topic": "sports",
-        "text": "The Angels get past the Giants in Game 7 to claim baseball’s crown.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 2002 series record lists a 4-3 win for the Angels."
-      },
-      {
         "event": "singles-gareth-gates-unchained-melody",
         "topic": "music",
         "text": "“Unchained Melody” by Gareth Gates reaches No. 1 on the UK singles chart in March.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Gareth Gates at the top of the singles chart on 30 March 2002."
+        "note": "Official Charts lists Gareth Gates at the top of the singles chart on 30 March 2002.",
+        "accessibility": 3.5
       },
       {
         "event": "emmy-friends",
         "topic": "tv",
         "text": "Friends wins the comedy series Emmy over Curb Your Enthusiasm and Everybody Loves Raymond.",
         "url": "https://www.emmys.com/awards/nominees-winners/2002/outstanding-comedy-series",
-        "note": "The Television Academy lists Friends as the 2002 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Friends as the 2002 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-austin-powers-in-goldmember",
+        "topic": "film",
+        "text": "The comedy Austin Powers in Goldmember opens in North American theaters in July.",
+        "url": "https://www.the-numbers.com/market/2002/top-grossing-movies",
+        "note": "The Numbers gives Jul 25, 2002 as the domestic release date for Austin Powers in Goldmember.",
+        "accessibility": 5
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "world",
         "text": "Lester Bowles Pearson wins the Nobel Peace Prize.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1957-10-03 names Lester Bowles Pearson among its laureates."
-      },
-      {
-        "event": "oscar-actress-anastasia",
-        "topic": "film",
-        "text": "The Academy names Ingrid Bergman Best Actress for Anastasia.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1957",
-        "note": "The Academy names Anastasia in its Best Actress winning entry for the 1957 ceremony, with nominees grouped by category."
+        "note": "The Nobel Peace record dated 1957-10-03 names Lester Bowles Pearson among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "singles-paul-anka-diana",
         "topic": "music",
         "text": "“Diana” takes Paul Anka to the top of Britain’s singles chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Paul Anka at the top of the singles chart on 30 August 1957."
+        "note": "Official Charts lists Paul Anka at the top of the singles chart on 30 August 1957.",
+        "accessibility": 4
+      },
+      {
+        "event": "gibson",
+        "topic": "sports",
+        "text": "Althea Gibson becomes the first Black player to win Wimbledon singles.",
+        "url": "https://www.history.com/a-year-in-history/1957",
+        "note": "The Jul 06 entry records Gibson’s win.",
+        "accessibility": 5
       }
     ]
   }

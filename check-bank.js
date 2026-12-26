@@ -28,7 +28,13 @@ function check(directory, questions) {
       assert(Array.isArray(clues) && clues.length === 3, id);
       assert.deepEqual(questions[sets.size - start - 1], { id, year, clues: clues.map(c => c.text) });
       assert(new Set(clues.map(c => c.topic)).size >= 2, id);
-      for (const { event, text, topic, url, note } of clues) {
+      // Editorial ratings travel with the event and stay out of the runtime export.
+      let previous = 0;
+      for (const { event, text, topic, url, note, accessibility } of clues) {
+        assert(typeof accessibility === "number" && Number.isInteger(accessibility * 2) &&
+          accessibility >= 1 && accessibility <= 9, `${id} / ${event} needs an accessibility rating from 1 to 9 in half steps`);
+        assert(accessibility > previous, `${id} / ${event} must be easier to date than the preceding clue`);
+        previous = accessibility;
         unique(events, event);
         for (const field of [text, topic, url, note]) {
           assert(typeof field === "string" && field.trim() && field === field.trim(), event);

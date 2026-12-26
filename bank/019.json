@@ -4,25 +4,28 @@
     "year": 2009,
     "clues": [
       {
-        "event": "usmen-juan-martin-del-potro-roger-federer",
-        "topic": "sports",
-        "text": "Juan Martín del Potro beats Roger Federer in the men’s singles final at the US Open.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2009 results list Juan Martín del Potro as singles champion and Roger Federer as runner-up."
-      },
-      {
         "event": "pulitzer-olive-kitteridge",
         "topic": "books",
         "text": "The Pulitzer for fiction goes to Elizabeth Strout for Olive Kitteridge.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists Olive Kitteridge as its fiction winner for 2009."
+        "note": "The Pulitzer board lists Olive Kitteridge as its fiction winner for 2009.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-milk",
         "topic": "film",
         "text": "Sean Penn takes Best Actor at the Oscars for Milk.",
         "url": "https://www.oscars.org/oscars/ceremonies/2009",
-        "note": "The Academy names Milk in its Best Actor winning entry for the 2009 ceremony."
+        "note": "The Academy names Milk in its Best Actor winning entry for the 2009 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "maersk",
+        "topic": "world",
+        "text": "Somali pirates seize the Maersk Alabama.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Apr 08 entry records the cargo ship hijacking.",
+        "accessibility": 5
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1970,
     "clues": [
       {
-        "event": "wwomen-margaret-court-king",
-        "topic": "sports",
-        "text": "Margaret Court beats Billie Jean King in the women’s singles final at Wimbledon.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 1970 results list Margaret Court as singles champion and King as runner-up."
-      },
-      {
-        "event": "nobel-norman-borlaug-peace-1970",
-        "topic": "world",
-        "text": "Norman Borlaug wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1970-10-21 names Norman Borlaug among its laureates."
-      },
-      {
         "event": "singles-dave-edmunds-i-hear-you-knocking",
         "topic": "music",
         "text": "November sees “I Hear You Knocking” by Dave Edmunds reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Dave Edmunds at the top of the singles chart on 28 November 1970."
+        "note": "Official Charts lists Dave Edmunds at the top of the singles chart on 28 November 1970.",
+        "accessibility": 3
+      },
+      {
+        "event": "wwomen-margaret-court-king",
+        "topic": "sports",
+        "text": "Margaret Court beats Billie Jean King in the women’s singles final at Wimbledon.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
+        "note": "The 1970 results list Margaret Court as singles champion and King as runner-up.",
+        "accessibility": 4
+      },
+      {
+        "event": "earth-day",
+        "topic": "life",
+        "text": "People celebrate the first Earth Day.",
+        "url": "https://www.history.com/a-year-in-history/1970",
+        "note": "The Apr 22 entry records the inaugural environmental observance.",
+        "accessibility": 5
       }
     ]
   },
@@ -62,21 +68,24 @@
         "topic": "sports",
         "text": "Jannik Sinner seals the US Open title with a 7–5 third set against Taylor Fritz.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2024 results list Jannik Sinner as singles champion and Taylor Fritz as runner-up."
+        "note": "The 2024 results list Jannik Sinner as singles champion and Taylor Fritz as runner-up.",
+        "accessibility": 5
       },
       {
         "event": "emmy-shogun",
         "topic": "tv",
         "text": "FX takes the drama series Emmy with Shōgun, beating The Crown.",
         "url": "https://www.emmys.com/awards/nominees-winners/2024/outstanding-drama-series",
-        "note": "The Television Academy lists Shōgun as the 2024 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Shōgun as the 2024 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 6
       },
       {
         "event": "singles-sabrina-carpenter-espresso",
         "topic": "music",
         "text": "“Espresso” takes Sabrina Carpenter to the top of Britain’s singles chart in May.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Sabrina Carpenter at the top of the singles chart on 09 May 2024."
+        "note": "Official Charts lists Sabrina Carpenter at the top of the singles chart on 09 May 2024.",
+        "accessibility": 7
       }
     ]
   },
@@ -89,21 +98,24 @@
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Ephesus in Turkey.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Ephesus in 2015 under site number 1018."
-      },
-      {
-        "event": "pulitzer-all-the-light-we-cannot-see",
-        "topic": "books",
-        "text": "Anthony Doerr wins the fiction Pulitzer for All the Light We Cannot See.",
-        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists All the Light We Cannot See as its fiction winner for 2015."
+        "note": "UNESCO records the inscription of Ephesus in 2015 under site number 1018.",
+        "accessibility": 1
       },
       {
         "event": "emmy-veep",
         "topic": "tv",
         "text": "Veep edges out Modern Family in the race for the comedy series Emmy.",
         "url": "https://www.emmys.com/awards/nominees-winners/2015/outstanding-comedy-series",
-        "note": "The Television Academy lists Veep as the 2015 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Veep as the 2015 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 4
+      },
+      {
+        "event": "theatrical-straight-outta-compton",
+        "topic": "film",
+        "text": "North American moviegoers get to see Straight Outta Compton in August.",
+        "url": "https://www.the-numbers.com/market/2015/top-grossing-movies",
+        "note": "The Numbers gives Aug 14, 2015 as the domestic release date for Straight Outta Compton.",
+        "accessibility": 6
       }
     ]
   },
@@ -116,21 +128,24 @@
         "topic": "heritage",
         "text": "India’s Red Fort Complex becomes a World Heritage site.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Red Fort Complex in 2007 under site number 231."
+        "note": "UNESCO records the inscription of Red Fort Complex in 2007 under site number 231.",
+        "accessibility": 1
       },
       {
         "event": "pulitzer-the-road",
         "topic": "books",
         "text": "The Pulitzer for fiction goes to Cormac McCarthy for The Road.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists The Road as its fiction winner for 2007."
+        "note": "The Pulitzer board lists The Road as its fiction winner for 2007.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-transformers",
         "topic": "film",
         "text": "Transformers arrives in North American cinemas in July.",
         "url": "https://www.the-numbers.com/market/2007/top-grossing-movies",
-        "note": "The Numbers gives Jul 2, 2007 as the domestic release date for Transformers."
+        "note": "The Numbers gives Jul 2, 2007 as the domestic release date for Transformers.",
+        "accessibility": 6
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "books",
         "text": "Jon Fosse wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2023-10-05 names Jon Fosse among its laureates."
-      },
-      {
-        "event": "super-bowl-kansas-city-philadelphia-38",
-        "topic": "sports",
-        "text": "Kansas City edges Philadelphia by three points in the Super Bowl in Arizona.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 38–35 title game at State Farm Stadium (Glendale, Ariz.) to Feb. 12, 2023."
+        "note": "The Nobel Literature record dated 2023-10-05 names Jon Fosse among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-sound-of-freedom",
         "topic": "film",
         "text": "Sound of Freedom opens in North America on July 4 with Jim Caviezel as Ballard.",
         "url": "https://www.the-numbers.com/movie/Sound-of-Freedom-(2023)",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on July 4th, 2023."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on July 4th, 2023.",
+        "accessibility": 6
+      },
+      {
+        "event": "steam-hogwarts-legacy",
+        "topic": "games",
+        "text": "Steam adds Hogwarts Legacy to its February releases.",
+        "url": "https://store.steampowered.com/app/990080/",
+        "note": "The Steam store lists Feb 10, 2023 as the release date for Hogwarts Legacy on this platform.",
+        "accessibility": 7
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 1992,
     "clues": [
       {
-        "event": "pulitzer-a-thousand-acres",
-        "topic": "books",
-        "text": "A Thousand Acres earns Jane Smiley the Pulitzer Prize for Fiction.",
-        "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists A Thousand Acres as its fiction winner for 1992."
-      },
-      {
         "event": "super-bowl-washington-buffalo-37",
         "topic": "sports",
         "text": "Washington beats Buffalo 37–24 at the Super Bowl in Minneapolis.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 37–24 title game at Metrodome (Minneapolis) to Jan. 26, 1992."
+        "note": "ESPN dates the 37–24 title game at Metrodome (Minneapolis) to Jan. 26, 1992.",
+        "accessibility": 3
       },
       {
-        "event": "emmy-northern-exposure",
+        "event": "theatrical-the-hand-that-rocks-the-cradle",
+        "topic": "film",
+        "text": "The thriller The Hand That Rocks the Cradle opens in North American theaters in January.",
+        "url": "https://www.the-numbers.com/market/1992/top-grossing-movies",
+        "note": "The Numbers gives Jan 10, 1992 as the domestic release date for The Hand That Rocks the Cradle.",
+        "accessibility": 4
+      },
+      {
+        "event": "oconnor-snl",
         "topic": "tv",
-        "text": "Northern Exposure brings home the drama series Emmy for CBS.",
-        "url": "https://www.emmys.com/awards/nominees-winners/1992/outstanding-drama-series",
-        "note": "The Television Academy lists Northern Exposure as the 1992 winner in the drama series category alongside the network and fellow nominees."
+        "text": "Sinéad O’Connor tears up a photo of Pope John Paul II on Saturday Night Live.",
+        "url": "https://www.history.com/a-year-in-history/1992",
+        "note": "The Oct 03 entry records the televised protest.",
+        "accessibility": 5
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1971,
     "clues": [
       {
-        "event": "super-bowl-baltimore-dallas-16",
-        "topic": "sports",
-        "text": "Baltimore beats Dallas 16–13 in the Super Bowl.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 16–13 title game at Orange Bowl (Miami) to Jan. 17, 1971."
-      },
-      {
-        "event": "oscar-actress-women-in-love",
-        "topic": "film",
-        "text": "Glenda Jackson wins the Best Actress Oscar for Women in Love.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1971",
-        "note": "The Academy names Women in Love in its Best Actress winning entry for the 1971 ceremony."
+        "event": "event-koko-the-gorilla-is-born-at-san-francisco-zoo",
+        "topic": "life",
+        "text": "Koko the gorilla is born at San Francisco Zoo.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "HISTORY’s July 4 entry dates the Fourth of July birth to 1971.",
+        "accessibility": 2
       },
       {
         "event": "singles-dawn-knock-three-times",
         "topic": "music",
         "text": "May sees “Knock Three Times” by Dawn reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Dawn at the top of the singles chart on 15 May 1971."
+        "note": "Official Charts lists Dawn at the top of the singles chart on 15 May 1971.",
+        "accessibility": 3
+      },
+      {
+        "event": "mariner-nine",
+        "topic": "science",
+        "text": "Mariner 9 blasts off in May and enters orbit around Mars in November.",
+        "url": "https://www.history.com/a-year-in-history/1971",
+        "note": "The May 30 entry records the launch rather than arrival.",
+        "accessibility": 4
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 1989,
     "clues": [
       {
-        "event": "usmen-boris-becker-ivan-lendl",
-        "topic": "sports",
-        "text": "Boris Becker wins two tiebreaks on his way past Ivan Lendl in the US Open final.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 1989 results list Boris Becker as singles champion and Ivan Lendl as runner-up."
-      },
-      {
         "event": "pulitzer-breathing-lessons",
         "topic": "books",
         "text": "Breathing Lessons earns Anne Tyler the Pulitzer Prize for Fiction.",
         "url": "https://www.pulitzer.org/prize-winners-by-category/219",
-        "note": "The Pulitzer board lists Breathing Lessons as its fiction winner for 1989."
+        "note": "The Pulitzer board lists Breathing Lessons as its fiction winner for 1989.",
+        "accessibility": 2
+      },
+      {
+        "event": "usmen-boris-becker-ivan-lendl",
+        "topic": "sports",
+        "text": "Boris Becker wins two tiebreaks on his way past Ivan Lendl in the US Open final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1989 results list Boris Becker as singles champion and Ivan Lendl as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-rain-man",
         "topic": "film",
         "text": "Rain Man brings Dustin Hoffman the Academy Award for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1989",
-        "note": "The Academy names Rain Man in its Best Actor winning entry for the 1989 ceremony, with nominees grouped by category."
+        "note": "The Academy names Rain Man in its Best Actor winning entry for the 1989 ceremony, with nominees grouped by category.",
+        "accessibility": 5
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 1985,
     "clues": [
       {
+        "event": "usmen-ivan-lendl-john-mcenroe",
+        "topic": "sports",
+        "text": "Ivan Lendl wins the opening tiebreak and sweeps John McEnroe in the US Open final.",
+        "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
+        "note": "The 1985 results list Ivan Lendl as singles champion and John McEnroe as runner-up.",
+        "accessibility": 3
+      },
+      {
         "event": "albums-foreigner-agent-provocateur",
         "topic": "music",
         "text": "“Agent Provocateur” by Foreigner climbs to the top of Britain’s albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Foreigner at the top of the albums chart on 26 January 1985."
-      },
-      {
-        "event": "super-bowl-san-francisco-miami-38",
-        "topic": "sports",
-        "text": "San Francisco beats Miami 38–16 in a Super Bowl played at Stanford Stadium.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 38–16 title game at Stanford (Calif.) Stadium to Jan. 20, 1985."
+        "note": "Official Charts lists Foreigner at the top of the albums chart on 26 January 1985.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-cocoon",
         "topic": "film",
         "text": "North American theaters release Cocoon, featuring Barret Oliver as David.",
         "url": "https://www.the-numbers.com/movie/Cocoon",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 21st, 1985."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 21st, 1985.",
+        "accessibility": 5
       }
     ]
   },
@@ -274,25 +304,28 @@
     "year": 1998,
     "clues": [
       {
-        "event": "heritage-881",
-        "topic": "heritage",
-        "text": "UNESCO puts Beijing’s Temple of Heaven on the World Heritage List.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Temple of Heaven: an Imperial Sacrificial Altar in Beijing in 1998 under site number 881."
-      },
-      {
-        "event": "albums-manic-street-preachers-this-is-my-truth-tell-me-yours",
-        "topic": "music",
-        "text": "“This Is My Truth Tell Me Yours” by Manic Street Preachers hits No. 1 on the UK albums chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Manic Street Preachers at the top of the albums chart on 26 September 1998."
-      },
-      {
         "event": "emmy-the-practice",
         "topic": "tv",
         "text": "The Practice beats Law & Order for its first top drama win at the Emmys.",
         "url": "https://www.emmys.com/awards/nominees-winners/1998/outstanding-drama-series",
-        "note": "The Television Academy lists The Practice as the 1998 winner in the drama series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists The Practice as the 1998 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 3
+      },
+      {
+        "event": "theatrical-city-of-angels",
+        "topic": "film",
+        "text": "The drama City of Angels opens in North American theaters in April.",
+        "url": "https://www.the-numbers.com/market/1998/top-grossing-movies",
+        "note": "The Numbers gives Apr 10, 1998 as the domestic release date for City of Angels.",
+        "accessibility": 5
+      },
+      {
+        "event": "singles-cher-believe",
+        "topic": "music",
+        "text": "“Believe” by Cher reaches No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Cher at the top of the singles chart on 31 October 1998.",
+        "accessibility": 6
       }
     ]
   },
@@ -301,25 +334,28 @@
     "year": 1997,
     "clues": [
       {
-        "event": "albums-radiohead-ok-computer",
-        "topic": "music",
-        "text": "“OK Computer” takes Radiohead to the top of Britain’s albums chart in June.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Radiohead at the top of the albums chart on 28 June 1997."
-      },
-      {
         "event": "mlb-marlins-indians",
         "topic": "sports",
         "text": "The Marlins win a seven-game World Series against Cleveland.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1997 series record lists a 4-3 win for the Marlins."
+        "note": "MLB’s 1997 series record lists a 4-3 win for the Marlins.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-batman-robin",
         "topic": "film",
         "text": "Batman & Robin arrives in North American cinemas in June.",
         "url": "https://www.the-numbers.com/market/1997/top-grossing-movies",
-        "note": "The Numbers gives Jun 20, 1997 as the domestic release date for Batman & Robin."
+        "note": "The Numbers gives Jun 20, 1997 as the domestic release date for Batman & Robin.",
+        "accessibility": 5
+      },
+      {
+        "event": "albums-radiohead-ok-computer",
+        "topic": "music",
+        "text": "“OK Computer” takes Radiohead to the top of Britain’s albums chart in June.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Radiohead at the top of the albums chart on 28 June 1997.",
+        "accessibility": 6
       }
     ]
   },
@@ -328,25 +364,28 @@
     "year": 2020,
     "clues": [
       {
-        "event": "singles-the-weeknd-blinding-lights",
-        "topic": "music",
-        "text": "February sees “Blinding Lights” by The Weeknd reach No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists The Weeknd at the top of the singles chart on 13 February 2020."
-      },
-      {
-        "event": "super-bowl-kansas-city-san-francisco-31",
-        "topic": "sports",
-        "text": "A 31–20 win against San Francisco gives Kansas City the Super Bowl at Hard Rock Stadium.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 31–20 title game at Hard Rock Stadium (Miami) to Feb. 2, 2020."
-      },
-      {
         "event": "emmy-schitts-creek",
         "topic": "tv",
         "text": "Pop TV’s Schitt’s Creek wins the comedy series Emmy over Dead to Me.",
         "url": "https://www.emmys.com/awards/nominees-winners/2020/outstanding-comedy-series",
-        "note": "The Television Academy lists Schitt’s Creek as the 2020 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Schitt’s Creek as the 2020 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 5
+      },
+      {
+        "event": "new-horizons",
+        "topic": "games",
+        "text": "Animal Crossing: New Horizons lands on Nintendo Switch.",
+        "url": "https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/",
+        "note": "Nintendo lists March 20 as the Switch release date.",
+        "accessibility": 6
+      },
+      {
+        "event": "singles-the-weeknd-blinding-lights",
+        "topic": "music",
+        "text": "February sees “Blinding Lights” by The Weeknd reach No. 1 on the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists The Weeknd at the top of the singles chart on 13 February 2020.",
+        "accessibility": 7
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1989,
     "clues": [
       {
-        "event": "wmen-boris-becker-edberg",
-        "topic": "sports",
-        "text": "Boris Becker opens the Wimbledon final 6–0 and beats Stefan Edberg in three sets.",
-        "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-men.htm",
-        "note": "The 1989 results list Boris Becker as singles champion and Edberg as runner-up."
-      },
-      {
         "event": "albums-gloria-estefan-cuts-both-ways",
         "topic": "music",
         "text": "“Cuts Both Ways” by Gloria Estefan reaches No. 1 on the UK albums chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Gloria Estefan at the top of the albums chart on 05 August 1989."
+        "note": "Official Charts lists Gloria Estefan at the top of the albums chart on 05 August 1989.",
+        "accessibility": 3
       },
       {
         "event": "theatrical-look-whos-talking",
         "topic": "film",
         "text": "Look Who’s Talking hits the big screen in North America in October.",
         "url": "https://www.the-numbers.com/market/1989/top-grossing-movies",
-        "note": "The Numbers gives Oct 13, 1989 as the domestic release date for Look Who’s Talking."
+        "note": "The Numbers gives Oct 13, 1989 as the domestic release date for Look Who’s Talking.",
+        "accessibility": 4
+      },
+      {
+        "event": "game-boy-japan",
+        "topic": "games",
+        "text": "Nintendo launches the Game Boy in Japan.",
+        "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html",
+        "note": "Nintendo’s chronology places the handheld’s Japanese introduction alongside Tetris.",
+        "accessibility": 7
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 1981,
     "clues": [
       {
-        "event": "heritage-154",
-        "topic": "heritage",
-        "text": "UNESCO grants World Heritage status to Great Barrier Reef.",
-        "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Great Barrier Reef in 1981 under site number 154."
+        "event": "emmy-hill-street-blues",
+        "topic": "tv",
+        "text": "Hill Street Blues scores its first win for best drama at the Emmys, ahead of Dallas.",
+        "url": "https://www.emmys.com/awards/nominees-winners/1981/outstanding-drama-series",
+        "note": "The Television Academy lists Hill Street Blues as the 1981 winner in the drama series category alongside the network and fellow nominees.",
+        "accessibility": 3
       },
       {
         "event": "singles-adam-the-ants-prince-charming",
         "topic": "music",
         "text": "September sees “Prince Charming” by Adam & the Ants reach No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Adam & the Ants at the top of the singles chart on 19 September 1981."
+        "note": "Official Charts lists Adam & the Ants at the top of the singles chart on 19 September 1981.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-superman-ii",
         "topic": "film",
         "text": "Christopher Reeve returns to North American screens in Superman II.",
         "url": "https://www.the-numbers.com/movie/Superman-II",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on June 19th, 1981."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on June 19th, 1981.",
+        "accessibility": 5
       }
     ]
   },
@@ -413,21 +458,24 @@
         "topic": "heritage",
         "text": "UNESCO adds Old Town of Corfu to its World Heritage List.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Old Town of Corfu in 2007 under site number 978."
-      },
-      {
-        "event": "albums-arctic-monkeys-favourite-worst-nightmare",
-        "topic": "music",
-        "text": "“Favourite Worst Nightmare” by Arctic Monkeys reaches No. 1 on the UK albums chart in May.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
-        "note": "Official Charts lists Arctic Monkeys at the top of the albums chart on 05 May 2007."
+        "note": "UNESCO records the inscription of Old Town of Corfu in 2007 under site number 978.",
+        "accessibility": 1
       },
       {
         "event": "emmy-30-rock",
         "topic": "tv",
         "text": "30 Rock claims its first Emmy as best comedy series in a contest with The Office.",
         "url": "https://www.emmys.com/awards/nominees-winners/2007/outstanding-comedy-series",
-        "note": "The Television Academy lists 30 Rock as the 2007 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists 30 Rock as the 2007 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 4
+      },
+      {
+        "event": "albums-arctic-monkeys-favourite-worst-nightmare",
+        "topic": "music",
+        "text": "“Favourite Worst Nightmare” by Arctic Monkeys reaches No. 1 on the UK albums chart in May.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-albums__7949/",
+        "note": "Official Charts lists Arctic Monkeys at the top of the albums chart on 05 May 2007.",
+        "accessibility": 5
       }
     ]
   },
@@ -440,21 +488,24 @@
         "topic": "sports",
         "text": "Amélie Mauresmo beats Justine Henin-Hardenne in the Wimbledon women’s final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/wimbledon/winners-women.htm",
-        "note": "The 2006 results list Amélie Mauresmo as singles champion and Justine Henin-Hardenne as runner-up."
+        "note": "The 2006 results list Amélie Mauresmo as singles champion and Justine Henin-Hardenne as runner-up.",
+        "accessibility": 3
       },
       {
         "event": "singles-leona-lewis-a-moment-like-this",
         "topic": "music",
         "text": "“A Moment Like This” by Leona Lewis hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Leona Lewis at the top of the singles chart on 30 December 2006."
+        "note": "Official Charts lists Leona Lewis at the top of the singles chart on 30 December 2006.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-the-da-vinci-code",
         "topic": "film",
         "text": "Tom Hanks stars as Robert Langdon in The Da Vinci Code’s North American release.",
         "url": "https://www.the-numbers.com/movie/Da-Vinci-Code-The",
-        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2006."
+        "note": "The Numbers lists the cast and places the domestic theatrical release on May 19th, 2006.",
+        "accessibility": 6
       }
     ]
   },
@@ -463,25 +514,28 @@
     "year": 2009,
     "clues": [
       {
-        "event": "nba2-los-angeles-lakers-orlando-magic",
-        "topic": "sports",
-        "text": "The Orlando Magic last five games against the Lakers in the NBA Finals.",
-        "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-1 victory for the Los Angeles Lakers in the season ending in 2009."
-      },
-      {
         "event": "singles-lily-allen-the-fear",
         "topic": "music",
         "text": "“The Fear” by Lily Allen reaches No. 1 on the UK singles chart in February.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Lily Allen at the top of the singles chart on 07 February 2009."
+        "note": "Official Charts lists Lily Allen at the top of the singles chart on 07 February 2009.",
+        "accessibility": 4
       },
       {
         "event": "theatrical-x-men-origins-wolverine",
         "topic": "film",
         "text": "North American moviegoers get to see X-Men Origins: Wolverine in May.",
         "url": "https://www.the-numbers.com/market/2009/top-grossing-movies",
-        "note": "The Numbers gives May 1, 2009 as the domestic release date for X-Men Origins: Wolverine."
+        "note": "The Numbers gives May 1, 2009 as the domestic release date for X-Men Origins: Wolverine.",
+        "accessibility": 5
+      },
+      {
+        "event": "hudson",
+        "topic": "tech",
+        "text": "Captain Sully Sullenberger lands a passenger plane on the Hudson River.",
+        "url": "https://www.history.com/a-year-in-history/2009",
+        "note": "The Jan 15 entry records the emergency landing.",
+        "accessibility": 7
       }
     ]
   },
@@ -490,25 +544,28 @@
     "year": 2003,
     "clues": [
       {
+        "event": "emmy-everybody-loves-raymond",
+        "topic": "tv",
+        "text": "Everybody Loves Raymond beats Friends for its first comedy series Emmy.",
+        "url": "https://www.emmys.com/awards/nominees-winners/2003/outstanding-comedy-series",
+        "note": "The Television Academy lists Everybody Loves Raymond as the 2003 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 3
+      },
+      {
         "event": "super-bowl-tampa-bay-oakland-48",
         "topic": "sports",
         "text": "Oakland falls to Tampa Bay in the Super Bowl, 48–21.",
         "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 48–21 title game at Qualcomm Stadium (San Diego) to Jan. 26, 2003."
+        "note": "ESPN dates the 48–21 title game at Qualcomm Stadium (San Diego) to Jan. 26, 2003.",
+        "accessibility": 4
       },
       {
         "event": "singles-r-kelly-ignition",
         "topic": "music",
         "text": "R. Kelly tops the UK singles chart with Ignition.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists R Kelly at the top of the singles chart on 17 May 2003."
-      },
-      {
-        "event": "emmy-everybody-loves-raymond",
-        "topic": "tv",
-        "text": "Everybody Loves Raymond beats Friends for its first comedy series Emmy.",
-        "url": "https://www.emmys.com/awards/nominees-winners/2003/outstanding-comedy-series",
-        "note": "The Television Academy lists Everybody Loves Raymond as the 2003 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "Official Charts lists R Kelly at the top of the singles chart on 17 May 2003.",
+        "accessibility": 5
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "heritage",
         "text": "UNESCO recognizes Mont-Saint-Michel and its Bay as World Heritage.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Mont-Saint-Michel and its Bay in 1979 under site number 80."
+        "note": "UNESCO records the inscription of Mont-Saint-Michel and its Bay in 1979 under site number 80.",
+        "accessibility": 1
       },
       {
         "event": "singles-cliff-richard-we-dont-talk-anymore",
         "topic": "music",
         "text": "“We Don’t Talk Anymore” by Cliff Richard tops the UK singles chart in August.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Cliff Richard at the top of the singles chart on 25 August 1979."
+        "note": "Official Charts lists Cliff Richard at the top of the singles chart on 25 August 1979.",
+        "accessibility": 3
       },
       {
-        "event": "oscar-actor-coming-home",
+        "event": "apocalypse-now",
         "topic": "film",
-        "text": "Jon Voight wins the Best Actor Oscar for Coming Home.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1979",
-        "note": "The Academy names Coming Home in its Best Actor winning entry for the 1979 ceremony."
+        "text": "Francis Ford Coppola’s Vietnam War film Apocalypse Now reaches theaters.",
+        "url": "https://www.history.com/a-year-in-history/1979",
+        "note": "The Aug 15 entry records the theatrical release.",
+        "accessibility": 7
       }
     ]
   },
@@ -548,21 +608,24 @@
         "topic": "sports",
         "text": "Stan Wawrinka drops the opening set but beats Novak Djokovic to win the US Open.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2016 results list Stan Wawrinka as singles champion and Novak Djokovic as runner-up."
-      },
-      {
-        "event": "singles-lukas-graham-7-years",
-        "topic": "music",
-        "text": "“7 Years” takes Lukas Graham to No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Lukas Graham at the top of the singles chart on 18 February 2016."
+        "note": "The 2016 results list Stan Wawrinka as singles champion and Novak Djokovic as runner-up.",
+        "accessibility": 4
       },
       {
         "event": "oscar-pic-spotlight",
         "topic": "film",
         "text": "The Academy votes Spotlight Best Picture over The Big Short.",
         "url": "https://www.oscars.org/oscars/ceremonies/2016",
-        "note": "The Academy names Spotlight in its Best Picture winning entry for the 2016 ceremony, with nominees grouped by category."
+        "note": "The Academy names Spotlight in its Best Picture winning entry for the 2016 ceremony, with nominees grouped by category.",
+        "accessibility": 5
+      },
+      {
+        "event": "brexit",
+        "topic": "world",
+        "text": "The UK votes to leave the European Union.",
+        "url": "https://commonslibrary.parliament.uk/brexit-how-did-the-uk-vote/",
+        "note": "The Commons records a Leave majority in the June 23 referendum.",
+        "accessibility": 9
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1988,
     "clues": [
       {
-        "event": "event-stephen-wolfram-creates-mathematica",
-        "topic": "tech",
-        "text": "Stephen Wolfram creates Mathematica.",
-        "url": "https://www.computerhistory.org/timeline/software-languages/",
-        "note": "In the museum’s 1988 timeline, the mathematical software makes its debut."
-      },
-      {
         "event": "nobel-naguib-mahfouz-literature-1988",
         "topic": "books",
         "text": "Naguib Mahfouz wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1988-10-13 names Naguib Mahfouz among its laureates."
+        "note": "The Nobel Literature record dated 1988-10-13 names Naguib Mahfouz among its laureates.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-the-chicago-cubs-play-under-the-lights-at-wrigley-field",
+        "topic": "sports",
+        "text": "The Chicago Cubs play under the lights at Wrigley Field for the first time.",
+        "url": "https://www.history.com/a-year-in-history/1988",
+        "note": "HISTORY places this event on August 8, 1988, in its calendar for that year.",
+        "accessibility": 4
       },
       {
         "event": "disney-who-framed-roger-rabbit",
         "topic": "film",
         "text": "Disney releases Who Framed Roger Rabbit.",
         "url": "https://d23.com/list-of-disney-films/",
-        "note": "Disney’s film archive puts the release of Who Framed Roger Rabbit in 1988."
+        "note": "Disney’s film archive puts the release of Who Framed Roger Rabbit in 1988.",
+        "accessibility": 6
       }
     ]
   },
@@ -598,25 +664,28 @@
     "year": 2024,
     "clues": [
       {
-        "event": "nobel-han-kang-literature-2024",
-        "topic": "books",
-        "text": "Han Kang wins the Nobel Prize in Literature.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 2024-10-10 names Han Kang among its laureates."
-      },
-      {
         "event": "heritage-1714",
         "topic": "heritage",
         "text": "UNESCO grants World Heritage status to Beijing’s Central Axis.",
         "url": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,date_inscribed,states_names,id_no",
-        "note": "UNESCO records the inscription of Beijing Central Axis: A Building Ensemble Exhibiting the Ideal Order of the Chinese Capital in 2024 under site number 1714."
+        "note": "UNESCO records the inscription of Beijing Central Axis: A Building Ensemble Exhibiting the Ideal Order of the Chinese Capital in 2024 under site number 1714.",
+        "accessibility": 1
       },
       {
         "event": "emmy-hacks",
         "topic": "tv",
         "text": "Hacks beats The Bear to win the Emmy for best comedy series.",
         "url": "https://www.emmys.com/awards/nominees-winners/2024/outstanding-comedy-series",
-        "note": "The Television Academy lists Hacks as the 2024 winner in the comedy series category alongside the network and fellow nominees."
+        "note": "The Television Academy lists Hacks as the 2024 winner in the comedy series category alongside the network and fellow nominees.",
+        "accessibility": 5
+      },
+      {
+        "event": "super-bowl-kansas-city-san-francisco-25",
+        "topic": "sports",
+        "text": "Las Vegas hosts a 25–22 Super Bowl win for Kansas City over San Francisco.",
+        "url": "https://www.espn.com/nfl/superbowl/history/winners",
+        "note": "ESPN dates the 25–22 title game at Allegiant Stadium (Las Vegas) to Feb. 11, 2024.",
+        "accessibility": 6
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "sports",
         "text": "Carlos Alcaraz defeats Jannik Sinner in a four-set US Open final.",
         "url": "https://www.topendsports.com/events/tennis-grand-slam/us-open/winners-men.htm",
-        "note": "The 2025 results list Carlos Alcaraz as singles champion and Jannik Sinner as runner-up."
+        "note": "The 2025 results list Carlos Alcaraz as singles champion and Jannik Sinner as runner-up.",
+        "accessibility": 5
       },
       {
         "event": "singles-lola-young-messy",
         "topic": "music",
         "text": "“Messy” takes Lola Young to the top of Britain’s singles chart in January.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Lola Young at the top of the singles chart on 30 January 2025."
+        "note": "Official Charts lists Lola Young at the top of the singles chart on 30 January 2025.",
+        "accessibility": 6
       },
       {
         "event": "theatrical-jurassic-world-rebirth",
         "topic": "film",
         "text": "Jurassic World Rebirth makes its North American theatrical debut in July.",
         "url": "https://www.the-numbers.com/market/2025/top-grossing-movies",
-        "note": "The Numbers gives Jul 2, 2025 as the domestic release date for Jurassic World Rebirth."
+        "note": "The Numbers gives Jul 2, 2025 as the domestic release date for Jurassic World Rebirth.",
+        "accessibility": 7
       }
     ]
   },
@@ -652,25 +724,28 @@
     "year": 2018,
     "clues": [
       {
-        "event": "super-bowl-philadelphia-new-england-41",
-        "topic": "sports",
-        "text": "Philadelphia wins a 74-point Super Bowl shootout with New England in Minneapolis.",
-        "url": "https://www.espn.com/nfl/superbowl/history/winners",
-        "note": "ESPN dates the 41–33 title game at U.S. Bank Stadium (Minneapolis) to Feb. 4, 2018."
+        "event": "steam-rust",
+        "topic": "games",
+        "text": "Rust gets its full release on Steam in February.",
+        "url": "https://store.steampowered.com/app/252490/",
+        "note": "The Steam store lists Feb 8, 2018 as the release date for Rust on this platform.",
+        "accessibility": 4
       },
       {
         "event": "oscar-pic-the-shape-of-water",
         "topic": "film",
         "text": "The Shape of Water wins Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/2018",
-        "note": "The Academy names The Shape of Water in its Best Picture winning entry for the 2018 ceremony."
+        "note": "The Academy names The Shape of Water in its Best Picture winning entry for the 2018 ceremony.",
+        "accessibility": 5
       },
       {
         "event": "singles-ariana-grande-thank-u-next",
         "topic": "music",
         "text": "“Thank U, Next” by Ariana Grande hits No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Ariana Grande at the top of the singles chart on 15 November 2018."
+        "note": "Official Charts lists Ariana Grande at the top of the singles chart on 15 November 2018.",
+        "accessibility": 6
       }
     ]
   }

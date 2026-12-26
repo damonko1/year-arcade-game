@@ -8,21 +8,24 @@
         "topic": "film",
         "text": "The Best Actor Oscar goes to Bing Crosby for Going My Way.",
         "url": "https://www.oscars.org/oscars/ceremonies/1945",
-        "note": "The Academy names Going My Way in its Best Actor winning entry for the 1945 ceremony."
+        "note": "The Academy names Going My Way in its Best Actor winning entry for the 1945 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "nobel-sir-alexander-fleming-physiology-or-medicine-1945",
         "topic": "science",
         "text": "Sir Alexander Fleming shares the Nobel Prize in Physiology or Medicine.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Physiology or Medicine record dated 1945-10-25 names Sir Alexander Fleming among its laureates."
+        "note": "The Nobel Physiology or Medicine record dated 1945-10-25 names Sir Alexander Fleming among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "event-us-marines-raise-their-flag-on-iwo-jima",
         "topic": "world",
         "text": "US Marines raise their flag on Iwo Jima.",
         "url": "https://www.history.com/a-year-in-history/1945",
-        "note": "HISTORY’s February 23 entry dates the wartime flag raising to 1945."
+        "note": "HISTORY’s February 23 entry dates the wartime flag raising to 1945.",
+        "accessibility": 7
       }
     ]
   },
@@ -31,25 +34,28 @@
     "year": 1946,
     "clues": [
       {
+        "event": "event-elvis-presley-gets-his-first-guitar-for-his-11th-birthd",
+        "topic": "music",
+        "text": "Elvis Presley gets his first guitar for his 11th birthday.",
+        "url": "https://www.history.com/a-year-in-history/1946",
+        "note": "HISTORY’s January 8 entry dates the birthday gift to 1946.",
+        "accessibility": 3
+      },
+      {
         "event": "event-the-new-york-knickerbockers-beat-the-toronto-huskies-in",
         "topic": "sports",
         "text": "The New York Knickerbockers beat the Toronto Huskies in the game the NBA counts as its first.",
         "url": "https://www.history.com/a-year-in-history/1946",
-        "note": "HISTORY’s November 1 entry dates the inaugural matchup to 1946."
+        "note": "HISTORY’s November 1 entry dates the inaugural matchup to 1946.",
+        "accessibility": 4
       },
       {
         "event": "event-future-president-bill-clinton-is-born-in-hope-arkansas",
         "topic": "world",
         "text": "Future president Bill Clinton is born in Hope, Arkansas.",
         "url": "https://www.history.com/a-year-in-history/1946",
-        "note": "HISTORY’s August 19 entry dates Clinton’s birth to 1946."
-      },
-      {
-        "event": "event-elvis-presley-gets-his-first-guitar-for-his-11th-birthd",
-        "topic": "music",
-        "text": "Elvis Presley gets his first guitar for his 11th birthday.",
-        "url": "https://www.history.com/a-year-in-history/1946",
-        "note": "HISTORY’s January 8 entry dates the birthday gift to 1946."
+        "note": "HISTORY’s August 19 entry dates Clinton’s birth to 1946.",
+        "accessibility": 5
       }
     ]
   },
@@ -58,25 +64,28 @@
     "year": 1947,
     "clues": [
       {
-        "event": "event-japans-new-postwar-constitution-takes-effect",
-        "topic": "world",
-        "text": "Japan’s new postwar constitution takes effect.",
-        "url": "https://www.history.com/a-year-in-history/1947",
-        "note": "HISTORY’s May 3 entry dates the constitution’s effective date to 1947."
-      },
-      {
         "event": "event-thor-heyerdahl-completes-a-pacific-crossing-on-the-bals",
         "topic": "exploration",
         "text": "Thor Heyerdahl completes a Pacific crossing on the balsa raft Kon-Tiki.",
         "url": "https://www.history.com/a-year-in-history/1947",
-        "note": "HISTORY’s August 7 entry dates the raft’s arrival after 101 days to 1947."
+        "note": "HISTORY’s August 7 entry dates the raft’s arrival after 101 days to 1947.",
+        "accessibility": 3.5
       },
       {
         "event": "event-marlon-brando-shouts-stella-as-a-streetcar-named-desire",
         "topic": "art",
         "text": "Marlon Brando shouts “Stella!” as A Streetcar Named Desire opens on Broadway.",
         "url": "https://www.history.com/a-year-in-history/1947",
-        "note": "HISTORY’s December 3 entry dates the stage premiere to 1947."
+        "note": "HISTORY’s December 3 entry dates the stage premiere to 1947.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-japans-new-postwar-constitution-takes-effect",
+        "topic": "world",
+        "text": "Japan’s new postwar constitution takes effect.",
+        "url": "https://www.history.com/a-year-in-history/1947",
+        "note": "HISTORY’s May 3 entry dates the constitution’s effective date to 1947.",
+        "accessibility": 6
       }
     ]
   },
@@ -85,25 +94,28 @@
     "year": 1947,
     "clues": [
       {
-        "event": "event-the-yankees-and-dodgers-play-in-the-first-televised-wor",
-        "topic": "tv",
-        "text": "The Yankees and Dodgers play in the first televised World Series.",
-        "url": "https://www.history.com/a-year-in-history/1947",
-        "note": "HISTORY’s September 30 entry dates the Game 1 telecast to 1947."
-      },
-      {
         "event": "oscar-pic-the-best-years-of-our-lives",
         "topic": "film",
         "text": "The Academy names The Best Years of Our Lives Best Picture.",
         "url": "https://www.oscars.org/oscars/ceremonies/1947",
-        "note": "The Academy names The Best Years of Our Lives in its Best Picture winning entry for the 1947 ceremony."
+        "note": "The Academy names The Best Years of Our Lives in its Best Picture winning entry for the 1947 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "event-howard-hughes-takes-the-spruce-goose-flying-boat-into-t",
         "topic": "tech",
         "text": "Howard Hughes takes the Spruce Goose flying boat into the air.",
         "url": "https://www.history.com/a-year-in-history/1947",
-        "note": "HISTORY’s November 2 entry dates the flight of the Hughes aircraft to 1947."
+        "note": "HISTORY’s November 2 entry dates the flight of the Hughes aircraft to 1947.",
+        "accessibility": 5
+      },
+      {
+        "event": "robinson",
+        "topic": "sports",
+        "text": "Jackie Robinson breaks modern Major League Baseball’s color barrier in Brooklyn.",
+        "url": "https://www.history.com/a-year-in-history/1947",
+        "note": "The April 15 entry records his appearance at Ebbets Field.",
+        "accessibility": 8
       }
     ]
   },
@@ -112,25 +124,28 @@
     "year": 1948,
     "clues": [
       {
-        "event": "event-a-hand-built-aluminum-prototype-becomes-the-first-porsc",
-        "topic": "tech",
-        "text": "A hand-built aluminum prototype becomes the first Porsche.",
-        "url": "https://www.history.com/a-year-in-history/1948",
-        "note": "HISTORY’s June 8 entry dates completion of prototype No. 1 to 1948."
-      },
-      {
         "event": "nobel-t-s-eliot-literature-1948",
         "topic": "books",
         "text": "T. S. Eliot earns the literature Nobel for his pioneering poetry.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1948-11-04 names T.S. Eliot among its laureates."
+        "note": "The Nobel Literature record dated 1948-11-04 names T.S. Eliot among its laureates.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "event-a-hand-built-aluminum-prototype-becomes-the-first-porsc",
+        "topic": "tech",
+        "text": "A hand-built aluminum prototype becomes the first Porsche.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "HISTORY’s June 8 entry dates completion of prototype No. 1 to 1948.",
+        "accessibility": 3
       },
       {
         "event": "event-the-chicago-tribune-gets-the-election-wrong-with-dewey",
         "topic": "life",
         "text": "The Chicago Tribune gets the election wrong with “Dewey Defeats Truman”.",
         "url": "https://www.history.com/a-year-in-history/1948",
-        "note": "HISTORY’s November 3 entry dates the mistaken headline to 1948."
+        "note": "HISTORY’s November 3 entry dates the mistaken headline to 1948.",
+        "accessibility": 6
       }
     ]
   },
@@ -143,21 +158,24 @@
         "topic": "tech",
         "text": "Polaroid’s Land Camera brings instant photography to shoppers.",
         "url": "https://www.history.com/a-year-in-history/1948",
-        "note": "HISTORY’s November 26 entry dates the first retail sale to 1948."
+        "note": "HISTORY’s November 26 entry dates the first retail sale to 1948.",
+        "accessibility": 3
+      },
+      {
+        "event": "gandhi",
+        "topic": "world",
+        "text": "An assassin kills Mahatma Gandhi in India.",
+        "url": "https://www.history.com/a-year-in-history/1948",
+        "note": "The Jan 30 entry records Gandhi’s assassination.",
+        "accessibility": 7
       },
       {
         "event": "summer-games-london",
         "topic": "sports",
         "text": "London stages the Summer Games after World War II.",
         "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
-        "note": "The summer host table pairs London with 1948."
-      },
-      {
-        "event": "event-david-ben-gurion-proclaims-the-state-of-israel-in-tel-a",
-        "topic": "world",
-        "text": "David Ben-Gurion proclaims the State of Israel in Tel Aviv.",
-        "url": "https://www.history.com/a-year-in-history/1948",
-        "note": "HISTORY’s May 14 entry dates the declaration to 1948."
+        "note": "The summer host table pairs London with 1948.",
+        "accessibility": 8
       }
     ]
   },
@@ -166,25 +184,28 @@
     "year": 1948,
     "clues": [
       {
-        "event": "mlb-indians-braves",
-        "topic": "sports",
-        "text": "Cleveland beats the Braves four games to two for baseball’s championship.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1948 series record lists a 4-2 win for the Indians."
-      },
-      {
         "event": "oscar-pic-gentlemans-agreement",
         "topic": "film",
         "text": "Gentleman’s Agreement wins Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1948",
-        "note": "The Academy names Gentleman’s Agreement in its Best Picture winning entry for the 1948 ceremony."
+        "note": "The Academy names Gentleman’s Agreement in its Best Picture winning entry for the 1948 ceremony.",
+        "accessibility": 2.5
+      },
+      {
+        "event": "mlb-indians-braves",
+        "topic": "sports",
+        "text": "Cleveland beats the Braves four games to two for baseball’s championship.",
+        "url": "https://www.mlb.com/postseason/history/world-series",
+        "note": "MLB’s 1948 series record lists a 4-2 win for the Indians.",
+        "accessibility": 3
       },
       {
         "event": "event-us-and-british-pilots-start-supplying-berlin-by-air",
         "topic": "exploration",
         "text": "US and British pilots begin the Berlin Airlift.",
         "url": "https://www.history.com/a-year-in-history/1948",
-        "note": "HISTORY’s June 26 entry dates the start of air deliveries to 1948."
+        "note": "HISTORY’s June 26 entry dates the start of air deliveries to 1948.",
+        "accessibility": 6
       }
     ]
   },
@@ -193,25 +214,28 @@
     "year": 1949,
     "clues": [
       {
-        "event": "event-hank-williams-makes-his-debut-at-the-grand-ole-opry",
-        "topic": "music",
-        "text": "Hank Williams makes his debut at the Grand Ole Opry.",
-        "url": "https://www.history.com/a-year-in-history/1949",
-        "note": "HISTORY’s June 11 entry dates the country singer’s appearance to 1949."
-      },
-      {
         "event": "event-britains-de-havilland-comet-jet-airliner-takes-its-firs",
         "topic": "tech",
         "text": "Britain’s de Havilland Comet jet airliner takes its first test flight.",
         "url": "https://www.history.com/a-year-in-history/1949",
-        "note": "HISTORY’s July 27 entry dates the maiden flight in England to 1949."
+        "note": "HISTORY’s July 27 entry dates the maiden flight in England to 1949.",
+        "accessibility": 3
       },
       {
         "event": "event-hollywood-hosts-the-first-emmy-awards-at-an-athletic-cl",
         "topic": "tv",
         "text": "Hollywood hosts the first Emmy Awards at an athletic club.",
         "url": "https://www.history.com/a-year-in-history/1949",
-        "note": "HISTORY’s January 25 entry dates the inaugural ceremony to 1949."
+        "note": "HISTORY’s January 25 entry dates the inaugural ceremony to 1949.",
+        "accessibility": 4
+      },
+      {
+        "event": "salesman",
+        "topic": "art",
+        "text": "Arthur Miller wins the drama Pulitzer for Death of a Salesman.",
+        "url": "https://www.history.com/a-year-in-history/1949",
+        "note": "The May 02 entry records the play’s award.",
+        "accessibility": 5
       }
     ]
   },
@@ -220,25 +244,28 @@
     "year": 1950,
     "clues": [
       {
+        "event": "oscar-actress-the-heiress",
+        "topic": "film",
+        "text": "The Heiress earns Olivia de Havilland the Oscar for Best Actress.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1950",
+        "note": "The Academy names The Heiress in its Best Actress winning entry for the 1950 ceremony.",
+        "accessibility": 3
+      },
+      {
         "event": "nobel-bertrand-russell-literature-1950",
         "topic": "books",
         "text": "Bertrand Russell wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1950-11-10 names Bertrand Russell among its laureates."
+        "note": "The Nobel Literature record dated 1950-11-10 names Bertrand Russell among its laureates.",
+        "accessibility": 4
       },
       {
         "event": "event-the-us-stuns-england-at-the-mens-world-cup-in-brazil",
         "topic": "sports",
         "text": "The US stuns England at the men’s World Cup in Brazil.",
         "url": "https://www.history.com/a-year-in-history/1950",
-        "note": "HISTORY’s June 29 entry dates the upset in Belo Horizonte to 1950."
-      },
-      {
-        "event": "event-india-becomes-a-republic-as-its-constitution-takes-effe",
-        "topic": "world",
-        "text": "India becomes a republic as its constitution takes effect.",
-        "url": "https://www.history.com/a-year-in-history/1950",
-        "note": "HISTORY’s January 26 entry dates the constitutional change to 1950."
+        "note": "HISTORY’s June 29 entry dates the upset in Belo Horizonte to 1950.",
+        "accessibility": 5
       }
     ]
   },
@@ -247,25 +274,28 @@
     "year": 1951,
     "clues": [
       {
+        "event": "nba2-rochester-royals-new-york-knicks",
+        "topic": "sports",
+        "text": "The Rochester Royals edge the New York Knicks 4–3 in basketball’s NBA Finals.",
+        "url": "https://www.nba.com/news/history-nba-champions",
+        "note": "The NBA records a 4-3 victory for the Rochester Royals in the season ending in 1951.",
+        "accessibility": 2
+      },
+      {
         "event": "event-a-tv-broadcast-carries-harry-trumans-san-francisco-spee",
         "topic": "tv",
         "text": "A TV broadcast carries Harry Truman’s San Francisco speech across the US.",
         "url": "https://www.history.com/a-year-in-history/1951",
-        "note": "HISTORY’s September 4 entry dates the transcontinental transmission to 1951."
-      },
-      {
-        "event": "event-bobby-thomson-hits-a-three-run-homer-to-win-the-pennant",
-        "topic": "sports",
-        "text": "Bobby Thomson hits a three-run homer to win the pennant for the New York Giants.",
-        "url": "https://www.history.com/a-year-in-history/1951",
-        "note": "HISTORY’s October 3 entry dates the ninth-inning win to 1951."
+        "note": "HISTORY’s September 4 entry dates the transcontinental transmission to 1951.",
+        "accessibility": 3
       },
       {
         "event": "oscar-pic-all-about-eve",
         "topic": "film",
-        "text": "All About Eve takes home the Oscar for Best Picture.",
+        "text": "All About Eve beats Sunset Boulevard for Best Picture at the Oscars.",
         "url": "https://www.oscars.org/oscars/ceremonies/1951",
-        "note": "The Academy names All about Eve in its Best Picture winning entry for the 1951 ceremony."
+        "note": "The Academy names All about Eve in its Best Picture winning entry for the 1951 ceremony.",
+        "accessibility": 5
       }
     ]
   },
@@ -278,21 +308,24 @@
         "topic": "sports",
         "text": "Dick Button skates to his second Olympic gold in men’s figure skating.",
         "url": "https://www.history.com/a-year-in-history/1952",
-        "note": "HISTORY’s February 21 entry dates the repeat victory to 1952."
-      },
-      {
-        "event": "event-actors-nancy-davis-and-ronald-reagan-tie-the-knot",
-        "topic": "life",
-        "text": "Actors Nancy Davis and Ronald Reagan tie the knot.",
-        "url": "https://www.history.com/a-year-in-history/1952",
-        "note": "HISTORY’s March 4 entry dates the wedding to 1952."
+        "note": "HISTORY’s February 21 entry dates the repeat victory to 1952.",
+        "accessibility": 3
       },
       {
         "event": "event-john-steinbeck-publishes-east-of-eden",
         "topic": "books",
         "text": "John Steinbeck publishes East of Eden.",
         "url": "https://www.history.com/a-year-in-history/1952",
-        "note": "HISTORY’s September 19 entry dates the novel’s publication to 1952."
+        "note": "HISTORY’s September 19 entry dates the novel’s publication to 1952.",
+        "accessibility": 4
+      },
+      {
+        "event": "london-smog",
+        "topic": "life",
+        "text": "A deadly blanket of smog settles over London in December.",
+        "url": "https://www.history.com/a-year-in-history/1952",
+        "note": "The Dec 05 entry records the start of the smog.",
+        "accessibility": 5
       }
     ]
   },
@@ -301,25 +334,28 @@
     "year": 1952,
     "clues": [
       {
-        "event": "singles-al-martino-here-in-my-heart",
-        "topic": "music",
-        "text": "“Here in My Heart” by Al Martino hits No. 1 in the UK singles rankings.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Al Martino at the top of the singles chart on 14 November 1952."
+        "event": "nobel-physiology-or-medicine-1952",
+        "topic": "science",
+        "text": "The tuberculosis drug streptomycin earns Nobel recognition in Medicine.",
+        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
+        "note": "The 1952-10-23 prize citation for Physiology or Medicine credits the tuberculosis drug streptomycin.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-the-african-queen",
         "topic": "film",
         "text": "The African Queen earns Humphrey Bogart the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1952",
-        "note": "The Academy names The African Queen in its Best Actor winning entry for the 1952 ceremony."
+        "note": "The Academy names The African Queen in its Best Actor winning entry for the 1952 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "summer-games-helsinki",
         "topic": "sports",
         "text": "Finland hosts the Summer Olympics in Helsinki.",
         "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
-        "note": "The summer host table pairs Helsinki with 1952."
+        "note": "The summer host table pairs Helsinki with 1952.",
+        "accessibility": 6
       }
     ]
   },
@@ -332,21 +368,24 @@
         "topic": "music",
         "text": "“I Believe” takes Frankie Laine to No. 1 on the UK singles chart.",
         "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Frankie Laine at the top of the singles chart on 24 April 1953."
+        "note": "Official Charts lists Frankie Laine at the top of the singles chart on 24 April 1953.",
+        "accessibility": 3
       },
       {
         "event": "oscar-actor-high-noon",
         "topic": "film",
         "text": "High Noon earns Gary Cooper the Oscar for Best Actor.",
         "url": "https://www.oscars.org/oscars/ceremonies/1953",
-        "note": "The Academy names High Noon in its Best Actor winning entry for the 1953 ceremony."
+        "note": "The Academy names High Noon in its Best Actor winning entry for the 1953 ceremony.",
+        "accessibility": 4
       },
       {
         "event": "event-britain-crowns-queen-elizabeth-ii",
         "topic": "world",
         "text": "Britain crowns Queen Elizabeth II.",
         "url": "https://www.history.com/a-year-in-history/1953",
-        "note": "HISTORY’s June 2 entry dates the coronation ceremony to 1953."
+        "note": "HISTORY’s June 2 entry dates the coronation ceremony to 1953.",
+        "accessibility": 8
       }
     ]
   },
@@ -355,25 +394,28 @@
     "year": 1953,
     "clues": [
       {
-        "event": "nobel-george-c-marshall-peace-1953",
-        "topic": "world",
-        "text": "George C. Marshall wins the Nobel Peace Prize.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1953-10-30 names George C. Marshall among its laureates."
+        "event": "oscar-pic-the-greatest-show-on-earth",
+        "topic": "film",
+        "text": "The Greatest Show on Earth wins Best Picture at the Oscars.",
+        "url": "https://www.oscars.org/oscars/ceremonies/1953",
+        "note": "The Academy names The Greatest Show on Earth in its Best Picture winning entry for the 1953 ceremony.",
+        "accessibility": 3
       },
       {
         "event": "event-john-f-kennedy-marries-jacqueline-bouvier",
         "topic": "life",
         "text": "John F. Kennedy marries Jacqueline Bouvier.",
         "url": "https://www.history.com/a-year-in-history/1953",
-        "note": "HISTORY’s September 12 entry dates the couple’s wedding to 1953."
+        "note": "HISTORY’s September 12 entry dates the couple’s wedding to 1953.",
+        "accessibility": 4
       },
       {
         "event": "event-watson-and-crick-announce-a-double-helix-structure-for",
         "topic": "science",
         "text": "Watson and Crick announce a double-helix structure for DNA.",
         "url": "https://www.history.com/a-year-in-history/1953",
-        "note": "HISTORY’s February 28 entry dates the Cambridge announcement to 1953."
+        "note": "HISTORY’s February 28 entry dates the Cambridge announcement to 1953.",
+        "accessibility": 6
       }
     ]
   },
@@ -382,25 +424,28 @@
     "year": 1954,
     "clues": [
       {
-        "event": "nobel-ernest-hemingway-literature-1954",
-        "topic": "books",
-        "text": "Ernest Hemingway wins the Nobel Prize in Literature.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1954-10-28 names Ernest Hemingway among its laureates."
+        "event": "event-ellis-island-shuts-its-doors-as-an-immigration-station",
+        "topic": "world",
+        "text": "Ellis Island shuts its doors as an immigration station.",
+        "url": "https://www.history.com/a-year-in-history/1954",
+        "note": "HISTORY’s November 12 entry dates the closure to 1954.",
+        "accessibility": 3
+      },
+      {
+        "event": "f1-juan-manuel-fangio-1954",
+        "topic": "sports",
+        "text": "Juan Manuel Fangio tops Formula One’s final drivers’ standings on 42 points.",
+        "url": "https://www.formula1.com/en/results/1954/drivers",
+        "note": "Formula 1 ranks Juan Manuel Fangio first with 42 points in the 1954 drivers’ table.",
+        "accessibility": 4
       },
       {
         "event": "event-bill-haley-and-his-comets-record-rock-around-the-clock",
         "topic": "music",
         "text": "Bill Haley and His Comets record Rock Around the Clock.",
         "url": "https://www.history.com/a-year-in-history/1954",
-        "note": "HISTORY’s April 12 entry dates the recording session to 1954."
-      },
-      {
-        "event": "event-ellis-island-shuts-its-doors-as-an-immigration-station",
-        "topic": "world",
-        "text": "Ellis Island shuts its doors as an immigration station.",
-        "url": "https://www.history.com/a-year-in-history/1954",
-        "note": "HISTORY’s November 12 entry dates the closure to 1954."
+        "note": "HISTORY’s April 12 entry dates the recording session to 1954.",
+        "accessibility": 5
       }
     ]
   },
@@ -409,25 +454,28 @@
     "year": 1954,
     "clues": [
       {
+        "event": "singles-stargazers-i-see-the-moon",
+        "topic": "music",
+        "text": "“I See the Moon” by Stargazers tops the UK singles chart.",
+        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
+        "note": "Official Charts lists Stargazers at the top of the singles chart on 12 March 1954.",
+        "accessibility": 2
+      },
+      {
         "event": "mlb-giants-indians",
         "topic": "sports",
         "text": "The Giants shut Cleveland out of the win column in the World Series.",
         "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1954 series record lists a 4-0 win for the Giants."
-      },
-      {
-        "event": "event-sam-phillips-records-elvis-presley-singing-thats-all-ri",
-        "topic": "music",
-        "text": "Sam Phillips records Elvis Presley singing That’s All Right.",
-        "url": "https://www.history.com/a-year-in-history/1954",
-        "note": "HISTORY’s July 5 entry dates the unrehearsed performance to 1954."
+        "note": "MLB’s 1954 series record lists a 4-0 win for the Giants.",
+        "accessibility": 3
       },
       {
         "event": "event-marilyn-monroe-marries-baseball-star-joe-dimaggio",
         "topic": "life",
         "text": "Marilyn Monroe marries baseball star Joe DiMaggio.",
         "url": "https://www.history.com/a-year-in-history/1954",
-        "note": "HISTORY’s January 14 entry dates the January wedding to 1954."
+        "note": "HISTORY’s January 14 entry dates the January wedding to 1954.",
+        "accessibility": 5
       }
     ]
   },
@@ -436,25 +484,28 @@
     "year": 1955,
     "clues": [
       {
-        "event": "singles-slim-whitman-rose-marie",
-        "topic": "music",
-        "text": "“Rose Marie” by Slim Whitman tops the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Slim Whitman at the top of the singles chart on 29 July 1955."
-      },
-      {
         "event": "nba2-syracuse-nationals-ft-wayne-pistons",
         "topic": "sports",
         "text": "The Syracuse Nationals beat the Ft. Wayne Pistons in seven games to win the NBA Finals.",
         "url": "https://www.nba.com/news/history-nba-champions",
-        "note": "The NBA records a 4-3 victory for the Syracuse Nationals in the season ending in 1955."
+        "note": "The NBA records a 4-3 victory for the Syracuse Nationals in the season ending in 1955.",
+        "accessibility": 2
       },
       {
         "event": "oscar-actor-on-the-waterfront",
         "topic": "film",
         "text": "Marlon Brando takes Best Actor at the Oscars for On the Waterfront.",
         "url": "https://www.oscars.org/oscars/ceremonies/1955",
-        "note": "The Academy names On the Waterfront in its Best Actor winning entry for the 1955 ceremony."
+        "note": "The Academy names On the Waterfront in its Best Actor winning entry for the 1955 ceremony.",
+        "accessibility": 4
+      },
+      {
+        "event": "kroc-des-plaines",
+        "topic": "business",
+        "text": "Ray Kroc opens his first McDonald’s in Illinois.",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.htmlMcDonald.html",
+        "note": "Kroc opens the Des Plaines restaurant on April 15.",
+        "accessibility": 5
       }
     ]
   },
@@ -467,21 +518,24 @@
         "topic": "life",
         "text": "An enclosed, climate-controlled shopping mall opens outside Minneapolis.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s October 8 entry dates the suburban mall opening to 1956."
+        "note": "HISTORY’s October 8 entry dates the suburban mall opening to 1956.",
+        "accessibility": 3
       },
       {
         "event": "event-rocky-marciano-retires-from-boxing-as-heavyweight-champ",
         "topic": "sports",
         "text": "Rocky Marciano retires from boxing as heavyweight champion.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s April 27 entry dates his retirement announcement to 1956."
+        "note": "HISTORY’s April 27 entry dates his retirement announcement to 1956.",
+        "accessibility": 4
       },
       {
         "event": "event-elvis-presley-makes-his-debut-on-the-ed-sullivan-show",
         "topic": "tv",
         "text": "Elvis Presley makes his debut on The Ed Sullivan Show.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s September 9 entry dates the first appearance to 1956."
+        "note": "HISTORY’s September 9 entry dates the first appearance to 1956.",
+        "accessibility": 6
       }
     ]
   },
@@ -494,21 +548,24 @@
         "topic": "science",
         "text": "Ohio’s Columbus Zoo welcomes Colo, the first gorilla born in captivity.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s December 22 entry dates the gorilla’s birth to 1956."
-      },
-      {
-        "event": "event-don-larsen-pitches-a-perfect-game-for-the-yankees-in-th",
-        "topic": "sports",
-        "text": "Don Larsen pitches a perfect game for the Yankees in the World Series.",
-        "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s October 8 entry dates the pitcher’s postseason feat to 1956."
+        "note": "HISTORY’s December 22 entry dates the gorilla’s birth to 1956.",
+        "accessibility": 2
       },
       {
         "event": "event-marilyn-monroe-marries-playwright-arthur-miller",
         "topic": "life",
         "text": "Marilyn Monroe marries playwright Arthur Miller.",
         "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s June 29 entry dates the wedding to 1956."
+        "note": "HISTORY’s June 29 entry dates the wedding to 1956.",
+        "accessibility": 4
+      },
+      {
+        "event": "event-don-larsen-pitches-a-perfect-game-for-the-yankees-in-th",
+        "topic": "sports",
+        "text": "Don Larsen pitches a perfect game for the Yankees in the World Series.",
+        "url": "https://www.history.com/a-year-in-history/1956",
+        "note": "HISTORY’s October 8 entry dates the pitcher’s postseason feat to 1956.",
+        "accessibility": 5
       }
     ]
   },
@@ -521,21 +578,24 @@
         "topic": "books",
         "text": "Albert Camus wins the Nobel Prize in Literature.",
         "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1957-10-17 names Albert Camus among its laureates."
+        "note": "The Nobel Literature record dated 1957-10-17 names Albert Camus among its laureates.",
+        "accessibility": 3
       },
       {
         "event": "event-american-bandstand-goes-national-on-us-television",
         "topic": "tv",
         "text": "American Bandstand goes national on US television.",
         "url": "https://www.history.com/a-year-in-history/1957",
-        "note": "HISTORY’s August 5 entry dates the national rollout to 1957."
+        "note": "HISTORY’s August 5 entry dates the national rollout to 1957.",
+        "accessibility": 4
       },
       {
         "event": "event-teenagers-john-lennon-and-paul-mccartney-meet-in-liverp",
         "topic": "music",
         "text": "John Lennon and Paul McCartney meet as teenagers in a church auditorium.",
         "url": "https://www.history.com/a-year-in-history/1957",
-        "note": "HISTORY’s July 6 entry dates the musicians’ first meeting to 1957."
+        "note": "HISTORY’s July 6 entry dates the musicians’ first meeting to 1957.",
+        "accessibility": 5
       }
     ]
   },
@@ -544,25 +604,28 @@
     "year": 1957,
     "clues": [
       {
-        "event": "mlb-braves-yankees",
-        "topic": "sports",
-        "text": "The Braves need all seven games to beat the Yankees in the World Series.",
-        "url": "https://www.mlb.com/postseason/history/world-series",
-        "note": "MLB’s 1957 series record lists a 4-3 win for the Braves."
-      },
-      {
         "event": "event-elvis-presley-puts-down-a-1-000-deposit-on-graceland",
         "topic": "life",
         "text": "Elvis Presley puts down a $1,000 deposit on Graceland.",
         "url": "https://www.history.com/a-year-in-history/1957",
-        "note": "HISTORY’s March 19 entry dates the deposit on the house to 1957."
+        "note": "HISTORY’s March 19 entry dates the deposit on the house to 1957.",
+        "accessibility": 3
       },
       {
         "event": "event-west-side-story-makes-its-broadway-debut",
         "topic": "art",
         "text": "West Side Story makes its Broadway debut.",
         "url": "https://www.history.com/a-year-in-history/1957",
-        "note": "HISTORY’s September 26 entry dates the musical’s opening to 1957."
+        "note": "HISTORY’s September 26 entry dates the musical’s opening to 1957.",
+        "accessibility": 4
+      },
+      {
+        "event": "little-rock-nine",
+        "topic": "world",
+        "text": "The Little Rock Nine enter Central High School.",
+        "url": "https://encyclopediaofarkansas.net/entries/little-rock-nine-723/",
+        "note": "The state encyclopedia dates their entry during the desegregation crisis.",
+        "accessibility": 7
       }
     ]
   },
@@ -571,25 +634,28 @@
     "year": 1958,
     "clues": [
       {
-        "event": "event-bostons-willie-oree-breaks-the-nhls-color-barrier",
-        "topic": "sports",
-        "text": "Boston’s Willie O’Ree breaks the NHL’s color barrier.",
-        "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s January 18 entry dates the Bruins player’s debut to 1958."
-      },
-      {
         "event": "event-american-express-issues-its-first-charge-card",
         "topic": "business",
         "text": "American Express issues its first charge card.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s October 1 entry dates the card launch to 1958."
+        "note": "HISTORY’s October 1 entry dates the card launch to 1958.",
+        "accessibility": 3
+      },
+      {
+        "event": "event-bostons-willie-oree-breaks-the-nhls-color-barrier",
+        "topic": "sports",
+        "text": "Boston’s Willie O’Ree breaks the NHL’s color barrier.",
+        "url": "https://www.history.com/a-year-in-history/1958",
+        "note": "HISTORY’s January 18 entry dates the Bruins player’s debut to 1958.",
+        "accessibility": 4
       },
       {
         "event": "event-elvis-presley-enters-the-us-army",
         "topic": "life",
         "text": "Elvis Presley enters the US Army.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s March 24 entry dates his induction to 1958."
+        "note": "HISTORY’s March 24 entry dates his induction to 1958.",
+        "accessibility": 5
       }
     ]
   },
@@ -602,21 +668,24 @@
         "topic": "music",
         "text": "Perry Como receives the recording industry association’s first official gold record.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s March 14 entry dates the RIAA award to 1958."
+        "note": "HISTORY’s March 14 entry dates the RIAA award to 1958.",
+        "accessibility": 2
       },
       {
         "event": "event-the-submarine-nautilus-travels-beneath-the-north-pole",
         "topic": "exploration",
         "text": "The submarine Nautilus travels beneath the North Pole.",
         "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s August 3 entry dates the undersea crossing to 1958."
+        "note": "HISTORY’s August 3 entry dates the undersea crossing to 1958.",
+        "accessibility": 3
       },
       {
         "event": "oscar-pic-the-bridge-on-the-river-kwai",
         "topic": "film",
-        "text": "The Bridge on the River Kwai wins Best Picture at the Oscars.",
+        "text": "The Bridge on the River Kwai beats 12 Angry Men for the Best Picture Oscar.",
         "url": "https://www.oscars.org/oscars/ceremonies/1958",
-        "note": "The Academy names The Bridge on the River Kwai in its Best Picture winning entry for the 1958 ceremony."
+        "note": "The Academy names The Bridge on the River Kwai in its Best Picture winning entry for the 1958 ceremony.",
+        "accessibility": 5
       }
     ]
   },
@@ -629,21 +698,24 @@
         "topic": "sports",
         "text": "Canadiens goalie Jacques Plante takes to the ice in a face mask.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s November 1 entry dates the Montreal goalie’s change of gear to 1959."
+        "note": "HISTORY’s November 1 entry dates the Montreal goalie’s change of gear to 1959.",
+        "accessibility": 3
       },
       {
         "event": "event-new-yorks-guggenheim-museum-opens-its-doors-on-fifth-av",
         "topic": "art",
         "text": "New York’s Guggenheim Museum opens its doors on Fifth Avenue.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s October 21 entry dates the Fifth Avenue opening to 1959."
+        "note": "HISTORY’s October 21 entry dates the Fifth Avenue opening to 1959.",
+        "accessibility": 4
       },
       {
         "event": "event-alaska-becomes-a-us-state",
         "topic": "world",
         "text": "Alaska becomes a US state.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s January 3 entry dates the presidential proclamation to 1959."
+        "note": "HISTORY’s January 3 entry dates the presidential proclamation to 1959.",
+        "accessibility": 6
       }
     ]
   },
@@ -656,21 +728,24 @@
         "topic": "sports",
         "text": "Lee Petty wins the first Daytona 500 in a photo finish.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s February 22 entry dates the inaugural race to 1959."
+        "note": "HISTORY’s February 22 entry dates the inaugural race to 1959.",
+        "accessibility": 3
       },
       {
         "event": "event-nasa-introduces-its-first-astronauts-to-reporters",
         "topic": "science",
         "text": "NASA introduces its first astronauts to reporters.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s April 9 entry dates the press event to 1959."
+        "note": "HISTORY’s April 9 entry dates the press event to 1959.",
+        "accessibility": 4
       },
       {
         "event": "event-rod-serling-brings-the-twilight-zone-to-television",
         "topic": "tv",
         "text": "Rod Serling brings The Twilight Zone to television.",
         "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s October 2 entry dates the series premiere to 1959."
+        "note": "HISTORY’s October 2 entry dates the series premiere to 1959.",
+        "accessibility": 5
       }
     ]
   }
