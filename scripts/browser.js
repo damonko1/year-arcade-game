@@ -157,9 +157,12 @@ async function run(name) {
     await button(page, /Daily Challenge/).click();
     await button(page, /Next clue/).click();
     await button(page, /10s left/).click();
-    await page.locator(".past").first().waitFor();
+    await page.locator(".past").nth(1).waitFor();
     await check(page, "clues", name);
     for (let i = 0; i < 5; i++) {
+      // The previous click can leave the pointer on the edge of the next
+      // reveal button. Its hover transform can then toggle on every frame.
+      await page.mouse.move(0, 0);
       await page.locator("#year").fill("1995");
       await page.locator("#year").press("Enter");
       await page.locator(".reveal").waitFor();
