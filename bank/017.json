@@ -500,12 +500,12 @@
         "accessibility": 3
       },
       {
-        "event": "disney-sleeping-beauty",
-        "topic": "film",
-        "text": "Disney releases Sleeping Beauty in the same year as The Shaggy Dog.",
-        "url": "https://d23.com/list-of-disney-films/",
-        "note": "Disney’s film archive puts the release of Sleeping Beauty in 1959.",
-        "accessibility": 4.5
+        "event": "luna-two-impact",
+        "topic": "exploration",
+        "text": "The Soviet Union’s Luna 2 becomes the first spacecraft to hit the Moon.",
+        "url": "https://science.nasa.gov/moon/missions/",
+        "note": "1959 — NASA’s lunar mission table records the first successful impact on September 13.",
+        "accessibility": 6
       }
     ]
   },

@@ -560,12 +560,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "black-sunday",
+        "event": "social-security-act",
         "topic": "world",
-        "text": "The Dust Bowl’s Black Sunday storm sweeps millions of tons of dirt into the sky.",
+        "text": "Franklin D. Roosevelt signs the Social Security Act into law.",
         "url": "https://www.history.com/a-year-in-history/1935",
-        "note": "The Apr 14 entry records the storm.",
-        "accessibility": 4
+        "note": "1935 — HISTORY records Roosevelt’s signing on August 14.",
+        "accessibility": 7
       }
     ]
   },

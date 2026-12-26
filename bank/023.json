@@ -350,12 +350,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-barbra-streisand-woman-in-love",
-        "topic": "music",
-        "text": "Barbra Streisand’s “Woman in Love” tops the UK singles chart until Blondie’s “The Tide Is High”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Barbra Streisand at the top of the singles chart on 25 October 1980. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4.5
+        "event": "reagan-defeats-carter",
+        "topic": "world",
+        "text": "Ronald Reagan defeats Jimmy Carter in the US presidential election.",
+        "url": "https://www.archives.gov/electoral-college/1980",
+        "note": "1980 — The National Archives records Reagan’s 489 electoral votes to Carter’s 49.",
+        "accessibility": 8
       }
     ]
   },

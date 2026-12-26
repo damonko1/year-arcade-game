@@ -200,12 +200,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "oscar-actor-hamlet",
-        "topic": "film",
-        "text": "Laurence Olivier takes Best Actor for Hamlet at the 21st Academy Awards.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1949",
-        "note": "The Academy names Hamlet in its Best Actor winning entry for the 1949 ceremony.",
-        "accessibility": 4.5
+        "event": "nato-treaty",
+        "topic": "world",
+        "text": "Twelve countries sign NATO’s founding treaty in Washington, DC.",
+        "url": "https://www.nato.int/content/nato/en/about-us/organization/founding-treaty.html",
+        "note": "1949 — NATO dates the twelve signatures to April 4.",
+        "accessibility": 8
       }
     ]
   },
@@ -320,12 +320,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-bay-city-rollers-bye-bye-baby",
-        "topic": "music",
-        "text": "The Bay City Rollers begin six weeks atop the UK singles chart with “Bye Bye Baby”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bay City Rollers at the top of the singles chart on 22 March 1975.",
-        "accessibility": 4
+        "event": "microsoft-founded",
+        "topic": "tech",
+        "text": "Bill Gates and Paul Allen start Microsoft in Albuquerque, New Mexico.",
+        "url": "https://www.history.com/a-year-in-history/1975",
+        "note": "1975 — HISTORY dates the founding to April 4 and gives the original location.",
+        "accessibility": 7
       }
     ]
   },
@@ -560,12 +560,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-elvis-presley-makes-his-movie-debut-in-love-me-tender",
-        "topic": "film",
-        "text": "Elvis Presley makes his movie debut as Clint Reno in Love Me Tender in New York.",
-        "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s November 15 entry dates the New York premiere to 1956.",
-        "accessibility": 4
+        "event": "suez-invasion",
+        "topic": "world",
+        "text": "Britain and France join Israel in invading Egypt during the Suez Crisis.",
+        "url": "https://www.nam.ac.uk/explore/suez-crisis",
+        "note": "1956 — The National Army Museum dates the invasion and names all three countries.",
+        "accessibility": 7
       }
     ]
   },

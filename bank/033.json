@@ -140,12 +140,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-guinea-declares-independence-from-france",
-        "topic": "world",
-        "text": "Guinea declares independence from France with Sékou Touré as its first leader.",
-        "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY places this event on October 2, 1958, in its calendar for that year.",
-        "accessibility": 4
+        "event": "explorer-one-launch",
+        "topic": "exploration",
+        "text": "The US launches its first successful satellite, Explorer 1, from Cape Canaveral.",
+        "url": "https://science.nasa.gov/mission/explorer-1/about/",
+        "note": "1958 — NASA dates the launch to January 31 in Florida.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,12 +170,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-buddy-holly-it-doesnt-matter-anymore",
-        "topic": "music",
-        "text": "Buddy Holly’s “It Doesn’t Matter Anymore” spends three weeks at No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Buddy Holly at the top of the singles chart on 24 April 1959.",
-        "accessibility": 4
+        "event": "luna-three-photos",
+        "topic": "exploration",
+        "text": "Luna 3 sends back the first photos of the far side of the Moon.",
+        "url": "https://science.nasa.gov/resource/first-photo-of-the-lunar-far-side/",
+        "note": "1959 — NASA places the mission and first far-side images in October.",
+        "accessibility": 6
       }
     ]
   },
@@ -260,12 +260,12 @@
         "accessibility": 3
       },
       {
-        "event": "ucl-nottingham-forest-1979",
-        "topic": "sports",
-        "text": "Nottingham Forest beats Malmö 1–0 to end Liverpool’s two-year run as European Cup winners.",
-        "url": "https://www.topendsports.com/sport/soccer/list-league-uefa.htm",
-        "note": "The 1978–79 row lists Nottingham Forest as champion over Malmö FF, score 1–0. The two preceding finals confirm the streak.",
-        "accessibility": 4.5
+        "event": "shah-leaves-iran",
+        "topic": "world",
+        "text": "The Shah of Iran flees the country during the Iranian Revolution.",
+        "url": "https://www.history.com/this-day-in-history/january-16/shah-flees-iran",
+        "note": "1979 — HISTORY places the Shah’s departure on January 16.",
+        "accessibility": 7
       }
     ]
   },
@@ -530,12 +530,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-del-shannon-runaway",
-        "topic": "music",
-        "text": "Del Shannon’s “Runaway” replaces Elvis Presley’s “Surrender” atop the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Del Shannon at the top of the singles chart on 29 June 1961. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4.5
+        "event": "bay-of-pigs",
+        "topic": "world",
+        "text": "Cuban exiles invade the Bay of Pigs with President Kennedy’s approval.",
+        "url": "https://www.history.com/this-day-in-history/april-17/the-bay-of-pigs-invasion-begins",
+        "note": "1961 — HISTORY dates the landing to April 17 and describes Kennedy’s authorization.",
+        "accessibility": 7
       }
     ]
   },

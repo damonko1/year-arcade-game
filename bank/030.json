@@ -230,12 +230,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-the-ed-sullivan-show-airs-its-last-episode",
-        "topic": "tv",
-        "text": "The Ed Sullivan Show ends its 23-year run on television in June.",
-        "url": "https://www.history.com/a-year-in-history/1971",
-        "note": "HISTORY places this event on June 6, 1971, in its calendar for that year.",
-        "accessibility": 4.5
+        "event": "nixon-gold-window",
+        "topic": "business",
+        "text": "President Nixon ends the dollar’s convertibility to gold and announces wage and price controls.",
+        "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+        "note": "1971 — Federal Reserve History places both measures in the August 15 announcement.",
+        "accessibility": 6
       }
     ]
   },
@@ -530,12 +530,12 @@
         "accessibility": 3
       },
       {
-        "event": "nobel-winston-churchill-literature-1953",
-        "topic": "books",
-        "text": "Winston Churchill wins the literature Nobel for his historical writing and speeches.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Literature record dated 1953-10-15 names Winston Churchill among its laureates.",
-        "accessibility": 4.5
+        "event": "stalin-death",
+        "topic": "world",
+        "text": "Soviet leader Joseph Stalin dies in March after a brain hemorrhage.",
+        "url": "https://www.history.com/this-day-in-history/march-5/joseph-stalin-dies",
+        "note": "1953 — HISTORY gives the cause and March 5 date of death.",
+        "accessibility": 7
       }
     ]
   },

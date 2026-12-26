@@ -410,12 +410,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "singles-doris-day-whatever-will-be-will-be",
-        "topic": "music",
-        "text": "Doris Day’s “Whatever Will Be, Will Be” spends six weeks atop the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Doris Day at the top of the singles chart on 10 August 1956.",
-        "accessibility": 4
+        "event": "eisenhower-reelection",
+        "topic": "world",
+        "text": "Dwight Eisenhower beats Adlai Stevenson for a second term with 457 electoral votes.",
+        "url": "https://www.archives.gov/electoral-college/1956",
+        "note": "1956 — The National Archives records 457 votes for Eisenhower against Stevenson, also his opponent in the preceding election.",
+        "accessibility": 6
       }
     ]
   },
@@ -500,12 +500,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-pic-around-the-world-in-80-days",
-        "topic": "film",
-        "text": "Around the World in 80 Days beats The King and I for Best Picture at the Oscars.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1957",
-        "note": "The Academy names Around the World in 80 Days in its Best Picture winning entry for the 1957 ceremony.",
-        "accessibility": 4.5
+        "event": "laika-orbit",
+        "topic": "exploration",
+        "text": "Laika the dog blasts into Earth orbit aboard the Soviet satellite Sputnik 2.",
+        "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
+        "note": "1957 — NASA dates Laika’s flight to November 3.",
+        "accessibility": 7
       }
     ]
   },
@@ -530,12 +530,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-future-us-president-george-w-bush-is-born",
+        "event": "churchill-iron-curtain",
         "topic": "world",
-        "text": "George W. Bush, son of the 41st US president and the future 43rd, is born in Connecticut.",
-        "url": "https://www.history.com/a-year-in-history/1946",
-        "note": "HISTORY places this event on July 6, 1946, in its calendar for that year.",
-        "accessibility": 4.5
+        "text": "Winston Churchill delivers his “Iron Curtain” speech in Fulton, Missouri.",
+        "url": "https://www.trumanlibrary.gov/photograph-records/2002-235",
+        "note": "1946 — The Truman Library dates the photograph of the speech to March 5.",
+        "accessibility": 7
       }
     ]
   },

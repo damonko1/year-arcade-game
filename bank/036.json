@@ -650,12 +650,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-johnny-logan-whats-another-year",
-        "topic": "music",
-        "text": "Johnny Logan’s “What’s Another Year?” tops the UK singles chart just before the M*A*S*H theme.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Johnny Logan at the top of the singles chart on 17 May 1980. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4.5
+        "event": "moscow-olympic-boycott",
+        "topic": "sports",
+        "text": "Jimmy Carter announces the US boycott of the Moscow Summer Olympics.",
+        "url": "https://www.history.com/a-year-in-history/1980",
+        "note": "1980 — HISTORY dates Carter’s announcement to March 21.",
+        "accessibility": 7
       }
     ]
   },

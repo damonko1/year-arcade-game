@@ -230,12 +230,12 @@
         "accessibility": 3
       },
       {
-        "event": "mariner-nine",
-        "topic": "science",
-        "text": "Mariner 9 blasts off in May and enters orbit around Mars in November.",
-        "url": "https://www.history.com/a-year-in-history/1971",
-        "note": "The May 30 entry records the launch rather than arrival.",
-        "accessibility": 4
+        "event": "voting-age-amendment",
+        "topic": "world",
+        "text": "The US ratifies the 26th Amendment, protecting the right to vote at age 18.",
+        "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+        "note": "1971 — The National Archives dates ratification to July 1 and gives the age threshold.",
+        "accessibility": 6
       }
     ]
   },

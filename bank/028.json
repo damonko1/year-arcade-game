@@ -20,12 +20,12 @@
         "accessibility": 2.5
       },
       {
-        "event": "event-mark-twain-is-born",
-        "topic": "books",
-        "text": "Samuel Clemens, the future Mark Twain, is born in Florida, Missouri.",
+        "event": "texas-revolution-gonzales",
+        "topic": "world",
+        "text": "The Battle of Gonzales opens the Texas Revolution against Mexico.",
         "url": "https://www.history.com/a-year-in-history/1835",
-        "note": "HISTORY’s November 30 entry dates Twain’s birth to 1835.",
-        "accessibility": 3
+        "note": "1835 — HISTORY identifies the opening shots on October 2.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,12 +170,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-elizabeth-blackwell-earns-her-medical-degree-in-the-us",
-        "topic": "science",
-        "text": "Elizabeth Blackwell becomes the first woman to earn a medical degree in the US.",
-        "url": "https://www.history.com/a-year-in-history/1849",
-        "note": "HISTORY’s January 23 entry dates the medical degree to 1849.",
-        "accessibility": 4.5
+        "event": "california-gold-rush-migration",
+        "topic": "life",
+        "text": "Gold fever grips the US as thousands head west to join the California Gold Rush.",
+        "url": "https://www.history.com/articles/gold-rush-of-1849",
+        "note": "1849 — HISTORY describes the rush west and the surge in arrivals by year’s end.",
+        "accessibility": 7
       }
     ]
   },
@@ -202,10 +202,10 @@
       {
         "event": "event-california-joins-the-union-as-the-31st-state",
         "topic": "world",
-        "text": "California becomes the 31st state without first being an organized US territory.",
-        "url": "https://www.history.com/a-year-in-history/1850",
-        "note": "HISTORY’s September 9 entry dates California’s admission to 1850.",
-        "accessibility": 4
+        "text": "California joins the Union as the 31st state under a compromise that admits it as a free state.",
+        "url": "https://www.senate.gov/states/CA/timeline.shtml",
+        "note": "1850 — The Senate timeline records admission without slavery on September 9 under the compromise.",
+        "accessibility": 6
       }
     ]
   },
@@ -440,12 +440,12 @@
         "accessibility": 2
       },
       {
-        "event": "event-the-aspca-forms-to-fight-cruelty-to-animals",
-        "topic": "life",
-        "text": "Henry Bergh founds the ASPCA in New York City to fight cruelty to animals.",
-        "url": "https://www.history.com/a-year-in-history/1866",
-        "note": "HISTORY’s April 10 entry dates the society’s founding to 1866.",
-        "accessibility": 3
+        "event": "great-eastern-cable",
+        "topic": "business",
+        "text": "The Great Eastern lays a lasting transatlantic telegraph cable after the first one fails.",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/271006",
+        "note": "1866 — The Henry Ford contrasts the failed early cable with the durable replacement.",
+        "accessibility": 5
       }
     ]
   },
@@ -560,12 +560,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-levi-strauss-and-jacob-davis-secure-a-patent-for-blue-j",
-        "topic": "life",
-        "text": "Levi Strauss and Jacob Davis patent the riveted work pants that become blue jeans.",
-        "url": "https://www.history.com/a-year-in-history/1873",
-        "note": "HISTORY’s May 20 entry dates the patent to 1873.",
-        "accessibility": 4
+        "event": "jay-cooke-panic",
+        "topic": "business",
+        "text": "A railroad panic shuts the New York Stock Exchange for ten days after Jay Cooke’s bank fails.",
+        "url": "https://www.federalreservehistory.org/essays/banking-panics-of-the-gilded-age",
+        "note": "1873 — Federal Reserve History dates the bank failure to September 18 and closure to September 20.",
+        "accessibility": 5
       }
     ]
   },
@@ -620,12 +620,12 @@
         "accessibility": 2
       },
       {
-        "event": "event-thomas-edison-patents-the-phonograph",
+        "event": "edison-hayes-phonograph",
         "topic": "tech",
-        "text": "Thomas Edison secures US patent No. 200,521 for his phonograph.",
-        "url": "https://www.history.com/a-year-in-history/1878",
-        "note": "HISTORY’s February 19 entry dates the patent to 1878.",
-        "accessibility": 4
+        "text": "Thomas Edison demonstrates his phonograph for President Rutherford B. Hayes.",
+        "url": "https://edison.rutgers.edu/edit-chronology/chronology-details/1871---1880/1878",
+        "note": "1878 — Rutgers lists the presidential demonstration in Edison’s April 18–19 chronology.",
+        "accessibility": 5
       }
     ]
   },
@@ -650,12 +650,12 @@
         "accessibility": 4
       },
       {
-        "event": "event-chester-arthur-becomes-us-president",
-        "topic": "world",
-        "text": "Chester Arthur becomes US president.",
-        "url": "https://www.history.com/a-year-in-history/1881",
-        "note": "HISTORY’s September 20 entry dates Arthur’s accession to 1881.",
-        "accessibility": 4.5
+        "event": "american-red-cross-founding",
+        "topic": "life",
+        "text": "Clara Barton founds the American Red Cross.",
+        "url": "https://www.redcross.org/about-us/who-we-are/history/clara-barton.html",
+        "note": "1881 — The Red Cross biography places the founding on May 21.",
+        "accessibility": 5
       }
     ]
   },
@@ -680,12 +680,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-france-formally-presents-the-statue-of-liberty-to-the-u",
-        "topic": "art",
-        "text": "On the Fourth of July in Paris, France presents the Statue of Liberty to the US ambassador.",
-        "url": "https://www.history.com/a-year-in-history/1884",
-        "note": "HISTORY’s July 4 entry dates the Paris ceremony to 1884.",
-        "accessibility": 4
+        "event": "cleveland-defeats-blaine",
+        "topic": "world",
+        "text": "Grover Cleveland beats James G. Blaine for the US presidency, 219 electoral votes to 182.",
+        "url": "https://www.archives.gov/electoral-college/1884",
+        "note": "1884 — The official Electoral College result lists both candidates and their votes.",
+        "accessibility": 6
       }
     ]
   },
@@ -710,12 +710,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-helen-keller-meets-her-teacher-anne-sullivan",
+        "event": "holmes-debut",
         "topic": "books",
-        "text": "Anne Sullivan starts teaching six-year-old Helen Keller.",
-        "url": "https://www.history.com/a-year-in-history/1887",
-        "note": "HISTORY’s March 3 entry dates their introduction to 1887.",
-        "accessibility": 4
+        "text": "Arthur Conan Doyle introduces Sherlock Holmes to readers in A Study in Scarlet.",
+        "url": "https://www.smithsonianmag.com/smart-news/why-was-arthur-conan-doyle-fascinated-mormons-180965353/",
+        "note": "1887 — Smithsonian dates publication of the first Holmes story to November.",
+        "accessibility": 6
       }
     ]
   },
@@ -770,12 +770,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-champollion-announces-his-breakthrough-with-the-rosetta",
-        "topic": "art",
-        "text": "In Paris, Jean-François Champollion announces he’s cracked the Rosetta Stone’s code.",
-        "url": "https://www.history.com/a-year-in-history/1822",
-        "note": "HISTORY’s September 27 entry dates Champollion’s presentation to 1822.",
-        "accessibility": 4
+        "event": "brazil-independence",
+        "topic": "world",
+        "text": "Prince Pedro declares Brazil independent from Portugal.",
+        "url": "https://blogs.loc.gov/law/2014/11/brazil-global-legal-collection-highlights/",
+        "note": "1822 — The Library of Congress dates independence to September 7 and identifies Pedro.",
+        "accessibility": 7
       }
     ]
   }

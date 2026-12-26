@@ -410,12 +410,12 @@
         "accessibility": 3
       },
       {
-        "event": "seuss",
-        "text": "The future author of Green Eggs and Ham, Dr. Seuss, is born in Massachusetts.",
-        "topic": "life",
+        "event": "st-louis-olympics",
+        "topic": "sports",
+        "text": "St. Louis hosts the first Olympic Games held in the United States.",
         "url": "https://www.history.com/a-year-in-history/1904",
-        "note": "The chronology dates the author’s birth.",
-        "accessibility": 4
+        "note": "1904 — HISTORY identifies the host city and the first US Olympiad.",
+        "accessibility": 7
       }
     ]
   },

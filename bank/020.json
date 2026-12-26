@@ -560,12 +560,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-protesters-surround-the-dalai-lamas-summer-palace-in-an",
+        "event": "dalai-lama-exile",
         "topic": "world",
-        "text": "Tibetans surround the Dalai Lama’s summer palace in Lhasa in revolt against Chinese rule.",
-        "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s March 10 entry dates the Tibet revolt to 1959.",
-        "accessibility": 4
+        "text": "The Dalai Lama escapes Tibet and reaches India, where the government grants him asylum.",
+        "url": "https://dalailama.com/the-dalai-lama/biography-and-daily-life/birth-to-exile",
+        "note": "1959 — His official biography dates the crossing to March 31 and confirms asylum.",
+        "accessibility": 6
       }
     ]
   },

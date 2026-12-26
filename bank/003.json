@@ -440,12 +440,12 @@
         "accessibility": 3
       },
       {
-        "event": "aaron-ties-ruth",
+        "event": "aaron-breaks-ruth",
         "topic": "sports",
-        "text": "Hank Aaron ties Babe Ruth’s home run record on the first pitch he sees on Opening Day.",
-        "url": "https://www.history.com/a-year-in-history/1974",
-        "note": "The Apr 04 entry records the tying homer.",
-        "accessibility": 4
+        "text": "Hank Aaron breaks Babe Ruth’s career record with home run number 715 against the Dodgers.",
+        "url": "https://baseballhall.org/discover-more/stories/inside-pitch/henry-aaron-hits-home-run-number-715",
+        "note": "1974 — The Baseball Hall of Fame dates the record-breaking home run to April 8.",
+        "accessibility": 6
       }
     ]
   },

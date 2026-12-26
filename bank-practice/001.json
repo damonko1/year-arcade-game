@@ -110,12 +110,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-female-east-of-eden",
-        "topic": "film",
-        "text": "East of Eden’s Jo Van Fleet wins Best Supporting Actress at the 28th Academy Awards.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1956",
-        "note": "The Academy names East of Eden in its Best Supporting Actress winning entry for the 1956 ceremony.",
-        "accessibility": 4
+        "event": "melbourne-olympics",
+        "topic": "sports",
+        "text": "Melbourne hosts the Summer Olympics, with Stockholm sharing hosting duties.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "1956 — The Summer Games table lists both hosts for the XVI Olympiad.",
+        "accessibility": 6
       }
     ]
   },
@@ -140,12 +140,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-female-murder-on-the-orient-express",
-        "topic": "film",
-        "text": "Ingrid Bergman beats Blazing Saddles’ Madeline Kahn for the Best Supporting Actress Oscar.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1975",
-        "note": "The Academy names Murder on the Orient Express in its Best Supporting Actress winning entry for the 1975 ceremony.",
-        "accessibility": 4.5
+        "event": "franco-death",
+        "topic": "world",
+        "text": "Francisco Franco’s rule over Spain ends with his death in November.",
+        "url": "https://www.history.com/articles/francisco-franco",
+        "note": "1975 — HISTORY dates Franco’s death to November 20.",
+        "accessibility": 6
       }
     ]
   },
@@ -170,12 +170,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-support-spartacus",
-        "topic": "film",
-        "text": "Spartacus star Peter Ustinov beats Peter Falk for the Best Supporting Actor Oscar.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1961",
-        "note": "The Academy names Spartacus in its Best Supporting Actor winning entry for the 1961 ceremony.",
-        "accessibility": 4
+        "event": "ham-spaceflight",
+        "topic": "exploration",
+        "text": "Ham becomes the first chimpanzee in space aboard a Mercury rocket.",
+        "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
+        "note": "1961 — NASA records the Mercury Redstone flight on January 31.",
+        "accessibility": 6
       }
     ]
   },
@@ -380,12 +380,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-cliff-richard-mistletoe-and-wine",
-        "topic": "music",
-        "text": "Cliff Richard’s “Mistletoe and Wine” spends four weeks at No. 1 on the UK singles chart.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Cliff Richard at the top of the singles chart on 10 December 1988.",
-        "accessibility": 4
+        "event": "bush-defeats-dukakis",
+        "topic": "world",
+        "text": "George H. W. Bush beats Michael Dukakis in the race for the White House.",
+        "url": "https://www.archives.gov/electoral-college/1988",
+        "note": "1988 — The National Archives lists Bush with 426 electoral votes against Dukakis’s 111.",
+        "accessibility": 7
       }
     ]
   },
@@ -440,12 +440,12 @@
         "accessibility": 2.5
       },
       {
-        "event": "fifa-eusebio-1965",
-        "topic": "sports",
-        "text": "Portugal’s Eusébio wins the men’s Ballon d’Or while playing for Benfica.",
-        "url": "https://www.topendsports.com/sport/soccer/list-player-of-the-year-ballondor.htm",
-        "note": "The men’s winners table credits Eusébio with the 1965 award.",
-        "accessibility": 3.5
+        "event": "selma-voting-rights",
+        "topic": "world",
+        "text": "Voting rights marchers take the road from Selma to Montgomery, Alabama.",
+        "url": "https://www.nps.gov/semo/planyourvisit/basicinfo.htm",
+        "note": "1965 — The National Park Service dates the three marches along this route.",
+        "accessibility": 7
       }
     ]
   },

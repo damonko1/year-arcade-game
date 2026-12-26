@@ -20,12 +20,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "oscar-pic-patton",
-        "topic": "film",
-        "text": "Patton beats Airport for Best Picture at the 43rd Academy Awards.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1971",
-        "note": "The Academy names Patton in its Best Picture winning entry for the 1971 ceremony, with nominees grouped by category.",
-        "accessibility": 4.5
+        "event": "magic-kingdom-opening",
+        "topic": "life",
+        "text": "Walt Disney World opens in Florida with the Magic Kingdom and two hotels.",
+        "url": "https://sites.disney.com/waltdisneyimagineering/our-story/",
+        "note": "1971 — Disney’s timeline lists the Florida opening in October.",
+        "accessibility": 7
       }
     ]
   },

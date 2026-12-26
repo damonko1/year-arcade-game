@@ -50,12 +50,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-a-broadcast-of-heidi-cuts-short-tv-coverage-of-a-raider",
-        "topic": "tv",
-        "text": "NBC cuts away to Heidi just as the Raiders are about to score twice in nine seconds.",
-        "url": "https://www.history.com/a-year-in-history/1968",
-        "note": "HISTORY’s November 17 entry dates the broadcast interruption to 1968.",
-        "accessibility": 4.5
+        "event": "mexico-city-olympics",
+        "topic": "sports",
+        "text": "Mexico City hosts the Summer Olympics.",
+        "url": "https://www.topendsports.com/events/summer/hosts/list.htm",
+        "note": "1968 — The Summer Games table pairs the XIX Olympiad with Mexico City.",
+        "accessibility": 7
       }
     ]
   },
@@ -380,12 +380,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-five-navy-planes-vanish-on-flight-19-in-the-bermuda-tri",
-        "topic": "exploration",
-        "text": "Five US Navy torpedo bombers vanish in the Bermuda Triangle on training mission Flight 19.",
+        "event": "trinity-test",
+        "topic": "science",
+        "text": "The Manhattan Project tests the world’s first atomic bomb in New Mexico.",
         "url": "https://www.history.com/a-year-in-history/1945",
-        "note": "HISTORY’s December 5 entry dates the squadron’s disappearance to 1945.",
-        "accessibility": 4.5
+        "note": "1945 — HISTORY places the successful test on July 16.",
+        "accessibility": 8
       }
     ]
   },

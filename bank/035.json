@@ -590,12 +590,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "oscar-female-tootsie",
+        "event": "return-of-the-jedi",
         "topic": "film",
-        "text": "Jessica Lange beats Tootsie co-star Teri Garr for the Best Supporting Actress Oscar.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1983",
-        "note": "The Academy names Tootsie in its Best Supporting Actress winning entry for the 1983 ceremony.",
-        "accessibility": 4.5
+        "text": "Luke faces Darth Vader in a final duel as Return of the Jedi opens in theaters.",
+        "url": "https://www.starwars.com/films/star-wars-episode-vi-return-of-the-jedi",
+        "note": "1983 — The official Star Wars film page lists the release year and describes the duel.",
+        "accessibility": 8
       }
     ]
   },

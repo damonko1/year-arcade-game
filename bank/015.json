@@ -110,12 +110,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-the-sound-of-music-opens-on-broadway",
-        "topic": "art",
-        "text": "The Sound of Music opens on Broadway to immediate success in November.",
-        "url": "https://www.history.com/a-year-in-history/1959",
-        "note": "HISTORY’s November 16 entry dates the stage premiere to 1959.",
-        "accessibility": 4
+        "event": "hawaii-statehood",
+        "topic": "world",
+        "text": "Hawaii joins the United States as the 50th state.",
+        "url": "https://www.archives.gov/legislative/features/hawaii",
+        "note": "1959 — The National Archives records admission on August 21.",
+        "accessibility": 8
       }
     ]
   },

@@ -50,12 +50,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-a-bomb-hits-the-home-of-martin-luther-king-jr",
+        "event": "montgomery-boycott-ends",
         "topic": "world",
-        "text": "A bomb explodes at Martin Luther King Jr.’s home in Montgomery, Alabama.",
-        "url": "https://www.history.com/a-year-in-history/1956",
-        "note": "HISTORY’s January 30 entry dates the bombing to 1956.",
-        "accessibility": 4.0
+        "text": "Martin Luther King Jr. calls off the Montgomery bus boycott and rides an integrated bus.",
+        "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+        "note": "1956 — Stanford dates the decision to December 20 and the ride to the next morning.",
+        "accessibility": 6
       }
     ]
   },
@@ -80,12 +80,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-paul-newman-marries-joanne-woodward",
-        "topic": "life",
-        "text": "Paul Newman and Joanne Woodward tie the knot in Las Vegas.",
-        "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "HISTORY’s January 29 entry dates the wedding to 1958.",
-        "accessibility": 3.5
+        "event": "comet-transatlantic-service",
+        "topic": "tech",
+        "text": "The Comet 4 makes aviation history with the first all-jet service across the Atlantic.",
+        "url": "https://www.britishairways.com/content/information/about-ba/history-and-heritage/explore-our-past",
+        "note": "1958 — British Airways dates the first transatlantic pure jet service to October.",
+        "accessibility": 5
       }
     ]
   },
@@ -110,12 +110,12 @@
         "accessibility": 3.5
       },
       {
-        "event": "event-penguin-books-wins-the-lady-chatterleys-lover-obscenity",
-        "topic": "books",
-        "text": "Penguin Books wins its obscenity case over D.H. Lawrence’s uncut Lady Chatterley’s Lover.",
-        "url": "https://www.history.com/a-year-in-history/1960",
-        "note": "HISTORY’s November 2 entry dates the publisher’s acquittal to 1960.",
-        "accessibility": 4.5
+        "event": "kennedy-defeats-nixon",
+        "topic": "world",
+        "text": "John F. Kennedy defeats Richard Nixon to win the US presidency.",
+        "url": "https://www.archives.gov/electoral-college/1960",
+        "note": "1960 — The National Archives records Kennedy’s 303 electoral votes against Nixon’s 219.",
+        "accessibility": 8
       }
     ]
   },
@@ -650,12 +650,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-usb-flash-drives-make-their-debut",
-        "topic": "tech",
-        "text": "USB flash drives debut with an advantage over floppy disks — magnets won’t erase them.",
-        "url": "https://www.computerhistory.org/timeline/memory-storage/",
-        "note": "In the museum’s 2000 timeline, the storage section introduces the portable drives.",
-        "accessibility": 4.5
+        "event": "putin-election",
+        "topic": "world",
+        "text": "Vladimir Putin wins Russia’s March presidential election after serving as acting president.",
+        "url": "https://www.history.com/this-day-in-history/December-31/putin-becomes-president-russia",
+        "note": "2000 — HISTORY distinguishes the March election from the earlier transfer of power.",
+        "accessibility": 6
       }
     ]
   },

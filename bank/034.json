@@ -560,12 +560,12 @@
         "accessibility": 3
       },
       {
-        "event": "ramen",
-        "topic": "life",
-        "text": "Momofuku Ando creates Chicken Ramen, instant noodles that cook in two minutes, in Japan.",
-        "url": "https://www.history.com/a-year-in-history/1958",
-        "note": "The Aug 25 entry records the development of the noodles.",
-        "accessibility": 4
+        "event": "lego-brick-patent",
+        "topic": "games",
+        "text": "LEGO files a patent application for the interlocking brick we know today.",
+        "url": "https://www.lego.com/en-gb/history/articles/d-the-stud-and-tube-principle",
+        "note": "1958 — The company dates the application for the new stud-and-tube design to January 28.",
+        "accessibility": 5
       }
     ]
   },

@@ -80,12 +80,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-bobby-thomson-hits-a-three-run-homer-to-win-the-pennant",
-        "topic": "sports",
-        "text": "Bobby Thomson’s ninth-inning homer wins the New York Giants the pennant over the Brooklyn Dodgers.",
-        "url": "https://www.history.com/a-year-in-history/1951",
-        "note": "HISTORY’s October 3 entry dates the ninth-inning win to 1951.",
-        "accessibility": 4.5
+        "event": "truman-fires-macarthur",
+        "topic": "world",
+        "text": "President Truman strips General Douglas MacArthur of his commands in the Far East.",
+        "url": "https://www.trumanlibrary.gov/library/public-papers/77/statement-and-order-president-relieving-general-macarthur-his-commands",
+        "note": "1951 — Truman’s April 11 statement names MacArthur and his replacement.",
+        "accessibility": 6
       }
     ]
   },
@@ -560,12 +560,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-bobby-darin-dream-lover",
-        "topic": "music",
-        "text": "Bobby Darin’s “Dream Lover” tops the UK singles chart until Cliff Richard’s “Living Doll”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Bobby Darin at the top of the singles chart on 03 July 1959. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4
+        "event": "antarctic-treaty",
+        "topic": "world",
+        "text": "Twelve nations sign the Antarctic Treaty, reserving Antarctica for peaceful use.",
+        "url": "https://www.ats.aq/e/antarctictreaty.html",
+        "note": "1959 — The treaty secretariat dates the signing to December 1 and summarizes Article I.",
+        "accessibility": 5
       }
     ]
   },

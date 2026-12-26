@@ -200,12 +200,12 @@
         "accessibility": 3
       },
       {
-        "event": "nobel-george-c-marshall-peace-1953",
+        "event": "korean-armistice",
         "topic": "world",
-        "text": "George C. Marshall wins the Nobel Peace Prize for his plan to rebuild Europe’s economy.",
-        "url": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1000",
-        "note": "The Nobel Peace record dated 1953-10-30 names George C. Marshall among its laureates.",
-        "accessibility": 4.5
+        "text": "The two sides in the Korean War sign an armistice at Panmunjom.",
+        "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+        "note": "1953 — The National Archives reproduces the armistice signed July 27.",
+        "accessibility": 8
       }
     ]
   },
@@ -350,12 +350,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-actress-a-streetcar-named-desire",
-        "topic": "film",
-        "text": "Vivien Leigh beats The African Queen’s Katharine Hepburn for the Best Actress Oscar.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1952",
-        "note": "The Academy names A Streetcar Named Desire in its Best Actress winning entry for the 1952 ceremony.",
-        "accessibility": 4.5
+        "event": "mike-test",
+        "topic": "science",
+        "text": "The US tests the first hydrogen bomb, code-named Mike, on a Pacific atoll.",
+        "url": "https://www.energy.gov/management/october-31-1952-mike-test",
+        "note": "1952 — The US Department of Energy places the first thermonuclear test at Enewetak.",
+        "accessibility": 6
       }
     ]
   },
@@ -650,12 +650,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-the-ramones-play-their-first-public-show-in-manhattan",
-        "topic": "music",
-        "text": "The Ramones kick off a punk revolution with their first public gig in Manhattan.",
-        "url": "https://www.history.com/a-year-in-history/1974",
-        "note": "HISTORY’s March 30 entry dates the band’s public debut to 1974.",
-        "accessibility": 4
+        "event": "terracotta-army-discovery",
+        "topic": "science",
+        "text": "Farmers digging a well in China uncover the first traces of the Terracotta Army.",
+        "url": "https://www.smithsonianmag.com/history/what-you-need-know-about-chinas-terra-cotta-warriors-first-qin-emperor-30942673/",
+        "note": "1974 — Smithsonian dates the discovery of the clay fragments to March.",
+        "accessibility": 6
       }
     ]
   },

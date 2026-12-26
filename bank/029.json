@@ -230,12 +230,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-10-c-c-im-not-in-love",
-        "topic": "music",
-        "text": "10cc knocks “Whispering Grass” off the top of the UK singles chart with “I’m Not in Love”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists 10 C.C. at the top of the singles chart on 28 June 1975. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4.5
+        "event": "apollo-soyuz-handshake",
+        "topic": "exploration",
+        "text": "An American astronaut and a Soviet cosmonaut shake hands in space on Apollo–Soyuz.",
+        "url": "https://www.nasa.gov/missions/apollo-soyuz/the-apollo-soyuz-mission/",
+        "note": "1975 — NASA dates the Stafford and Leonov handshake to July 17.",
+        "accessibility": 7
       }
     ]
   },

@@ -110,12 +110,12 @@
         "accessibility": 3
       },
       {
-        "event": "singles-charles-aznavour-she",
+        "event": "abba-eurovision",
         "topic": "music",
-        "text": "Charles Aznavour’s “She” tops the UK singles chart for four weeks before “Rock Your Baby”.",
-        "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/",
-        "note": "Official Charts lists Charles Aznavour at the top of the singles chart on 29 June 1974. The adjacent chart entry confirms the change at No. 1.",
-        "accessibility": 4
+        "text": "ABBA wins Eurovision in Brighton with “Waterloo”.",
+        "url": "https://abbasite.com/articles/waterloo-39-years-since-abbas-breakthrough/",
+        "note": "1974 — ABBA’s official history records the April 6 victory, venue and winning song.",
+        "accessibility": 7
       }
     ]
   },
@@ -290,12 +290,12 @@
         "accessibility": 3
       },
       {
-        "event": "event-rosie-ruiz-fakes-a-boston-marathon-victory",
-        "topic": "sports",
-        "text": "Rosie Ruiz loses her Boston Marathon title for joining the race about a mile from the finish.",
-        "url": "https://www.history.com/a-year-in-history/1980",
-        "note": "HISTORY places this event on April 21, 1980, in its calendar for that year.",
-        "accessibility": 4
+        "event": "lennon-death",
+        "topic": "music",
+        "text": "John Lennon is shot and killed outside his New York City apartment building.",
+        "url": "https://www.history.com/this-day-in-history/august-24/john-lennons-killer-sentenced",
+        "note": "1980 — HISTORY dates the shooting to December 8.",
+        "accessibility": 8
       }
     ]
   },
@@ -320,12 +320,12 @@
         "accessibility": 3
       },
       {
-        "event": "oscar-female-shampoo",
-        "topic": "film",
-        "text": "Shampoo’s Lee Grant beats Nashville’s Lily Tomlin for the Best Supporting Actress Oscar.",
-        "url": "https://www.oscars.org/oscars/ceremonies/1976",
-        "note": "The Academy names Shampoo in its Best Supporting Actress winning entry for the 1976 ceremony.",
-        "accessibility": 4.0
+        "event": "carter-defeats-ford",
+        "topic": "world",
+        "text": "Jimmy Carter unseats Gerald Ford in the US presidential election.",
+        "url": "https://www.archives.gov/electoral-college/1976",
+        "note": "1976 — The National Archives gives Carter 297 electoral votes to Ford’s 240.",
+        "accessibility": 7
       }
     ]
   },
