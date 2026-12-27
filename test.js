@@ -115,7 +115,8 @@ test("Practice and friend games use separate banks with no shared clues", () => 
 test("daily persistence and private duels", async (t) => {
   const PORT = 32000 + (process.pid % 10000);
   const proc = spawn(process.execPath, ["server.js"], {
-    env: { ...process.env, DB: ":memory:", PORT },
+    // This server is a disposable guest playtest even during a production build.
+    env: { ...process.env, PLAYTEST: "true", DB: ":memory:", PORT },
     stdio: "inherit",
   });
   t.after(() => proc.kill());
