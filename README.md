@@ -2,9 +2,9 @@
 
 Guess the year shared by three events. Each game has five rounds. Clues arrive at 0, 10 and 20 seconds. Lock in once before 30 seconds. **Next clue** jumps to 20 or 10 seconds remaining, with exactly the same time and clue cost as waiting. In a duel it only advances your clock. The answer stays hidden until both players finish.
 
-## Free playtest
+## Hosted guest game
 
-[Play RecallBuzzer](https://recallbuzzer.onrender.com) as a guest. Progress is temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
+[Play RecallBuzzer](https://recallbuzzer.onrender.com) as a guest. The hosted configuration saves stats, streaks and the latest Daily in SQLite on a 1 GB persistent disk. Keep the guest cookie to return to the same profile. Practice and friend matches remain temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
 
 ## Play locally
 

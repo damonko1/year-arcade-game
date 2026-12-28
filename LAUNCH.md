@@ -2,9 +2,15 @@
 
 [Game](https://recallbuzzer.onrender.com) · [Progress and owner review](LAUNCH_PROGRESS.md) · [CI](https://github.com/damonko1/year-arcade-game/actions)
 
-## Playtest configuration
+## Hosted configuration
 
-The existing Render service tracks main and deploys manually. Keep one Node 24 process. The [free service](https://render.com/docs/free) can sleep after 15 idle minutes. Progress, streaks, rooms and matches disappear when the process stops. Do not promise permanent scores. Google, analytics and client reports are disabled. A guest cookie can outlast the server data.
+The Render Blueprint keeps the existing URL, one 0.5 CPU / 512 MB Node 24 service and a 1 GB [persistent disk](https://render.com/docs/disks) mounted at /var/data. Only the deployed server can access the mounted file. DB is /var/data/recall.sqlite and PLAYTEST is false. Keep the disk attached during rollback. A deployment interrupts active rooms, Practice runs and friend matches. The guest cookie is required for access to saved stats. Google sign-in, analytics, browser diagnostics and the local backup timer start disabled.
+
+After a change check the disk mount and live commit, /healthz, /data and the lobby. Use an isolated guest to finish the Daily, leave to the lobby and record the score. Restart during a quiet window. Check the same guest's Daily history, stats and streak. Keep that guest separate from real player profiles. Verify off-site backup transfer and restoration separately.
+
+## Temporary playtest configuration
+
+In temporary playtest mode use PLAYTEST=true and DB=:memory:. The [free service](https://render.com/docs/free) can sleep after 15 idle minutes. Progress, streaks, rooms and matches disappear when the process stops. Do not promise permanent scores. Google, analytics and client reports are disabled. A guest cookie can outlast the server data.
 
 Use `node --env-file=.env server.js` locally with a private copy of [example.env](example.env). Keep development isolated. For a file-backed rehearsal, use a fresh temporary directory, an absolute DB path, PLAYTEST=false and no Google client. Do not copy live player data to developer machines for testing.
 
@@ -25,7 +31,7 @@ Use `node --env-file=.env server.js` locally with a private copy of [example.env
 - When schema versions differ, do not start an older writer on the upgraded database. The first migration adds an explicit activity column. Earlier two-column writers need their pre-upgrade snapshot. Restore to a new path, validate on an isolated instance and reconcile recent completions, deletion requests and expired sessions before switching. Keep the original until recovery is verified. Get approval for any actual data loss.
 - Disable maintenance after a successful check. Notify affected players through the agreed channel. Log incident time, affected modes, release, impact and corrective action without credentials or player data.
 
-## Durable storage after approval
+## Durable storage and backups
 
 Use one paid instance with a [persistent disk](https://render.com/docs/disks) mounted outside the source tree. Set DB to an absolute file path on the mount, NODE_ENV=production and PLAYTEST=false. Startup rejects a relative or memory-only production DB. This guard cannot verify the mount is durable. Verify writes across restart and redeploy. Private rooms, duels and Practice remain in memory.
 
