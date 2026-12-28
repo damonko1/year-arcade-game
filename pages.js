@@ -2,6 +2,7 @@
 const origin = new URL(
   process.env.PUBLIC_ORIGIN || "https://recallbuzzer.onrender.com",
 ).origin;
+const temporary = process.env.PLAYTEST === "true" || process.env.DB === ":memory:";
 const help = {
   about: [
     "About RecallBuzzer",
@@ -16,7 +17,7 @@ const help = {
     <h2>When does Daily change?</h2><p>At midnight UTC. Finish all five rounds before then to record the day. A new Daily replaces unfinished rounds.</p>
     <h2>Can we play together?</h2><p>Choose Play a Friend, then Create room. Send the link or code to a friend on a different device or browser. Join within ten minutes. Both players start after a short countdown.</p>
     <h2>What if my connection drops?</h2><p>The clock keeps running. Reopen the game in the same browser. If your guess reached the server, it stays locked. Leaving via the menu forfeits a duel.</p>
-    <h2>Why did my streak reset?</h2><p>Complete consecutive Daily games in the same profile. Free playtest progress can reset when the service sleeps or restarts.</p>`,
+    <h2>Why did my streak reset?</h2><p>Complete consecutive Daily games in the same profile. ${temporary ? "Playtest progress resets when the server stops." : "Use the same browser and keep its guest cookie to access your streak."}</p>`,
   ],
   scoring: [
     "How scoring works",
@@ -37,7 +38,7 @@ const help = {
   data: [
     "Saved data",
     "Your browser uses a guest cookie to find your profile.",
-    `<p>We store scores, streaks, recent set IDs and Daily progress on the game server. Free playtest progress is temporary. Sound preferences stay in your browser. Clearing cookies can remove guest access.</p>
+    `<p>We store scores, streaks, recent set IDs and Daily progress on the game server. ${temporary ? "Playtest progress is temporary." : "Your stats and Daily progress survive server restarts. Practice runs and friend matches end on restart."} Sound preferences stay in your browser. Clearing cookies can remove guest access.</p>
     <h2>Removing a profile</h2><p>Open your profile from the lobby and choose Privacy &amp; saved data, then Delete profile. Confirm only if you want to remove that profile and its stats. Backups, when enabled, can retain earlier copies.</p>`,
   ],
   credits: [

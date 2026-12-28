@@ -447,7 +447,7 @@ document.addEventListener("click", async (e) => {
   if (a === "help")
     message(
       "How to play",
-      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC. Playtest progress is temporary.`,
+      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC. ${state.playtest ? "Playtest progress is temporary." : "Complete a Daily every day on the same profile to build your streak."}`,
       '<nav aria-label="Information" class="help-links"><a href="/about">About</a><a href="/faq">FAQ</a><a href="/scoring">Scoring</a><a href="/feedback">Feedback</a><a href="/data">Saved data</a><a href="/credits">Credits</a></nav>' +
         button("close", "Got it", "gold"),
     );

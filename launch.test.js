@@ -81,6 +81,10 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
     return r.json();
   }
   await start(db);
+  const dataPage = await (await fetch(origin + "/data")).text();
+  assert.match(dataPage, /survive server restarts/);
+  assert.doesNotMatch(dataPage, /playtest/i);
+  assert.doesNotMatch(await (await fetch(origin + "/faq")).text(), /playtest/i);
   await api("play", { mode: "daily" });
   for (let round = 0; round < 5; round++) {
     await api("guess", { round, guess: 1900 });
