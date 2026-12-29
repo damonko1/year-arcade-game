@@ -82,7 +82,7 @@ async function scorecard(s) {
     }
   });
   text("Can you beat me?", 540, 1094, "74px Pixel");
-  text(location.host, 540, 1235, "34px Mono");
+  text(new URL(shareOrigin()).host, 540, 1235, "34px Mono");
   return new Promise((resolve, reject) =>
     canvas.toBlob(
       (blob) => (blob ? resolve(blob) : reject(new Error("PNG unavailable"))),

@@ -27,7 +27,7 @@ let invitation = location.hash
   .match(/^#room=([A-HJ-NP-Z2-9]{6})$/i)?.[1]
   .toUpperCase();
 function roomUrl(code) {
-  return location.origin + "/#room=" + code;
+  return shareOrigin() + "/#room=" + code;
 }
 const fmt = (n) => n.toLocaleString("en-US");
 const names = {

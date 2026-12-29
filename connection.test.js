@@ -2,6 +2,7 @@ import { test, after } from "node:test";
 import assert from "node:assert/strict";
 import { once } from "node:events";
 
+delete process.env.PUBLIC_ORIGIN;
 process.env.PORT = "0";
 process.env.ANALYTICS = "false";
 process.env.DB = ":memory:";
@@ -149,7 +150,11 @@ test("static metadata, links, revalidation, fallback pages and request validatio
     home.headers.get("content-security-policy"),
     /frame-ancestors 'none'/,
   );
-  assert.match(await home.text(), /og:image/);
+  const origin = "https://playrecallbuzzer.com";
+  const html = await home.text();
+  assert.ok(html.includes(`rel="canonical" href="${origin}/"`));
+  assert.ok(html.includes(`property="og:url" content="${origin}/"`));
+  assert.ok(html.includes(`property="og:image" content="${origin}/assets/preview.jpg"`));
   const cached = await fetch(base, {
     headers: { "If-None-Match": home.headers.get("etag") },
   });
@@ -169,6 +174,12 @@ test("static metadata, links, revalidation, fallback pages and request validatio
     const response = await fetch(base + path);
     assert.equal(response.status, 200, path);
     const body = await response.text();
+    if (path === "/robots.txt") assert.ok(body.includes(`Sitemap: ${origin}/sitemap.xml`));
+    if (path === "/sitemap.xml") {
+      const entries = [...body.matchAll(/<loc>(.*?)<\/loc>/g)];
+      assert.ok(entries.length > 1);
+      for (const [, url] of entries) assert.equal(new URL(url).origin, origin);
+    }
     for (const [, href] of body.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
       const resource = await fetch(base + href, { method: "HEAD" });
       assert.equal(resource.status, 200, href);

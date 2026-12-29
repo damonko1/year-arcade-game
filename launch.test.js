@@ -127,6 +127,26 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
   assert.equal((await api("status")).played, 0);
 });
 
+test("sharing from the original host uses the public domain and local games stay local", () => {
+  const location = new URL("https://recallbuzzer.onrender.com/");
+  const origin = runInNewContext(
+    readFileSync("public/results.js", "utf8") + "\nshareOrigin",
+    {
+      URL,
+      location,
+      document: {
+        querySelector(selector) {
+          assert.equal(selector, 'link[rel="canonical"]');
+          return { href: "https://playrecallbuzzer.com/" };
+        },
+      },
+    },
+  );
+  assert.equal(origin(), "https://playrecallbuzzer.com");
+  location.href = "http://localhost:3000/";
+  assert.equal(origin(), "http://localhost:3000");
+});
+
 test("Daily shares show the launch number, accuracy, exact count and streak without spoilers", () => {
   const share = runInNewContext(
     readFileSync("public/results.js", "utf8") + "\nshareScore",

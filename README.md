@@ -4,7 +4,7 @@ Guess the year shared by three events. Each game has five rounds. Clues arrive a
 
 ## Hosted guest game
 
-[Play RecallBuzzer](https://recallbuzzer.onrender.com) as a guest. The hosted configuration saves stats, streaks and the latest Daily in SQLite on a 1 GB persistent disk. Keep the guest cookie to return to the same profile. Practice and friend matches remain temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
+[Play RecallBuzzer](https://playrecallbuzzer.com) as a guest. The hosted configuration saves stats, streaks and the latest Daily in SQLite on a 1 GB persistent disk. Keep the guest cookie to return to the same profile. Practice and friend matches remain temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
 
 ## Play locally
 

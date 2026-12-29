@@ -1,6 +1,6 @@
 // Public information is available without JavaScript or a guest cookie.
 const origin = new URL(
-  process.env.PUBLIC_ORIGIN || "https://recallbuzzer.onrender.com",
+  process.env.PUBLIC_ORIGIN || "https://playrecallbuzzer.com",
 ).origin;
 const temporary = process.env.PLAYTEST === "true" || process.env.DB === ":memory:";
 const help = {

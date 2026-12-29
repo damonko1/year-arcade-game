@@ -1,10 +1,12 @@
 # RecallBuzzer release guide
 
-[Game](https://recallbuzzer.onrender.com) · [Progress and owner review](LAUNCH_PROGRESS.md) · [CI](https://github.com/damonko1/year-arcade-game/actions)
+[Game](https://playrecallbuzzer.com) · [Progress and owner review](LAUNCH_PROGRESS.md) · [CI](https://github.com/damonko1/year-arcade-game/actions)
 
 ## Hosted configuration
 
-The Render Blueprint keeps the existing URL, one 0.5 CPU / 512 MB Node 24 service and a 1 GB [persistent disk](https://render.com/docs/disks) mounted at /var/data. Only the deployed server can access the mounted file. DB is /var/data/recall.sqlite and PLAYTEST is false. Keep the disk attached during rollback. A deployment interrupts active rooms, Practice runs and friend matches. The guest cookie is required for access to saved stats. Google sign-in, analytics, browser diagnostics and the local backup timer start disabled.
+Cloudflare publishes DNS-only CNAMEs for `@` and `www` to `recallbuzzer.onrender.com`. Render terminates HTTPS and redirects `www` to the root domain. Keep [the original service URL](https://recallbuzzer.onrender.com) available for returning guests. Each hostname has its own guest cookie. New invitations and score shares use the public domain.
+
+The Render Blueprint keeps one 0.5 CPU / 512 MB Node 24 service and a 1 GB [persistent disk](https://render.com/docs/disks) mounted at /var/data. Only the deployed server can access the mounted file. DB is /var/data/recall.sqlite and PLAYTEST is false. Keep the disk attached during rollback. A deployment interrupts active rooms, Practice runs and friend matches. The guest cookie is required for access to saved stats. Google sign-in, analytics, browser diagnostics and the local backup timer start disabled.
 
 After a change check the disk mount and live commit, /healthz, /data and the lobby. Use an isolated guest to finish the Daily, leave to the lobby and record the score. Restart during a quiet window. Check the same guest's Daily history, stats and streak. Keep that guest separate from real player profiles. Verify off-site backup transfer and restoration separately.
 
@@ -20,7 +22,7 @@ Use `node --env-file=.env server.js` locally with a private copy of [example.env
 2. Run `npm ci`, `npm test`, `npm run bank`, `npm run benchmark`, then `npx playwright install chromium firefox webkit` and `npm run test:browser`. CI runs functional, content and browser tests on main and pull requests. Benchmark traffic is loopback only.
 3. For durable storage, make and verify a private backup before any schema update. Check a restored copy on the target release. Record the old commit and configuration. Avoid deployments during play. Use a UTC day boundary for schedule changes.
 4. Check that the GitHub run passed. Use Manual Deploy for the selected release on the existing service. Confirm Render reports Live, the expected source and no failed tests. Check /healthz and X-Recall-Release. The release header is the first 12 characters of RENDER_GIT_COMMIT when available.
-5. For the temporary guest service only, run `npm run verify -- https://recallbuzzer.onrender.com FULL_COMMIT_SHA`. This creates test guest profiles, compares two Dailies with the calendar, checks Practice and plays a full duel. It stops before playing if saved mode or tracking is enabled. For a durable release, use a designated test environment and check live static resources without generating player activity.
+5. For the temporary guest service only, run `npm run verify -- https://temporary-host.example FULL_COMMIT_SHA`. This creates test guest profiles, compares two Dailies with the calendar, checks Practice and plays a full duel. It stops before playing if saved mode or tracking is enabled. For a durable release, use a designated test environment and check live static resources without generating player activity.
 6. From a real phone, open an invitation, type a year, test an interruption and send a scorecard with the native share sheet. Check the preview in messaging apps. Record results and regressions.
 
 ## Incident response and rollback
@@ -49,7 +51,7 @@ CLIENT_ERRORS=true enables minimal browser error categories after initial API co
 
 ## Launch configuration
 
-- PUBLIC_ORIGIN controls canonical, social and sitemap links. Default is https://recallbuzzer.onrender.com. Moving domains changes cookie and local storage access.
+- PUBLIC_ORIGIN controls canonical, social and sitemap links. Default is https://playrecallbuzzer.com. Moving domains changes cookie and local storage access.
 - DAILY_LAUNCH_DATE is optional. Use the intended YYYY-MM-DD in UTC for Daily #001. It only sets numbering. Keep it stable.
 - Keep the published calendar pinned. See [bank progress](QUESTION_BANK_PROGRESS.md) for corrections and preparing the next cycle.
 - Replace the playtest feedback handoff with a monitored contact once chosen. Review private policy drafts and disclosures before publishing or enabling new data collection.

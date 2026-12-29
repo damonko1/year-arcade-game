@@ -26,6 +26,12 @@ function resultTile({ guess, year }) {
   if (Math.abs(year - guess) <= 3) return { emoji: "🟨", color: "#ffce67" };
   return { emoji: "🟦", color: "#539aff" };
 }
+// Guests can still play on the original Render host. Keep test rooms local.
+function shareOrigin() {
+  return location.hostname === "recallbuzzer.onrender.com"
+    ? new URL(document.querySelector('link[rel="canonical"]').href).origin
+    : location.origin;
+}
 function shareScore(s) {
   const daily = s.mode === "daily";
   const { exact } = stats(s.history);
@@ -38,7 +44,7 @@ function shareScore(s) {
     ...(daily ? ["🔥 " + s.streak + "-day streak"] : []),
     "",
     "Can you beat me?",
-    location.origin,
+    shareOrigin(),
   ].join("\n");
 }
 function review(row, highlight = null) {
