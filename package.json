@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "description": "A five-round year guessing trivia game with timed clues and live duels",
   "scripts": {
-    "test": "node --test test.js launch.test.js connection.test.js metrics.test.js",
-    "start": "node server.js",
+    "test": "node --test test.js launch.test.js connection.test.js metrics.test.js r2.test.js",
+    "start": "node start.js",
     "backup": "node backup.js",
     "dashboard": "node scripts/dashboard.js",
     "test:browser": "node scripts/browser.js",
     "artwork": "node scripts/artwork.js",
     "bank": "node check-bank.js && node scripts/content-report.js",
     "benchmark": "node scripts/benchmark.js",
-    "verify": "node scripts/verify.js"
+    "verify": "node scripts/verify.js",
+    "restore": "node scripts/r2-backup.js restore"
   },
   "repository": {
     "type": "git",
@@ -26,6 +27,7 @@
     "node": ">=24"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.1198.0",
     "@fontsource/jersey-15": "^5.3.1",
     "google-auth-library": "^11.4.1"
   },

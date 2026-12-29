@@ -38,10 +38,18 @@ Use `node --env-file=.env server.js` locally with a private copy of [example.env
 Use one paid instance with a [persistent disk](https://render.com/docs/disks) mounted outside the source tree. Set DB to an absolute file path on the mount, NODE_ENV=production and PLAYTEST=false. Startup rejects a relative or memory-only production DB. This guard cannot verify the mount is durable. Verify writes across restart and redeploy. Private rooms, duels and Practice remain in memory.
 
 - Set BACKUP_DIR to a private absolute directory outside public/. Run `DB=/path/to/recall.sqlite BACKUP_DIR=/path/to/copies npm run backup`. The script uses the SQLite backup API and verifies the copy with an integrity check.
-- BACKUP_INTERVAL_HOURS accepts 1–168. The timer runs on startup and during process uptime. Leave at 0 until a destination, storage limit, off-host transfer, encryption, expiry and alerts are configured. Files accumulate. No remote provider or automatic deletion is configured.
+- BACKUP_INTERVAL_HOURS accepts 1–168. The timer runs on startup and during process uptime. Leave at 0 until a destination, storage limit, off-host transfer, encryption, expiry and alerts are configured. Local copies accumulate. This timer is independent of the R2 job and should stay disabled in production.
 - Test recovery with a copy of the snapshot in a separate directory. Use the matching commit and profile settings. Check /healthz, a test guest, Daily results and streak after restarting. Never publish backups or reuse live session tokens for QA. Set recovery time and maximum data loss targets before launch.
 - Sessions expire after 30 days. Hourly cleanup removes expired sessions. GUEST_RETENTION_DAYS=0 leaves guest expiry disabled. A positive value enables irreversible removal of inactive unlinked profiles. Review and back up before changing this setting. Older rows get an activity timestamp at migration.
 - Keep GOOGLE_CLIENT_ID unset until the owner registers the [Google web origin](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) and tests real imports, returning logins, sign-out and account deletion on two devices. No Google client secret belongs here.
+
+### Remote recovery
+
+Run the production service with `npm start`. Set R2_BUCKET, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and a separate high-entropy BACKUP_ENCRYPTION_KEY in the hosting environment. Keep a copy of the encryption key in a private password manager separate from Render. Losing that key makes existing backups unreadable. The R2 credential should only access this private bucket. Configure Cloudflare to expire objects under `daily/` after seven days.
+
+On startup and at 00:05 UTC the job makes one verified SQLite snapshot per UTC date, compresses and encrypts it, then downloads, decrypts and checks it in a temporary directory. The previous object wins if the service restarts. Failures retry hourly. Watch for `r2_restore_verified` and `r2_backup_failed`. The job refuses new writes above 8 GB total in this bucket. Other account usage, operations and Render transfer charges are separate. Monitor aggregate usage and lifecycle expiration.
+
+For a recovery rehearsal run `npm run restore -- YYYY-MM-DD /path/to/new-private-directory` on a trusted recovery host with those settings. The destination must not exist. Inspect the verified recall.sqlite separately with the matching release. Never restore over a running database. Before a real cutover, stop writes, preserve the current disk, invalidate restored sessions and reconcile player deletions and changes since the snapshot. Test in isolation before reopening.
 
 ## Diagnostics and audience measurement
 
