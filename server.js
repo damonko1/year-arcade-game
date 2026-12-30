@@ -1,4 +1,5 @@
 import * as metrics from "./metrics.js";
+import { monitor } from "./monitor.js";
 import { transaction } from "./storage.js";
 import { createServer } from "node:http";
 import { protect, serve, release } from "./http.js";
@@ -387,6 +388,14 @@ export const server = createServer(async (req, res) => {
           }),
         );
     });
+    if (path === "/monitorz") {
+      res.setHeader("X-Robots-Tag", "noindex");
+      if (!monitor.healthy()) {
+        res.writeHead(503);
+        return res.end("unavailable");
+      }
+      return res.end("ok");
+    }
     if (path === "/healthz") {
       try {
         ready();
