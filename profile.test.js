@@ -11,7 +11,9 @@ process.env.DB = ":memory:";
 process.env.PORT = "0";
 process.env.NODE_ENV = "test";
 process.env.PLAYTEST = "false";
-process.env.GOOGLE_CLIENT_ID = "test.apps.googleusercontent.com";
+process.env.GOOGLE_CLIENT_ID = "";
+process.env.GOOGLE_TEST_CLIENT_ID = "test.apps.googleusercontent.com";
+process.env.GOOGLE_TEST_EMAILS = "Unused@example.org";
 const { server } = await import("./server.js");
 if (!server.listening) await once(server, "listening");
 after(() => server.close());
@@ -131,12 +133,15 @@ test("guest Daily, login, private name, returning login on another browser, dele
     OAuth2Client.prototype,
     "verifyIdToken",
     async ({ idToken, audience }) => {
-      assert.equal(audience, process.env.GOOGLE_CLIENT_ID);
-      if (idToken !== "valid") throw Error("rejected");
+      assert.equal(audience, process.env.GOOGLE_TEST_CLIENT_ID);
+      if (!["valid", "unverified", "outsider"].includes(idToken))
+        throw Error("rejected");
       return {
         getPayload: () => ({
           sub: "private-identity",
-          email: "unused@example.org",
+          email:
+            idToken === "outsider" ? "other@example.org" : "unused@example.org",
+          email_verified: idToken !== "unverified",
           name: "Private Name",
         }),
       };
@@ -145,6 +150,23 @@ test("guest Daily, login, private name, returning login on another browser, dele
   const first = client(),
     second = client();
   const guest = await first();
+  assert.equal(guest.clientId, undefined);
+  assert.equal(
+    (await first("status", { testLogin: true })).clientId,
+    process.env.GOOGLE_TEST_CLIENT_ID,
+  );
+  for (const credential of ["unverified", "outsider"]) {
+    assert.ok(
+      (
+        await first("login", {
+          credential,
+          profileRef: guest.profileRef,
+          testLogin: true,
+        })
+      ).error,
+    );
+    assert.equal((await first()).signedIn, false);
+  }
   const stale = await first("login", {
     credential: "valid",
     profileRef: "wrong",
@@ -161,6 +183,8 @@ test("guest Daily, login, private name, returning login on another browser, dele
     s = await first("guess", { guess: daily[round].year, round });
     if (round !== 4) await first("next", { round });
   }
+  assert.equal(s.offerSave, undefined);
+  s = await first("status", { testLogin: true });
   assert.equal(s.offerSave, true);
   assert.equal(s.profileRef, guest.profileRef);
   const sign = async (api, profileRef, credential = "valid") =>

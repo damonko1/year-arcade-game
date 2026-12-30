@@ -17,7 +17,20 @@ export const get = (id) =>
     ),
   );
 
-export const clientId = playtest ? undefined : process.env.GOOGLE_CLIENT_ID;
+// Basic Google sign-in is exempt from the OAuth console's tester list.
+// Use a separate ID setting so older releases also keep private tests hidden.
+export const testingLogin =
+  !process.env.GOOGLE_CLIENT_ID && !!process.env.GOOGLE_TEST_CLIENT_ID;
+const testers = new Set(
+  (process.env.GOOGLE_TEST_EMAILS || "")
+    .split(",")
+    .map((email) => email.trim().toLowerCase())
+    .filter(Boolean),
+);
+export const clientId = playtest
+  ? undefined
+  : process.env.GOOGLE_CLIENT_ID ||
+    (testers.size ? process.env.GOOGLE_TEST_CLIENT_ID : undefined);
 const google = new OAuth2Client(clientId);
 const makeGuest = () => ({
   id: randomUUID(),
@@ -77,7 +90,12 @@ export async function signIn(res, credential, guest) {
     idToken: credential,
     audience: clientId,
   });
-  const { sub } = ticket.getPayload();
+  const { sub, email, email_verified } = ticket.getPayload();
+  if (
+    testingLogin &&
+    (email_verified !== true || !testers.has(email?.toLowerCase()))
+  )
+    throw Error("Private test");
   if (!sub) throw Error("Missing account");
   const token = randomUUID();
   transaction(() => {

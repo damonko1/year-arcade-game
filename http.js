@@ -6,7 +6,8 @@ export const release = /^[\da-f]{7,64}$/.test(process.env.RENDER_GIT_COMMIT)
   ? process.env.RENDER_GIT_COMMIT.slice(0, 12)
   : "local";
 const google =
-  !process.env.GOOGLE_CLIENT_ID || process.env.PLAYTEST === "true"
+  !(process.env.GOOGLE_CLIENT_ID || process.env.GOOGLE_TEST_CLIENT_ID) ||
+  process.env.PLAYTEST === "true"
     ? ""
     : " https://accounts.google.com";
 export function protect(res) {

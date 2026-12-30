@@ -9,6 +9,7 @@ import {
   get,
   identify,
   clientId,
+  testingLogin,
   signIn,
   signOut,
   ready,
@@ -564,14 +565,20 @@ export const server = createServer(async (req, res) => {
             await signIn(res, data.credential, player);
           } catch {
             return res.end(
-              JSON.stringify({ error: "Sign-in failed. Please try again." }),
+              JSON.stringify({
+                error: testingLogin
+                  ? "Sign-in failed. Use an invited Google account for this private test."
+                  : "Sign-in failed. Please try again.",
+              }),
             );
           }
         }
         return res.end(JSON.stringify({ reload: true }));
       }
       const result = api(player, data);
-      if (result.mode === "daily" && result.done && !token && clientId) {
+      const offerLogin =
+        !token && clientId && (!testingLogin || data.testLogin === true);
+      if (result.mode === "daily" && result.done && offerLogin) {
         const guest = get(player.id);
         result.clientId = clientId;
         result.profileRef = guest.profileRef;
@@ -594,7 +601,7 @@ export const server = createServer(async (req, res) => {
         result.nextDaily = (Math.floor(Date.now() / 86400000) + 1) * 86400000;
         result.playtest = playtest;
         result.signedIn = !!token;
-        if (!token) result.clientId = clientId;
+        if (offerLogin) result.clientId = clientId;
       }
       return res.end(JSON.stringify(result));
     }

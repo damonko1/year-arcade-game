@@ -23,6 +23,7 @@ const modeButton = ([id, icon, name, caption]) =>
 const main = $("main"),
   modal = $("dialog"),
   year = new Date().getUTCFullYear();
+const testLogin = new URLSearchParams(location.search).get("signin") === "test";
 let invitation = location.hash
   .match(/^#room=([A-HJ-NP-Z2-9]{6})$/i)?.[1]
   .toUpperCase();
@@ -146,6 +147,7 @@ async function request(action = "status", data = {}) {
         gameId: state.gameId ?? null,
         roomCode: state.code ?? null,
         requireSession: !!screen,
+        testLogin: testLogin || undefined,
         ...data,
       }),
     });
