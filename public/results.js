@@ -126,6 +126,7 @@ function results(s) {
     `<section class="final">
     <span class="kicker">${resultTitle(s)}</span>
     <div class="big">${fmt(s.points)}<small>${duel ? " vs " + fmt(s.rival) : " / 5,000"}</small></div>
+    ${duel && s.pair ? `<small class="pair-id">Pair ${escapeText(s.pair)}</small>` : ""}
     ${rows.length ? breakdown(rows) : ""}
     ${button(duel ? "friend" : "practice", ico("rotate-ccw") + primary, "gold")}
     <div class="actions">
@@ -134,6 +135,7 @@ function results(s) {
     </div>
   </section>`,
   );
+  if (s.mode === "daily") offerProgress(s);
   for (const tab of main.querySelectorAll(".switch button")) {
     tab.onclick = () => {
       for (const b of tab.parentNode.children)

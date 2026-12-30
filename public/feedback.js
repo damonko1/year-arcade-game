@@ -16,10 +16,10 @@ document.querySelector("#feedback").onsubmit = async (event) => {
   const status = document.querySelector('[role="status"]');
   try {
     await navigator.clipboard.writeText(note.value);
-    status.textContent = "Copied. Send this to your playtest host.";
+    status.textContent = "Copied. Paste your note into an email to support.";
   } catch {
     note.focus();
     note.select();
-    status.textContent = "Select Copy, then send this to your playtest host.";
+    status.textContent = "Select Copy, then paste your note into an email to support.";
   }
 };

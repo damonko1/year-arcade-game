@@ -192,7 +192,18 @@ async function request(action = "status", data = {}) {
   errorBar.replaceChildren();
   const submitted = unconfirmed;
   unconfirmed = null;
-  if (s.reload) return location.reload();
+  if (s.reload) {
+    if (action === "login") {
+      afterLogin = true;
+      modal.close();
+      state = {};
+      screen = "";
+      return request("status");
+    }
+    return location.reload();
+  }
+  if (s.error && action === "rename")
+    return message("Username unchanged", escapeText(s.error));
   if (s.sessionLost) {
     state = {};
     screen = "";
@@ -204,7 +215,8 @@ async function request(action = "status", data = {}) {
   }
   if (s.error && action === "deleteProfile")
     return message("Profile unchanged", s.error);
-  if (s.error && action === "login") return message("Google sign-in", s.error);
+  if (s.error && action === "login")
+    return message("Google sign-in", escapeText(s.error));
   stamp = (performance.now() + start) / 2;
   const previous = state;
   state = s;
@@ -294,45 +306,6 @@ function lobby() {
  ${button("help", ico("circle-question-mark") + "How to play", "help")}</section>`,
   );
 }
-function profile() {
-  const { played, best, streak, exact, clientId, signedIn } = state;
-  const fields = [
-    ["Daily streak", streak + (streak === 1 ? " day" : " days")],
-    ["Games played", played],
-    ["Best score", fmt(best)],
-    ["Exact years", exact],
-  ];
-  screen = "profile";
-  show(
-    "profile",
-    `<section class="panel"><span class="kicker">${signedIn ? "Synced" : "Guest"} profile</span><h2>Your stats</h2>
- <div class="metrics">${fields.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
- <p>${signedIn ? "Your progress is synced to your account." : state.playtest ? "Playtest stats are temporary. They reset when the server sleeps or restarts." : "This browser remembers your guest profile."}</p>
- ${signedIn ? button("logout", "Sign out", "blue") : clientId ? '<p>First sign-in copies your stats. Returning players load their existing profile.</p><div id="google"></div>' : ""}
- ${button("home", "Back to lobby", "purple")}
- ${button("privacy", "Privacy & saved data", "help")}</section>`,
-  );
-  if (!clientId || signedIn) return;
-  function init() {
-    if (!$("#google")) return;
-    window.google.accounts.id.initialize({
-      client_id: clientId,
-      callback: ({ credential }) => request("login", { credential }),
-    });
-    window.google.accounts.id.renderButton($("#google"), {
-      theme: "outline",
-      size: "large",
-    });
-  }
-  if (window.google?.accounts) return init();
-  const script = document.createElement("script");
-  script.src = "https://accounts.google.com/gsi/client";
-  script.onload = init;
-  script.onerror = () => {
-    if ($("#google")) $("#google").textContent = "Google sign-in unavailable.";
-  };
-  document.head.append(script);
-}
 function friend(error = "") {
   screen = "friend";
   show(
@@ -399,6 +372,7 @@ document.addEventListener("click", async (e) => {
   }
   if (a === "friend") friend();
   if (a === "profile") profile();
+  if (a === "connect") connectGoogle();
   if (a === "privacy") {
     const account = state.playtest
       ? "This browser uses a guest cookie. All playtest profiles reset when the server sleeps or restarts."
@@ -408,7 +382,7 @@ document.addEventListener("click", async (e) => {
     message(
       "Your saved data",
       account +
-        "<br><br>We save stats, streaks and Daily progress on the server. Private games are temporary. Your sound preference stays on this device.<br><br>Deleting this profile removes it from the game." +
+        "<br><br>We save stats, streaks and Daily progress on the server. <a href='/data' target='_blank' rel='noopener'>Privacy policy</a>. Private games are temporary. Your sound preference stays on this device.<br><br>Deleting this profile removes it from the game." +
         (state.playtest ? "" : " Older backups may retain a copy."),
       button("close", "Done", "gold") +
         button("confirmDelete", "Delete profile", "purple"),
@@ -447,8 +421,8 @@ document.addEventListener("click", async (e) => {
   if (a === "help")
     message(
       "How to play",
-      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC. ${state.playtest ? "Playtest progress is temporary." : "Complete a Daily every day on the same profile to build your streak."}`,
-      '<nav aria-label="Information" class="help-links"><a href="/about">About</a><a href="/faq">FAQ</a><a href="/scoring">Scoring</a><a href="/feedback">Feedback</a><a href="/data">Saved data</a><a href="/credits">Credits</a></nav>' +
+      `Guess the year shared by three events, from 1800 to ${year}. You have one guess and 30 seconds per round.<br><br>Each round starts at 1,000 points. Time costs 5 points per second. Clues two and three each cost 100 more points.<br><br>Next clue advances your timer to 20 or 10 seconds left. The cost is the same as waiting. Your friend’s clock stays unchanged.<br><br>Only an exact guess earns all remaining points. Older dates allow more room for error. Every valid guess earns at least 10 points. A timeout earns zero.<br><br>Daily resets at midnight UTC (${escapeText(localReset())} your time). ${state.playtest ? "Playtest progress is temporary." : "Complete a Daily every day on the same profile to build your streak."}`,
+      '<nav aria-label="Information" class="help-links"><a href="/about">About</a><a href="/faq">FAQ</a><a href="/scoring">Scoring</a><a href="/feedback">Feedback</a><a href="/data">Privacy &amp; saved data</a><a href="/credits">Credits</a></nav>' +
         button("close", "Got it", "gold"),
     );
   if (a === "inviteLink" || a === "invite" || a === "copy") {
@@ -549,6 +523,10 @@ function render(s, action) {
     if (s.error) return friend(s.error);
     if (action === "status" && screen.startsWith("waiting-"))
       return friend("Room expired. Create a new one.");
+    if (action === "rename" || (s.signedIn && afterLogin)) {
+      afterLogin = false;
+      return profile();
+    }
     return lobby();
   }
   if (
@@ -578,10 +556,11 @@ function render(s, action) {
   if ($("#count")) $("#count").textContent = Math.ceil(-s.elapsed / 1000);
   const clues = $("#clues");
   if (clues && clues.dataset.num != s.clues.length) {
+    const label = "Clue 0" + s.clues.length + " / 03";
     clues.innerHTML = s.clues
       .map(
         (c, i) =>
-          `<div class="${i === s.clues.length - 1 ? "current" : "past"}"><span>${i === s.clues.length - 1 ? "Clue 0" + (i + 1) + " / 03" : "0" + (i + 1)}</span><p>${escapeText(c)}</p></div>`,
+          `<div class="${i === s.clues.length - 1 ? "current" : "past"}"><span>${i === s.clues.length - 1 ? label : "0" + (i + 1)}</span><p>${escapeText(c)}</p></div>`,
       )
       .join("");
     const skip = $(".skip");

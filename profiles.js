@@ -1,6 +1,7 @@
 import { db, transaction, playtest } from "./storage.js";
 export { playtest, ready } from "./storage.js";
 import { randomUUID } from "node:crypto";
+import { withStats } from "./player-stats.js";
 import { OAuth2Client } from "google-auth-library";
 
 export const save = (p) =>
@@ -10,8 +11,10 @@ export const save = (p) =>
     )
     .run(p.id, JSON.stringify(p), Date.now());
 export const get = (id) =>
-  JSON.parse(
-    db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
+  withStats(
+    JSON.parse(
+      db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
+    ),
   );
 
 export const clientId = playtest ? undefined : process.env.GOOGLE_CLIENT_ID;

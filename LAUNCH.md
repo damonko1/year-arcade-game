@@ -6,7 +6,7 @@
 
 Cloudflare publishes DNS-only CNAMEs for `@` and `www` to `recallbuzzer.onrender.com`. Render terminates HTTPS and redirects `www` to the root domain. Keep [the original service URL](https://recallbuzzer.onrender.com) available for returning guests. Each hostname has its own guest cookie. New invitations and score shares use the public domain.
 
-The Render Blueprint keeps one 0.5 CPU / 512 MB Node 24 service and a 1 GB [persistent disk](https://render.com/docs/disks) mounted at /var/data. Only the deployed server can access the mounted file. DB is /var/data/recall.sqlite and PLAYTEST is false. Keep the disk attached during rollback. A deployment interrupts active rooms, Practice runs and friend matches. The guest cookie is required for access to saved stats. Google sign-in, analytics, browser diagnostics and the local backup timer start disabled.
+The Render Blueprint keeps one 0.5 CPU / 512 MB Node 24 service and a 1 GB [persistent disk](https://render.com/docs/disks) mounted at /var/data. Only the deployed server can access the mounted file. DB is /var/data/recall.sqlite and PLAYTEST is false. Keep the disk attached during rollback. A deployment interrupts active rooms, Practice runs and friend matches. The guest cookie is required for access to saved stats. Google sign-in requires a configured web client. Analytics, browser diagnostics and the local backup timer are disabled by default. The private R2 backup schedule is separate.
 
 After a change check the disk mount and live commit, /healthz, /data and the lobby. Use an isolated guest to finish the Daily, leave to the lobby and record the score. Restart during a quiet window. Check the same guest's Daily history, stats and streak. Keep that guest separate from real player profiles. Verify off-site backup transfer and restoration separately.
 
@@ -41,7 +41,7 @@ Use one paid instance with a [persistent disk](https://render.com/docs/disks) mo
 - BACKUP_INTERVAL_HOURS accepts 1–168. The timer runs on startup and during process uptime. Leave at 0 until a destination, storage limit, off-host transfer, encryption, expiry and alerts are configured. Local copies accumulate. This timer is independent of the R2 job and should stay disabled in production.
 - Test recovery with a copy of the snapshot in a separate directory. Use the matching commit and profile settings. Check /healthz, a test guest, Daily results and streak after restarting. Never publish backups or reuse live session tokens for QA. Set recovery time and maximum data loss targets before launch.
 - Sessions expire after 30 days. Hourly cleanup removes expired sessions. GUEST_RETENTION_DAYS=0 leaves guest expiry disabled. A positive value enables irreversible removal of inactive unlinked profiles. Review and back up before changing this setting. Older rows get an activity timestamp at migration.
-- Keep GOOGLE_CLIENT_ID unset until the owner registers the [Google web origin](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) and tests real imports, returning logins, sign-out and account deletion on two devices. No Google client secret belongs here.
+- Set GOOGLE_CLIENT_ID only after registering both the public and original Render [Google web origins](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid). Test real imports, returning logins and sign-out on two devices with a disposable profile. No Google client secret belongs here.
 
 ### Remote recovery
 
@@ -62,4 +62,4 @@ CLIENT_ERRORS=true enables minimal browser error categories after initial API co
 - PUBLIC_ORIGIN controls canonical, social and sitemap links. Default is https://playrecallbuzzer.com. Moving domains changes cookie and local storage access.
 - DAILY_LAUNCH_DATE is optional. Use the intended YYYY-MM-DD in UTC for Daily #001. It only sets numbering. Keep it stable.
 - Keep the published calendar pinned. See [bank progress](QUESTION_BANK_PROGRESS.md) for corrections and preparing the next cycle.
-- Replace the playtest feedback handoff with a monitored contact once chosen. Review private policy drafts and disclosures before publishing or enabling new data collection.
+- Use the support group as the reply identity. Review privacy disclosures before enabling new data collection.

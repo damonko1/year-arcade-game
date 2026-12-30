@@ -16,6 +16,7 @@ import {
   playtest,
 } from "./profiles.js";
 import { deck } from "./deck.js";
+import { recordGame, pairCode } from "./player-stats.js";
 import { score } from "./public/rules.js";
 
 const day = () => new Date().toISOString().slice(0, 10);
@@ -76,6 +77,10 @@ function create(mode, ...ids) {
   };
   transaction(() => {
     metrics.started(game, players);
+    if (mode === "friend") {
+      for (const p of players) p.duelRef ??= randomUUID();
+      game.pair = pairCode(players);
+    }
     if (mode !== "daily") {
       for (const p of players) {
         p.recent ??= {};
@@ -128,6 +133,7 @@ function end(g, forfeit) {
           p.last = p.daily.date;
           p.daily.game = g;
         }
+        recordGame(p, g, g.mode === "daily" ? p.daily.date : day());
         save(p);
       }
     });
@@ -314,6 +320,7 @@ function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
     round: g.round,
     elapsed,
     done: Boolean(g.done),
+    ...(g.done && g.pair ? { pair: g.pair } : {}),
     ...(g.done && g.mode === "daily" ? dailyResult(id) : {}),
 
     forfeit: g.forfeit
@@ -436,6 +443,7 @@ export const server = createServer(async (req, res) => {
           "skip",
           "next",
           "leave",
+          "rename",
           "login",
           "logout",
           "deleteProfile",
@@ -515,11 +523,37 @@ export const server = createServer(async (req, res) => {
         deleteProfile(res, player, token);
         return res.end(JSON.stringify({ reload: true }));
       }
+      if (data.action === "rename") {
+        const name =
+          typeof data.name === "string"
+            ? data.name.trim().normalize("NFC")
+            : "";
+        if (
+          !token ||
+          !req.headers.origin ||
+          !player.profileRef ||
+          data.profileRef !== player.profileRef
+        )
+          return res.end(
+            JSON.stringify({ error: "Sign in again to edit this name." }),
+          );
+        if (!/^[\p{L}\p{N}][\p{L}\p{M}\p{N}_ .-]{1,19}$/u.test(name))
+          return res.end(
+            JSON.stringify({
+              error:
+                "Use 2–20 letters, numbers, spaces, dots, dashes or underscores. Start with a letter or number.",
+            }),
+          );
+        player.displayName = name;
+        save(player);
+      }
       if (data.action === "login" || data.action === "logout") {
         if (data.action === "logout") signOut(res, token);
         else {
           if (
             token ||
+            !player.profileRef ||
+            data.profileRef !== player.profileRef ||
             !req.headers.origin ||
             new URL(req.headers.origin).host !== req.headers.host
           )
@@ -537,6 +571,12 @@ export const server = createServer(async (req, res) => {
         return res.end(JSON.stringify({ reload: true }));
       }
       const result = api(player, data);
+      if (result.mode === "daily" && result.done && !token && clientId) {
+        const guest = get(player.id);
+        result.clientId = clientId;
+        result.profileRef = guest.profileRef;
+        result.offerSave = guest.stats.daily?.played === 1;
+      }
       if (metrics.enabled) result.analytics = true;
       if (process.env.CLIENT_ERRORS === "true") result.clientErrors = true;
       if (!result.mode && !result.waiting) {
@@ -547,7 +587,11 @@ export const server = createServer(async (req, res) => {
           save(current);
           player.profileRef = current.profileRef;
         }
+        const current = get(player.id);
         result.profileRef = player.profileRef;
+        result.stats = current.stats;
+        if (token) result.displayName = current.displayName || "";
+        result.nextDaily = (Math.floor(Date.now() / 86400000) + 1) * 86400000;
         result.playtest = playtest;
         result.signedIn = !!token;
         if (!token) result.clientId = clientId;

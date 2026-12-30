@@ -4,7 +4,7 @@ Guess the year shared by three events. Each game has five rounds. Clues arrive a
 
 ## Hosted guest game
 
-[Play RecallBuzzer](https://playrecallbuzzer.com) as a guest. The hosted configuration saves stats, streaks and the latest Daily in SQLite on a 1 GB persistent disk. Keep the guest cookie to return to the same profile. Practice and friend matches remain temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
+[Play RecallBuzzer](https://playrecallbuzzer.com) as a guest. The hosted configuration saves private mode stats, streaks, Daily score history and the latest Daily in SQLite on a 1 GB persistent disk. Keep the guest cookie to return to the same profile. Practice and friend matches remain temporary. See [launch progress](LAUNCH_PROGRESS.md), [release notes](CHANGELOG.md) and [the release guide](LAUNCH.md).
 
 ## Play locally
 
@@ -34,7 +34,7 @@ Start at 1,000 points. Each second costs 5 points and each new clue costs 100. A
 
 ## Profiles
 
-Guests use a browser cookie. With no client ID set, Google sign-in stays hidden. To enable it, create a Google web client, register the site's JavaScript origin including the port for development, then set `GOOGLE_CLIENT_ID` on the server. Preserve the original Host header behind a proxy. First sign-in copies guest progress into the account. Returning players load their existing account, and signing out restores their separate guest profile. Account sessions last 30 days.
+Guests use a browser cookie. The profile shows Daily, Practice and Friend records separately. The most recent completed Daily can populate a pre-upgrade profile. Earlier unclassified scores stay in all-time totals. Private pair codes identify rematches without sharing player names. With no client ID set, Google sign-in stays hidden. To enable it, create a Google web client, register the site's JavaScript origin including the port for development, then set `GOOGLE_CLIENT_ID` on the server. Preserve the original Host header behind a proxy. First sign-in copies guest progress into the account. Returning players load their existing account, and signing out restores their separate guest profile. Account sessions last 30 days.
 
 ## Development
 

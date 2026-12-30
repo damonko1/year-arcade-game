@@ -1899,3 +1899,62 @@ dialog textarea {
   margin-top: 12px;
   font: 16px Inter;
 }
+
+/* Private player record */
+.profile .player {
+  width: min(535px, 100%);
+  padding: clamp(16px,4vw,30px);
+  overflow-wrap: anywhere;
+}
+.player h2 {margin: 4px 0 0; line-height:1.08}
+.player .modeswitch {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin:18px 0 0;
+}
+.panel.player .modeswitch button {
+  font: 600 14px Inter,sans-serif;
+  padding:8px 1px;
+  min-width:0;
+  border:0;
+  min-height:40px;
+  box-shadow:none;
+  background:none;
+  color:var(--muted);
+}
+.panel.player .modeswitch [aria-pressed=true] {background:#473978;color:white}
+.player .metrics { gap:8px; margin:14px 0 8px }
+.player .metrics div {padding:10px 3px;gap:3px}
+.player .metrics b {font: 30px/1 Pixel}
+.player small,.player .account-note,.player details p,.pair-id {color:#c8bfec;font-size:13px;line-height:1.5}
+.player .account-note {margin:16px 0 8px}
+.record-line {display:flex;justify-content:space-between;gap:6px;align-items:center;font-size:14px;padding:10px 0}
+.record-line + .record-line {border-top:1px solid var(--line)}
+.record-line b,.player td:last-child {color:var(--aqua)}
+.player details {border-top:1px solid var(--line);text-align:left;margin-top:9px}
+.player summary {color:#e4dfff;cursor:pointer;font:600 14px Inter,sans-serif;padding:14px 0}
+.player details:not([open])+details {margin-top:0}
+.player details p {text-align:left;margin:8px 0}
+.player .help {margin-top:20px}
+.days {display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:0 0 10px}
+.days span {background:#2b2350;text-align:center;font:13px/2 Mono;border-radius:4px;color:#cabfe9}
+.days .played {background:var(--aqua);color:#0e0a28;text-decoration:underline;font-weight:bold}
+.bands {margin:16px 0}
+.bands div {display:grid;grid-template-columns:95px 1fr 32px;align-items:center;gap:6px;font:12px/2 Mono}
+.bands b {text-align:right}
+.bands progress {accent-color:#75efde;width:100%;height:10px}
+.past-games {max-height:220px;overflow:auto}
+.player table {width:100%;border-collapse:collapse;font:13px/2.4 Mono}
+.player th {color:var(--muted);position:sticky;top:0;background:#19153c}
+.player td,.player th {text-align:right;border-bottom:1px solid var(--line)}
+.player td:first-child,.player th:first-child {text-align:left}
+#nameForm {display:flex;gap:10px;align-items:center;margin-bottom:10px}
+#nameForm input {font:16px Inter;min-width:0;flex:1;padding:8px;height:42px;letter-spacing:normal}
+#nameForm .blue {width:auto;padding:0 16px;margin:0;height:42px}
+dialog a,.info article p a {color:var(--aqua)}
+#google {min-height:44px}
+@media(max-width:390px) {
+  .panel.player .modeswitch button,.record-line {font-size:12px}
+  .player small,.player .account-note {font-size:12px}
+  .player .metrics b {font-size:26px}
+}

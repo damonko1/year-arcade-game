@@ -32,7 +32,7 @@ async function check(page, stage, engine) {
     const width = document.documentElement.clientWidth;
     return Array.from(
       document.querySelectorAll(
-        "body,main,button,input,summary,section,header,.current p,.timing,.actions,.result-row,.big,.review",
+        "body,main,button,input,summary,section,header,.current span,.current p,.timing,.actions,.result-row,.big,.review",
       ),
     )
       .filter((el) => {
@@ -141,13 +141,16 @@ async function clickRevealEdge(page, target) {
   const x = Math.floor(box.x + box.width / 2);
   const y = Math.ceil(box.y + box.height) - 1;
   await page.mouse.move(x, y);
-  const stable = await target.evaluate(async (el, { x, y }) => {
-    for (let frame = 0; frame < 6; frame++) {
-      await new Promise(requestAnimationFrame);
-      if (!el.contains(document.elementFromPoint(x, y))) return false;
-    }
-    return true;
-  }, { x, y });
+  const stable = await target.evaluate(
+    async (el, { x, y }) => {
+      for (let frame = 0; frame < 6; frame++) {
+        await new Promise(requestAnimationFrame);
+        if (!el.contains(document.elementFromPoint(x, y))) return false;
+      }
+      return true;
+    },
+    { x, y },
+  );
   assert.ok(stable, "Reveal button moved away from its lower edge on hover");
   await page.mouse.click(x, y);
 }
@@ -176,6 +179,7 @@ async function run(name) {
     await button(page, /Next clue/).click();
     await button(page, /10s left/).click();
     await page.locator(".past").nth(1).waitFor();
+    assert.match(await page.locator(".current span").innerText(), /^Clue 03 \/ 03$/i);
     await check(page, "clues", name);
     for (let i = 0; i < 5; i++) {
       await page.locator("#year").fill("1995");
@@ -201,6 +205,18 @@ async function run(name) {
     await page.reload();
     await button(page, "Points").waitFor();
     await button(page, "Home").click();
+    await button(page, /View results/).waitFor();
+    await button(page, /Your stats/).click();
+    await page.getByText("Last 28 days & scores", { exact: true }).click();
+    assert.equal(await page.locator(".days .played").count(), 1);
+    assert.equal(await page.locator(".past-games tbody tr").count(), 1);
+    await check(page, "daily-record", name);
+    await button(page, /^Practice$/).click();
+    assert.equal(await page.locator(".metrics b").first().textContent(), "0");
+    await button(page, /^Friends$/).click();
+    await page.getByText("Head-to-head records").click();
+    await check(page, "friend-record", name);
+    await page.locator('main [data-act="home"]').click();
     await button(page, /View results/).waitFor();
     if (name === "chromium") {
       // Expected network errors are isolated from ordinary UI checks.

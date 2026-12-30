@@ -12,7 +12,12 @@ const google =
 export function protect(res) {
   res.setHeader("X-Recall-Release", release);
   res.setHeader("X-Content-Type-Options", "nosniff");
-  res.setHeader("Referrer-Policy", "same-origin");
+  res.setHeader(
+    "Referrer-Policy",
+    google ? "strict-origin-when-cross-origin" : "same-origin",
+  );
+  if (google)
+    res.setHeader("Cross-Origin-Opener-Policy", "same-origin-allow-popups");
   res.setHeader("X-Frame-Options", "DENY");
   res.setHeader("Cache-Control", "no-store");
   res.setHeader(

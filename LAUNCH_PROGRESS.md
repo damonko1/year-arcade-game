@@ -2,7 +2,15 @@
 
 Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/39c0ab8) • Free guest playtest • Manual Render releases
 
-## Tonight
+## Guest and account profiles
+
+- [x] Configure an owner-only support inbox for incoming player messages. Keep the administrator’s personal email off player-facing pages.
+- [x] Add per-mode stats, Daily history and private head-to-head records. Keep earlier unclassified scores in all-time totals.
+- [x] Test guest import, private names, guest fallback, sign-out and account recovery with simulated Google identity responses.
+- [ ] Verify Google consent and returning sign-in on two real devices.
+- [x] Activate private daily encrypted R2 snapshots with a seven-day lifecycle and verify a downloaded production copy in isolation.
+
+## Original playtest
 
 - [x] Test and improve responsive layouts, keyboard access, screen reader support, contrast and motion.
 - [x] Optimize existing artwork and fonts, caching, browser sharing and social previews.

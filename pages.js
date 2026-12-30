@@ -1,3 +1,4 @@
+const support = '<a href="mailto:recallbuzzer-support@googlegroups.com">recallbuzzer-support@googlegroups.com</a>';
 // Public information is available without JavaScript or a guest cookie.
 const origin = new URL(
   process.env.PUBLIC_ORIGIN || "https://playrecallbuzzer.com",
@@ -33,13 +34,23 @@ const help = {
     "Found an ambiguous clue or a problem with the game?",
     `<p>For a clue, open the round in your results and select Report a clue. Include which event seems off and why. For other issues, include your device, game mode and what you expected.</p>
     <form id="feedback"><label for="note">Your feedback</label><textarea id="note" maxlength="1500" rows="6" required></textarea><button class="gold">Copy feedback</button><p role="status"></p></form>
-    <p>Send your note to the person who invited you. This page keeps your text on your device. Leave out personal information and room codes.</p>`,
+    <p>Email your note to ${support}. Copying it keeps the text on your device until you send it. Leave out private details, sign-in codes and room codes.</p>`,
   ],
   data: [
-    "Saved data",
-    "Your browser uses a guest cookie to find your profile.",
-    `<p>We store scores, streaks, recent set IDs and Daily progress on the game server. ${temporary ? "Playtest progress is temporary." : "Your stats and Daily progress survive server restarts. Practice runs and friend matches end on restart."} Sound preferences stay in your browser. Clearing cookies can remove guest access.</p>
-    <h2>Removing a profile</h2><p>Open your profile from the lobby and choose Privacy &amp; saved data, then Delete profile. Confirm only if you want to remove that profile and its stats. Backups, when enabled, can retain earlier copies.</p>`,
+    "Privacy & saved data",
+    "RecallBuzzer lets you play as a guest or save a private profile with Google when sign-in is available.",
+    `<h2>Playing as a guest</h2>
+    <p>A cookie identifies your guest profile on this browser and domain for up to a year. Clearing cookies can remove access. Your device remembers your sound setting and whether you saw the offer to save your first Daily.</p>
+    <p>We process the year you enter, clue number and answer time to calculate your score. We save your latest Daily, past Daily dates, scores and exact counts, streaks, mode statistics, recent question IDs and head-to-head records. ${temporary ? "Playtest progress is temporary." : "Scores and Daily progress survive server restarts."} We use this information to resume games, track progress and avoid repeated questions.</p>
+    <h2>Optional Google sign-in</h2>
+    <p>When you choose Google sign-in, Google provides a signed identity token that may contain your name, email and picture. We verify it and store only the Google account identifier from it to recognize you across devices. We do not save the token, Google name, email or picture. We do not request access to Gmail, Drive or contacts.</p>
+    <p>Your first sign-in copies this guest profile. Later sign-ins load the existing account without merging other guest scores. A separate sign-in cookie connects this browser for up to 30 days. You can choose a private username. Signing out returns to the guest profile.</p>
+    <h2>Who sees what</h2>
+    <p>Your profile and username are private. In friend games the other player sees match activity, guesses, timing, scores and a code for your pairing. Live rooms and matches are temporary. You choose whether to share a scorecard.</p>
+    <p>Render hosts the game and database. Cloudflare provides DNS and stores encrypted daily backups. These services may process connection details such as your IP address to operate the game. Google processes sign-in requests and handles support email through Google Groups. If you email support, the owner can see your email address and message to respond. We do not sell player data or use Google user data for advertising.</p>
+    <h2>Removing a profile</h2>
+    <p>We keep your profile until you delete it. Open Your stats, then Privacy &amp; saved data and Delete profile. Confirm to remove the current profile and its saved progress. A Google-linked profile and the original guest profile are separate. Deleting one leaves the other intact. An opponent keeps their own anonymous match record.</p>
+    <p>Daily backups are scheduled to expire after seven days. Expiration can take additional time. For privacy questions or help with deletion, email ${support}.</p>`,
   ],
   credits: [
     "Credits",
