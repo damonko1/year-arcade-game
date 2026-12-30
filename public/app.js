@@ -180,7 +180,6 @@ async function request(action = "status", data = {}) {
       return;
     }
     if ([400, 403, 413, 415].includes(res.status)) {
-      unconfirmed = null;
       return connectionNotice(
         "Couldn’t submit that action. Check your connection or reload the game.",
       );
@@ -312,6 +311,7 @@ function lobby() {
     history.replaceState(null, "", location.pathname + location.search);
     friend();
     $("#code").value = invitation;
+    $("#code").focus({ preventScroll: true });
     invitation = null;
     return;
   }
@@ -524,6 +524,7 @@ function round(s) {
   );
   const input = $("#year");
   if (!input) return;
+  input.onfocus = () => requestAnimationFrame(keepGuessVisible);
   input.oninput = () => {
     input.value = input.value.replace(/\D/g, "");
     $("#hint").textContent = "";

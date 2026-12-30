@@ -7,14 +7,17 @@ function answerClue(row) {
   return row.guess == null ? null : Math.floor(row.ms / 10000) + 1;
 }
 function stats(rows) {
+  const attempts = rows.filter((r) => r.guess != null);
   return {
     exact: rows.filter((r) => r.year === r.guess).length,
     close: rows.filter(
       (r) => r.guess != null && Math.abs(r.year - r.guess) <= 3,
     ).length,
-    average: (
-      rows.reduce((sum, r) => sum + answerTime(r), 0) / rows.length
-    ).toFixed(1),
+    average: attempts.length
+      ? (
+          attempts.reduce((sum, r) => sum + answerTime(r), 0) / attempts.length
+        ).toFixed(1) + "s"
+      : "—",
   };
 }
 function dailyLabel(s) {
@@ -39,7 +42,9 @@ function shareScore(s) {
   return [
     "RecallBuzzer " + (daily ? dailyLabel(s) : "• " + names[s.mode]),
     tiles.join(" "),
-    fmt(s.points) + " / 5,000",
+    s.mode === "friend"
+      ? resultTitle(s) + " · " + fmt(s.points) + " vs " + fmt(s.rival)
+      : fmt(s.points) + " / 5,000",
     "🎯 " + exact + (exact === 1 ? " exact guess" : " exact guesses"),
     ...(daily ? ["🔥 " + s.streak + "-day streak"] : []),
     "",
@@ -99,7 +104,7 @@ function breakdown(rows) {
     5,
     ...rows.map((r) => (r.guess == null ? 0 : Math.abs(r.guess - r.year))),
   );
-  return `<div class="summary"><span><b>${exact}</b> exact</span><span><b>${close}/${rows.length}</b> within 3 yrs</span><span><b>${average}s</b> avg</span></div>
+  return `<div class="summary"><span><b>${exact}</b> exact</span><span><b>${close}/${rows.length}</b> within 3 yrs</span><span><b>${average}</b> avg</span></div>
     <div class="switch" role="group" aria-label="Results view">
       <button aria-pressed="true" data-view="points">Points</button>
       <button aria-pressed="false" data-view="accuracy">Accuracy</button>

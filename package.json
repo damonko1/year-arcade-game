@@ -7,12 +7,13 @@
     "start": "node start.js",
     "backup": "node backup.js",
     "dashboard": "node scripts/dashboard.js",
-    "test:browser": "node scripts/browser.js && node --test scripts/profile-browser.js",
+    "test:browser": "node scripts/browser.js && node --test scripts/profile-browser.js scripts/mobile.test.js",
     "artwork": "node scripts/artwork.js",
     "bank": "node check-bank.js && node scripts/content-report.js",
     "benchmark": "node scripts/benchmark.js",
     "verify": "node scripts/verify.js",
-    "restore": "node scripts/r2-backup.js restore"
+    "restore": "node scripts/r2-backup.js restore",
+    "check:live": "node scripts/monitor.js"
   },
   "repository": {
     "type": "git",

@@ -107,7 +107,12 @@ async function openScorecard(s) {
     });
     body.innerHTML = `<img class="card-preview" alt="${names[s.mode]} scorecard, ${fmt(s.points)} points" src="${url}">
     <a class="gold" download="${file.name}" href="${url}">${ico("download")}Save image</a>`;
-    if (navigator.share && navigator.canShare?.({ files: [file] })) {
+    // Some embedded browsers expose Web Share but block the capability check.
+    let shareable = false;
+    try {
+      shareable = !!navigator.share && navigator.canShare?.({ files: [file] });
+    } catch {}
+    if (shareable) {
       const share = document.createElement("button");
       share.className = "blue";
       share.innerHTML = ico("share") + "Share image";

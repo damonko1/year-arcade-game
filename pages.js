@@ -17,7 +17,7 @@ const help = {
     `<h2>What year can I enter?</h2><p>Enter a four-digit year from 1800 through the current UTC year. Each round allows one guess.</p>
     <h2>When does Daily change?</h2><p>At midnight UTC. Finish all five rounds before then to record the day. A new Daily replaces unfinished rounds.</p>
     <h2>Can we play together?</h2><p>Choose Play a Friend, then Create room. Send the link or code to a friend on a different device or browser. Join within ten minutes. Both players start after a short countdown.</p>
-    <h2>What if my connection drops?</h2><p>The clock keeps running. Reopen the game in the same browser. If your guess reached the server, it stays locked. Leaving via the menu forfeits a duel.</p>
+    <h2>What if my connection drops?</h2><p>The clock keeps running. Reopen the game in the same browser. If the server restarts, choose Resume daily to continue. Practice games and friend rooms end on restart. If your guess reached the server, it stays locked. Leaving via the menu forfeits a duel.</p>
     <h2>Why did my streak reset?</h2><p>Complete consecutive Daily games in the same profile. ${temporary ? "Playtest progress resets when the server stops." : "Use the same browser and keep its guest cookie to access your streak."}</p>`,
   ],
   scoring: [
@@ -33,7 +33,7 @@ const help = {
     "Feedback",
     "Found an ambiguous clue or a problem with the game?",
     `<p>For a clue, open the round in your results and select Report a clue. Include which event seems off and why. For other issues, include your device, game mode and what you expected.</p>
-    <form id="feedback"><label for="note">Your feedback</label><textarea id="note" maxlength="1500" rows="6" required></textarea><button class="gold">Copy feedback</button><p role="status"></p></form>
+    <form id="feedback"><label for="note">Your feedback</label><textarea id="note" maxlength="1500" rows="6" required placeholder="What happened? What did you expect? Include the game mode, browser and device."></textarea><button class="gold">Copy feedback</button><p role="status"></p></form>
     <p>Email your note to ${support}. Copying it keeps the text on your device until you send it. Leave out private details, sign-in codes and room codes.</p>`,
   ],
   data: [
@@ -43,7 +43,7 @@ const help = {
     <p>A cookie identifies your guest profile on this browser and domain for up to a year. Clearing cookies can remove access. Your device remembers your sound setting and whether you saw the offer to save your first Daily.</p>
     <p>We process the year you enter, clue number and answer time to calculate your score. We save your latest Daily, past Daily dates, scores and exact counts, streaks, mode statistics, recent question IDs and head-to-head records. ${temporary ? "Playtest progress is temporary." : "Scores and Daily progress survive server restarts."} We use this information to resume games, track progress and avoid repeated questions.</p>
     <h2>Optional Google sign-in</h2>
-    <p>When you choose Google sign-in, Google provides a signed identity token that may contain your name, email and picture. We verify it and store only the Google account identifier from it to recognize you across devices. We do not save the token, Google name, email or picture. We do not request access to Gmail, Drive or contacts.</p>
+    <p>When you choose Google sign-in, Google provides a signed identity token that may contain your name, email and picture. We verify it and store only the Google account identifier from it to recognize you across devices. We do not save the token, Google name, email or picture. During private testing we check your verified Google email against a list of invited addresses. We do not request access to Gmail, Drive or contacts.</p>
     <p>Your first sign-in copies this guest profile. Later sign-ins load the existing account without merging other guest scores. A separate sign-in cookie connects this browser for up to 30 days. You can choose a private username. Signing out returns to the guest profile.</p>
     <h2>Who sees what</h2>
     <p>Your profile and username are private. In friend games the other player sees match activity, guesses, timing, scores and a code for your pairing. Live rooms and matches are temporary. You choose whether to share a scorecard.</p>
@@ -66,6 +66,10 @@ export function page(title, description, content = "", slug = "") {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${title} · RecallBuzzer</title><meta name="description" content="${description}"><meta name="theme-color" content="#080523">
   ${slug ? `<link rel="canonical" href="${origin}/${slug}">` : '<meta name="robots" content="noindex">'}
+  ${slug ? `<meta property="og:title" content="${title} · RecallBuzzer"><meta property="og:description" content="${description}">
+  <meta property="og:url" content="${origin}/${slug}"><meta property="og:type" content="website">
+  <meta property="og:image" content="${origin}/assets/preview.jpg"><meta property="og:image:alt" content="RecallBuzzer trivia studio">
+  <meta name="twitter:card" content="summary_large_image">` : ""}
   <link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"></head>
   <body class="info"><main><a href="/"><img class="wordmark" src="/logo.svg" alt="RecallBuzzer home"></a>
   <article class="panel"><h1>${title}</h1><p>${description}</p>${content}<a class="blue" href="/">Back to lobby</a></article>

@@ -1,79 +1,148 @@
-// Fixed-size benchmark, bound to the local test process only.
+// A private throwaway database and loopback clients. Never accept a remote URL.
 import { once } from "node:events";
 import assert from "node:assert/strict";
 import { setTimeout as wait } from "node:timers/promises";
-import { statSync } from "node:fs";
+import { mkdtempSync, rmSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+const folder = mkdtempSync(join(tmpdir(), "recall-load-"));
 Object.assign(process.env, {
   PORT: "0",
-  DB: ":memory:",
+  DB: join(folder, "load.sqlite"),
+  NODE_ENV: "test",
   PLAYTEST: "true",
   ANALYTICS: "false",
+  BACKUP_INTERVAL_HOURS: "0",
+  GUEST_RETENTION_DAYS: "0",
 });
 const { server } = await import("../server.js");
+const { db } = await import("../storage.js");
 if (!server.listening) await once(server, "listening");
 const target = "http://127.0.0.1:" + server.address().port + "/api";
 const times = [];
+let compactBytes = 0,
+  fullBytes = 0;
 function client() {
-  let cookie = "";
+  let cookie = "",
+    state = {};
   return async (action = "status", args = {}) => {
     const start = performance.now();
-    const r = await fetch(target, {
+    const response = await fetch(target, {
       method: "POST",
       headers: { "Content-Type": "application/json", cookie },
-      body: JSON.stringify({ action, ...args }),
+      signal: AbortSignal.timeout(10000),
+      body: JSON.stringify({
+        action,
+        expectedProfile: state.profileRef,
+        gameId: state.gameId ?? null,
+        roomCode: state.code ?? null,
+        round: state.round,
+        requireSession: !!cookie,
+        historyCount: action === "status" ? state.history?.length : undefined,
+        ...args,
+      }),
     });
-    assert.equal(r.status, 200);
-    cookie ||= r.headers.get("set-cookie").split(";")[0];
-    const data = await r.json();
-    assert(!data.error);
+    assert.equal(response.status, 200);
+    cookie ||= response.headers.get("set-cookie").split(";")[0];
+    const data = await response.json();
+    assert(!data.error && !data.sessionLost);
+    if (data.mode && !data.history) {
+      assert.equal(data.gameId, state.gameId);
+      compactBytes += Buffer.byteLength(JSON.stringify(data));
+      data.history = state.history;
+      fullBytes += Buffer.byteLength(JSON.stringify(data));
+    }
+    state = data;
     times.push(performance.now() - start);
-    return data;
+    return state;
   };
 }
-try {
-  const players = Array.from({ length: 24 }, client);
-  await Promise.all(
-    players.map(async (p) => {
-      await p("play", { mode: "practice" });
-      for (let round = 0; round < 5; round++) {
-        const r = await p("guess", { round, guess: 1980 });
-        assert.equal(r.history.length, round + 1);
-        if (round < 4) await p("next", { round });
-      }
-      await p("leave");
-    }),
-  );
-  await Promise.all(
-    players.slice(0, 12).map(async (host, i) => {
-      const { code } = await host("play", { mode: "host" });
-      const friend = players[i + 12];
-      await friend("play", { mode: "join", code });
-      for (let j = 0; j < 12; j++) {
-        await Promise.all([host(), friend()]);
-        await wait(300);
-      }
-      await host("guess", { round: 0, guess: 1900 });
-      const result = await friend("guess", { round: 0, guess: 1910 });
-      assert.equal(result.history.length, 1);
-      await host("leave");
-      await friend("leave");
-    }),
-  );
-  times.sort((a, b) => a - b);
-  console.log(
-    "24 local players, 24 complete Practice games, 12 concurrent duels through first reveal",
-  );
-  console.log({
-    requests: times.length,
-    p50ms: times[Math.floor(times.length * 0.5)].toFixed(2),
-    p95ms: times[Math.floor(times.length * 0.95)].toFixed(2),
-    rssMiB: Math.round(process.memoryUsage().rss / 1048576),
+function storage(label) {
+  const { players, bytes } = db
+    .prepare(
+      "SELECT COUNT(*) players, SUM(length(CAST(data AS BLOB))) bytes FROM players",
+    )
+    .get();
+  console.log(label, {
+    players,
+    payloadBytesPerPlayer: Math.ceil(bytes / players),
+    sqliteBytes: statSync(process.env.DB).size,
   });
-  for (const file of ["stage", "portrait"]) {
-    const size = statSync("public/assets/" + file + ".webp").size;
-    assert(size < 250000);
-    console.log(file, size, "bytes");
+}
+async function play(player, mode) {
+  await player("play", { mode });
+  for (let round = 0; round < 5; round++) {
+    const r = await player("guess", { guess: 1980 });
+    assert.equal(r.history.length, round + 1);
+    if (round < 4) await player("next");
   }
+  await player("leave");
+}
+try {
+  const players = Array.from({ length: 72 }, client);
+  await Promise.all(players.map((p) => p()));
+  storage("New guests");
+  await Promise.all(players.map((p) => play(p, "practice")));
+  await Promise.all(players.map((p) => play(p, "daily")));
+  storage("After one Practice and Daily");
+  // 15 hosts + 15 joins exercise the entire per-minute room allowance on one IP.
+  // Other guests play while the duels poll.
+  await Promise.all([
+    ...players.slice(30).map((p) => play(p, "practice")),
+    ...players.slice(0, 15).map(async (host, i) => {
+      const friend = players[i + 15];
+      const { code } = await host("play", { mode: "host" });
+      await friend("play", { mode: "join", code });
+      await host();
+      await wait(3100);
+      for (let round = 0; round < 5; round++) {
+        const current = await Promise.all([host(), friend()]);
+        assert(current.every((v) => v.round === round && v.elapsed >= 0));
+        await Promise.all([
+          host("guess", { guess: 1900 }),
+          friend("guess", { guess: 1910 }),
+        ]);
+        const [a, b] = await Promise.all([host(), friend()]);
+        assert.equal(a.history.length, round + 1);
+        assert.equal(a.points, b.rival);
+        assert.equal(a.rival, b.points);
+        if (round < 4) {
+          for (let n = 0; n < 5; n++) {
+            await wait(1120);
+            await Promise.all([host(), friend()]);
+          }
+        }
+      }
+      for (const p of [host, friend]) {
+        const lobby = await p("leave");
+        assert.equal(lobby.stats.friend.played, 1);
+        assert.equal(lobby.played, 3);
+      }
+    }),
+  ]);
+  storage("After three games");
+  times.sort((a, b) => a - b);
+  const quantile = (q) => +times[Math.floor(times.length * q)].toFixed(2);
+  console.log(
+    "72 local players, 72 Dailies, 114 Practice games and 15 complete duels",
+    {
+      requests: times.length,
+      p50ms: quantile(0.5),
+      p95ms: quantile(0.95),
+      p99ms: quantile(0.99),
+      rssMiB: Math.round(process.memoryUsage().rss / 1048576),
+      unchangedPollBytesSaved: fullBytes - compactBytes,
+      unchangedPollPercentSaved: Math.round(
+        100 * (1 - compactBytes / fullBytes),
+      ),
+    },
+  );
+  assert(fullBytes > compactBytes);
+  for (const asset of ["stage", "portrait"])
+    assert(statSync("public/assets/" + asset + ".webp").size < 250000);
 } finally {
   server.close();
+  await once(server, "close");
+  db.close();
+  rmSync(folder, { recursive: true, force: true });
 }

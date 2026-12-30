@@ -1,6 +1,14 @@
 # RecallBuzzer launch progress
 
-Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/39c0ab8) • Free guest playtest • Manual Render releases
+[Current game](https://playrecallbuzzer.com) · Persistent SQLite on Render · Manual deployments
+
+## Release readiness
+
+- [x] Add [scheduled checks](https://github.com/damonko1/year-arcade-game/actions/workflows/monitor.yml), storage pressure warnings, daily restore monitoring and a [recovery guide](LAUNCH.md).
+- [x] Check profile changes before actions. Test duplicate and simultaneous submissions, rejoining, forfeits, rematches, UTC year changes, save failures and lost responses.
+- [x] Test 72 local players with a temporary disk database. Reduce duplicate history on polls and pause background polling while the game is hidden.
+- [x] Check keyboard, simulated touch, rotation, sharing fallbacks, no-spoiler text, public information pages and accessibility. Group clue reports by reference in their email subject.
+- [x] Keep Google sign-in in restricted testing. Keep analytics and browser diagnostics disabled.
 
 ## Guest and account profiles
 
@@ -22,19 +30,17 @@ Starting release [39c0ab8](https://github.com/damonko1/year-arcade-game/commit/3
 - [x] Review documentation and rehearse release verification.
 - [x] Deploy once and verify the running release.
 
-## Owner decisions and live checks for tomorrow
+## Owner checks before a public release
 
-- [ ] Confirm budget for compute, persistent storage and off-site backups. Test restoration and redeployment on the actual storage before promising saved stats.
-- [ ] Decide domain, public launch date in UTC and support address. Verify DNS, search ownership and link previews in real messaging apps.
-- [ ] Decide whether to offer Google sync. Register the final origins and test a real account across devices.
-- [ ] Review launch regions, audience, privacy and terms, retention, analytics, monitoring and who can see the dashboard. Configure alerts and verify delivery before relying on them.
-- [ ] Verify MFA and recovery access for hosting, GitHub, DNS and email.
-- [ ] Test real iOS and Android keyboards, VoiceOver/TalkBack, phone sharing and friend play across Wi-Fi and cellular. Review a sample of Daily clues with casual and experienced players.
-- [ ] Coordinate additional Practice and Friend writing separately. No bank expansion in this pass.
+- [ ] Verify delivery of GitHub Actions failure notifications and a support email round trip. Confirm off-site recovery key custody, account recovery and MFA.
+- [ ] Test native iOS and Android keyboards, screen readers, share sheets, link previews and a two-device match across Wi-Fi and cellular.
+- [ ] Decide whether and when to open Google sign-in after the private test.
+- [ ] Review the audience, privacy, saved-data retention, optional analytics, launch date and response to disputed clues. Confirm search ownership if desired.
+- [ ] Coordinate the separate content release and beta feedback. Private administration remains deferred.
 
-## Release record
+## Historical release record
 
-The existing bank and connection handling were deployed before this pass. The free service loses guest progress and active matches when it restarts. Work is tracked in batches below.
+The entries below describe earlier playtest releases. For the current hosting and persistence settings see [the operations guide](LAUNCH.md).
 
 ### Content rotation
 

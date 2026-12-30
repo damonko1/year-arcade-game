@@ -59,7 +59,16 @@ async function check(page, stage, engine) {
   if (splitLabels) findings.add(id + " split clue number");
   if (
     engine === "chromium" &&
-    ["home", "clues", "results", "answer"].includes(stage)
+    [
+      "home",
+      "profile",
+      "clues",
+      "results",
+      "answer",
+      "accuracy",
+      "daily-record",
+      "friend-record",
+    ].includes(stage)
   ) {
     const violations = await page.evaluate(async () => {
       const result = await window.axe.run({
@@ -179,7 +188,10 @@ async function run(name) {
     await button(page, /Next clue/).click();
     await button(page, /10s left/).click();
     await page.locator(".past").nth(1).waitFor();
-    assert.match(await page.locator(".current span").innerText(), /^Clue 03 \/ 03$/i);
+    assert.match(
+      await page.locator(".current span").innerText(),
+      /^Clue 03 \/ 03$/i,
+    );
     await check(page, "clues", name);
     for (let i = 0; i < 5; i++) {
       await page.locator("#year").fill("1995");
@@ -199,6 +211,10 @@ async function run(name) {
     await page.locator(".card-preview").waitFor();
     await page.locator(".card-preview").evaluate((el) => el.decode());
     const download = page.waitForEvent("download");
+    const card = await page
+      .locator(".card-preview")
+      .evaluate((el) => [el.naturalWidth, el.naturalHeight]);
+    assert.deepEqual(card, [1080, 1350]);
     await page.getByText("Save image").click();
     assert.match((await download).suggestedFilename(), /\.png$/);
     await page.keyboard.press("Escape");

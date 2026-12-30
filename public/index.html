@@ -19,6 +19,11 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="RecallBuzzer in a purple trivia studio. Three clues. One year. How close can you get?">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:title" content="RecallBuzzer • Guess the year">
+    <meta name="twitter:description" content="Can you guess the year from three events? Play five rounds solo or challenge a friend.">
+    <meta name="twitter:image" content="__ORIGIN__/assets/preview.jpg">
+    <meta name="twitter:image:alt" content="RecallBuzzer in a purple game show studio">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="manifest" href="/game.webmanifest">
     <link rel="apple-touch-icon" href="/assets/icon-180.png">
@@ -26,6 +31,8 @@
     <link rel="preload" href="/pixel.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/assets/portrait.webp" media="(max-aspect-ratio: 1/1)">
+    <link rel="preload" as="image" href="/assets/stage.webp" media="(aspect-ratio > 1/1)">
     <link rel="stylesheet" href="/style.css" />
     <script defer src="/icons.js"></script>
     <script defer src="/reveal.js"></script>
@@ -41,7 +48,11 @@
         <section class="startup" aria-live="polite">
           <img class="wordmark" src="/logo.svg" alt="RecallBuzzer">
           <p>Opening the studio…</p>
-          <noscript>Enable JavaScript to play RecallBuzzer. <a href="/faq">Read the FAQ</a></noscript>
+          <noscript>
+            <h1>RecallBuzzer</h1>
+            <p>Guess the year from three events. Try the Daily, practice or play a friend. Enable JavaScript to play.</p>
+            <nav><a href="/about">About</a> · <a href="/faq">FAQ</a> · <a href="/scoring">Scoring</a> · <a href="/data">Privacy</a></nav>
+          </noscript>
           <a href="">Taking a while? Reload</a>
         </section>
       </main>

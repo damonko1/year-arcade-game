@@ -409,3 +409,46 @@ test("new profile budget is separate from valid sessions and cross-site requests
   assert.equal(r.status, 403);
   assert.equal(r.headers.get("set-cookie"), null);
 });
+
+test("summary excludes timeouts from response averages and private details from sharing", async () => {
+  const { runInNewContext } = await import("node:vm");
+  const { readFileSync } = await import("node:fs");
+  const { stats, shareScore } = runInNewContext(
+    readFileSync("public/results.js", "utf8") + "\n({stats,shareScore})",
+    {
+      fmt: String,
+      location: new URL(
+        "https://playrecallbuzzer.com/?signin=test#room=ABC234",
+      ),
+      names: { friend: "Friend duel" },
+    },
+  );
+  const history = [
+    { guess: null, year: 1922, ms: 30000 },
+    {
+      guess: 1930,
+      year: 1931,
+      ms: 21100,
+      skippedMs: 19000,
+      clues: ["secret clue"],
+    },
+  ];
+  assert.equal(stats(history).average, "2.1s");
+  assert.equal(stats(history.slice(0, 1)).average, "—");
+  for (const mode of ["daily", "friend"]) {
+    const text = shareScore({
+      mode,
+      streak: 7,
+      history,
+      points: 1234,
+      rival: 1500,
+      pair: "TESTPAIR",
+      displayName: "Private",
+    });
+    assert.doesNotMatch(
+      text,
+      /1922|1930|1931|secret|TESTPAIR|Private|signin|ABC234/,
+    );
+    if (mode === "friend") assert.match(text, /1234 vs 1500/);
+  }
+});

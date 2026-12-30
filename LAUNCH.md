@@ -64,3 +64,20 @@ CLIENT_ERRORS=true enables minimal browser error categories after initial API co
 - DAILY_LAUNCH_DATE is optional. Use the intended YYYY-MM-DD in UTC for Daily #001. It only sets numbering. Keep it stable.
 - Keep the published calendar pinned. See [bank progress](QUESTION_BANK_PROGRESS.md) for corrections and preparing the next cycle.
 - Use the support group as the reply identity. Review privacy disclosures before enabling new data collection.
+
+## Production health and recovery
+
+[Production health](https://github.com/damonko1/year-arcade-game/actions/workflows/monitor.yml) runs every quarter hour on a best-effort schedule. It requests the public lobby, script and two status paths over HTTPS. After two 20-second retry delays, a continuing error fails the workflow. The read-only job sends no player requests, emails or webhooks. A failed run is the alert. Confirm delivery in [GitHub notification settings](https://github.com/settings/notifications). Check the workflow remains enabled after long periods without repository activity. [GitHub schedule limitations](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) include delays and disabling public schedules after 60 days of inactivity.
+
+Run `npm run check:live -- COMMIT` after deploying, replacing COMMIT with a full SHA. This also checks canonical links, HTTPS redirects, sitemap, robots, metadata, the manifest, assets, support contact and release consistency. A manual check verifies reachability. Search indexing and social app caches need separate confirmation.
+
+| Signal | Response |
+| --- | --- |
+| Lobby fails with healthy probes | Check maintenance mode, script responses and release headers. During a single-instance deployment allow the startup window, then retry. If still broken, roll back the code to the last compatible release. |
+| /healthz fails | Check the Render process, SQLite mount, lock errors and available disk. Do not launch a replacement with empty storage. |
+| /monitorz fails | Inspect private service logs. The endpoint intentionally returns only availability. Render continues to use /healthz to prevent backup failures restarting a game. |
+| disk_pressure or sqlite_check_failed | The hourly check requires 15% free space and 64 MiB available. Preserve a private incident copy, verify the mount and investigate growth. Do not delete players to make room. |
+| r2_backup_failed or missing daily verification | Confirm R2 configuration, permissions, recent objects and the last verified date. A failed run alerts immediately on the next probe and retries hourly. A missing receipt gets 20 minutes after startup or until 00:25 UTC for daily rollover. Verify a successful isolated restore before closing the incident. |
+| backup_storage_pressure | Inventory reached 7 GB in the private bucket. Check the seven-day lifecycle and overall usage. The service refuses a new upload above 8 GB. Neither threshold limits account billing. |
+
+Record the last verified snapshot date, not just the most recent successful deployment. During a recovery, the interval since that snapshot is the potential loss window. A healthy daily schedule can still lose nearly one day of play. Rehearse the restart and restore tests locally with `node --test launch.test.js r2.test.js monitor.test.js`. The tests use disposable data and do not contact R2.
