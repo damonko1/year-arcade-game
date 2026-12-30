@@ -1,21 +1,20 @@
 import { db, transaction, playtest } from "./storage.js";
 export { playtest, ready } from "./storage.js";
 import { randomUUID } from "node:crypto";
+import { newPlayerDelay } from "./traffic.js";
 import { withStats } from "./player-stats.js";
 import { OAuth2Client } from "google-auth-library";
 
-export const save = (p) =>
-  db
-    .prepare(
-      "INSERT INTO players(id,data,seen) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data,seen=excluded.seen",
-    )
-    .run(p.id, JSON.stringify(p), Date.now());
+const upsert = db.prepare(
+  "INSERT INTO players(id,data,seen) VALUES (?,?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data,seen=excluded.seen",
+);
+const lookup = db.prepare("SELECT data FROM players WHERE id=?");
+const findSession = db.prepare(
+  "SELECT player FROM sessions WHERE token=? AND expires>?",
+);
+export const save = (p) => upsert.run(p.id, JSON.stringify(p), Date.now());
 export const get = (id) =>
-  withStats(
-    JSON.parse(
-      db.prepare("SELECT data FROM players WHERE id=?").get(id)?.data || "null",
-    ),
-  );
+  withStats(JSON.parse(lookup.get(id)?.data || "null"));
 
 // Basic Google sign-in is exempt from the OAuth console's tester list.
 // Use a separate ID setting so older releases also keep private tests hidden.
@@ -53,19 +52,21 @@ function setCookie(res, name, value, seconds) {
       (process.env.NODE_ENV === "production" ? "; Secure" : ""),
   );
 }
-export function identify(req, res) {
+export function identify(req, res, create = true) {
   const cookie = req.headers.cookie || "";
   const guestId = cookie.match(/(?:^|; )rb=([a-f0-9-]+)/)?.[1];
   const token = cookie.match(/(?:^|; )rb_login=([a-f0-9-]+)/)?.[1];
-  const session =
-    token &&
-    db
-      .prepare("SELECT player FROM sessions WHERE token=? AND expires>?")
-      .get(token, Date.now());
+  const session = token && findSession.get(token, Date.now());
   if (session) return { player: get(session.player), token };
+  if (token) setCookie(res, "rb_login", "", 0);
   let player = guestId && get(guestId);
   const newGuest = !player;
   if (!player) {
+    if (!create) return { newGuest: true };
+    if (req.socket) {
+      const delay = newPlayerDelay(req);
+      if (delay) return { delay };
+    }
     player = makeGuest();
     save(player);
     setCookie(res, "rb", player.id, 31536000);
@@ -85,7 +86,8 @@ export function signOut(res, token) {
   setCookie(res, "rb_login", "", 0);
 }
 export async function signIn(res, credential, guest) {
-  if (!clientId || !credential) throw Error("Sign-in unavailable");
+  if (!clientId || typeof credential !== "string" || !credential)
+    throw Error("Sign-in unavailable");
   const ticket = await google.verifyIdToken({
     idToken: credential,
     audience: clientId,

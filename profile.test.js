@@ -219,6 +219,13 @@ test("guest Daily, login, private name, returning login on another browser, dele
   assert.equal((await second("play", { mode: "daily" })).done, true);
   assert.equal((await second("leave")).stats.daily.played, 1);
   await second("logout");
+  assert.deepEqual(
+    await second("play", {
+      mode: "practice",
+      expectedProfile: recovered.profileRef,
+    }),
+    { sessionLost: true },
+  );
   assert.equal((await second()).played, 0);
   assert.ok(
     (

@@ -193,7 +193,10 @@ function next(g, now) {
   g.skipped = {};
   delete g.reveal;
 }
-function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
+function api(
+  p,
+  { action, mode, guess, round, code, clue, gameId, roomCode, historyCount },
+) {
   const now = Date.now(),
     id = p.id;
   let g = active.get(id);
@@ -290,9 +293,14 @@ function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
       (clue === 1 || clue === 2) &&
       Math.floor(ms / 10000) + 1 === clue
     ) {
-      g.skipped ??= {};
-      g.skipped[id] = clue * 10000 - (now - g.start);
-      saveDaily(g);
+      const before = g.skipped;
+      g.skipped = { ...before, [id]: clue * 10000 - (now - g.start) };
+      try {
+        saveDaily(g);
+      } catch (err) {
+        g.skipped = before;
+        throw err;
+      }
     }
     if (
       action === "guess" &&
@@ -311,8 +319,12 @@ function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
       advance(g, now);
     }
     if (action === "next" && g.reveal && !other) {
-      next(g, now);
-      saveDaily(g);
+      // Publish the new timer only after the Daily write succeeds.
+      const updated = { ...g };
+      next(updated, now);
+      saveDaily(updated);
+      Object.assign(g, updated);
+      delete g.reveal;
     }
   }
   const elapsed = elapsedFor(g, id, Date.now());
@@ -342,13 +354,21 @@ function api(p, { action, mode, guess, round, code, clue, gameId, roomCode }) {
       elapsed < 0 ? 0 : 1 + Math.floor(elapsed / 10000),
     ),
     reveal: g.reveal ? now - g.reveal : null,
-    history: g.history.map((r) => ({
-      id: r.id,
-      year: r.year,
-      clues: r.clues,
-      ...r.answers[id],
-      opponent: r.answers[other],
-    })),
+    // An unchanged prefix is immutable within one match. Fresh tabs, reveals
+    // and reconnects without the matching revision always get full history.
+    history:
+      action === "status" &&
+      gameId === g.gameId &&
+      historyCount === g.history.length &&
+      !g.done
+        ? undefined
+        : g.history.map((r) => ({
+            id: r.id,
+            year: r.year,
+            clues: r.clues,
+            ...r.answers[id],
+            opponent: r.answers[other],
+          })),
   };
 }
 setInterval(() => {
@@ -370,6 +390,14 @@ setInterval(() => {
     if (now - g.start > 3600000) active.delete(id);
   }
 }, 500).unref();
+
+function limited(res, delay) {
+  res.writeHead(429, {
+    "Retry-After": delay,
+    "Content-Type": "application/json",
+  });
+  return res.end(JSON.stringify({ retryAfter: delay }));
+}
 
 export const server = createServer(async (req, res) => {
   try {
@@ -426,6 +454,10 @@ export const server = createServer(async (req, res) => {
         res.writeHead(403);
         return res.end();
       }
+      if (req.headers["sec-fetch-site"] === "cross-site") {
+        res.writeHead(403);
+        return res.end();
+      }
       req.setEncoding("utf8");
       let body = "";
       for await (const chunk of req) {
@@ -469,14 +501,12 @@ export const server = createServer(async (req, res) => {
         res.writeHead(400);
         return res.end();
       }
-      const delay = checkTraffic(req, data);
-      if (delay) {
-        res.writeHead(429, {
-          "Retry-After": delay,
-          "Content-Type": "application/json",
-        });
-        return res.end(JSON.stringify({ retryAfter: delay }));
+      if (data.action === "login" && typeof data.credential !== "string") {
+        res.writeHead(400);
+        return res.end();
       }
+      const delay = checkTraffic(req, data);
+      if (delay) return limited(res, delay);
       if (data.action === "clientError") {
         if (
           process.env.CLIENT_ERRORS === "true" &&
@@ -492,10 +522,23 @@ export const server = createServer(async (req, res) => {
         res.writeHead(204);
         return res.end();
       }
-      const { player, token, newGuest } = identify(req, res);
+      const {
+        player,
+        token,
+        delay: allocationDelay,
+      } = identify(
+        req,
+        res,
+        !data.requireSession && data.expectedProfile === undefined,
+      );
+      if (allocationDelay) return limited(res, allocationDelay);
       res.setHeader("Content-Type", "application/json");
       res.setHeader("Cache-Control", "no-store");
-      if (newGuest && data.requireSession) {
+      if (
+        !player ||
+        (data.expectedProfile !== undefined &&
+          data.expectedProfile !== player.profileRef)
+      ) {
         // Do not start a game or apply a stale action to a new profile.
         return res.end(JSON.stringify({ sessionLost: true }));
       }
@@ -585,12 +628,12 @@ export const server = createServer(async (req, res) => {
         return res.end(JSON.stringify({ reload: true }));
       }
       const result = api(player, data);
+      result.profileRef = player.profileRef;
       const offerLogin =
         !token && clientId && (!testingLogin || data.testLogin === true);
       if (result.mode === "daily" && result.done && offerLogin) {
         const guest = get(player.id);
         result.clientId = clientId;
-        result.profileRef = guest.profileRef;
         result.offerSave = guest.stats.daily?.played === 1;
       }
       if (metrics.enabled) result.analytics = true;
@@ -604,7 +647,7 @@ export const server = createServer(async (req, res) => {
           player.profileRef = current.profileRef;
         }
         const current = get(player.id);
-        result.profileRef = player.profileRef;
+        result.profileRef = current.profileRef;
         result.stats = current.stats;
         if (token) result.displayName = current.displayName || "";
         result.nextDaily = (Math.floor(Date.now() / 86400000) + 1) * 86400000;

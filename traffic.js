@@ -18,12 +18,18 @@ export function retryAfter(key, limit, now = Date.now()) {
   return ++bucket.count > limit ? Math.ceil((bucket.end - now) / 1000) : 0;
 }
 
-export function checkTraffic(req, data) {
+function addressOf(req) {
   let address = req.socket.remoteAddress;
   if (process.env.RENDER === "true") {
     const forwarded = req.headers["x-forwarded-for"]?.split(",").at(-1)?.trim();
     if (isIP(forwarded)) address = forwarded;
   }
+  return address;
+}
+// Count actual allocations including expired browser cookies.
+export const newPlayerDelay = (req) => retryAfter("new:" + addressOf(req), 90);
+export function checkTraffic(req, data) {
+  const address = addressOf(req);
   // Leave room for classroom Wi-Fi. One session still has a smaller budget.
   const general = retryAfter("api:" + address, 4800);
   if (general) return general;
@@ -39,6 +45,5 @@ export function checkTraffic(req, data) {
   if (data.action === "login") return retryAfter("login:" + address, 10);
   if (data.action === "play" && ["host", "join"].includes(data.mode))
     return retryAfter("rooms:" + address, 30);
-  if (!guest) return retryAfter("new:" + address, 90);
   return 0;
 }

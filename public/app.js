@@ -92,7 +92,13 @@ function connectionNotice(text, retry = true) {
 }
 function syncGame() {
   if (document.hidden || inFlight) return;
-  if (failures || state.waiting || (state.mode && !state.done)) request();
+  if (
+    failures ||
+    state.waiting ||
+    (state.mode && !state.done) ||
+    (screen === "home" && state.nextDaily <= Date.now())
+  )
+    request();
 }
 window.addEventListener("online", syncGame);
 window.addEventListener("offline", () => {
@@ -146,6 +152,8 @@ async function request(action = "status", data = {}) {
         round: state.round,
         gameId: state.gameId ?? null,
         roomCode: state.code ?? null,
+        expectedProfile: state.profileRef,
+        historyCount: action === "status" ? state.history?.length : undefined,
         requireSession: !!screen,
         testLogin: testLogin || undefined,
         ...data,
@@ -171,8 +179,16 @@ async function request(action = "status", data = {}) {
       }, seconds * 1000);
       return;
     }
+    if ([400, 403, 413, 415].includes(res.status)) {
+      unconfirmed = null;
+      return connectionNotice(
+        "Couldn’t submit that action. Check your connection or reload the game.",
+      );
+    }
     if (!res.ok) throw Error("Game unavailable");
     s = await res.json();
+    if (s.mode && !s.history && s.gameId === state.gameId)
+      s.history = state.history;
     if (inFlight?.controller !== controller) return;
   } catch {
     if (inFlight?.controller !== controller) return;
@@ -212,7 +228,7 @@ async function request(action = "status", data = {}) {
     modal.close();
     $("header").replaceChildren();
     main.innerHTML =
-      '<section class="panel"><h2>Session ended</h2><p>The server may have restarted. Allow cookies for this site, then return to the lobby.</p><a class="blue" href="/">Back to lobby</a></section>';
+      '<section class="panel"><h2>Session ended</h2><p>Your profile changed or the session expired. Reload to check your profile before continuing.</p><a class="blue" href="">Reload game</a></section>';
     return;
   }
   if (s.error && action === "deleteProfile")
@@ -249,7 +265,7 @@ async function request(action = "status", data = {}) {
         "That game is no longer active. Return to the lobby to play.",
       );
   }
-  if (s.waiting) timer = setTimeout(() => request(), 1000);
+  if (s.waiting) timer = setTimeout(syncGame, 1000);
   else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
     const delay =
       s.mode === "friend"
@@ -265,7 +281,12 @@ async function request(action = "status", data = {}) {
             ),
           )
         : Math.max(70, 10010 - (s.elapsed % 10000));
-    timer = setTimeout(() => request(), delay);
+    timer = setTimeout(syncGame, delay);
+  } else if (!s.mode && s.nextDaily) {
+    timer = setTimeout(
+      syncGame,
+      Math.max(1000, s.nextDaily - Date.now() + 500),
+    );
   }
 }
 function header(home = false) {
@@ -288,7 +309,7 @@ function show(view, content) {
 }
 function lobby() {
   if (invitation) {
-    history.replaceState(null, "", location.pathname);
+    history.replaceState(null, "", location.pathname + location.search);
     friend();
     $("#code").value = invitation;
     invitation = null;
@@ -462,7 +483,7 @@ function keepGuessVisible() {
 }
 window.visualViewport?.addEventListener("resize", keepGuessVisible);
 function tick() {
-  if (!$("#seconds")) return;
+  if (document.hidden || !$("#seconds")) return;
   const ms = Math.max(0, state.elapsed + performance.now() - stamp);
   const seconds = Math.max(0, Math.ceil(30 - ms / 1000));
   if ($("#seconds").textContent !== seconds + "s") {

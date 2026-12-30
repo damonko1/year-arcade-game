@@ -23,15 +23,19 @@ function guest() {
       },
     );
     assert.equal(r.status, 200);
-    cookie ||= r.headers.get("set-cookie").split(";")[0];
+    cookie ||= r.headers.get("set-cookie")?.split(";")[0] || "";
     return r.json();
   };
 }
 
 test("missing cookie cannot turn a reconnect into a new game", async () => {
   const player = guest();
+  const { db } = await import("./storage.js");
+  const count = () => db.prepare("SELECT count(*) AS n FROM players").get().n;
+  const before = count();
   const lost = await player("play", { mode: "daily", requireSession: true });
   assert.deepEqual(lost, { sessionLost: true });
+  assert.equal(count(), before);
   assert.equal((await player()).daily, null);
 });
 
@@ -154,7 +158,9 @@ test("static metadata, links, revalidation, fallback pages and request validatio
   const html = await home.text();
   assert.ok(html.includes(`rel="canonical" href="${origin}/"`));
   assert.ok(html.includes(`property="og:url" content="${origin}/"`));
-  assert.ok(html.includes(`property="og:image" content="${origin}/assets/preview.jpg"`));
+  assert.ok(
+    html.includes(`property="og:image" content="${origin}/assets/preview.jpg"`),
+  );
   const cached = await fetch(base, {
     headers: { "If-None-Match": home.headers.get("etag") },
   });
@@ -174,7 +180,8 @@ test("static metadata, links, revalidation, fallback pages and request validatio
     const response = await fetch(base + path);
     assert.equal(response.status, 200, path);
     const body = await response.text();
-    if (path === "/robots.txt") assert.ok(body.includes(`Sitemap: ${origin}/sitemap.xml`));
+    if (path === "/robots.txt")
+      assert.ok(body.includes(`Sitemap: ${origin}/sitemap.xml`));
     if (path === "/sitemap.xml") {
       const entries = [...body.matchAll(/<loc>(.*?)<\/loc>/g)];
       assert.ok(entries.length > 1);
@@ -252,4 +259,153 @@ test("an expired room cannot start a match and can be replaced", async (t) => {
     (await b("play", { mode: "join", code: fresh.code })).mode,
     "friend",
   );
+});
+
+test("a failed Daily next or clue write leaves the last saved clock intact", async () => {
+  const { db } = await import("./storage.js");
+  const a = guest();
+  const { gameId } = await a("play", { mode: "daily" });
+  async function writeFails(action, extra = {}) {
+    db.exec("PRAGMA query_only=ON");
+    try {
+      await assert.rejects(a(action, { gameId, round: 0, ...extra }), /500/);
+    } finally {
+      db.exec("PRAGMA query_only=OFF");
+    }
+  }
+  await writeFails("skip", { clue: 1 });
+  assert.equal((await a()).clues.length, 1);
+  await a("guess", { gameId, round: 0, guess: 1920 });
+  await writeFails("next");
+  const reveal = await a();
+  assert.equal(reveal.round, 0);
+  assert.notEqual(reveal.reveal, null);
+  const next = await a("next", { gameId, round: 0 });
+  assert.equal(next.round, 1);
+  assert.equal(next.reveal, null);
+  assert.equal((await a("next", { gameId, round: 0 })).round, 1);
+});
+
+test("a changed profile cannot inherit a stale play, guess or leave action", async () => {
+  const a = guest();
+  const { profileRef } = await a();
+  assert.deepEqual(
+    await a("play", { mode: "practice", expectedProfile: "stale" }),
+    { sessionLost: true },
+  );
+  const game = await a("play", {
+    mode: "practice",
+    expectedProfile: profileRef,
+  });
+  assert.equal(game.profileRef, profileRef);
+  for (const action of ["guess", "leave", "logout"]) {
+    assert.deepEqual(
+      await a(action, {
+        expectedProfile: "stale",
+        round: 0,
+        gameId: game.gameId,
+        guess: 1930,
+      }),
+      { sessionLost: true },
+    );
+  }
+  assert.equal((await a()).history.length, 0);
+});
+
+test("simultaneous guesses, retries, compressed polls, rematch and forfeit keep both records consistent", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: Date.UTC(2026, 11, 25, 12) });
+  const a = guest(),
+    b = guest();
+  const join = async () => {
+    const { code } = await a("play", { mode: "host" });
+    return b("play", { mode: "join", code });
+  };
+  const { gameId } = await join();
+  t.mock.timers.tick(3100);
+  let pair;
+  for (let round = 0; round < 5; round++) {
+    const params = { gameId, round, guess: 1945 };
+    await Promise.all([a("guess", params), b("guess", params)]);
+    const both = await Promise.all([
+      a("guess", { ...params, guess: 1900 }),
+      b(),
+    ]);
+    for (const state of both) {
+      assert.equal(state.history.length, round + 1);
+      assert.equal(state.history.at(-1).guess, 1945);
+      assert.equal(state.history.at(-1).opponent.guess, 1945);
+      assert.equal(state.points, state.rival);
+    }
+    const poll = await a("status", { gameId, historyCount: round + 1 });
+    if (round < 4) {
+      assert.equal(poll.history, undefined);
+      assert.equal(
+        (await a("status", { gameId, historyCount: round })).history.length,
+        round + 1,
+      );
+      assert.equal(
+        (await a("status", { gameId: "other", historyCount: round + 1 }))
+          .history.length,
+        round + 1,
+      );
+      t.mock.timers.tick(5550);
+    } else {
+      pair = both[0].pair;
+      assert.ok(pair);
+      assert.equal(poll.history.length, 5);
+      assert.equal(pair, both[1].pair);
+    }
+  }
+  for (const player of [a, b])
+    assert.equal((await player("leave")).stats.friend.ties, 1);
+  const rematch = await join();
+  assert.notEqual(rematch.gameId, gameId);
+  await a("leave", { gameId: rematch.gameId });
+  assert.equal((await b()).pair, pair);
+  const won = (await b("leave")).stats.friend;
+  const lost = (await a()).stats.friend;
+  assert.equal(won.played, 2);
+  assert.equal(won.opponents[pair].wins, 1);
+  assert.equal(lost.opponents[pair].losses, 1);
+  assert.equal(lost.ties, 1);
+});
+
+test("Daily streak crosses year end and a missed day preserves the longest streak", async (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: Date.UTC(2026, 11, 31, 12) });
+  const a = guest();
+  async function finish() {
+    const { gameId } = await a("play", { mode: "daily" });
+    for (let round = 0; round < 5; round++) {
+      await a("guess", { gameId, round, guess: 1991 });
+      if (round < 4) await a("next", { round, gameId });
+    }
+    return a("leave");
+  }
+  assert.equal((await finish()).streak, 1);
+  t.mock.timers.tick(86400000);
+  assert.equal((await finish()).streak, 2);
+  t.mock.timers.tick(2 * 86400000);
+  assert.equal((await a()).streak, 0);
+  const lobby = await finish();
+  assert.equal(lobby.streak, 1);
+  assert.equal(lobby.stats.longest, 2);
+  assert.equal(lobby.stats.daily.history.length, 3);
+});
+
+test("new profile budget is separate from valid sessions and cross-site requests do not start profiles", async () => {
+  const { newPlayerDelay } = await import("./traffic.js");
+  const client = { socket: { remoteAddress: "192.0.2.54" }, headers: {} };
+  for (let i = 0; i < 90; i++) assert.equal(newPlayerDelay(client), 0);
+  assert.ok(newPlayerDelay(client) > 0);
+  const base = "http://127.0.0.1:" + server.address().port;
+  const r = await fetch(base + "/api", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Sec-Fetch-Site": "cross-site",
+    },
+    body: JSON.stringify({ action: "status" }),
+  });
+  assert.equal(r.status, 403);
+  assert.equal(r.headers.get("set-cookie"), null);
 });
