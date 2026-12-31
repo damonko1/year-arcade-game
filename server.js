@@ -656,7 +656,11 @@ export const server = createServer(async (req, res) => {
         result.profileRef = current.profileRef;
         result.stats = current.stats;
         if (token) result.displayName = current.displayName || "";
-        result.nextDaily = (Math.floor(Date.now() / 86400000) + 1) * 86400000;
+        const now = Date.now();
+        result.nextDaily = (Math.floor(now / 86400000) + 1) * 86400000;
+        // Keep the absolute UTC date for the calendar. A duration prevents
+        // a fast device clock repeatedly polling yesterday's lobby.
+        result.nextDailyIn = result.nextDaily - now;
         result.playtest = playtest;
         result.signedIn = !!token;
         if (offerLogin) result.clientId = clientId;

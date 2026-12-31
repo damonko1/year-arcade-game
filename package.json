@@ -7,7 +7,7 @@
     "start": "node start.js",
     "backup": "node backup.js",
     "dashboard": "node scripts/dashboard.js",
-    "test:browser": "node scripts/browser.js && node --test scripts/profile-browser.js scripts/mobile.test.js",
+    "test:browser": "node scripts/browser.js && node --test scripts/profile-browser.js scripts/mobile.test.js scripts/recovery.test.js",
     "artwork": "node scripts/artwork.js",
     "bank": "node check-bank.js && node scripts/content-report.js",
     "benchmark": "node scripts/benchmark.js",

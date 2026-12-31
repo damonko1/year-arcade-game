@@ -79,6 +79,7 @@ function beep(freq) {
 let inFlight,
   failures = 0,
   cooldown = 0,
+  dailyDue = Infinity,
   unconfirmed;
 const errorBar = $("#error");
 function connectionNotice(text, retry = true) {
@@ -90,13 +91,18 @@ function connectionNotice(text, retry = true) {
     errorBar.append(button);
   }
 }
+function retryStatus() {
+  // Backgrounded tabs wait for visibilitychange instead of retrying forever.
+  if (!document.hidden) request();
+}
 function syncGame() {
   if (document.hidden || inFlight) return;
   if (
     failures ||
+    unconfirmed ||
     state.waiting ||
     (state.mode && !state.done) ||
-    (screen === "home" && state.nextDaily <= Date.now())
+    (screen === "home" && dailyDue <= Date.now())
   )
     request();
 }
@@ -164,7 +170,8 @@ async function request(action = "status", data = {}) {
       res.status === 429 ||
       (res.status === 503 && res.headers.has("Retry-After"))
     ) {
-      const seconds = Number(res.headers.get("Retry-After")) || 60;
+      const hint = res.headers.get("Retry-After");
+      const seconds = /^[1-9]\d{0,5}$/.test(hint) ? Number(hint) : 60;
       cooldown = Date.now() + seconds * 1000;
       connectionNotice(
         (res.status === 503 ? "Maintenance break." : "Server busy.") +
@@ -173,15 +180,22 @@ async function request(action = "status", data = {}) {
           "s.",
         false,
       );
+      failures++;
       timer = setTimeout(() => {
         cooldown = 0;
-        request();
+        retryStatus();
       }, seconds * 1000);
       return;
     }
     if ([400, 403, 413, 415].includes(res.status)) {
+      if (action !== "status") {
+        // A rejected write must not leave the answer box permanently locked.
+        failures++;
+        timer = setTimeout(retryStatus, 750);
+        return connectionNotice("Action declined. Checking your game…");
+      }
       return connectionNotice(
-        "Couldn’t submit that action. Check your connection or reload the game.",
+        "Unable to load your game. Retry or reload this tab.",
       );
     }
     if (!res.ok) throw Error("Game unavailable");
@@ -199,7 +213,7 @@ async function request(action = "status", data = {}) {
           ? "Connection interrupted. Reconnecting…"
           : "Offline. Reconnecting…",
     );
-    timer = setTimeout(() => request(), delay);
+    timer = setTimeout(retryStatus, delay);
     return;
   } finally {
     clearTimeout(timeout);
@@ -264,6 +278,7 @@ async function request(action = "status", data = {}) {
         "That game is no longer active. Return to the lobby to play.",
       );
   }
+  dailyDue = s.nextDailyIn != null ? Date.now() + s.nextDailyIn : s.nextDaily;
   if (s.waiting) timer = setTimeout(syncGame, 1000);
   else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
     const delay =
@@ -282,10 +297,7 @@ async function request(action = "status", data = {}) {
         : Math.max(70, 10010 - (s.elapsed % 10000));
     timer = setTimeout(syncGame, delay);
   } else if (!s.mode && s.nextDaily) {
-    timer = setTimeout(
-      syncGame,
-      Math.max(1000, s.nextDaily - Date.now() + 500),
-    );
+    timer = setTimeout(syncGame, Math.max(1000, dailyDue - Date.now() + 500));
   }
 }
 function header(home = false) {
@@ -337,16 +349,20 @@ function friend(error = "") {
  <p>Same five rounds. Highest score wins.</p>
  ${button("host", ico("users-round") + "Create room", "gold")}
  <form id="join"><label for="code">Already have a code?</label>
- <input id="code" placeholder="ABC123" minlength="6" maxlength="6" required autocomplete="off" autocapitalize="characters">
- <small role="alert">${escapeText(error)}</small>
+ <input id="code" aria-describedby="room-error" placeholder="ABC234" minlength="6" maxlength="6" required autocomplete="off" autocapitalize="characters">
+ <small id="room-error" role="alert">${escapeText(error)}</small>
  <button class="blue">Join room</button></form></section>`,
   );
   $("#join").onsubmit = (e) => {
     e.preventDefault();
-    request("play", {
-      mode: "join",
-      code: $("#code").value.trim().toUpperCase(),
-    });
+    const code = $("#code").value.trim().toUpperCase();
+    if (!/^[A-HJ-NP-Z2-9]{6}$/.test(code)) {
+      $("#join [role=alert]").textContent =
+        "Check the six-character code. Room codes never use I, O, 0 or 1.";
+      $("#code").focus();
+      return;
+    }
+    request("play", { mode: "join", code });
   };
 }
 function waiting(s) {
@@ -483,7 +499,7 @@ function keepGuessVisible() {
 }
 window.visualViewport?.addEventListener("resize", keepGuessVisible);
 function tick() {
-  if (document.hidden || !$("#seconds")) return;
+  if (document.hidden || !state.mode || !$("#seconds")) return;
   const ms = Math.max(0, state.elapsed + performance.now() - stamp);
   const seconds = Math.max(0, Math.ceil(30 - ms / 1000));
   if ($("#seconds").textContent !== seconds + "s") {
@@ -622,7 +638,9 @@ function render(s, action) {
     const text = s.rivalTimedOut
       ? "Friend ran out of time"
       : s.rivalLocked
-        ? "✓ Friend locked in"
+        ? s.rivalAway
+          ? "Friend reconnecting · Guess locked in"
+          : "✓ Friend locked in"
         : s.rivalAway
           ? "Friend reconnecting · Clock still running"
           : s.locked || s.timedOut

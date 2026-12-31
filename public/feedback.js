@@ -17,16 +17,30 @@ if (/^(daily|practice|friend)\/[a-z0-9-]{1,40}\/[1-5]$/.test(ref)) {
 }
 // Keep the typed report out of URLs. The player decides whether to send it.
 email.href += "?subject=" + encodeURIComponent(subject);
+const feedbackStatus = document.querySelector('[role="status"]');
+const template = note.value.trim();
+note.addEventListener("input", () => {
+  feedbackStatus.textContent = "";
+});
 document.querySelector("#feedback").onsubmit = async (event) => {
   event.preventDefault();
-  const status = document.querySelector('[role="status"]');
+  const text = note.value;
+  if (!text.trim() || text.trim() === template) {
+    note.focus();
+    feedbackStatus.textContent =
+      "Add a description of the issue before copying.";
+    return;
+  }
   try {
-    await navigator.clipboard.writeText(note.value);
-    status.textContent = "Copied. Paste your note into an email to support.";
+    await navigator.clipboard.writeText(text);
+    if (text !== note.value) return;
+    feedbackStatus.textContent =
+      "Copied. Paste your note into an email to support.";
   } catch {
+    if (text !== note.value) return;
     note.focus();
     note.select();
-    status.textContent =
+    feedbackStatus.textContent =
       "Select Copy, then paste your note into an email to support.";
   }
 };
