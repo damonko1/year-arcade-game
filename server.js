@@ -4,7 +4,7 @@ import { transaction } from "./storage.js";
 import { createServer } from "node:http";
 import { protect, serve, release } from "./http.js";
 import { randomInt, randomUUID } from "node:crypto";
-import { checkTraffic } from "./traffic.js";
+import { checkTraffic, requestDelay } from "./traffic.js";
 import {
   save,
   get,
@@ -458,6 +458,9 @@ export const server = createServer(async (req, res) => {
         res.writeHead(403);
         return res.end();
       }
+      // Count requests before buffering or parsing, including malformed bodies.
+      const networkDelay = requestDelay(req);
+      if (networkDelay) return limited(res, networkDelay);
       req.setEncoding("utf8");
       let body = "";
       for await (const chunk of req) {
@@ -494,7 +497,7 @@ export const server = createServer(async (req, res) => {
           !["daily", "practice", "host", "join"].includes(data.mode)) ||
         (data.action === "play" &&
           data.mode === "join" &&
-          typeof data.code !== "string") ||
+          (typeof data.code !== "string" || data.code.length !== 6)) ||
         (data.round != null &&
           (!Number.isInteger(data.round) || data.round < 0 || data.round > 4))
       ) {
@@ -529,7 +532,10 @@ export const server = createServer(async (req, res) => {
       } = identify(
         req,
         res,
-        !data.requireSession && data.expectedProfile === undefined,
+        // Only opening the lobby or starting a game may create a profile.
+        // A late event after cookie expiry must not replace the old profile.
+        (data.action === "status" || data.action === "play") &&
+          !data.requireSession && data.expectedProfile === undefined,
       );
       if (allocationDelay) return limited(res, allocationDelay);
       res.setHeader("Content-Type", "application/json");

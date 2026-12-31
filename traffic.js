@@ -28,11 +28,10 @@ function addressOf(req) {
 }
 // Count actual allocations including expired browser cookies.
 export const newPlayerDelay = (req) => retryAfter("new:" + addressOf(req), 90);
+// Leave room for classroom Wi-Fi. One session still has a smaller budget.
+export const requestDelay = (req) => retryAfter("api:" + addressOf(req), 4800);
 export function checkTraffic(req, data) {
   const address = addressOf(req);
-  // Leave room for classroom Wi-Fi. One session still has a smaller budget.
-  const general = retryAfter("api:" + address, 4800);
-  if (general) return general;
   if (data.action === "clientError" || data.action === "share")
     return retryAfter("events:" + address, 60);
   const guest = req.headers.cookie?.match(

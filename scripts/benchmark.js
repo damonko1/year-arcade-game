@@ -86,25 +86,31 @@ async function soak(players) {
   const samples = [];
   for (let batch = 1; batch <= 5; batch++) {
     await wait(62000);
-    await Promise.all(players.map(async (p, i) => {
-      for (let n = 0; n < 18; n++) {
-        await play(p, "practice");
-        baseline[i]++;
-      }
-      assert.equal((await p()).played, baseline[i]);
-    }));
+    await Promise.all(
+      players.map(async (p, i) => {
+        for (let n = 0; n < 18; n++) {
+          await play(p, "practice");
+          baseline[i]++;
+        }
+        assert.equal((await p()).played, baseline[i]);
+      }),
+    );
     // Avoid measuring an ever-growing list of latency samples.
     times.length = 0;
     await wait(1000);
     global.gc();
     const { heapUsed, rss } = process.memoryUsage();
-    const mib = bytes => +(bytes / 1048576).toFixed(2);
+    const mib = (bytes) => +(bytes / 1048576).toFixed(2);
     samples.push(mib(heapUsed));
-    console.log("Completed extra games", batch * 18 * players.length,
-      { heapMiB: mib(heapUsed), rssMiB: mib(rss) });
+    console.log("Completed extra games", batch * 18 * players.length, {
+      heapMiB: mib(heapUsed),
+      rssMiB: mib(rss),
+    });
   }
-  console.log("Post-GC heap change since first batch (MiB)",
-    (samples.at(-1) - samples[0]).toFixed(2));
+  console.log(
+    "Post-GC heap change since first batch (MiB)",
+    (samples.at(-1) - samples[0]).toFixed(2),
+  );
   storage("After soak");
 }
 
