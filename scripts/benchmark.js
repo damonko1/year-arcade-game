@@ -78,6 +78,36 @@ async function play(player, mode) {
   }
   await player("leave");
 }
+// Reuse the same profiles so post-GC growth is distinguishable from new
+// player data. Keep the real one-minute request budgets enabled throughout.
+async function soak(players) {
+  assert(global.gc, "Run via npm run soak to measure retained heap");
+  const baseline = players.map(() => 3);
+  const samples = [];
+  for (let batch = 1; batch <= 5; batch++) {
+    await wait(62000);
+    await Promise.all(players.map(async (p, i) => {
+      for (let n = 0; n < 18; n++) {
+        await play(p, "practice");
+        baseline[i]++;
+      }
+      assert.equal((await p()).played, baseline[i]);
+    }));
+    // Avoid measuring an ever-growing list of latency samples.
+    times.length = 0;
+    await wait(1000);
+    global.gc();
+    const { heapUsed, rss } = process.memoryUsage();
+    const mib = bytes => +(bytes / 1048576).toFixed(2);
+    samples.push(mib(heapUsed));
+    console.log("Completed extra games", batch * 18 * players.length,
+      { heapMiB: mib(heapUsed), rssMiB: mib(rss) });
+  }
+  console.log("Post-GC heap change since first batch (MiB)",
+    (samples.at(-1) - samples[0]).toFixed(2));
+  storage("After soak");
+}
+
 try {
   const players = Array.from({ length: 72 }, client);
   await Promise.all(players.map((p) => p()));
@@ -138,6 +168,7 @@ try {
     },
   );
   assert(fullBytes > compactBytes);
+  if (process.argv.includes("--soak")) await soak(players.slice(0, 12));
   for (const asset of ["stage", "portrait"])
     assert(statSync("public/assets/" + asset + ".webp").size < 250000);
 } finally {

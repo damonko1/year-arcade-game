@@ -13,7 +13,10 @@
     "benchmark": "node scripts/benchmark.js",
     "verify": "node scripts/verify.js",
     "restore": "node scripts/r2-backup.js restore",
-    "check:live": "node scripts/monitor.js"
+    "check:live": "node scripts/monitor.js",
+    "soak": "node --expose-gc scripts/benchmark.js --soak",
+    "pretest": "node scripts/check-runtime.js",
+    "presoak": "node scripts/check-runtime.js"
   },
   "repository": {
     "type": "git",
