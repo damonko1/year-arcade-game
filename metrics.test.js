@@ -82,4 +82,14 @@ test("opt-in counters and private dashboard aggregate sessions without player ID
   );
   assert.ok(report.includes("100.0%"));
   assert.ok(!report.includes(cookie.slice(3)) && !report.includes(gameId));
+
+  // During the gap between midnight and maintenance, stale activity must
+  // neither create a returning visit nor let delayed events revive old totals.
+  const metrics = await import("./metrics.js");
+  const inactive = { lastActivity: "2025-07-08" };
+  metrics.started({ mode: "practice" }, [inactive]);
+  assert.equal(inactive.lastActivity, "2026-07-08");
+  assert.equal(count("all", "returning"), 1);
+  metrics.shareClick({ metricDay: "2025-07-08", mode: "daily" }, "copy");
+  assert.equal(count("daily", "copy"), 1);
 });

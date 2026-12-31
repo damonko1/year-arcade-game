@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A five-round year guessing trivia game with timed clues and live duels",
   "scripts": {
-    "test": "node --test test.js launch.test.js connection.test.js metrics.test.js r2.test.js profile.test.js monitor.test.js dashboard.test.js",
+    "test": "node --test test.js launch.test.js connection.test.js metrics.test.js r2.test.js profile.test.js monitor.test.js dashboard.test.js retention.test.js",
     "start": "node start.js",
     "backup": "node backup.js",
     "dashboard": "node scripts/dashboard.js",

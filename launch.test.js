@@ -83,6 +83,13 @@ test("guest stats and Daily survive restart and backup restore", async (t) => {
   await start(db);
   const dataPage = await (await fetch(origin + "/data")).text();
   assert.match(dataPage, /survive server restarts/);
+  assert.match(dataPage, /When analytics are enabled/);
+  assert.match(dataPage, /aggregate gameplay analytics for up to 12 months/);
+  assert.match(
+    dataPage,
+    /last activity date used for analytics for up to 12 months/,
+  );
+  assert.match(dataPage, /mailto:recallbuzzer-support@googlegroups.com/);
   assert.doesNotMatch(dataPage, /playtest/i);
   assert.doesNotMatch(await (await fetch(origin + "/faq")).text(), /playtest/i);
   await api("play", { mode: "daily" });

@@ -38,19 +38,121 @@ const help = {
   ],
   data: [
     "Privacy & saved data",
-    "RecallBuzzer lets you play as a guest or save a private profile with Google when sign-in is available.",
-    `<h2>Playing as a guest</h2>
-    <p>A cookie identifies your guest profile on this browser and domain for up to a year. Clearing cookies can remove access. Your device remembers your sound setting and whether you saw the offer to save your first Daily.</p>
-    <p>We process the year you enter, clue number and answer time to calculate your score. We save your latest Daily, past Daily dates, scores and exact counts, streaks, mode statistics, recent question IDs and head-to-head records. ${temporary ? "Playtest progress is temporary." : "Scores and Daily progress survive server restarts."} We use this information to resume games, track progress and avoid repeated questions.</p>
+    "RecallBuzzer is a trivia game that you can play as a guest or, when available, with a Google-linked profile.",
+    `<p><em>Last updated December 31, 2026</em></p>
+    <p>We collect information to run the game, save your progress, maintain the service and understand how to improve the experience.</p>
+    <p>We do not sell your personal information, use your information for targeted advertising or track you across unrelated websites.</p>
+
+    <h2>Playing as a guest</h2>
+    <p>You can play RecallBuzzer without creating a Google-linked account.</p>
+    <p>We use a cookie to identify your guest profile on your browser for up to one year. This allows us to recognize your profile and restore your saved progress when you return.</p>
+    <p>Clearing your cookies, changing browsers or using another device may cause you to lose access to your guest profile.</p>
+    <p>Your device also remembers your sound preference and whether you have seen the invitation to save your first Daily result.</p>
+
+    <h2>Your gameplay and saved progress</h2>
+    <p>When you play, we process your guesses, answer times and clue information to calculate your scores and run the game.</p>
+    <p>Depending on how you play, we may save the following information.</p>
+    <ul>
+      <li>Your latest Daily game and its progress.</li>
+      <li>Previous Daily results and dates.</li>
+      <li>Scores, personal bests and streaks.</li>
+      <li>Accuracy and gameplay statistics.</li>
+      <li>Recent question identifiers to help avoid repeated questions.</li>
+      <li>Friend match results and head-to-head records.</li>
+    </ul>
+    <p>We use this information to provide your game history, resume eligible games and maintain your progress. ${temporary ? "Playtest progress is temporary." : "Scores and Daily progress survive server restarts."}</p>
+    <p>Your profile and personal statistics are private.</p>
+
     <h2>Optional Google sign-in</h2>
-    <p>When you choose Google sign-in, Google provides a signed identity token that may contain your name, email and picture. We verify it and store only the Google account identifier from it to recognize you across devices. We do not save the token, Google name, email or picture. During private testing we check your verified Google email against a list of invited addresses. We do not request access to Gmail, Drive or contacts.</p>
-    <p>Your first sign-in copies this guest profile. Later sign-ins load the existing account without merging other guest scores. A separate sign-in cookie connects this browser for up to 30 days. You can choose a private username. Signing out returns to the guest profile.</p>
-    <h2>Who sees what</h2>
-    <p>Your profile and username are private. In friend games the other player sees match activity, guesses, timing, scores and a code for your pairing. Live rooms and matches are temporary. You choose whether to share a scorecard.</p>
-    <p>Render hosts the game and database. Cloudflare provides DNS and stores encrypted daily backups. These services may process connection details such as your IP address to operate the game. Google processes sign-in requests and handles support email through Google Groups. If you email support, the owner can see your email address and message to respond. We do not sell player data or use Google user data for advertising.</p>
-    <h2>Removing a profile</h2>
-    <p>We keep your profile until you delete it. Open Your stats, then Privacy &amp; saved data and Delete profile. Confirm to remove the current profile and its saved progress. A Google-linked profile and the original guest profile are separate. Deleting one leaves the other intact. An opponent keeps their own anonymous match record.</p>
-    <p>Daily backups are scheduled to expire after seven days. Expiration can take additional time. For privacy questions or help with deletion, email ${support}.</p>`,
+    <p>When Google sign-in is available, you can use it to save your progress across devices.</p>
+    <p>Google provides a signed identity token that may contain your name, email address, profile picture and Google account identifier.</p>
+    <p>We verify this information and store your Google account identifier to recognize your account. We do not save your Google password, identity token, Google name, email address or profile picture in your player profile.</p>
+    <p>We may check your verified email address to manage access to private testing or restricted administrative features.</p>
+    <p>We do not request access to your Gmail, Google Drive, contacts or other unrelated Google services.</p>
+    <p>The first time you sign in, we copy your current guest progress into your Google-linked profile. Subsequent sign-ins load your existing Google-linked profile without merging other guest progress.</p>
+    <p>A separate sign-in cookie keeps you signed in for up to 30 days. You can sign out at any time.</p>
+    <p>You may also choose a private username.</p>
+
+    <h2>Gameplay analytics</h2>
+    <p>When analytics are enabled, we collect gameplay statistics to understand how RecallBuzzer is used, improve questions and identify areas where the game could be improved.</p>
+    <p>We measure the following activity.</p>
+    <ul>
+      <li>Daily active and returning players.</li>
+      <li>Player retention.</li>
+      <li>Games started and completed.</li>
+      <li>Round progression and unfinished games.</li>
+      <li>Scores and answer times.</li>
+      <li>Clue usage, skipped clues and timeouts.</li>
+      <li>Question difficulty and accuracy.</li>
+      <li>Friend rooms, matches and forfeits.</li>
+      <li>Use of score-copying and scorecard buttons.</li>
+    </ul>
+    <p>We store these measurements as aggregate counts and totals, grouped by date, game mode and, where relevant, question identifier.</p>
+    <p>To measure returning players, we also save the most recent date on which your profile started a game.</p>
+    <p>Our analytics do not record your name, email address, individual guessed years, IP address or precise location in the analytics counters.</p>
+    <p>We do not use third-party advertising trackers, tracking pixels or additional analytics cookies.</p>
+    <p>We do not know whether you actually sent a shared scorecard, who received it or which application you used to share it.</p>
+
+    <h2>Playing with friends</h2>
+    <p>When you play a friend match, the other player can see information needed for the match, including your guesses, timing, scores and match activity.</p>
+    <p>We use a pairing code to maintain head-to-head records without displaying your account identifier or private username to your opponent.</p>
+    <p>Live friend rooms and matches are temporary. Completed match statistics may remain in each player's saved profile.</p>
+    <p>Only share room links or codes with people you intend to invite.</p>
+
+    <h2>Sharing your results</h2>
+    <p>You choose whether to copy or share your results.</p>
+    <p>When you share information through another application or website, that service's own privacy practices apply.</p>
+    <p>We do not automatically publish your results to social media.</p>
+
+    <h2>Cookies and local storage</h2>
+    <p>RecallBuzzer uses cookies and local browser storage to recognize your guest profile, keep you signed in when you choose Google sign-in, remember your sound preferences and remember certain game prompts.</p>
+    <p>We do not set additional cookies for advertising or gameplay analytics.</p>
+    <p>You can manage or clear cookies through your browser settings. Doing so may affect your ability to access saved progress.</p>
+
+    <h2>Hosting and service providers</h2>
+    <p>Render hosts the game and its database. Cloudflare provides domain services and stores encrypted database backups. Google provides optional sign-in and support email services.</p>
+    <p>These providers may process technical information, such as your IP address and connection details, when providing their services.</p>
+    <p>If you contact us by email, we receive your email address and the information you choose to include in your message.</p>
+    <p>We do not sell player data or use Google account information for advertising.</p>
+
+    <h2>How long we keep information</h2>
+    <p>${temporary ? "Temporary profiles and progress are lost when the server stops." : "We keep your saved profile, game history and associated progress until you delete your profile."}</p>
+    <p>We retain aggregate gameplay analytics for up to 12 months. Older analytics are automatically removed through routine maintenance.</p>
+    <p>We retain the last activity date used for analytics for up to 12 months after your most recent recorded game.</p>
+    <p>Deleting your profile removes the activity date associated with that profile. Previously recorded aggregate statistics may remain until their normal expiration because they are stored as combined totals.</p>
+    <p>Daily database backups are encrypted and scheduled to expire after seven days. Backup expiration may take additional time to complete.</p>
+
+    <h2>How we protect your information</h2>
+    <p>We use technical and administrative safeguards to protect saved information.</p>
+    <p>These include secure connections, restricted administrative access, verified sign-in and encrypted off-site backups.</p>
+    <p>Access to the private analytics dashboard is restricted to the verified game owner. The dashboard displays aggregate gameplay statistics and service health information.</p>
+    <p>No online service can guarantee absolute security.</p>
+
+    <h2>Deleting your profile</h2>
+    <p>You can delete your current profile from within the game.</p>
+    <ol>
+      <li>Open <strong>Your stats</strong>.</li>
+      <li>Select <strong>Privacy &amp; saved data</strong>.</li>
+      <li>Select <strong>Delete profile</strong>.</li>
+      <li>Confirm your decision.</li>
+    </ol>
+    <p>Deleting your profile removes its saved progress and associated account information from the active game database.</p>
+    <p>Your guest profile and Google-linked profile are separate. Deleting one does not automatically delete the other.</p>
+    <p>An opponent may retain their own head-to-head match record.</p>
+    <p>Previously created backups may temporarily retain a copy of deleted information until those backups expire.</p>
+    <p>If you need help accessing or removing your information, please contact us.</p>
+
+    <h2>Your privacy choices</h2>
+    <p>You can play as a guest, sign in or sign out of a Google-linked profile, decide whether to share your results, manage cookies through your browser and delete your saved profile.</p>
+    <p>Depending on where you live, you may have additional rights regarding your personal information, including rights to request access, correction or deletion, or to object to certain uses of your information.</p>
+    <p>You can contact us to make a privacy-related request.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy as RecallBuzzer develops or our data practices change.</p>
+    <p>We will update the date at the top of this page when we make changes and provide additional notice where required.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this policy, your saved information or a privacy-related request, please contact us at ${support}.</p>`,
   ],
   credits: [
     "Credits",

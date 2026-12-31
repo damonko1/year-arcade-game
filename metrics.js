@@ -1,5 +1,5 @@
 // Only aggregated counters are stored here. No free-form payloads, guesses or credentials.
-import { db, transaction } from "./storage.js";
+import { db, firstAnalyticsDay, transaction } from "./storage.js";
 
 export const enabled = process.env.ANALYTICS === "true";
 const date = (now = Date.now()) => new Date(now).toISOString().slice(0, 10);
@@ -8,7 +8,8 @@ const increment =
   ON CONFLICT(day,mode,name) DO UPDATE SET amount=amount+excluded.amount`);
 
 function record(day, mode, measure) {
-  if (!enabled || !day) return;
+  // A delayed share or reveal must not recreate expired counters.
+  if (!enabled || !day || day < firstAnalyticsDay()) return;
   const write = () =>
     measure((key, value = 1) => increment.run(day, mode, key, value));
   try {
@@ -31,7 +32,7 @@ export function started(game, players) {
     for (const p of players) {
       if (p.lastActivity === today) continue;
       add("players");
-      if (p.lastActivity) add("returning");
+      if (p.lastActivity >= firstAnalyticsDay()) add("returning");
       if (p.lastActivity === yesterday) add("consecutive");
       p.lastActivity = today;
     }

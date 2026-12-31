@@ -61,6 +61,27 @@ function setting(name, max) {
   return n;
 }
 const retention = setting("GUEST_RETENTION_DAYS", 3650);
+// The first retained UTC day is tomorrow's date one year ago. This expires
+// Feb 29 on Feb 28 the following year without assuming every year has 365 days.
+export function firstAnalyticsDay(now = Date.now()) {
+  const day = new Date(now + 86400000);
+  day.setUTCFullYear(day.getUTCFullYear() - 1);
+  return day.toISOString().slice(0, 10);
+}
+
+function expireAnalytics(firstDay) {
+  // Only remove analytics metadata. Daily dates, history, seen and account
+  // links have separate purposes and must survive analytics expiration.
+  transaction(() => {
+    db.prepare("DELETE FROM counters WHERE day < ?").run(firstDay);
+    const remove = db.prepare(`UPDATE players SET data=json_remove(data, ?)
+      WHERE CASE WHEN json_valid(data) THEN json_extract(data, ?) < ? END`);
+    for (const path of ["$.lastActivity", "$.daily.game.metricDay"])
+      remove.run(path, path, firstDay);
+  });
+}
+
+let lastSweep;
 export function cleanup(now = Date.now()) {
   db.prepare("DELETE FROM sessions WHERE expires<=?").run(now);
   if (retention)
@@ -68,6 +89,12 @@ export function cleanup(now = Date.now()) {
       `DELETE FROM players WHERE seen<? AND
     id NOT IN (SELECT player FROM accounts)`,
     ).run(now - retention * 86400000);
+  // Check hourly, but scan profiles only at startup and when the cutoff moves.
+  const firstDay = firstAnalyticsDay(now);
+  if (firstDay !== lastSweep) {
+    expireAnalytics(firstDay);
+    lastSweep = firstDay;
+  }
 }
 cleanup();
 setInterval(() => {
