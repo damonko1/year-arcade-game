@@ -1,3 +1,4 @@
+import { dashboard } from "./dashboard.js";
 import * as metrics from "./metrics.js";
 import { monitor } from "./monitor.js";
 import { transaction } from "./storage.js";
@@ -416,6 +417,7 @@ export const server = createServer(async (req, res) => {
           }),
         );
     });
+    if (path === "/admin" || path === "/admin/") return dashboard(req, res);
     if (path === "/monitorz") {
       res.setHeader("X-Robots-Tag", "noindex");
       if (!monitor.healthy()) {

@@ -67,6 +67,8 @@ test("opt-in counters and private dashboard aggregate sessions without player ID
     clue2: 1,
     timeouts: 1,
     attempts: 5,
+    hintSamples: 5,
+    hintUsed: 1,
   }))
     assert.equal(count("daily", name), n, name);
   assert.equal(count("all", "players"), 2);

@@ -52,3 +52,13 @@ The studio art was created for RecallBuzzer with image generation. The wordmark 
 - `npm run artwork` re-encodes the original studio files and generates icons and the branded preview with Chromium. Generated assets are checked in.
 - `npm run dashboard` needs an explicit DB path. The dashboard is an offline owner file. Measurement and client reports default off.
 - See [example.env](example.env) for local switches and [LAUNCH.md](LAUNCH.md) for release verification, rollback, backup and restore.
+
+### Private web dashboard
+
+The read-only `/admin` page is disabled by default. Configure `ADMIN_GOOGLE_EMAIL` privately on the server with one Google email address. Use the existing Google login on the game site, then visit `/admin` in the same browser. Restricted Google testing still requires the tester invitation and `/?signin=test`. Guest playtests cannot open the dashboard.
+
+A fresh sign-in must return a verified email matching the configured address. The server keeps the owner grant in memory and checks the Google subject and unexpired SQLite session on each request. After a restart or deployment, sign out and back in. Logout, profile deletion and session expiry revoke access. No email is added to the database.
+
+The default weekly view covers seven UTC dates through today. Daily covers one date and shows a 14-day activity trend for context. Monthly covers 30 dates. Arrows move by one period. Player averages use days with recorded starts. Retention divides consecutive-day returns by prior-day active counts across observed pairs. Guests can count separately on different devices.
+
+The existing opt-in analytics switch controls collection. Missing days are unknown. Within recorded activity, absent event increments count as zero. Manual hint usage counts player rounds with time advanced by Next clue and only covers rounds measured after this change. Drop-offs include unfinished games and forfeits. Share counts measure clicks. Health reflects the current service process and its existing SQLite and R2 checks across all views. The offline report remains available separately.

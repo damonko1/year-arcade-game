@@ -11,6 +11,11 @@ test("coverage includes missing, failed, late and oversized backups independent 
   let time = Date.parse("2026-12-30T23:50:00Z");
   const m = createMonitor({ now: () => time });
   assert.equal(m.healthy(), false);
+  assert.deepEqual(m.status(), {
+    database: null,
+    backup: null,
+    verifiedDay: null,
+  });
   m.storage(true);
   assert.equal(m.healthy(), true);
   time += 21 * 60000;
@@ -22,6 +27,11 @@ test("coverage includes missing, failed, late and oversized backups independent 
     bucketBytes: 1400,
   };
   m.backup(receipt);
+  assert.deepEqual(m.status(), {
+    database: true,
+    backup: true,
+    verifiedDay: receipt.day,
+  });
   assert.equal(m.healthy(), true);
   time += 15 * 60000;
   assert.equal(m.healthy(), false);
@@ -29,6 +39,7 @@ test("coverage includes missing, failed, late and oversized backups independent 
   m.backup(receipt);
   assert.equal(m.healthy(), true);
   m.backup(null);
+  assert.equal(m.status().backup, false);
   assert.equal(m.healthy(), false);
   m.backup({ ...receipt, bucketBytes: 7_000_000_000 });
   assert.equal(m.healthy(), false);
@@ -38,6 +49,7 @@ test("coverage includes missing, failed, late and oversized backups independent 
   m.storage(true);
   assert.equal(m.healthy(), true);
   time += 81 * 60000;
+  assert.equal(m.status().database, false);
   assert.equal(m.healthy(), false);
 });
 test("restore verification catches broken profile data and dangling account references", (t) => {

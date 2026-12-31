@@ -1,3 +1,4 @@
+import { grantOwner } from "./owner.js";
 import { db, transaction, playtest } from "./storage.js";
 export { playtest, ready } from "./storage.js";
 import { randomUUID } from "node:crypto";
@@ -122,6 +123,7 @@ export async function signIn(res, credential, guest) {
       Date.now() + 1000 * lifetime,
     );
   });
+  grantOwner(token, { sub, email, email_verified });
   setCookie(res, "rb_login", token, lifetime);
 }
 

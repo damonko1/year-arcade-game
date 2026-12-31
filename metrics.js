@@ -43,6 +43,8 @@ export function revealed(game) {
     add("round" + (game.round + 1));
     for (const answer of Object.values(row.answers)) {
       add("attempts");
+      add("hintSamples");
+      if (answer.skippedMs > 0) add("hintUsed");
       if (answer.guess === null) add("timeouts");
       else {
         add("clue" + (Math.floor(answer.ms / 10000) + 1));
