@@ -77,3 +77,75 @@ test("R2 backup round trip, retry, size guard and integrity checks", async (t) =
   archive[23] ^= 1;
   await assert.rejects(upload(config, db, day), /authenticat/i);
 });
+
+test("an interrupted backup check retries the stored copy without overwriting it", async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "rb-restore-check-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const path = join(dir, "original.sqlite");
+  const db = new DatabaseSync(path);
+  db.exec(
+    "CREATE TABLE players(id TEXT); INSERT INTO players VALUES('before')",
+  );
+  t.after(() => db.close());
+  let writes = 0,
+    bytes,
+    failure = "offline";
+  const config = {
+    bucket: "fake",
+    secret: "local-only".repeat(5),
+    client: {
+      async send(command) {
+        const { input } = command;
+        switch (command.constructor.name) {
+          case "ListObjectsV2Command":
+            return {
+              IsTruncated: failure === "partial",
+              Contents: bytes
+                ? [
+                    {
+                      Key: "daily/2026-12-28.sqlite.gz.enc",
+                      Size: bytes.length,
+                    },
+                  ]
+                : [],
+            };
+          case "PutObjectCommand":
+            writes++;
+            bytes = await buffer(input.Body);
+            return {};
+          case "GetObjectCommand":
+            if (failure === "offline")
+              throw new Error("test download interrupted");
+            return {
+              Body: Readable.from(
+                failure === "short" ? bytes.subarray(0, 15) : bytes,
+              ),
+              ContentLength: bytes.length,
+            };
+          default:
+            throw Error("unexpected request");
+        }
+      },
+    },
+  };
+  const day = "2026-12-28";
+  await assert.rejects(upload(config, path, day), /interrupted/);
+  db.exec("UPDATE players SET id='after'");
+  failure = "short";
+  await assert.rejects(upload(config, path, day), /Truncated snapshot/);
+  failure = "partial";
+  await assert.rejects(upload(config, path, day), /inventory/);
+  failure = null;
+  const receipt = await upload(config, path, day);
+  assert.equal(receipt.existing, true);
+  assert.equal(writes, 1);
+  const copy = await restore(config, day, dir);
+  const restored = new DatabaseSync(copy, { readOnly: true });
+  t.after(() => restored.close());
+  const read = (database) =>
+    database.prepare("SELECT id FROM players").get().id;
+  assert.equal(read(restored), "before");
+  assert.equal(read(db), "after");
+  await assert.rejects(restore(config, day, dir), { code: "EEXIST" });
+  assert.equal(read(restored), "before");
+});

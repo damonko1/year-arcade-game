@@ -23,6 +23,7 @@ jobs:
           package-manager-cache: false
       - run: npm ci
       - run: npm test
+      - run: npm run test:release
       - run: npm run bank
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run test:browser

@@ -16,7 +16,9 @@
     "check:live": "node scripts/monitor.js",
     "soak": "node --expose-gc scripts/benchmark.js --soak",
     "pretest": "node scripts/check-runtime.js",
-    "presoak": "node scripts/check-runtime.js"
+    "presoak": "node scripts/check-runtime.js",
+    "test:release": "node --test scripts/release.test.js",
+    "preflight": "npm test && npm run test:release && npm run bank && npm run test:browser"
   },
   "repository": {
     "type": "git",
