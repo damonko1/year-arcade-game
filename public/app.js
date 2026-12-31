@@ -147,7 +147,7 @@ async function request(action = "status", data = {}) {
     $(".inputRow button").disabled = true;
     $(".skip").disabled = true;
   }
-  let s;
+  let s, responseTime;
   try {
     const res = await fetch("/api", {
       method: "POST",
@@ -199,6 +199,7 @@ async function request(action = "status", data = {}) {
       );
     }
     if (!res.ok) throw Error("Game unavailable");
+    responseTime = Date.parse(res.headers.get("Date"));
     s = await res.json();
     if (s.mode && !s.history && s.gameId === state.gameId)
       s.history = state.history;
@@ -278,7 +279,11 @@ async function request(action = "status", data = {}) {
         "That game is no longer active. Return to the lobby to play.",
       );
   }
-  dailyDue = s.nextDailyIn != null ? Date.now() + s.nextDailyIn : s.nextDaily;
+  // Use the server clock for the interval, retaining the absolute UTC date
+  // for the calendar. A fast device otherwise polls an idle lobby every second.
+  dailyDue = s.nextDaily && Number.isFinite(responseTime)
+    ? Date.now() + Math.max(0, s.nextDaily - responseTime)
+    : s.nextDaily;
   if (s.waiting) timer = setTimeout(syncGame, 1000);
   else if (s.mode && !s.done && (s.mode === "friend" || s.reveal == null)) {
     const delay =
